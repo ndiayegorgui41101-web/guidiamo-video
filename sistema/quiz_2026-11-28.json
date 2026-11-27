@@ -1,0 +1,43 @@
+{
+ "titolo": "3 domande che sbagliano in tanti all'esame",
+ "voce_intro": "Quiz patente! Tre domande che sbagliano in tanti. Hai cinque secondi per ognuna.",
+ "voce_outro": "Quante ne hai indovinate? Scrivilo nei commenti!",
+ "domande": [
+  {
+   "q": "Con quale tasso alcolemico può guidare un neopatentato?",
+   "opzioni": [
+    "0,5 g/l",
+    "0,8 g/l",
+    "Zero"
+   ],
+   "giusta": 2,
+   "spiega": "Nei primi 3 anni di patente, e sotto i 21 anni, l'alcol al volante deve essere zero.",
+   "voce_q": "Con quale tasso alcolemico può guidare un neopatentato?",
+   "voce_r": "Risposta C: zero! Nei primi tre anni, e sotto i ventun anni, niente alcol."
+  },
+  {
+   "q": "Il triangolo rosso con la punta in basso significa...",
+   "opzioni": [
+    "Stop",
+    "Dare precedenza",
+    "Divieto di sosta"
+   ],
+   "giusta": 1,
+   "spiega": "È il segnale di dare precedenza: rallenti e ti fermi solo se arriva qualcuno.",
+   "voce_q": "Il triangolo rosso con la punta in basso significa...",
+   "voce_r": "Risposta B: dare precedenza. Ti fermi solo se arriva qualcuno."
+  },
+  {
+   "q": "Nebbia fitta: quali luci accendi?",
+   "opzioni": [
+    "Gli abbaglianti",
+    "Anabbaglianti e fendinebbia",
+    "Solo le luci di posizione"
+   ],
+   "giusta": 1,
+   "spiega": "Gli abbaglianti nella nebbia ti abbagliano: usa anabbaglianti e fendinebbia.",
+   "voce_q": "Nebbia fitta: quali luci accendi?",
+   "voce_r": "Risposta B: anabbaglianti e fendinebbia. Gli abbaglianti ti accecano."
+  }
+ ]
+}
