@@ -1,0 +1,192 @@
+"""Guidiamo - miniature 1280x720 in Python. Uso: python3 miniature.py cartella_uscita
+Marchio fisso: blu Guidiamo + giallo, testo scuro su box giallo, logo in alto a sinistra, niente testo in basso a destra (durata)."""
+import math, os, sys
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lungo_parcheggio_s as P
+import lungo_quiz_cartelli as Q
+import segnali as SG
+
+TW, TH = 1280, 720
+BLU, BLU_SC, GIALLO, BIANCO, SCURO = (11, 95, 176), (8, 30, 66), (255, 198, 41), (255, 255, 255), (20, 22, 28)
+VERDE, ROSSO = (29, 170, 80), (226, 40, 52)
+f = P.font
+
+def testo_box(img, xy, testo, size, fg=SCURO, bg=GIALLO, pad=(26, 10), r=18, ang=0, ombra=True, anchor='lt'):
+    fnt = f(size, 900); d = ImageDraw.Draw(img)
+    bb = d.textbbox((0, 0), testo, font=fnt); w, h = bb[2] - bb[0] + 2 * pad[0], bb[3] - bb[1] + 2 * pad[1]
+    lay = Image.new('RGBA', (w + 40, h + 40), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    if bg: g.rounded_rectangle([20, 20, 20 + w, 20 + h], r, fill=bg)
+    g.text((20 + pad[0] - bb[0], 20 + pad[1] - bb[1]), testo, font=fnt, fill=fg, stroke_width=0 if bg else 8, stroke_fill=SCURO)
+    if ang: lay = lay.rotate(ang, expand=True, resample=Image.BICUBIC)
+    x, y = xy
+    if anchor == 'mt': x -= lay.width / 2
+    if ombra:
+        sh = Image.new('RGBA', lay.size, (0, 0, 0, 255)); sh.putalpha(lay.split()[3].point(lambda v: int(v * 0.55)))
+        sh = sh.filter(ImageFilter.GaussianBlur(8)); img.alpha_composite(sh, (int(x - 20 + 8), int(y - 20 + 10)))
+    img.alpha_composite(lay, (int(x - 20), int(y - 20)))
+    return w, h
+
+def logo(img):
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([28, 26, 248, 78], 26, fill=BLU, outline=BIANCO, width=3)
+    d.text((138, 52), 'GUIDIAMO', font=f(30, 900), fill=BIANCO, anchor='mm')
+
+def cornice(img, col=GIALLO, w=10):
+    ImageDraw.Draw(img).rectangle([0, 0, TW - 1, TH - 1], outline=col, width=w)
+
+def vignetta(img, forza=110):
+    m = Image.new('L', (TW, TH), 0); ImageDraw.Draw(m).ellipse([-250, -200, TW + 250, TH + 200], fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(120)); scuro = Image.new('RGBA', (TW, TH), (0, 0, 0, forza))
+    scuro.putalpha(Image.eval(m, lambda v: int((255 - v) * forza / 255))); img.alpha_composite(scuro)
+
+# ---------- scena parcheggio a S (stessa geometria del video) ----------
+def scena_parcheggio(fase=2, frac=1.0, freccia=True, freccia_da=0.0, prospettiva=False, fantasma=True, numeri=False, zoom=1.7, cx=900, cy=650):
+    tratti, xA, xB, d2, av = P.costruisci()
+    P.X_MID = (xA + xB) / 2 + 1.2
+    base = P.sfondo().convert('RGBA')
+    P.incolla_auto(base, P.auto_sprite((64, 120, 196)), xA - P.C_OFF, P.Y_PARK, 0.0)
+    P.incolla_auto(base, P.auto_sprite((238, 238, 232)), xB - P.C_OFF, P.Y_PARK, 0.0)
+    tutti = [q for p in (2, 3, 4, 5) for q in P.punti(tratti[p])]
+    centro = lambda q: P.w2s(q[0] + P.C_OFF * math.cos(q[2]), q[1] + P.C_OFF * math.sin(q[2]))
+    if fantasma:   # posto di arrivo: auto trasparente tratteggiata
+        fx, fy, fth, _ = tutti[-1]; spr = P.auto_sprite(P.ROSSO)
+        a = spr.split()[3].point(lambda v: int(v * 0.33)); spr.putalpha(a)
+        cxp, cyp = centro(tutti[-1]); r = spr.rotate(0, expand=True)
+        base.alpha_composite(r, (int(cxp - r.width / 2), int(cyp - r.height / 2)))
+        d = ImageDraw.Draw(base, 'RGBA'); hw, hh = P.LUN * P.PPM / 2, P.LAR * P.PPM / 2
+        for i in range(0, int(2 * hw), 30):
+            for yy in (cyp - hh, cyp + hh): d.line([cxp - hw + i, yy, cxp - hw + i + 16, yy], fill=GIALLO, width=6)
+        for i in range(0, int(2 * hh), 30):
+            for xx in (cxp - hw, cxp + hw): d.line([xx, cyp - hh + i, xx, cyp - hh + i + 16], fill=GIALLO, width=6)
+    if freccia:
+        da = int(len(tutti) * freccia_da)
+        pts = [centro(q) for q in tutti[da:]][:-36]
+        (x1, y1), (x2, y2) = pts[-15], pts[-1]; ang = math.atan2(y2 - y1, x2 - x1)
+        S = 3; lay = Image.new('RGBA', (base.width * S, base.height * S), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+        punta = lambda r1, r2: [(S * (x2 + r1 * math.cos(ang)), S * (y2 + r1 * math.sin(ang))),
+                                (S * (x2 + r2 * math.cos(ang + 2.1)), S * (y2 + r2 * math.sin(ang + 2.1))),
+                                (S * (x2 + r2 * math.cos(ang - 2.1)), S * (y2 + r2 * math.sin(ang - 2.1)))]
+        for rad, col, tip in ((21, (25, 25, 28, 255), (80, 62)), (13, (255, 176, 20, 255), (64, 46))):
+            for x, y in pts: g.ellipse([S * (x - rad), S * (y - rad), S * (x + rad), S * (y + rad)], fill=col)
+            g.polygon(punta(*tip), fill=col)
+        lay = lay.resize(base.size, Image.LANCZOS); base.alpha_composite(lay)
+    fino = [q for p in range(2, fase) for q in P.punti(tratti[p])] + P.punti(tratti[fase])[:max(1, int(len(P.punti(tratti[fase])) * frac))]
+    x, y, th, st = fino[-1]
+    P.incolla_auto(base, P.auto_sprite(P.ROSSO, st, retro=True), x, y, th)
+    if numeri:
+        d = ImageDraw.Draw(base, 'RGBA'); n2, n3, n4 = (len(P.punti(tratti[p])) for p in (2, 3, 4))
+        for n, i in enumerate([0, int(n2 * 0.55), n2 - 1, n2 + n3 + int(n4 * 0.35), n2 + n3 + n4 + len(P.punti(tratti[5])) - 1], 1):
+            px, py = centro(tutti[i]); px += {1: 62, 2: -22}.get(n, 0)
+            d.ellipse([px - 34, py - 34, px + 34, py + 34], fill=BLU, outline=BIANCO, width=5)
+            d.text((px, py), str(n), font=f(44, 900), fill=GIALLO, anchor='mm')
+    w, h = P.W / zoom, P.H / zoom
+    bx = min(max(0, cx - w / 2), P.W - w); by = min(max(0, cy - h / 2), P.H - h)
+    img = base.crop((int(bx), int(by), int(bx + w), int(by + h))).resize((TW, TH), Image.LANCZOS)
+    if prospettiva:
+        return in_prospettiva(img)
+    return img
+
+def coeff(src, dst):
+    A = []; B = []
+    for (x, y), (u, v) in zip(dst, src):
+        A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]; B += [u, v]
+    return np.linalg.solve(np.array(A, float), np.array(B, float)).tolist()
+
+def in_prospettiva(img, alto=0.30, cielo=170):
+    # scena piu' larga dell'inquadratura, poi il bordo alto si stringe verso l'orizzonte
+    big = img
+    W2, H2 = big.size
+    dst = [(-TW * 0.12, cielo), (TW * 1.12, cielo), (TW * 1.6, TH + 60), (-TW * 0.6, TH + 60)]
+    src = [(0, 0), (W2, 0), (W2, H2), (0, H2)]
+    warp = big.transform((TW, TH), Image.PERSPECTIVE, coeff(src, dst), Image.BICUBIC)
+    out = Image.new('RGBA', (TW, TH)); d = ImageDraw.Draw(out)
+    for y in range(cielo + 4):
+        k = y / cielo; d.line([0, y, TW, y], fill=(int(110 + 90 * k), int(170 + 60 * k), int(230 + 20 * k)))
+    d.polygon([(0, cielo - 40), (180, cielo - 90), (330, cielo - 55), (520, cielo - 110), (700, cielo - 60), (900, cielo - 100), (1100, cielo - 50), (1280, cielo - 85), (1280, cielo + 4), (0, cielo + 4)], fill=(120, 150, 175))
+    d.rectangle([0, cielo - 12, TW, cielo + 4], fill=(96, 150, 80))
+    out.alpha_composite(warp)
+    for x0, y0 in ((90, 40), (930, 60)):
+        for dx, r in ((0, 26), (30, 34), (66, 24)): d2 = ImageDraw.Draw(out); d2.ellipse([x0 + dx - r, y0 - r, x0 + dx + r, y0 + r], fill=(255, 255, 255, 235))
+    return out
+
+def etichetta(img, testo, size=104, y=34):
+    """etichetta rossa con testo bianco, centrata in alto (stile Zed)"""
+    testo_box(img, (TW / 2, y), testo, size, fg=BIANCO, bg=ROSSO, r=10, pad=(30, 12), anchor='mt')
+
+def logo_piccolo(img):
+    d = ImageDraw.Draw(img); d.rounded_rectangle([22, TH - 64, 200, TH - 22], 21, fill=BLU, outline=BIANCO, width=3)
+    d.text((111, TH - 43), 'GUIDIAMO', font=f(24, 900), fill=BIANCO, anchor='mm')
+
+def parcheggio_A():   # dall'alto: auto a 45°, freccia grossa verso il posto
+    img = scena_parcheggio(fase=2, frac=0.75, freccia_da=0.12, zoom=1.65, cx=760, cy=640)
+    etichetta(img, 'PARCHEGGIO A S'); logo_piccolo(img); return img
+
+def parcheggio_B():   # dall'alto, promessa
+    img = scena_parcheggio(fase=2, frac=0.2, freccia_da=0.0, zoom=1.65, cx=800, cy=640)
+    etichetta(img, 'TRUCCO FACILE'); logo_piccolo(img); return img
+
+def parcheggio_C():   # dall'alto, domanda-sfida, auto a meta' manovra (passo 4)
+    img = scena_parcheggio(fase=4, frac=0.3, freccia=False, zoom=1.65, cx=780, cy=640)
+    etichetta(img, 'SAI FARLO?', 116); logo_piccolo(img); return img
+
+# ---------- quiz cartelli ----------
+def sfondo_blu():
+    img = Image.new('RGBA', (TW, TH), BLU_SC); d = ImageDraw.Draw(img)
+    for i in range(-TH, TW, 70): d.line([i, TH, i + TH, 0], fill=(14, 40, 84), width=26)   # righe diagonali discrete
+    for y in (16, TH - 30):                                                                 # bordi tipo strada
+        for x in range(0, TW, 80): d.rectangle([x, y, x + 46, y + 12], fill=GIALLO)
+    return img
+
+def incolla_segnale(img, tipo, cx, cy, d, ang=0, valore=None):
+    sp, pad = SG.con_ombra(SG.segnale(tipo, d, valore), (10, 14), 10, 0.55)
+    if ang: sp = sp.rotate(ang, expand=True, resample=Image.BICUBIC)
+    img.alpha_composite(sp, (int(cx - sp.width / 2 + pad / 2), int(cy - sp.height / 2 + pad / 2)))
+
+def quiz_A():   # stile DMV pulito: titolo grande + numero + anno
+    img = sfondo_blu()
+    testo_box(img, (60, 110), 'QUIZ PATENTE B', 86)
+    d = ImageDraw.Draw(img)
+    d.text((64, 260), 'I SEGNALI CHE', font=f(70, 900), fill=BIANCO)
+    d.text((64, 345), 'FANNO SBAGLIARE', font=f(70, 900), fill=BIANCO)
+    testo_box(img, (60, 480), 'VERO O FALSO? · 2026', 50, fg=BIANCO, bg=ROSSO)
+    incolla_segnale(img, 'sosta', 1010, 250, 300, 8)
+    incolla_segnale(img, 'fermata', 1110, 520, 230, -6)
+    logo(img); return img
+
+def quiz_B():   # confronto: due cartelli quasi uguali
+    img = sfondo_blu()
+    incolla_segnale(img, 'sosta', 330, 410, 360)
+    incolla_segnale(img, 'fermata', 950, 410, 360)
+    d = ImageDraw.Draw(img)
+    d.text((640, 410), 'VS', font=f(110, 900), fill=GIALLO, anchor='mm', stroke_width=10, stroke_fill=SCURO)
+    testo_box(img, (TW / 2, 100), 'PUOI FERMARTI QUI?', 74, anchor='mt')
+    testo_box(img, (330, 585), 'SÌ', 64, fg=BIANCO, bg=VERDE, anchor='mt')
+    testo_box(img, (950, 585), 'NO', 64, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo(img); return img
+
+def quiz_C():   # muro di cartelli + domanda
+    img = sfondo_blu()
+    tipi = ['sosta', 'transito', 'fermata', 'senso'] * 4
+    rng = np.random.default_rng(3)
+    for i in range(16):
+        r, c = divmod(i, 6) if False else divmod(i, 8)
+        incolla_segnale(img, tipi[(i * 3) % 4], 90 + c * 157, 170 + r * 330 + (c % 2) * 50, 175, int(rng.integers(-8, 8)))
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 70)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 250), 'LI CONOSCI', 120, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 420), 'DAVVERO?', 120, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+def griglia(imgs, out):
+    g = Image.new('RGB', (TW * 3 // 2 + 30, TH // 2 * 2 + 20 + 40), (24, 24, 24))
+    for i, im in enumerate(imgs):
+        g.paste(im.convert('RGB').resize((TW // 2, TH // 2)), (10 + (i % 3) * (TW // 2 + 10) - (i % 3) * 0, 10 + (i // 3) * (TH // 2 + 20)))
+    g.save(out)
+
+if __name__ == '__main__':
+    out = sys.argv[1] if len(sys.argv) > 1 else '/tmp/miniature'; os.makedirs(out, exist_ok=True)
+    fatti = {}
+    for nome, fn in (('parcheggio_A', parcheggio_A), ('parcheggio_B', parcheggio_B), ('parcheggio_C', parcheggio_C),
+                     ('quiz_A', quiz_A), ('quiz_B', quiz_B), ('quiz_C', quiz_C)):
+        im = fn().convert('RGB'); im.save(f'{out}/{nome}.jpg', quality=92); fatti[nome] = im; print('ok', nome)
