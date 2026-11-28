@@ -78,9 +78,11 @@ def ricerca(q, periodo):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--out', default='idee.json'); ap.add_argument('--archivio')
     ap.add_argument('--min-score', type=float, default=2.0); a = ap.parse_args()
-    usati = set()
+    usati, pesi = set(), {}
     if a.archivio:
-        try: usati = {x['link'] for x in json.load(open(a.archivio)).get('idee_usate', [])}
+        try:
+            arch = json.load(open(a.archivio)); usati = {x['link'] for x in arch.get('idee_usate', [])}
+            pesi = arch.get('cosa_funziona', {}).get('pesi_formati', {})     # imparati dai NOSTRI video
         except FileNotFoundError: pass
     jobs = [(h, 'IT') for h in CANALI_IT] + [(h, 'EST') for h in CANALI_EST]
     with ThreadPoolExecutor(6) as ex:
@@ -93,7 +95,11 @@ def main():
     for r in sorted(dalle_ricerche, key=lambda r: r['views'], reverse=True):
         if r['link'] in visti or r['link'] in usati: continue
         visti.add(r['link']); top_ricerche.append(r)
-    for r in outlier + top_ricerche: r['animabile'] = r['formato'] in ANIMABILE
+    for r in outlier + top_ricerche:
+        r['animabile'] = r['formato'] in ANIMABILE
+        r['peso_nostro_canale'] = pesi.get(r['formato'], 1.0)
+        if 'punteggio' in r: r['punteggio'] = round(r['punteggio'] * r['peso_nostro_canale'], 2)
+    outlier.sort(key=lambda r: r['punteggio'], reverse=True)
     # riepilogo per formato: quanto rende ogni formato (mediana dello score degli outlier e views delle ricerche)
     per_formato = {}
     for r in outlier:

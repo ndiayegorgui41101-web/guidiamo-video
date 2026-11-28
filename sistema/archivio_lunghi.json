@@ -1,2 +1,35 @@
-{"nota": "Memoria del sistema video lunghi di Guidiamo. idee_usate: link dei video che hanno ispirato un nostro video. video_pubblicati: un record per video (data, ora, formato, titolo, varianti titolo, miniature, link, views 1g/3g/7g/30g). cosa_funziona: conclusioni aggiornate ogni lunedi'.",
- "idee_usate": [], "video_pubblicati": [], "cosa_funziona": {"aggiornato": null, "formati": {}, "note": []}}
+{
+ "nota": "Memoria del sistema video lunghi di Guidiamo. idee_usate: link dei video che hanno ispirato un nostro video. video_pubblicati: un record per video (data, ora, formato, titolo, varianti titolo, miniature, link, views 1g/3g/7g/30g). cosa_funziona: conclusioni aggiornate ogni lunedi'. esperimenti: un esperimento per video (variabile, ipotesi, esito a 7 giorni). cosa_funziona.pesi_formati: moltiplicatori usati da idee_lunghi.py (1.0 = neutro, tra 0.5 e 2.0).",
+ "idee_usate": [],
+ "video_pubblicati": [
+  {
+   "data": "2026-11-29",
+   "ora": "12:00",
+   "formato": "Manovre / parcheggio",
+   "titolo": "Parcheggio a S in 5 passaggi: l'unico metodo che ti serve",
+   "titoli_scartati": [
+    "Parcheggio a S all'esame di guida: l'errore che fa bocciare",
+    "Parcheggio a S visto dall'alto, anche se non l'hai mai fatto"
+   ],
+   "leva_titolo": "scarsita'",
+   "miniatura": "A - vista dall'alto, etichetta 'PARCHEGGIO A S', freccia",
+   "durata_min": 1.1,
+   "metricool_uuid": "-1450903731691894322",
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "esperimento": "primo video di prova (1 minuto): misura di base per il canale"
+  }
+ ],
+ "cosa_funziona": {
+  "aggiornato": null,
+  "formati": {},
+  "note": [],
+  "pesi_formati": {}
+ },
+ "esperimenti": []
+}
