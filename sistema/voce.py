@@ -14,26 +14,30 @@ def durata(path):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
                                 capture_output=True, text=True).stdout)
 
-def tts_molti(testi):
-    """Crea tutti i task insieme, aspetta, scarica. Ritorna [(path_wav, durata)]."""
+def _scarica(tid, wav):
+    while (r := _call('GET', f'/v1/labs/task/{tid}'))['status'] != 'completed':
+        if r['status'] in ('failed', 'error'): raise RuntimeError(f'Lumenon task {tid}: {r}')
+        time.sleep(4)
+    mp3 = wav[:-4] + '.mp3'
+    open(mp3, 'wb').write(urllib.request.urlopen(urllib.request.Request(r['result'], headers={'User-Agent': 'barbara/1.0'})).read())
+    # togli il silenzio iniziale/finale e porta a 44.1 kHz mono
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af',
+                    'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
+                    '-ac', '1', '-ar', '44100', wav], check=True)
+
+def tts_molti(testi, gruppo=15):
+    """Crea i task a gruppi (Lumenon accetta massimo 20 task non finiti), aspetta, scarica. Ritorna [(path_wav, durata)]."""
     os.makedirs(CACHE, exist_ok=True)
-    out, todo = [], {}
+    out, todo = [], []
     for t in testi:
         k = hashlib.md5(f'{VOICE}|{SPEED}|{t}'.encode()).hexdigest()[:12]
-        wav = os.path.join(CACHE, k + '.wav')
-        out.append(wav)
-        if not os.path.exists(wav) and wav not in todo.values():
+        wav = os.path.join(CACHE, k + '.wav'); out.append(wav)
+        if not os.path.exists(wav) and all(w != wav for _, w in todo): todo.append((t, wav))
+    for i in range(0, len(todo), gruppo):
+        blocco = []
+        for t, wav in todo[i:i + gruppo]:
             tid = _call('POST', '/v1/labs/task', {'input': t, 'voice_id': VOICE, 'model_id': MODEL, 'speed': SPEED,
                                                   'stability': 0.75, 'similarity': 0.5, 'style': 0, 'use_speaker_boost': True})['task_id']
-            todo[tid] = wav
-    for tid, wav in todo.items():
-        while (r := _call('GET', f'/v1/labs/task/{tid}'))['status'] != 'completed':
-            if r['status'] in ('failed', 'error'): raise RuntimeError(f'Lumenon task {tid}: {r}')
-            time.sleep(4)
-        mp3 = wav[:-4] + '.mp3'
-        open(mp3, 'wb').write(urllib.request.urlopen(urllib.request.Request(r['result'], headers={'User-Agent': 'barbara/1.0'})).read())
-        # togli il silenzio iniziale/finale e porta a 44.1 kHz mono
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-af',
-                        'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
-                        '-ac', '1', '-ar', '44100', wav], check=True)
+            blocco.append((tid, wav))
+        for tid, wav in blocco: _scarica(tid, wav)
     return [(w, durata(w)) for w in out]

@@ -12,7 +12,10 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
 ## Esperimenti in corso
+- Lezione da Zed Driving School (analisi 29/11): i successi sono tutorial orizzontali di ~2 minuti su UNA manovra; i video lunghi rendono meno. Da provare: manovre brevi 2-4 min contro video lunghi 6-10 min.
+- [Khadim, 29/11] Nel pettine in avanti l'auto taglia la curva: in avanti serve un posto libero accanto o partire molto larghi; nel video si dice chiaramente.
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta "di base"; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
 
 ## Registro dei miglioramenti al codice
+- 29/11/2026: nuovo generatore lungo_parcheggi_tutti.py (6 manovre: S, pettine retro/avanti, spina di pesce, uscite), con ricerca automatica di traiettorie senza urti; voce.py ora chiede le voci a gruppi di 15 (Lumenon rifiuta oltre 20 task in coda).
 - 28/11/2026: prima versione (generatori parcheggio a S e quiz, libreria 21 segnali, miniature, ricerca idee con pesi, controllo titoli).
