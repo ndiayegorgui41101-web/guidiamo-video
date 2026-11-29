@@ -6,7 +6,8 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 
 ## Regole di partenza (28/11/2026, da ricerca e scelte di Khadim)
 - [confermata - Khadim] Miniature delle manovre: vista dall'alto, mai prospettiva 3/4; massimo 2–3 parole in etichetta rossa con testo grande; logo piccolo in basso a sinistra.
-- [confermata - Khadim] 2 video lunghi al giorno: 12:00 e 18:00. Durata 8–12 minuti.
+- [confermata - Khadim] 2 video lunghi al giorno: 12:00 e 18:00.
+- [confermata - Khadim, 30/11] DURATA: minimo assoluto 8:00, obiettivo 8-12 minuti. Misura con ffprobe prima di pubblicare: se un video dura meno di 8:00 NON si pubblica, si allunga il contenuto (più domande, più esempi, più casi), mai rallentando la voce o aggiungendo pause vuote.
 - [ipotesi - ricerca 28/11] I video "tutto in uno" (60/100 segnali, simulazione completa d'esame) battono di molto la media dei canali (fino a 58x).
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
@@ -18,7 +19,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 ## Esperimenti in corso
 - [29/11] 30/11 ore 12 (quiz precedenza): hook "sfida d'esame" (30 domande, max 3 errori) contro hook a domanda generica. Esito a 7 giorni (7/12).
 - [29/11] 30/11 ore 18 (limiti di velocità): formato "spiegato" (schede regola + domande dei quiz) contro quiz puro. Esito a 7 giorni (7/12).
-- Lezione da Zed Driving School (analisi 29/11): i successi sono tutorial orizzontali di ~2 minuti su UNA manovra; i video lunghi rendono meno. Da provare: manovre brevi 2-4 min contro video lunghi 6-10 min.
+- Nota (29/11): Zed Driving School fa successo con tutorial di ~2 minuti, MA Khadim ha deciso che i video lunghi di Guidiamo durano almeno 8 minuti: NON provare video corti. L'esperimento sulla durata si fa solo dentro 8-12 minuti.
 - [Khadim, 29/11] Nel pettine in avanti l'auto taglia la curva: in avanti serve un posto libero accanto o partire molto larghi; nel video si dice chiaramente.
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta "di base"; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
 
