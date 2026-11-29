@@ -16,6 +16,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - 1 solo video lungo online (Parcheggio a S, 29/11 ore 12): troppo presto per i numeri. yt-dlp da qui viene bloccato da YouTube ("Sign in to confirm you're not a bot") per like e commenti: per ora solo le views dalla lista del canale.
 - Nessun formato ha ancora 2 video a 7 giorni: pesi_formati restano neutri (1.0).
 
+## Richieste di Khadim da fare (hanno la precedenza sulle idee del giorno)
+- [30/11] "Tutti i parcheggi spiegati in 10 minuti" (titolo esatto), slot 18:00 del primo giorno libero, 9:30-10:30 minuti. Dettagli in archivio_lunghi.json -> richieste_khadim. Quando e' pubblicato, segna la richiesta come fatta.
+
 ## Esperimenti in corso
 - [29/11] 30/11 ore 12 (quiz precedenza): hook "sfida d'esame" (30 domande, max 3 errori) contro hook a domanda generica. Esito a 7 giorni (7/12).
 - [29/11] 30/11 ore 18 (limiti di velocità): formato "spiegato" (schede regola + domande dei quiz) contro quiz puro. Esito a 7 giorni (7/12).
