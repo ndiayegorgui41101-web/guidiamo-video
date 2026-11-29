@@ -178,6 +178,72 @@ def quiz_C():   # muro di cartelli + domanda
     testo_box(img, (TW / 2, 420), 'DAVVERO?', 120, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo(img); return img
 
+# ---------- quiz a tema: segnali di precedenza ----------
+def precedenza_A():   # titolo-ricerca + 3 cartelli grandi
+    img = sfondo_blu()
+    testo_box(img, (60, 150), 'VERO', 120, fg=BIANCO, bg=VERDE)
+    testo_box(img, (60, 330), 'O FALSO?', 120)
+    incolla_segnale(img, 'precedenza', 1040, 200, 290, 6)
+    incolla_segnale(img, 'stop', 900, 520, 250, -6)
+    incolla_segnale(img, 'diritto_precedenza', 1150, 530, 240, 4)
+    logo(img); return img
+
+def precedenza_B():   # confronto: cartelli gemelli del senso unico alternato
+    img = sfondo_blu()
+    incolla_segnale(img, 'alternato_dare', 330, 400, 360)
+    incolla_segnale(img, 'alternato_diritto', 950, 400, 340)
+    d = ImageDraw.Draw(img)
+    d.text((640, 400), 'VS', font=f(110, 900), fill=GIALLO, anchor='mm', stroke_width=10, stroke_fill=SCURO)
+    testo_box(img, (TW / 2, 70), 'CHI PASSA PRIMA?', 80, anchor='mt')
+    testo_box(img, (330, 590), 'ASPETTI', 60, fg=BIANCO, bg=ROSSO, anchor='mt')
+    testo_box(img, (950, 590), 'PASSI TU', 60, fg=BIANCO, bg=VERDE, anchor='mt')
+    logo(img); return img
+
+def precedenza_C():   # muro di cartelli + regola d'esame
+    img = sfondo_blu()
+    tipi = ['precedenza', 'stop', 'diritto_precedenza', 'incrocio_destra', 'intersezione_diritto', 'alternato_dare', 'alternato_diritto']
+    rng = np.random.default_rng(5)
+    for i in range(16):
+        r, c = divmod(i, 8)
+        incolla_segnale(img, tipi[(i * 3) % len(tipi)], 90 + c * 157, 170 + r * 330 + (c % 2) * 50, 165, int(rng.integers(-8, 8)))
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 90)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 230), 'MAX 3 ERRORI', 118, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 410), 'CE LA FAI?', 118, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+# ---------- limiti di velocita' ----------
+def limiti_A():   # i 4 limiti principali in fila + domanda
+    img = sfondo_blu()
+    for i, v in enumerate((130, 110, 90, 50)):
+        incolla_segnale(img, 'limite', 190 + i * 300, 420, 270, (-5, 4, -3, 5)[i], valore=v)
+    testo_box(img, (TW / 2, 70), 'LI SAI TUTTI?', 104, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo(img); return img
+
+def limiti_B():   # neopatentato: 130 barrato -> 100
+    img = sfondo_blu()
+    incolla_segnale(img, 'limite', 330, 410, 330, valore=130)
+    d = ImageDraw.Draw(img, 'RGBA')
+    for o in (0,):
+        d.line([175, 255, 485, 565], fill=ROSSO + (210,), width=20); d.line([485, 255, 175, 565], fill=ROSSO + (210,), width=20)
+    d.text((640, 410), '→', font=f(150, 900), fill=GIALLO, anchor='mm', stroke_width=8, stroke_fill=SCURO)
+    incolla_segnale(img, 'limite', 950, 410, 360, valore=100)
+    testo_box(img, (TW / 2, 70), 'NEOPATENTATO?', 92, anchor='mt')
+    logo(img); return img
+
+def limiti_C():   # pioggia: 130 -> 110
+    img = sfondo_blu()
+    d = ImageDraw.Draw(img); rng = np.random.default_rng(2)
+    for _ in range(140):
+        x, y = int(rng.integers(0, TW)), int(rng.integers(0, TH)); d.line([x, y, x - 10, y + 34], fill=(150, 190, 235), width=3)
+    incolla_segnale(img, 'limite', 330, 420, 330, valore=130)
+    d.text((640, 420), '→', font=f(150, 900), fill=GIALLO, anchor='mm', stroke_width=8, stroke_fill=SCURO)
+    incolla_segnale(img, 'limite', 950, 420, 360, valore=110)
+    testo_box(img, (TW / 2, 60), 'SE PIOVE', 104, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo(img); return img
+
+GRUPPI = {'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+          'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
+
 def griglia(imgs, out):
     g = Image.new('RGB', (TW * 3 // 2 + 30, TH // 2 * 2 + 20 + 40), (24, 24, 24))
     for i, im in enumerate(imgs):
@@ -187,6 +253,6 @@ def griglia(imgs, out):
 if __name__ == '__main__':
     out = sys.argv[1] if len(sys.argv) > 1 else '/tmp/miniature'; os.makedirs(out, exist_ok=True)
     fatti = {}
-    for nome, fn in (('parcheggio_A', parcheggio_A), ('parcheggio_B', parcheggio_B), ('parcheggio_C', parcheggio_C),
-                     ('quiz_A', quiz_A), ('quiz_B', quiz_B), ('quiz_C', quiz_C)):
+    scelti = [g for g in sys.argv[2:] if g in GRUPPI] or ['parcheggio', 'quiz']
+    for nome, fn in [(fn.__name__, fn) for g in scelti for fn in GRUPPI[g]]:
         im = fn().convert('RGB'); im.save(f'{out}/{nome}.jpg', quality=92); fatti[nome] = im; print('ok', nome)

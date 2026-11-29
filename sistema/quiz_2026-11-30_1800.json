@@ -1,0 +1,447 @@
+{
+ "titolo": "LIMITI DI VELOCITÀ 2026",
+ "sottotitolo": "Tutti i limiti, le multe e 19 domande dei quiz",
+ "capitolo_intro": "Cosa vedrai",
+ "segnali_intro": [
+  [
+   "limite",
+   130
+  ],
+  [
+   "limite",
+   90
+  ],
+  [
+   "limite",
+   50
+  ]
+ ],
+ "etichetta_spiega": "LA REGOLA",
+ "intro": "Centotrenta in autostrada lo sanno tutti. Ma con la pioggia? Con il rimorchio? E se hai la patente da un anno? Qui trovi tutti i limiti di velocità in Italia, le multe di oggi, e le domande dei quiz ministeriali per vedere se li hai capiti.",
+ "outro": "Ricapitolando: centotrenta in autostrada, centodieci sulle extraurbane principali, novanta sulle secondarie, cinquanta in città. Quante domande hai indovinato? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 130,
+   "nome": "AUTOSTRADE: 130 KM/H",
+   "spiega": "In autostrada il limite normale per auto e moto è 130 km/h, se i cartelli non dicono altro.",
+   "voce_q": "Partiamo dall'autostrada. Il limite normale per auto e moto è centotrenta chilometri orari, se i cartelli non dicono diversamente.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null,
+   "capitolo": "Autostrade: 130 e 150"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 150,
+   "nome": "FINO A 150 KM/H",
+   "spiega": "Solo dove c'è il cartello: autostrade a 3 corsie più quella di emergenza, con controllo della velocità media.",
+   "voce_q": "Si può arrivare fino a centocinquanta, ma solo dove c'è il cartello. Il gestore lo può fare su autostrade a tre corsie più la corsia di emergenza, con un sistema che controlla la velocità media.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite massimo per un'autovettura su una qualsiasi autostrada è di 150 km/h",
+   "voce_q": "Domanda uno. Vero o falso? Il limite massimo per un'autovettura su una qualsiasi autostrada è di centocinquanta chilometri orari.",
+   "giusta": false,
+   "nome": "NORMALMENTE 130",
+   "spiega": "150 solo nei tratti indicati dal cartello.",
+   "voce_r": "Falso. Il limite normale è centotrenta. Centocinquanta vale solo nei tratti dove c'è il cartello.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 130,
+   "testo": "Il limite massimo sulle autostrade è ordinariamente di 130 km/h per i motocicli",
+   "voce_q": "Domanda due. Vero o falso? Il limite massimo sulle autostrade è, di norma, centotrenta chilometri orari anche per le moto.",
+   "giusta": true,
+   "nome": "ANCHE PER LE MOTO",
+   "spiega": "In autostrada le moto hanno lo stesso limite delle auto.",
+   "voce_r": "Vero. In autostrada le moto hanno lo stesso limite delle auto: centotrenta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 110,
+   "nome": "PIOGGIA: 110 IN AUTOSTRADA",
+   "spiega": "Con pioggia, neve o grandine, in autostrada il limite scende da 130 a 110 km/h.",
+   "voce_q": "Adesso il meteo. Quando piove, nevica o grandina, in autostrada il limite scende da centotrenta a centodieci.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null,
+   "capitolo": "Con la pioggia"
+  },
+  {
+   "segnale": "limite",
+   "valore": 110,
+   "testo": "Salvo diversa segnalazione, sulle autostrade il limite è di 110 km/h in caso di pioggia",
+   "voce_q": "Domanda tre. Vero o falso? Salvo diversa segnalazione, sulle autostrade il limite è di centodieci chilometri orari in caso di pioggia.",
+   "giusta": true,
+   "nome": "PIOGGIA = 110",
+   "spiega": "Con la pioggia in autostrada vai al massimo a 110.",
+   "voce_r": "Vero. Con la pioggia, in autostrada, il massimo è centodieci.",
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite in autostrada è di 120 km/h per un'autovettura con carrello appendice in caso di pioggia",
+   "voce_q": "Domanda quattro. Vero o falso? Il limite in autostrada è di centoventi chilometri orari per un'auto con carrello appendice, in caso di pioggia.",
+   "giusta": false,
+   "nome": "PIOGGIA = 110",
+   "spiega": "Con la pioggia in autostrada il massimo è 110, anche con il carrello.",
+   "voce_r": "Falso. Con la pioggia, in autostrada, il massimo è centodieci, anche con il carrello appendice.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 110,
+   "nome": "EXTRAURBANE PRINCIPALI: 110",
+   "spiega": "Carreggiate separate e almeno 2 corsie per senso: 110 km/h. Con pioggia, neve o grandine: 90.",
+   "voce_q": "Strade extraurbane principali: sono quelle con le carreggiate separate e almeno due corsie per senso. Qui il limite è centodieci. Con pioggia, neve o grandine scende a novanta.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [
+    [
+     "limite",
+     90,
+     "CON PIOGGIA"
+    ]
+   ],
+   "confronto": null,
+   "capitolo": "Strade extraurbane"
+  },
+  {
+   "segnale": "limite",
+   "valore": 110,
+   "testo": "Sulle strade extraurbane principali il limite massimo è di 110 km/h per le autovetture",
+   "voce_q": "Domanda cinque. Vero o falso? Sulle strade extraurbane principali il limite massimo è di centodieci chilometri orari per le auto.",
+   "giusta": true,
+   "nome": "EXTRAURBANE PRINCIPALI: 110",
+   "spiega": "Senza pioggia, il limite per le auto è 110.",
+   "voce_r": "Vero. Con l'asciutto, sulle extraurbane principali, le auto possono andare fino a centodieci.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 90,
+   "testo": "Salvo diversa segnalazione, sulle strade extraurbane principali il limite è di 90 km/h in caso di grandine",
+   "voce_q": "Domanda sei. Vero o falso? Salvo diversa segnalazione, sulle strade extraurbane principali il limite è di novanta chilometri orari in caso di grandine.",
+   "giusta": true,
+   "nome": "GRANDINE = 90",
+   "spiega": "Anche la grandine è una precipitazione: si scende a 90.",
+   "voce_r": "Vero. Anche la grandine conta come precipitazione: sulle extraurbane principali scendi a novanta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 90,
+   "nome": "EXTRAURBANE SECONDARIE: 90",
+   "spiega": "Strade a una carreggiata fuori città: 90 km/h. Con la pioggia il limite resta 90, ma devi andare più piano se serve.",
+   "voce_q": "Poi ci sono le extraurbane secondarie, come tante statali e provinciali a una sola carreggiata. Il limite è novanta. Qui la legge non abbassa il limite con la pioggia, ma la velocità la devi sempre adattare alla strada e al meteo.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite massimo per un'autovettura sulle strade extraurbane secondarie è di 70 km/h",
+   "voce_q": "Domanda sette. Vero o falso? Il limite massimo per un'autovettura sulle strade extraurbane secondarie è di settanta chilometri orari.",
+   "giusta": false,
+   "nome": "IL LIMITE È 90",
+   "spiega": "Sulle extraurbane secondarie il limite è 90.",
+   "voce_r": "Falso. Sulle extraurbane secondarie il limite è novanta, non settanta.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 90,
+   "testo": "Il limite massimo sulle strade extraurbane secondarie è di 90 km/h per i motocicli",
+   "voce_q": "Domanda otto. Vero o falso? Il limite massimo sulle strade extraurbane secondarie è di novanta chilometri orari per le moto.",
+   "giusta": true,
+   "nome": "ANCHE PER LE MOTO",
+   "spiega": "Moto e auto: stesso limite, 90.",
+   "voce_r": "Vero. Anche per le moto il limite è novanta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "CENTRI ABITATI: 50",
+   "spiega": "In città il limite è 50 km/h. Con il cartello, su strade urbane adatte, si può arrivare fino a 70.",
+   "voce_q": "Entriamo in città. Nei centri abitati il limite è cinquanta. Su alcune strade urbane adatte, se c'è il cartello, si può arrivare fino a settanta.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [
+    [
+     "limite",
+     70,
+     "CON IL CARTELLO"
+    ]
+   ],
+   "confronto": null,
+   "capitolo": "In città"
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite massimo per un'autovettura nei centri abitati è sempre di 50 km/h",
+   "voce_q": "Domanda nove. Vero o falso? Il limite massimo per un'autovettura nei centri abitati è sempre di cinquanta chilometri orari.",
+   "giusta": false,
+   "nome": "NON SEMPRE",
+   "spiega": "Con il cartello, su strade urbane adatte, si arriva fino a 70.",
+   "voce_r": "Falso. La parola trappola è sempre. Con il cartello, su strade urbane adatte, si può andare fino a settanta.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 70,
+   "testo": "Su una strada urbana con particolari caratteristiche, con appositi segnali, il limite è di 70 km/h",
+   "voce_q": "Domanda dieci. Vero o falso? Su una strada urbana con particolari caratteristiche, in presenza di appositi segnali, il limite è di settanta chilometri orari.",
+   "giusta": true,
+   "nome": "FINO A 70 CON IL CARTELLO",
+   "spiega": "Solo dove c'è il cartello.",
+   "voce_r": "Vero. Fino a settanta, ma solo dove c'è il cartello.",
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Salvo diversa segnalazione, il limite massimo per qualsiasi veicolo nei centri abitati è di 60 km/h",
+   "voce_q": "Domanda undici. Vero o falso? Salvo diversa segnalazione, il limite massimo per qualsiasi veicolo nei centri abitati è di sessanta chilometri orari.",
+   "giusta": false,
+   "nome": "IN CITTÀ: 50",
+   "spiega": "Il limite normale in città è 50.",
+   "voce_r": "Falso. In città il limite normale è cinquanta, non sessanta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 100,
+   "nome": "NEOPATENTATI: 100 E 90",
+   "spiega": "Nei primi 3 anni di patente: 100 km/h in autostrada e 90 sulle extraurbane principali. E i punti tolti sono il doppio.",
+   "voce_q": "Ora i neopatentati. Nei primi tre anni di patente il limite è cento in autostrada e novanta sulle extraurbane principali. Attenzione: nei primi tre anni, se prendi una multa, i punti tolti sono il doppio.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [
+    [
+     "limite",
+     90,
+     "EXTRAURBANE PRINC."
+    ]
+   ],
+   "confronto": null,
+   "capitolo": "Neopatentati"
+  },
+  {
+   "segnale": "limite",
+   "valore": 100,
+   "testo": "Il limite sulle autostrade per chi ha la patente da meno di 3 anni è di 100 km/h",
+   "voce_q": "Domanda dodici. Vero o falso? Il limite sulle autostrade per chi ha la patente da meno di tre anni è di cento chilometri orari.",
+   "giusta": true,
+   "nome": "NEOPATENTATI: 100",
+   "spiega": "Primi 3 anni: in autostrada massimo 100.",
+   "voce_r": "Vero. Nei primi tre anni, in autostrada, il massimo è cento.",
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite sulle extraurbane principali per chi ha la patente da meno di 3 anni è di 110 km/h",
+   "voce_q": "Domanda tredici. Vero o falso? Il limite sulle strade extraurbane principali per chi ha la patente da meno di tre anni è di centodieci chilometri orari.",
+   "giusta": false,
+   "nome": "NEOPATENTATI: 90",
+   "spiega": "Primi 3 anni: sulle extraurbane principali massimo 90.",
+   "voce_r": "Falso. Per i neopatentati il limite sulle extraurbane principali è novanta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 80,
+   "nome": "CON IL RIMORCHIO: 80",
+   "spiega": "Auto con rimorchio o caravan: 80 km/h in autostrada e 70 sulle altre strade fuori città. Il carrello appendice non conta.",
+   "voce_q": "Se trascini un rimorchio o una roulotte, i limiti cambiano: ottanta in autostrada e settanta sulle altre strade fuori città. Il piccolo carrello appendice invece non cambia i limiti.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [
+    [
+     "limite",
+     70,
+     "FUORI CITTÀ"
+    ]
+   ],
+   "confronto": null,
+   "capitolo": "Rimorchi e caravan"
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il limite massimo sulle autostrade è di 130 km/h per le autovetture con rimorchio",
+   "voce_q": "Domanda quattordici. Vero o falso? Il limite massimo sulle autostrade è di centotrenta chilometri orari per le auto con rimorchio.",
+   "giusta": false,
+   "nome": "CON RIMORCHIO: 80",
+   "spiega": "Con il rimorchio, in autostrada, il massimo è 80.",
+   "voce_r": "Falso. Con il rimorchio, in autostrada, il massimo è ottanta.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 130,
+   "testo": "Il limite sulle autostrade è ordinariamente di 130 km/h per le autovetture con carrello appendice",
+   "voce_q": "Domanda quindici. Vero o falso? Il limite sulle autostrade è, di norma, centotrenta chilometri orari per le auto con carrello appendice.",
+   "giusta": true,
+   "nome": "CARRELLO APPENDICE: 130",
+   "spiega": "Il carrello appendice non è un rimorchio.",
+   "voce_r": "Vero. Il carrello appendice non è un rimorchio, quindi valgono i limiti normali.",
+   "confronto": null
+  },
+  {
+   "segnale": "limite",
+   "valore": 80,
+   "testo": "Il limite massimo sulle autostrade è di 80 km/h per l'autovettura che traina un caravan",
+   "voce_q": "Domanda sedici. Vero o falso? Il limite massimo sulle autostrade è di ottanta chilometri orari per l'auto che traina una roulotte.",
+   "giusta": true,
+   "nome": "CARAVAN: 80",
+   "spiega": "La roulotte è un rimorchio: in autostrada massimo 80.",
+   "voce_r": "Vero. Con la roulotte attaccata, in autostrada, il massimo è ottanta.",
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "AUTOVELOX: LA TOLLERANZA",
+   "spiega": "Alla velocità misurata si tolgono 5 km/h. Sopra i 100 km/h si toglie il 5 per cento.",
+   "voce_q": "E adesso le multe. Prima la tolleranza: alla velocità misurata dall'autovelox si tolgono cinque chilometri orari. Sopra i cento all'ora, si toglie il cinque per cento.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null,
+   "capitolo": "Tolleranza e multe"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "FINO A 10 KM/H IN PIÙ",
+   "spiega": "Multa da 42 a 173 euro. Nessun punto tolto.",
+   "voce_q": "Se superi il limite di non oltre dieci chilometri orari, la multa va da quarantadue a centosettantatré euro, e non perdi punti.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "DA 10 A 40 KM/H IN PIÙ",
+   "spiega": "Multa da 173 a 694 euro e 3 punti in meno.",
+   "voce_q": "Da dieci a quaranta chilometri orari in più: da centosettantatré a seicentonovantaquattro euro, e tre punti in meno.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "DA 40 A 60 KM/H IN PIÙ",
+   "spiega": "Multa da 543 a 2.170 euro, 6 punti in meno e patente sospesa da 1 a 3 mesi.",
+   "voce_q": "Da quaranta a sessanta in più: da cinquecentoquarantatré a duemilacentosettanta euro, sei punti in meno, e patente sospesa da uno a tre mesi.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "limite",
+   "valore": 50,
+   "nome": "OLTRE 60 KM/H IN PIÙ",
+   "spiega": "Multa da 845 a 3.382 euro, 10 punti in meno e patente sospesa da 6 a 12 mesi.",
+   "voce_q": "Oltre sessanta in più: da ottocentoquarantacinque a tremilatrecentottantadue euro, dieci punti in meno, e patente sospesa da sei a dodici mesi.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "pericolo",
+   "valore": null,
+   "nome": "IL LIMITE NON BASTA",
+   "spiega": "Il limite è il massimo. Devi rallentare in curva, agli incroci, vicino alle scuole, di notte, con nebbia, neve o ghiaccio.",
+   "voce_q": "Un'ultima regola importante. Il limite è solo il massimo. Devi rallentare in curva, vicino agli incroci e alle scuole, di notte, e con nebbia, neve o ghiaccio.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "extra": [],
+   "confronto": null,
+   "capitolo": "Il limite non basta"
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "È obbligatorio regolare la velocità nelle ore notturne",
+   "voce_q": "Domanda diciassette. Vero o falso? È obbligatorio regolare la velocità nelle ore notturne.",
+   "giusta": true,
+   "nome": "DI NOTTE: PIÙ PIANO",
+   "spiega": "Di notte vedi meno: regoli la velocità.",
+   "voce_r": "Vero. Di notte vedi meno lontano, quindi devi regolare la velocità.",
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "Il conducente deve regolare la velocità in relazione alla propria abilità alla guida",
+   "voce_q": "Domanda diciotto. Vero o falso? Il conducente deve regolare la velocità in relazione alla propria abilità alla guida.",
+   "giusta": false,
+   "nome": "CONTANO STRADA E METEO",
+   "spiega": "Contano veicolo, strada, traffico e meteo, non quanto ti senti bravo.",
+   "voce_r": "Falso. Sembra giusta, ma non è nell'elenco. La velocità si regola in base al veicolo, alla strada, al traffico e al meteo, non a quanto ti senti bravo.",
+   "confronto": null
+  },
+  {
+   "segnale": null,
+   "valore": null,
+   "testo": "È obbligatorio ridurre la velocità in prossimità degli autovelox",
+   "voce_q": "Ultima domanda. Vero o falso? È obbligatorio ridurre la velocità in prossimità degli autovelox.",
+   "giusta": false,
+   "nome": "IL LIMITE VALE SEMPRE",
+   "spiega": "Il limite va rispettato sempre, non solo davanti all'autovelox.",
+   "voce_r": "Falso. Il limite va rispettato sempre, non solo quando c'è l'autovelox.",
+   "confronto": null
+  }
+ ]
+}

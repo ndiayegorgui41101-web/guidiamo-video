@@ -1,0 +1,345 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "30 domande sui segnali di precedenza",
+ "capitolo_intro": "Come funziona la sfida",
+ "segnali_intro": [
+  [
+   "precedenza",
+   null
+  ],
+  [
+   "stop",
+   null
+  ],
+  [
+   "diritto_precedenza",
+   null
+  ]
+ ],
+ "intro": "Trenta domande sui segnali di precedenza, prese dai quiz ministeriali della patente. All'esame vero hai trenta domande e puoi sbagliarne al massimo tre. Conta i tuoi errori: alla fine scopri se saresti promosso.",
+ "outro": "Quanti errori hai fatto? Se sono tre o meno, all'esame saresti promosso. Scrivi il tuo risultato nei commenti, e ripassa i segnali che hai sbagliato.",
+ "domande": [
+  {
+   "segnale": "precedenza",
+   "testo": "Obbliga a dare precedenza ai veicoli provenienti sia da destra che da sinistra",
+   "voce_q": "Domanda uno. Vero o falso? Obbliga a dare precedenza ai veicoli provenienti sia da destra che da sinistra.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Dai precedenza a chi arriva da destra e da sinistra sulla strada che incroci.",
+   "voce_r": "Vero. Con il dare precedenza la devi dare a tutti quelli che arrivano sulla strada che incroci, sia da destra che da sinistra.",
+   "confronto": null,
+   "capitolo": "Dare precedenza"
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Obbliga a fermarsi prima di impegnare l'incrocio",
+   "voce_q": "Domanda due. Vero o falso? Obbliga a fermarsi prima di impegnare l'incrocio.",
+   "giusta": false,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Rallenti e ti fermi solo se arriva qualcuno. Fermarsi sempre è lo STOP.",
+   "voce_r": "Falso. Con il dare precedenza non sei obbligato a fermarti. Rallenti, e ti fermi solo se arriva qualcuno. Fermarsi sempre è la regola dello stop.",
+   "confronto": [
+    "stop",
+    "STOP"
+   ]
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Non occorre fermarsi all'incrocio se, rallentando, si vede che non arrivano veicoli né da destra né da sinistra",
+   "voce_q": "Domanda tre. Vero o falso? Non occorre fermarsi all'incrocio se, rallentando, si vede che non arrivano veicoli né da destra né da sinistra.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Se rallentando vedi che non arriva nessuno, passi senza fermarti.",
+   "voce_r": "Vero. Se rallentando vedi che non arriva nessuno, né da destra né da sinistra, puoi passare senza fermarti.",
+   "confronto": null
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Si trova sulle corsie di accelerazione per l'immissione in autostrada",
+   "voce_q": "Domanda quattro. Vero o falso? Si trova sulle corsie di accelerazione per l'immissione in autostrada.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Chi è già in autostrada ha la precedenza su chi entra.",
+   "voce_r": "Vero. Lo trovi anche sulle corsie di accelerazione: chi è già in autostrada ha la precedenza su chi entra.",
+   "confronto": null
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "È posto, di norma, 150 metri prima dell'incrocio",
+   "voce_q": "Domanda cinque. Vero o falso? È posto, di norma, centocinquanta metri prima dell'incrocio.",
+   "giusta": false,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Si mette all'incrocio. Prima, fuori città, trovi il segnale di preavviso.",
+   "voce_r": "Falso. Il dare precedenza si mette proprio all'incrocio. Fuori dai centri abitati, prima dell'incrocio, trovi il segnale di preavviso.",
+   "confronto": null
+  },
+  {
+   "segnale": "stop",
+   "testo": "Obbliga a fermarsi in corrispondenza della striscia di arresto e a dare la precedenza",
+   "voce_q": "Domanda sei. Vero o falso? Obbliga a fermarsi in corrispondenza della striscia di arresto e a dare la precedenza.",
+   "giusta": true,
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Ti fermi sulla striscia di arresto, poi dai la precedenza.",
+   "voce_r": "Vero. Con lo stop ti fermi sulla striscia bianca di arresto, e poi dai la precedenza.",
+   "confronto": null,
+   "capitolo": "Stop"
+  },
+  {
+   "segnale": "stop",
+   "testo": "Obbliga ad arrestarsi solo se sopraggiungono altri veicoli",
+   "voce_q": "Domanda sette. Vero o falso? Obbliga ad arrestarsi solo se sopraggiungono altri veicoli.",
+   "giusta": false,
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Con lo STOP ti fermi sempre, anche se la strada è libera.",
+   "voce_r": "Falso. Con lo stop ti fermi sempre, anche se non arriva nessuno. È proprio questa la differenza con il dare precedenza.",
+   "confronto": [
+    "precedenza",
+    "DARE PRECEDENZA"
+   ]
+  },
+  {
+   "segnale": "stop",
+   "testo": "Impone di fermarsi all'incrocio anche con il semaforo a luce gialla lampeggiante",
+   "voce_q": "Domanda otto. Vero o falso? Impone di fermarsi all'incrocio anche con il semaforo a luce gialla lampeggiante.",
+   "giusta": true,
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Giallo lampeggiante: il semaforo non regola l'incrocio, vale lo STOP.",
+   "voce_r": "Vero. Il giallo lampeggiante vuol dire che il semaforo non sta regolando l'incrocio. Quindi vale lo stop, e ti fermi.",
+   "confronto": null
+  },
+  {
+   "segnale": "stop",
+   "testo": "Obbliga ad arrestarsi per dare la precedenza solo ai veicoli provenienti da destra",
+   "voce_q": "Domanda nove. Vero o falso? Obbliga ad arrestarsi per dare la precedenza solo ai veicoli provenienti da destra.",
+   "giusta": false,
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Dopo lo STOP dai precedenza a destra e a sinistra.",
+   "voce_r": "Falso. Dopo esserti fermato dai la precedenza a tutti, sia a destra che a sinistra.",
+   "confronto": null
+  },
+  {
+   "segnale": "stop",
+   "testo": "Può trovarsi in corrispondenza di un passaggio a livello",
+   "voce_q": "Domanda dieci. Vero o falso? Può trovarsi in corrispondenza di un passaggio a livello.",
+   "giusta": true,
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Lo STOP si può trovare anche a un passaggio a livello.",
+   "voce_r": "Vero. Lo stop si può trovare anche in corrispondenza di un passaggio a livello: ti fermi e guardi bene prima di attraversare.",
+   "confronto": null
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "Indica l'inizio di una strada in cui i veicoli hanno diritto di precedenza",
+   "voce_q": "Domanda undici. Vero o falso? Indica l'inizio di una strada in cui i veicoli hanno diritto di precedenza.",
+   "giusta": true,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Rombo giallo: inizia una strada con diritto di precedenza.",
+   "voce_r": "Vero. Il rombo giallo indica l'inizio di una strada con diritto di precedenza.",
+   "confronto": null,
+   "capitolo": "Strada con diritto di precedenza"
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "In sua presenza non occorrono particolari cautele perché si ha la precedenza",
+   "voce_q": "Domanda dodici. Vero o falso? In sua presenza non occorrono particolari cautele perché si ha la precedenza.",
+   "giusta": false,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Vicino agli incroci modera la velocità e controlla che te la diano.",
+   "voce_r": "Falso. Anche con la precedenza devi moderare la velocità vicino agli incroci, e assicurarti che gli altri te la diano davvero.",
+   "confronto": null
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "Bisogna comunque dare la precedenza ai veicoli con lampeggiante blu e sirena in funzione",
+   "voce_q": "Domanda tredici. Vero o falso? Bisogna comunque dare la precedenza ai veicoli con lampeggiante blu e sirena in funzione.",
+   "giusta": true,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Lampeggiante blu e sirena accesi: hanno sempre la precedenza.",
+   "voce_r": "Vero. Ambulanze, polizia e vigili del fuoco con lampeggiante blu e sirena accesi hanno sempre la precedenza.",
+   "confronto": null
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "Si trova all'inizio di un'autostrada",
+   "voce_q": "Domanda quattordici. Vero o falso? Si trova all'inizio di un'autostrada.",
+   "giusta": false,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Si trova su strade urbane o extraurbane con diritto di precedenza.",
+   "voce_r": "Falso. Non indica un'autostrada. Lo trovi all'inizio di strade urbane o extraurbane che hanno il diritto di precedenza.",
+   "confronto": null
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "Comporta la presenza, sulle strade che si incrociano, del segnale DARE PRECEDENZA o STOP",
+   "voce_q": "Domanda quindici. Vero o falso? Comporta la presenza, sulle strade che si incrociano, del segnale dare precedenza o stop.",
+   "giusta": true,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Se tu hai la precedenza, sulle strade laterali c'è il triangolo o lo STOP.",
+   "voce_r": "Vero. Se tu hai la precedenza, sulle strade che incroci c'è il dare precedenza oppure lo stop.",
+   "confronto": null
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Preannuncia un incrocio in cui si ha la precedenza sui veicoli provenienti dalle strade secondarie",
+   "voce_q": "Domanda sedici. Vero o falso? Preannuncia un incrocio in cui si ha la precedenza sui veicoli provenienti dalle strade secondarie.",
+   "giusta": true,
+   "nome": "INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+   "spiega": "Incrocio con strade secondarie: la precedenza ce l'hai tu.",
+   "voce_r": "Vero. Questo triangolo annuncia un incrocio con strade secondarie. La precedenza ce l'hai tu, sia a destra che a sinistra.",
+   "confronto": null,
+   "capitolo": "Incrocio con diritto di precedenza"
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Preannuncia un incrocio con precedenza sui veicoli da sinistra, ma si deve dare la precedenza a quelli da destra",
+   "voce_q": "Domanda diciassette. Vero o falso? Preannuncia un incrocio con precedenza sui veicoli da sinistra, ma si deve dare la precedenza a quelli da destra.",
+   "giusta": false,
+   "nome": "INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+   "spiega": "Hai la precedenza sia a destra che a sinistra.",
+   "voce_r": "Falso. Hai la precedenza sia a destra che a sinistra. Non confonderlo con la croce nera, che vuol dire precedenza a destra.",
+   "confronto": [
+    "incrocio_destra",
+    "PRECEDENZA A DESTRA"
+   ]
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Perde la sua efficacia in presenza di agente che regola il traffico",
+   "voce_q": "Domanda diciotto. Vero o falso? Perde la sua efficacia in presenza di agente che regola il traffico.",
+   "giusta": true,
+   "nome": "INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+   "spiega": "Se c'è un agente, valgono i suoi segnali.",
+   "voce_r": "Vero. Se c'è un agente che regola il traffico, contano i suoi segnali, non il cartello.",
+   "confronto": null
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Vieta la svolta a sinistra all'incrocio",
+   "voce_q": "Domanda diciannove. Vero o falso? Vieta la svolta a sinistra all'incrocio.",
+   "giusta": false,
+   "nome": "INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+   "spiega": "Non vieta nessuna svolta: annuncia un incrocio dove hai la precedenza.",
+   "voce_r": "Falso. Non vieta nessuna svolta. Annuncia solo un incrocio in cui hai la precedenza.",
+   "confronto": null
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Preannuncia un incrocio in cui si deve dare precedenza a destra",
+   "voce_q": "Domanda venti. Vero o falso? Preannuncia un incrocio in cui si deve dare precedenza a destra.",
+   "giusta": true,
+   "nome": "INTERSEZIONE CON PRECEDENZA A DESTRA",
+   "spiega": "Croce nera nel triangolo: vale la regola della precedenza a destra.",
+   "voce_r": "Vero. La croce nera nel triangolo annuncia un incrocio dove vale la regola generale: precedenza a chi arriva da destra.",
+   "confronto": null,
+   "capitolo": "Incrocio con precedenza a destra"
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Presegnala un passaggio a livello custodito con barriere",
+   "voce_q": "Domanda ventuno. Vero o falso? Presegnala un passaggio a livello custodito con barriere.",
+   "giusta": false,
+   "nome": "INTERSEZIONE CON PRECEDENZA A DESTRA",
+   "spiega": "Non riguarda i passaggi a livello: annuncia un incrocio.",
+   "voce_r": "Falso. Non riguarda i passaggi a livello. È l'incrocio con precedenza a destra.",
+   "confronto": null
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Non si trova sul tratto di strada con diritto di precedenza",
+   "voce_q": "Domanda ventidue. Vero o falso? Non si trova sul tratto di strada con diritto di precedenza.",
+   "giusta": true,
+   "nome": "INTERSEZIONE CON PRECEDENZA A DESTRA",
+   "spiega": "Lo trovi su strade senza diritto di precedenza.",
+   "voce_r": "Vero. Lo trovi su strade che non hanno il diritto di precedenza. All'incrocio dai la precedenza a chi viene da destra.",
+   "confronto": null
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Precede il segnale di STOP",
+   "voce_q": "Domanda ventitré. Vero o falso? Precede il segnale di stop.",
+   "giusta": false,
+   "nome": "INTERSEZIONE CON PRECEDENZA A DESTRA",
+   "spiega": "Annuncia la precedenza a destra, non uno STOP.",
+   "voce_r": "Falso. Annuncia un incrocio con precedenza a destra, non uno stop.",
+   "confronto": [
+    "intersezione_diritto",
+    "DIRITTO DI PRECEDENZA"
+   ]
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "Obbliga a dare la precedenza ai veicoli provenienti dal senso contrario",
+   "voce_q": "Domanda ventiquattro. Vero o falso? Obbliga a dare la precedenza ai veicoli provenienti dal senso contrario.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "La freccia rossa sei tu: dai precedenza a chi arriva di fronte.",
+   "voce_r": "Vero. Guarda la freccia rossa: sei tu. Devi dare la precedenza a chi arriva di fronte.",
+   "confronto": null,
+   "capitolo": "Senso unico alternato: dare precedenza"
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "È un segnale di divieto",
+   "voce_q": "Domanda venticinque. Vero o falso? È un segnale di divieto.",
+   "giusta": false,
+   "nome": "DARE PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Anche se è rotondo e rosso, è un segnale di precedenza.",
+   "voce_r": "Falso. Anche se è rotondo con il bordo rosso, è un segnale di precedenza.",
+   "confronto": null
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "La circolazione è ammessa nei giorni pari in un senso e nei giorni dispari nell'altro",
+   "voce_q": "Domanda ventisei. Vero o falso? La circolazione è ammessa nei giorni pari in un senso e nei giorni dispari nell'altro.",
+   "giusta": false,
+   "nome": "DARE PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Annuncia una strettoia dove passa una sola fila di veicoli alla volta.",
+   "voce_r": "Falso. I giorni pari e dispari non c'entrano. Davanti c'è una strettoia dove si passa una sola fila alla volta.",
+   "confronto": null
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "Con il semaforo a tre luci, dobbiamo dare la precedenza se il semaforo è spento",
+   "voce_q": "Domanda ventisette. Vero o falso? Con il semaforo a tre luci, dobbiamo dare la precedenza se il semaforo è spento.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Semaforo spento: vale il cartello, quindi dai la precedenza.",
+   "voce_r": "Vero. Se il semaforo è spento vale il cartello: dai la precedenza a chi arriva di fronte.",
+   "confronto": null
+  },
+  {
+   "segnale": "alternato_diritto",
+   "testo": "Si deve dare la precedenza ai veicoli che provengono dal senso opposto",
+   "voce_q": "Domanda ventotto. Vero o falso? Si deve dare la precedenza ai veicoli che provengono dal senso opposto.",
+   "giusta": false,
+   "nome": "DIRITTO DI PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Quadrato blu: la precedenza ce l'hai tu.",
+   "voce_r": "Falso. Quadrato blu, freccia bianca verso l'alto: la precedenza ce l'hai tu. È chi arriva di fronte che deve dartela.",
+   "confronto": [
+    "alternato_dare",
+    "DARE PRECEDENZA"
+   ],
+   "capitolo": "Senso unico alternato: diritto di precedenza"
+  },
+  {
+   "segnale": "alternato_diritto",
+   "testo": "Dobbiamo procedere con cautela, anche se abbiamo la precedenza",
+   "voce_q": "Domanda ventinove. Vero o falso? Dobbiamo procedere con cautela, anche se abbiamo la precedenza.",
+   "giusta": true,
+   "nome": "DIRITTO DI PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Entra nella strettoia solo dopo aver visto che ti danno la precedenza.",
+   "voce_r": "Vero. Anche con la precedenza vai piano, e accertati che chi arriva di fronte ti abbia davvero lasciato passare.",
+   "confronto": null
+  },
+  {
+   "segnale": "alternato_diritto",
+   "testo": "Con il semaforo a tre luci, abbiamo la precedenza anche se il semaforo è a luce rossa",
+   "voce_q": "Domanda trenta. Vero o falso? Con il semaforo a tre luci, abbiamo la precedenza anche se il semaforo è a luce rossa.",
+   "giusta": false,
+   "nome": "DIRITTO DI PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Con il rosso ti fermi: il semaforo conta più del cartello.",
+   "voce_r": "Falso. Con il rosso ti fermi. Il semaforo conta più del cartello.",
+   "confronto": null
+  }
+ ]
+}

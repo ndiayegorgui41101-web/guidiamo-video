@@ -11,11 +11,18 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
+## Dati dei nostri video (aggiornato 29/11)
+- 1 solo video lungo online (Parcheggio a S, 29/11 ore 12): troppo presto per i numeri. yt-dlp da qui viene bloccato da YouTube ("Sign in to confirm you're not a bot") per like e commenti: per ora solo le views dalla lista del canale.
+- Nessun formato ha ancora 2 video a 7 giorni: pesi_formati restano neutri (1.0).
+
 ## Esperimenti in corso
+- [29/11] 30/11 ore 12 (quiz precedenza): hook "sfida d'esame" (30 domande, max 3 errori) contro hook a domanda generica. Esito a 7 giorni (7/12).
+- [29/11] 30/11 ore 18 (limiti di velocità): formato "spiegato" (schede regola + domande dei quiz) contro quiz puro. Esito a 7 giorni (7/12).
 - Lezione da Zed Driving School (analisi 29/11): i successi sono tutorial orizzontali di ~2 minuti su UNA manovra; i video lunghi rendono meno. Da provare: manovre brevi 2-4 min contro video lunghi 6-10 min.
 - [Khadim, 29/11] Nel pettine in avanti l'auto taglia la curva: in avanti serve un posto libero accanto o partire molto larghi; nel video si dice chiaramente.
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta "di base"; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
 
 ## Registro dei miglioramenti al codice
+- 29/11/2026 (giro serale): fonte delle domande = banca dati dei quiz ministeriali patente B (repo pubblico Ed0ardo/QuizPatenteB, quizPatenteB2023.json, 7139 domande con V/F per argomento e figura): niente più domande scritte a mano. lungo_quiz_cartelli.py: testo che si adatta al riquadro (niente più testi fuori dal pannello), schede "spiega" senza timer per i video spiegati, capitoli con --tempi, contatore domande che salta le schede, file audio temporanei legati all'uscita (due render in parallelo si rompevano a vicenda: ffmpeg "broken pipe"). Nuovo descrizione.py (capitoli dai tempi veri, controllo regole YouTube). miniature.py: gruppi 'precedenza' e 'limiti' e scelta del gruppo da riga di comando. titoli.py: "limiti di velocità/autovelox" ora riconosciute come parola chiave. Audio: nuovo normalizza() (guadagno misurato + limitatore): loudnorm restava a -16/-17 LUFS, ora -14,4/-14,5. Intro: il riquadro del titolo si allarga se il titolo è lungo (prima usciva dal giallo).
 - 29/11/2026: nuovo generatore lungo_parcheggi_tutti.py (6 manovre: S, pettine retro/avanti, spina di pesce, uscite), con ricerca automatica di traiettorie senza urti; voce.py ora chiede le voci a gruppi di 15 (Lumenon rifiuta oltre 20 task in coda).
 - 28/11/2026: prima versione (generatori parcheggio a S e quiz, libreria 21 segnali, miniature, ricerca idee con pesi, controllo titoli).

@@ -2,7 +2,10 @@
 Uso: python3 lungo_quiz_cartelli.py out.mp4 [--quiz quiz.json] [--senza-voce]
 quiz.json: {"titolo": "QUIZ CARTELLI", "sottotitolo": "...", "intro": voce, "outro": voce, "domande": [
   {"segnale": tipo di segnali.ELENCO o null, "valore": 50 (solo limite), "testo": "...", "voce_q": "...", "giusta": true/false,
-   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null}]}"""
+   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null}]}
+Versione "spiegata": un elemento con "tipo": "spiega" e' una scheda senza timer (segnale, "nome" come titolo, "spiega" come testo,
+"voce_q" come voce, "extra": [[tipo, valore, "ETICHETTA"], ...] cartelli piccoli in basso); "capitolo": "..." su un elemento apre un capitolo.
+--tempi tempi.json salva l'inizio di ogni capitolo (per i capitoli della descrizione)."""
 import json
 import math, os, subprocess, sys, wave
 import numpy as np
@@ -13,6 +16,7 @@ from lungo_parcheggio_s import font, ease, whoosh, ding, tono, leggi_wav, BLU, G
 
 W, H, FPS, SR = 1920, 1080, 30, 44100
 T_PENSA = 4.0
+TEMPI = None
 ROSSO_S, BLU_S = (200, 16, 46), (0, 82, 156)          # rosso e blu dei segnali
 VERDE, ROSSO_UI = (29, 154, 78), (214, 64, 69)
 F_TIT, F_Q, F_BTN, F_SM, F_XS, F_NUM = font(96, 900), font(54, 800), font(62, 900), font(38, 700), font(30, 600), font(120, 900)
@@ -41,6 +45,21 @@ QUIZ = {
          'voce_r': "Vero. È il divieto di transito: nessun veicolo può passare, in nessuno dei due sensi. Non confonderlo con il senso vietato, che è rosso con la barra bianca.",
          'confronto': ('senso', 'SENSO VIETATO')},
     ]}
+
+def lufs(mp4):
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', mp4, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(r[r.rindex('I:'):].split()[1])
+
+def normalizza(mp4, target=-14.0):
+    """Porta l'audio a -14 LUFS: guadagno misurato + limitatore (picchi sotto -1,5 dB), fino a 3 giri. Il video non viene ricodificato.
+    (loudnorm a uno o due passaggi restava a -16/-17 LUFS sulle tracce con molte pause.)"""
+    for _ in range(3):
+        g = target - lufs(mp4)
+        if abs(g) < 0.5: break
+        tmp = mp4 + '.norm.mp4'
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp4, '-c:v', 'copy', '-af', f'volume={g + 0.3:.2f}dB,alimiter=limit=0.84:level=false',
+                        '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], check=True)
+        os.replace(tmp, mp4)
 
 # ---------- segnali (disegno vettoriale, supercampionato) ----------
 def segnale(tipo, d):
@@ -141,12 +160,20 @@ def main(out, senza_voce, quiz=None):
     blocchi, t = [], T_IN
     for i in range(n):
         lq, lr = voci[1 + 2 * i][1], voci[2 + 2 * i][1]
-        t_timer = 0.6 + lq + 0.3; t_riv = t_timer + T_PENSA; dur = t_riv + 0.3 + lr + 1.2
-        blocchi.append(dict(t0=t, dur=dur, t_timer=t_timer, t_riv=t_riv, vq=voci[1 + 2 * i][0], vr=voci[2 + 2 * i][0])); t += dur
+        if dom[i].get('tipo') == 'spiega':
+            t_timer = t_riv = 0.6 + lq + 0.3 + lr; dur = t_riv + 1.0
+        else:
+            t_timer = 0.6 + lq + 0.3; t_riv = t_timer + T_PENSA; dur = t_riv + 0.3 + lr + 1.2
+        blocchi.append(dict(t0=t, dur=dur, t_timer=t_timer, t_riv=t_riv, vq=voci[1 + 2 * i][0], vr=voci[2 + 2 * i][0], spiega=dom[i].get('tipo') == 'spiega')); t += dur
     t_out = t; fine = t + voci[-1][1] + 1.8
     print('durata', round(fine, 1), 's')
+    if TEMPI:
+        cap = [{'t': 0, 'titolo': QZ.get('capitolo_intro', 'Introduzione')}] + \
+              [{'t': round(b['t0'], 1), 'titolo': q['capitolo']} for b, q in zip(blocchi, dom) if q.get('capitolo')]
+        json.dump({'durata': round(fine, 1), 'capitoli': cap}, open(TEMPI, 'w'), ensure_ascii=False, indent=1)
 
-    # audio
+    # audio (file temporanei legati all'uscita: due render in parallelo non si pestano i piedi)
+    MIX, MIXN = out + '.mix.wav', out + '.mixn.wav'
     a = np.zeros(int(SR * (fine + 1)), np.float32)
     def metti(t0, s, vol=1.0):
         i = int(t0 * SR); s = s[:max(0, len(a) - i)]; a[i:i + len(s)] += s * vol
@@ -154,36 +181,45 @@ def main(out, senza_voce, quiz=None):
     for b in blocchi:
         metti(b['t0'], whoosh(), 0.5)
         if b['vq']: metti(b['t0'] + 0.6, leggi_wav(b['vq']))
-        for s in range(int(T_PENSA)): metti(b['t0'] + b['t_timer'] + s, tono(1800, 0.05, 0.35, 60), 0.8)
-        metti(b['t0'] + b['t_riv'], ding(), 0.7)
+        if not b.get('spiega'):
+            for s in range(int(T_PENSA)): metti(b['t0'] + b['t_timer'] + s, tono(1800, 0.05, 0.35, 60), 0.8)
+            metti(b['t0'] + b['t_riv'], ding(), 0.7)
         if b['vr']: metti(b['t0'] + b['t_riv'] + 0.3, leggi_wav(b['vr']))
     metti(t_out, whoosh(), 0.5)
     if voci[-1][0]: metti(t_out + 0.4, leggi_wav(voci[-1][0]))
     a = np.clip(a, -1, 1)
-    with wave.open('/tmp/qc_mix.wav', 'wb') as w:
+    with wave.open(MIX, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/qc_mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '/tmp/qc_mix_n.wav'], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', MIX, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', MIXN], check=True)
 
     base = sfondo()
     grande = {(q.get('segnale'), q.get('valore')): SG.con_ombra(SG.segnale(q['segnale'], 470, q.get('valore'))) for q in dom if q.get('segnale')}
-    tipi_p = {q['confronto'][0] for q in dom if q.get('confronto')} | {q['segnale'] for q in dom[:3] if q.get('segnale')}
     val = {q['segnale']: q.get('valore') for q in dom if q.get('segnale')}
-    piccoli = {k: SG.con_ombra(SG.segnale(k, 190, val.get(k)), (6, 8), 6) for k in tipi_p}
+    tipi_p = {(q['confronto'][0], val.get(q['confronto'][0])) for q in dom if q.get('confronto')} | \
+             {(q['segnale'], q.get('valore')) for q in dom if q.get('segnale')} | {(e[0], e[1]) for q in dom for e in q.get('extra', [])}
+    piccoli = {k: SG.con_ombra(SG.segnale(k[0], 190, k[1]), (6, 8), 6) for k in tipi_p}
+    intro_segni = QZ.get('segnali_intro') or [[q['segnale'], q.get('valore')] for q in dom if q.get('segnale')][:3]
+    intro_segni = [(a, b) for a, b in intro_segni]
+    for k in intro_segni:
+        if k not in piccoli: piccoli[k] = SG.con_ombra(SG.segnale(k[0], 190, k[1]), (6, 8), 6)
     XS, YS = 520, 430                                  # centro del cartello
 
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', '/tmp/qc_mix_n.wav', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+                           '-i', MIXN, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
                            '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for f in range(int(fine * FPS)):
         tt = f / FPS; frm = base.copy(); d = ImageDraw.Draw(frm, 'RGBA')
         d.rounded_rectangle([W - 300, H - 86, W - 40, H - 34], 26, fill=BLU); d.text((W - 170, H - 60), 'GUIDIAMO', font=F_SM, fill=BIANCO, anchor='mm')
         if tt < T_IN:
             k = ease(tt / 0.5) * (1 - ease((tt - T_IN + 0.5) / 0.5))
-            d.rounded_rectangle([W / 2 - 620, 330, W / 2 + 620, 500], 34, fill=GIALLO + (int(255 * k),))
-            d.text((W / 2, 415), QZ.get('titolo', 'QUIZ CARTELLI'), font=F_TIT, fill=SCURO + (int(255 * k),), anchor='mm')
+            tit = QZ.get('titolo', 'QUIZ CARTELLI'); ft = F_TIT
+            while d.textlength(tit, font=ft) > W - 300: ft = font(ft.size - 4, 900)
+            bw = max(620, d.textlength(tit, font=ft) / 2 + 70)          # il riquadro si allarga con il titolo
+            d.rounded_rectangle([W / 2 - bw, 330, W / 2 + bw, 500], 34, fill=GIALLO + (int(255 * k),))
+            d.text((W / 2, 415), tit, font=ft, fill=SCURO + (int(255 * k),), anchor='mm')
             d.text((W / 2, 580), QZ.get('sottotitolo', ''), font=F_Q, fill=(255, 255, 255, int(255 * k)), anchor='mm')
-            for j, kk in enumerate([q['segnale'] for q in dom if q.get('segnale')][:3]):
-                sp, pad = piccoli[kk]; x = W / 2 + (j - 1) * 260
+            for j, kk in enumerate(intro_segni):
+                sp, pad = piccoli[kk]; x = W / 2 + (j - (len(intro_segni) - 1) / 2) * 260
                 if k > 0.05:
                     tmp = sp.copy(); tmp.putalpha(Image.fromarray((np.array(sp.split()[3]) * k).astype(np.uint8)))
                     frm.alpha_composite(tmp, (int(x - sp.width / 2 + pad / 2), int(740 - sp.height / 2 + pad / 2)))
@@ -201,9 +237,33 @@ def main(out, senza_voce, quiz=None):
             # pannello domanda
             px0 = 960 + (1 - ease((u - 0.2) / 0.5)) * 1000
             d.rounded_rectangle([px0, 90, px0 + 880, 940], 36, fill=(14, 24, 44, 215))
-            d.text((px0 + 50, 130), f'DOMANDA {i + 1}/{n}', font=F_SM, fill=GIALLO)
+            if q.get('tipo') == 'spiega':
+                d.text((px0 + 50, 130), QZ.get('etichetta_spiega', 'LA REGOLA'), font=F_SM, fill=GIALLO)
+                fn = F_TIT
+                while d.textlength(q['nome'], font=fn) > 780 and fn.size > 50: fn = font(fn.size - 4, 900)
+                rr = a_capo(d, q['nome'], fn, 780) if d.textlength(q['nome'], font=fn) > 780 else [q['nome']]
+                y = 190
+                for r in rr: d.text((px0 + 50, y), r, font=fn, fill=BIANCO); y += int(fn.size * 1.15)
+                y += 30; ke = ease((u - 0.8) / 0.5)
+                fs = F_Q
+                while len(a_capo(d, q['spiega'], fs, 780)) * fs.size * 1.3 > 900 - y and fs.size > 34: fs = font(fs.size - 2, 800)
+                for r in a_capo(d, q['spiega'], fs, 780):
+                    d.text((px0 + 50, y), r, font=fs, fill=(255, 255, 255, int(255 * ke))); y += int(fs.size * 1.3)
+                for j, e in enumerate(q.get('extra', [])):
+                    kc = ease((u - 1.5 - j * 0.4) / 0.5)
+                    if kc <= 0: continue
+                    sp2, pad2 = piccoli[(e[0], e[1])]; x2, y2 = (150, 360, 700)[j], 830
+                    tmp = sp2.copy(); tmp.putalpha(Image.fromarray((np.array(sp2.split()[3]) * kc).astype(np.uint8)))
+                    frm.alpha_composite(tmp, (int(x2 - sp2.width / 2 + pad2 / 2), int(y2 - sp2.height / 2 + pad2 / 2)))
+                    d = ImageDraw.Draw(frm, 'RGBA')
+                    d.text((x2, y2 + 115), e[2], font=F_XS, fill=(255, 255, 255, int(255 * kc)), anchor='mt', stroke_width=4, stroke_fill=(0, 0, 0, int(200 * kc)))
+                ff.stdin.write(frm.convert('RGB').tobytes()); continue
+            nq = sum(1 for x in dom if x.get('tipo') != 'spiega'); iq = sum(1 for x in dom[:i + 1] if x.get('tipo') != 'spiega')
+            d.text((px0 + 50, 130), f'DOMANDA {iq}/{nq}', font=F_SM, fill=GIALLO)
+            fq = F_Q
+            while len(a_capo(d, q['testo'], fq, 780)) * fq.size * 1.26 > 232 and fq.size > 34: fq = font(fq.size - 2, 800)
             y = 200
-            for r in a_capo(d, q['testo'], F_Q, 780): d.text((px0 + 50, y), r, font=F_Q, fill=BIANCO); y += 68
+            for r in a_capo(d, q['testo'], fq, 780): d.text((px0 + 50, y), r, font=fq, fill=BIANCO); y += int(fq.size * 1.26)
             riv = u >= b['t_riv']; kr = (u - b['t_riv']) / 0.5
             st_v = 'neutro' if not riv else ('giusto' if q['giusta'] else 'sbagliato')
             st_f = 'neutro' if not riv else ('giusto' if not q['giusta'] else 'sbagliato')
@@ -216,12 +276,13 @@ def main(out, senza_voce, quiz=None):
                 fn = F_Q
                 while d.textlength(q['nome'], font=fn) > 740: fn = font(fn.size - 4, 800)
                 d.text((px0 + 440, 685), q['nome'], font=fn, fill=SCURO + (int(255 * ke),), anchor='mm')
-                yy2 = 765
-                for r in a_capo(d, q['spiega'], F_SM, 780): d.text((px0 + 50, yy2), r, font=F_SM, fill=(255, 255, 255, int(255 * ke))); yy2 += 50
+                yy2 = 765; fs = F_SM
+                while len(a_capo(d, q['spiega'], fs, 780)) * fs.size * 1.3 > 160 and fs.size > 28: fs = font(fs.size - 2, 700)
+                for r in a_capo(d, q['spiega'], fs, 780): d.text((px0 + 50, yy2), r, font=fs, fill=(255, 255, 255, int(255 * ke))); yy2 += int(fs.size * 1.3)
                 # confronto: il segnale gemello sotto il cartello
-                if q['confronto'] and u > b['t_riv'] + 2.0:
+                if q.get('confronto') and u > b['t_riv'] + 2.0:
                     kc = ease((u - b['t_riv'] - 2.0) / 0.5); tipo, nome = q['confronto']
-                    sp2, pad2 = piccoli[tipo]; x2, y2 = 250, 800
+                    sp2, pad2 = piccoli[(tipo, val.get(tipo))]; x2, y2 = 250, 800
                     tmp = sp2.copy(); tmp.putalpha(Image.fromarray((np.array(sp2.split()[3]) * kc).astype(np.uint8)))
                     frm.alpha_composite(tmp, (int(x2 - sp2.width / 2 + pad2 / 2), int(y2 - sp2.height / 2 + pad2 / 2)))
                     d = ImageDraw.Draw(frm, 'RGBA')
@@ -233,8 +294,13 @@ def main(out, senza_voce, quiz=None):
             d.text((W / 2, 470), 'QUANTI NE HAI INDOVINATI?', font=F_Q, fill=SCURO + (int(255 * k),), anchor='mm')
             d.text((W / 2, 640), 'Scrivilo nei commenti', font=F_Q, fill=(255, 255, 255, int(255 * k)), anchor='mm')
         ff.stdin.write(frm.convert('RGB').tobytes())
-    ff.stdin.close(); ff.wait(); print('ok', out)
+    ff.stdin.close(); ff.wait()
+    for x in (MIX, MIXN):
+        if os.path.exists(x): os.remove(x)
+    normalizza(out)
+    print('ok', out)
 
 if __name__ == '__main__':
     qj = json.load(open(sys.argv[sys.argv.index('--quiz') + 1])) if '--quiz' in sys.argv else None
+    TEMPI = sys.argv[sys.argv.index('--tempi') + 1] if '--tempi' in sys.argv else None
     main(sys.argv[1], '--senza-voce' in sys.argv, qj)

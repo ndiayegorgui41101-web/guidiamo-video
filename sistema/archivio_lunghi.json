@@ -1,6 +1,31 @@
 {
  "nota": "Memoria del sistema video lunghi di Guidiamo. idee_usate: link dei video che hanno ispirato un nostro video. video_pubblicati: un record per video (data, ora, formato, titolo, varianti titolo, miniature, link, views 1g/3g/7g/30g). cosa_funziona: conclusioni aggiornate ogni lunedi'. esperimenti: un esperimento per video (variabile, ipotesi, esito a 7 giorni). cosa_funziona.pesi_formati: moltiplicatori usati da idee_lunghi.py (1.0 = neutro, tra 0.5 e 2.0).",
- "idee_usate": [],
+ "idee_usate": [
+  {
+   "data": "2026-11-29",
+   "per": "2026-11-30 12:00",
+   "link": "https://www.youtube.com/watch?v=_NARQAyDuGo",
+   "titolo": "Teoria patente B | Lezione#4 - I Segnali di Precedenza | Mario Racconta",
+   "views": 268000,
+   "volte_media": 7.2
+  },
+  {
+   "data": "2026-11-29",
+   "per": "2026-11-30 18:00",
+   "link": "https://www.youtube.com/watch?v=74kNtLt_sfI",
+   "titolo": "Nuovo Codice della Strada: \"sorpasso\" a destra e limite di 150 km/h in autostrada (Il Messaggero)",
+   "views": 369555,
+   "volte_media": null
+  },
+  {
+   "data": "2026-11-29",
+   "per": "2026-11-30 18:00",
+   "link": "https://www.youtube.com/watch?v=GAR2puZ967o",
+   "titolo": "ATTENZIONE: CONTA OGNI KM OLTRE IL LIMITE! Le novità su MULTE e PATENTE",
+   "views": 182039,
+   "volte_media": null
+  }
+ ],
  "video_pubblicati": [
   {
    "data": "2026-11-29",
@@ -15,7 +40,7 @@
    "miniatura": "A - vista dall'alto, etichetta 'PARCHEGGIO A S', freccia",
    "durata_min": 1.1,
    "metricool_uuid": "-1450903731691894322",
-   "link": null,
+   "link": "https://www.youtube.com/watch?v=EM6K1EHnwoY",
    "views_1g": null,
    "views_3g": null,
    "views_7g": null,
@@ -31,5 +56,26 @@
   "note": [],
   "pesi_formati": {}
  },
- "esperimenti": []
+ "esperimenti": [
+  {
+   "video": "2026-11-30 12:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "tipo di hook",
+   "base": "hook a domanda generica",
+   "prova": "hook 'sfida d'esame': 30 domande, conta i tuoi errori, massimo 3 come all'esame",
+   "ipotesi": "la sfida con la regola vera dell'esame tiene di piu' nei primi 30 secondi e porta piu' commenti col punteggio",
+   "esito": null,
+   "views_7g": null
+  },
+  {
+   "video": "2026-11-30 18:00",
+   "formato": "Codice della strada / multe",
+   "variabile": "formato",
+   "base": "quiz puro (solo domande)",
+   "prova": "versione spiegata: schede con la regola + domande dei quiz in mezzo",
+   "ipotesi": "per argomenti da ripasso (limiti, multe) spiegare prima e chiedere dopo rende di piu' del quiz puro",
+   "esito": null,
+   "views_7g": null
+  }
+ ]
 }
