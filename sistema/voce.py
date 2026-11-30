@@ -30,6 +30,7 @@ def tts_molti(testi, gruppo=15):
     os.makedirs(CACHE, exist_ok=True)
     out, todo = [], []
     for t in testi:
+        if not t.strip(): out.append(None); continue      # voce vuota (schede "spiega"): niente task, Lumenon darebbe 400
         k = hashlib.md5(f'{VOICE}|{SPEED}|{t}'.encode()).hexdigest()[:12]
         wav = os.path.join(CACHE, k + '.wav'); out.append(wav)
         if not os.path.exists(wav) and all(w != wav for _, w in todo): todo.append((t, wav))
@@ -40,4 +41,4 @@ def tts_molti(testi, gruppo=15):
                                                   'stability': 0.75, 'similarity': 0.5, 'style': 0, 'use_speaker_boost': True})['task_id']
             blocco.append((tid, wav))
         for tid, wav in blocco: _scarica(tid, wav)
-    return [(w, durata(w)) for w in out]
+    return [(w, durata(w)) if w else (None, 0.0) for w in out]
