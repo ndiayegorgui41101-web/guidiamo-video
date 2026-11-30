@@ -241,7 +241,81 @@ def limiti_C():   # pioggia: 130 -> 110
     testo_box(img, (TW / 2, 60), 'SE PIOVE', 104, fg=BIANCO, bg=ROSSO, anchor='mt')
     logo(img); return img
 
-GRUPPI = {'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+
+# ---------- tutti i parcheggi (vista dall'alto, stessa geometria del video lungo) ----------
+def scena_lotto(segs, statici, tipo=90, frac=0.6, cam=(1.5, 13.0), zoom=1.5, cx=960, cy=560, freccia=True, x_err=None, auto_extra=()):
+    import lungo_parcheggi_tutti as T
+    P.X_MID, P.Y_TOP = cam
+    base = T.sfondo_parcheggio(tipo); T.auto_ferme(base, list(statici) + list(auto_extra))
+    tutti = [q for s_ in segs for q in s_[0]]
+    centro = lambda q: P.w2s(q[0] + P.C_OFF * math.cos(q[2]), q[1] + P.C_OFF * math.sin(q[2]))
+    fino = tutti[:max(1, int(len(tutti) * frac))]
+    if freccia:
+        pts = [centro(q) for q in tutti][int(len(tutti) * 0.25):][:-20]
+        (x1, y1), (x2, y2) = pts[-12], pts[-1]; ang = math.atan2(y2 - y1, x2 - x1)
+        S = 3; lay = Image.new('RGBA', (base.width * S, base.height * S), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+        punta = lambda r1, r2: [(S * (x2 + r1 * math.cos(ang)), S * (y2 + r1 * math.sin(ang))),
+                                (S * (x2 + r2 * math.cos(ang + 2.1)), S * (y2 + r2 * math.sin(ang + 2.1))),
+                                (S * (x2 + r2 * math.cos(ang - 2.1)), S * (y2 + r2 * math.sin(ang - 2.1)))]
+        for rad, col, tip in ((21, (25, 25, 28, 255), (80, 62)), (13, (255, 176, 20, 255), (64, 46))):
+            for x, y in pts: g.ellipse([S * (x - rad), S * (y - rad), S * (x + rad), S * (y + rad)], fill=col)
+            g.polygon(punta(*tip), fill=col)
+        lay = lay.resize(base.size, Image.LANCZOS); base.alpha_composite(lay)
+    x, y, th, st = fino[-1]
+    P.incolla_auto(base, P.auto_sprite(P.ROSSO, st, retro=True), x, y, th)
+    if x_err is not None:
+        d = ImageDraw.Draw(base, 'RGBA'); px, py = P.w2s(*x_err); r = 52
+        d.ellipse([px - r, py - r, px + r, py + r], fill=(230, 40, 50, 230), outline=BIANCO, width=7); e = 24
+        d.line([px - e, py - e, px + e, py + e], fill=BIANCO, width=12); d.line([px - e, py + e, px + e, py - e], fill=BIANCO, width=12)
+    w, h = P.W / zoom, P.H / zoom
+    bx = min(max(0, cx - w / 2), P.W - w); by = min(max(0, cy - h / 2), P.H - h)
+    return base.crop((int(bx), int(by), int(bx + w), int(by + h))).resize((TW, TH), Image.LANCZOS)
+
+def tutti_A():   # pettine in retromarcia a meta' manovra, freccia grossa nel posto
+    import lungo_parcheggi_tutti as T
+    g, st = T.manovra_pettine_retro(); segs = [s_ for p in sorted(g) for s_ in g[p]]
+    img = scena_lotto(segs, st, frac=0.62, cam=(1.5, 15.2), zoom=1.22, cx=1010, cy=470)
+    etichetta(img, 'TUTTI I PARCHEGGI', 100); logo_piccolo(img); return img
+
+def tutti_B():   # parcheggio a S dall'alto, con i tre nomi
+    img = scena_parcheggio(fase=2, frac=0.75, freccia_da=0.12, zoom=1.65, cx=760, cy=640)
+    etichetta(img, 'S · PETTINE · SPINA', 92); logo_piccolo(img); return img
+
+def tutti_C():   # entrato storto nel pettine: X rossa vicino alla linea
+    import lungo_parcheggi_tutti as T
+    g, st = T.manovra_pettine_retro(); gc = T.manovra_correzione(st)
+    segs = gc[1]
+    x, y, th, _ = segs[-1][0][-1]
+    img = scena_lotto(segs, st, frac=1.0, cam=(1.0, 15.2), zoom=1.22, cx=1010, cy=470, freccia=True, x_err=None)
+    etichetta(img, 'ENTRI STORTO?', 104); logo_piccolo(img); return img
+
+# ---------- quiz fermata e sosta ----------
+def sosta_A():   # domanda diretta: puoi fermarti? SI / NO (esperimento 01/12)
+    return quiz_B()
+
+def sosta_B():   # titolo-ricerca + 3 cartelli
+    img = sfondo_blu()
+    testo_box(img, (60, 120), 'QUIZ PATENTE', 92)
+    testo_box(img, (60, 300), 'SOSTA O', 104, fg=BIANCO, bg=None)
+    testo_box(img, (60, 430), 'FERMATA?', 104, fg=BIANCO, bg=ROSSO)
+    incolla_segnale(img, 'fermata', 1010, 230, 280, 6)
+    incolla_segnale(img, 'sosta', 880, 530, 240, -6)
+    incolla_segnale(img, 'parcheggio', 1150, 540, 220, 4)
+    logo(img); return img
+
+def sosta_C():   # muro di cartelli + regola d'esame
+    img = sfondo_blu()
+    tipi = ['sosta', 'fermata', 'parcheggio']
+    rng = np.random.default_rng(9)
+    for i in range(16):
+        r, c = divmod(i, 8)
+        incolla_segnale(img, tipi[(i * 2 + r) % 3], 90 + c * 157, 170 + r * 330 + (c % 2) * 50, 165, int(rng.integers(-8, 8)))
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 90)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 230), 'MAX 3 ERRORI', 118, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 410), 'CE LA FAI?', 118, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+GRUPPI = {'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

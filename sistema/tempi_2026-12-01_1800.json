@@ -1,0 +1,45 @@
+{
+ "durata": 598.2,
+ "capitoli": [
+  {
+   "t": 0,
+   "titolo": "Cosa vedrai"
+  },
+  {
+   "t": 20.3,
+   "titolo": "Parcheggio a S"
+  },
+  {
+   "t": 121.0,
+   "titolo": "A pettine in retromarcia"
+  },
+  {
+   "t": 211.2,
+   "titolo": "Se entri storto"
+  },
+  {
+   "t": 266.6,
+   "titolo": "A pettine in avanti"
+  },
+  {
+   "t": 338.0,
+   "titolo": "A spina di pesce"
+  },
+  {
+   "t": 396.1,
+   "titolo": "Uscire dal parcheggio a S"
+  },
+  {
+   "t": 459.3,
+   "titolo": "Uscire dal pettine"
+  },
+  {
+   "t": 512.7,
+   "titolo": "Uscire dalla spina di pesce"
+  },
+  {
+   "t": 568.9,
+   "titolo": "Ripasso finale"
+  }
+ ]
+}

@@ -24,6 +24,30 @@
    "titolo": "ATTENZIONE: CONTA OGNI KM OLTRE IL LIMITE! Le novità su MULTE e PATENTE",
    "views": 182039,
    "volte_media": null
+  },
+  {
+   "data": "2026-11-30",
+   "per": "2026-12-01 12:00",
+   "link": "https://www.youtube.com/watch?v=p6qDUjSil1w",
+   "titolo": "Le domande ESATTE del test DMV del 2026 (non fallire!)",
+   "views": 517000,
+   "volte_media": 59.1
+  },
+  {
+   "data": "2026-11-30",
+   "per": "2026-12-01 12:00",
+   "link": "https://www.youtube.com/watch?v=akLqV1yPHOY",
+   "titolo": "Teoria patente B | Lezione#3 - I Segnali di Pericolo (Parte 1) | Mario Racconta",
+   "views": 434000,
+   "volte_media": 11.7
+  },
+  {
+   "data": "2026-11-30",
+   "per": "2026-12-01 18:00",
+   "link": "https://www.youtube.com/watch?v=E9TMDwkX1ro",
+   "titolo": "Eseguire correttamente e saper correggere un parcheggio a S",
+   "views": 45000,
+   "volte_media": 30.0
   }
  ],
  "video_pubblicati": [
@@ -41,7 +65,7 @@
    "durata_min": 1.1,
    "metricool_uuid": "-1450903731691894322",
    "link": "https://www.youtube.com/watch?v=EM6K1EHnwoY",
-   "views_1g": null,
+   "views_1g": 1,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
@@ -95,9 +119,11 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": null,
+  "aggiornato": "2026-11-30",
   "formati": {},
-  "note": [],
+  "note": [
+   "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti."
+  ],
   "pesi_formati": {}
  },
  "esperimenti": [
@@ -118,6 +144,26 @@
    "base": "quiz puro (solo domande)",
    "prova": "versione spiegata: schede con la regola + domande dei quiz in mezzo",
    "ipotesi": "per argomenti da ripasso (limiti, multe) spiegare prima e chiedere dopo rende di piu' del quiz puro",
+   "esito": null,
+   "views_7g": null
+  },
+  {
+   "video": "2026-12-01 12:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "stile della miniatura",
+   "base": "titolo-ricerca grande + 3 cartelli (come precedenza_A)",
+   "prova": "domanda diretta in miniatura: 'PUOI FERMARTI QUI?' con due cartelli quasi uguali e SÌ/NO (sosta_A)",
+   "ipotesi": "una domanda a cui lo spettatore vuole rispondere porta piu' click di un titolo-ricerca",
+   "esito": null,
+   "views_7g": null
+  },
+  {
+   "video": "2026-12-01 18:00",
+   "formato": "Manovre / parcheggio",
+   "variabile": "tipo di hook",
+   "base": "hook solo a parole su sfondo fermo",
+   "prova": "hook visivo: nei primi secondi un'auto parcheggia a pettine dietro al titolo mentre la voce fa la promessa",
+   "ipotesi": "vedere subito la manovra trattiene di piu' nei primi 30 secondi rispetto a uno sfondo fermo",
    "esito": null,
    "views_7g": null
   }

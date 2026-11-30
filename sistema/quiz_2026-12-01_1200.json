@@ -1,0 +1,364 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "30 domande su fermata e sosta",
+ "capitolo_intro": "Come funziona la sfida",
+ "segnali_intro": [
+  [
+   "sosta",
+   null
+  ],
+  [
+   "fermata",
+   null
+  ],
+  [
+   "parcheggio",
+   null
+  ]
+ ],
+ "intro": "Puoi fermarti davanti a un passo carrabile? E sulle strisce, solo per un attimo? Trenta domande su fermata e sosta, prese dai quiz ministeriali della patente. Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori.",
+ "outro": "Ricorda le coppie. Divieto di sosta: fermarsi sì. Divieto di fermata: nemmeno un attimo. Passo carrabile: fermarsi sì, sostare no. Strisce e curve: mai. Quanti errori hai fatto? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "segnale": null,
+   "testo": "L'arresto è l'interruzione della marcia del veicolo dovuta ad esigenze della circolazione, come ad esempio ad un semaforo rosso",
+   "voce_q": "Domanda uno. Vero o falso? L'arresto è l'interruzione della marcia del veicolo dovuta ad esigenze della circolazione, come ad esempio ad un semaforo rosso.",
+   "giusta": true,
+   "nome": "ARRESTO",
+   "spiega": "Ti fermi perché lo impone il traffico: semaforo, coda, incrocio.",
+   "voce_r": "Vero. L'arresto è quando ti fermi per esigenze della circolazione, per esempio al semaforo rosso o in coda.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-veicolo/0",
+   "capitolo": "Arresto, fermata o sosta?"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata è l'interruzione della marcia del veicolo dovuta ad esigenze della circolazione",
+   "voce_q": "Domanda due. Vero o falso? La fermata è l'interruzione della marcia del veicolo dovuta ad esigenze della circolazione.",
+   "giusta": false,
+   "nome": "QUESTO È L'ARRESTO",
+   "spiega": "La fermata serve per far salire o scendere persone o per esigenze brevissime.",
+   "voce_r": "Falso. Fermarsi per esigenze della circolazione è l'arresto. La fermata invece serve per far salire o scendere qualcuno, o per esigenze di brevissima durata.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-veicolo/5"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata per esigenze del conducente può avere la durata massima di dieci minuti",
+   "voce_q": "Domanda tre. Vero o falso? La fermata per esigenze del conducente può avere la durata massima di dieci minuti.",
+   "giusta": false,
+   "nome": "NESSUN LIMITE IN MINUTI",
+   "spiega": "La fermata è di brevissima durata: la legge non fissa dieci minuti.",
+   "voce_r": "Falso. Non esiste un limite di dieci minuti. La fermata è per esigenze di brevissima durata: se ti fermi più a lungo, è sosta.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-veicolo/6"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata di un veicolo è vietata se i passeggeri che scendono sono più di uno",
+   "voce_q": "Domanda quattro. Vero o falso? La fermata di un veicolo è vietata se i passeggeri che scendono sono più di uno.",
+   "giusta": false,
+   "nome": "FERMATA",
+   "spiega": "Non conta quante persone scendono: conta che sia brevissima.",
+   "voce_r": "Falso. Il numero di passeggeri non c'entra. La fermata serve proprio a far salire o scendere le persone, una o più.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-veicolo/7"
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta è la sospensione della marcia del veicolo protratta nel tempo, con possibilità del conducente di allontanarsi",
+   "voce_q": "Domanda cinque. Vero o falso? La sosta è la sospensione della marcia del veicolo protratta nel tempo, con possibilità del conducente di allontanarsi.",
+   "giusta": true,
+   "nome": "SOSTA",
+   "spiega": "Sosta = marcia sospesa a lungo, e puoi allontanarti dall'auto.",
+   "voce_r": "Vero. La sosta è la sospensione della marcia protratta nel tempo, e il conducente si può allontanare. È questa la differenza con la fermata.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/cautele-durante-sosta/0"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale consente la fermata",
+   "voce_q": "Domanda sei. Vero o falso? Questo segnale consente la fermata.",
+   "giusta": true,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Una sola barra: la fermata breve è consentita.",
+   "voce_r": "Vero. Il divieto di sosta, con una sola barra rossa, vieta la sosta ma non la fermata. Puoi fermarti un attimo per far scendere qualcuno.",
+   "confronto": [
+    "fermata",
+    "DIVIETO DI FERMATA"
+   ],
+   "fonte": "segnali-divieto/divieto-sosta/4",
+   "capitolo": "Il divieto di sosta"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale, posto nei centri abitati, vieta, di norma, la sosta dalle ore 8.00 alle 20.00",
+   "voce_q": "Domanda sette. Vero o falso? Questo segnale, posto nei centri abitati, vieta, di norma, la sosta dalle ore 8.00 alle 20.00.",
+   "giusta": true,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "In città, se non c'è un pannello, vale dalle 8 alle 20.",
+   "voce_r": "Vero. Nei centri abitati, se non ci sono pannelli con altri orari, il divieto di sosta vale dalle otto alle venti.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sosta/19"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale, nei centri urbani, prescrive il divieto di sosta dalle ore 20.00 alle ore 8.00, salvo diversa indicazione",
+   "voce_q": "Domanda otto. Vero o falso? Questo segnale, nei centri urbani, prescrive il divieto di sosta dalle ore 20.00 alle ore 8.00, salvo diversa indicazione.",
+   "giusta": false,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Gli orari sono al contrario: in città vale dalle 8 alle 20.",
+   "voce_r": "Falso. Gli orari sono invertiti. Nei centri abitati, salvo diversa indicazione, il divieto vale dalle otto alle venti, non dalle venti alle otto.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sosta/34"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale cessa di validità dopo il primo incrocio, se non ripetuto",
+   "voce_q": "Domanda nove. Vero o falso? Questo segnale cessa di validità dopo il primo incrocio, se non ripetuto.",
+   "giusta": true,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Se non è ripetuto, finisce al primo incrocio.",
+   "voce_r": "Vero. Il divieto di sosta vale fino al primo incrocio. Dopo l'incrocio, se il segnale non è ripetuto, non vale più.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sosta/3"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale vieta la sosta sul lato della strada dove è posto",
+   "voce_q": "Domanda dieci. Vero o falso? Questo segnale vieta la sosta sul lato della strada dove è posto.",
+   "giusta": true,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Vale solo sul lato della strada dove si trova il cartello.",
+   "voce_r": "Vero. Il divieto di sosta vale sul lato della strada dove è messo il cartello, non sul lato opposto.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sosta/11"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale non vale per i motocicli ed i ciclomotori",
+   "voce_q": "Domanda undici. Vero o falso? Questo segnale non vale per i motocicli ed i ciclomotori.",
+   "giusta": false,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Vale per tutti i veicoli, anche moto e motorini.",
+   "voce_r": "Falso. Il divieto di sosta vale per tutti i veicoli, quindi anche per motocicli e ciclomotori.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sosta/26"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Questo segnale consente la fermata per far salire o scendere passeggeri",
+   "voce_q": "Domanda dodici. Vero o falso? Questo segnale consente la fermata per far salire o scendere passeggeri.",
+   "giusta": false,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Croce rossa: vietato fermarsi anche solo per far scendere qualcuno.",
+   "voce_r": "Falso. Con il divieto di fermata, quello con la croce rossa, non puoi fermarti nemmeno per far salire o scendere un passeggero.",
+   "confronto": [
+    "sosta",
+    "DIVIETO DI SOSTA"
+   ],
+   "fonte": "segnali-divieto/divieto-fermata/12",
+   "capitolo": "Il divieto di fermata"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Lungo le strade dove è posto, questo segnale vale 24 ore su 24",
+   "voce_q": "Domanda tredici. Vero o falso? Lungo le strade dove è posto, questo segnale vale 24 ore su 24.",
+   "giusta": true,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Senza pannelli, vale sempre: 24 ore su 24.",
+   "voce_r": "Vero. Il divieto di fermata, se non ci sono pannelli integrativi, vale ventiquattro ore su ventiquattro.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-fermata/2"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Questo segnale vieta la sosta sia di giorno che di notte, anche nei centri abitati",
+   "voce_q": "Domanda quattordici. Vero o falso? Questo segnale vieta la sosta sia di giorno che di notte, anche nei centri abitati.",
+   "giusta": true,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Se è vietata la fermata, a maggior ragione è vietata la sosta.",
+   "voce_r": "Vero. Se non puoi nemmeno fermarti, a maggior ragione non puoi sostare: né di giorno né di notte, anche in città.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-fermata/3"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Questo segnale non vale per gli autobus",
+   "voce_q": "Domanda quindici. Vero o falso? Questo segnale non vale per gli autobus.",
+   "giusta": false,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Vale per tutti i veicoli, autobus compresi.",
+   "voce_r": "Falso. Il divieto di fermata vale per tutti i veicoli, compresi gli autobus.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-fermata/15"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Questo segnale è un preavviso di divieto di sosta",
+   "voce_q": "Domanda sedici. Vero o falso? Questo segnale è un preavviso di divieto di sosta.",
+   "giusta": false,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Non è un preavviso: è un divieto che vale da subito.",
+   "voce_r": "Falso. Non è un preavviso di divieto di sosta. È il divieto di fermata, e vale nel tratto dove si trova.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-fermata/17"
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta e la fermata sono sempre vietate sugli attraversamenti pedonali",
+   "voce_q": "Domanda diciassette. Vero o falso? La sosta e la fermata sono sempre vietate sugli attraversamenti pedonali.",
+   "giusta": true,
+   "nome": "STRISCE PEDONALI",
+   "spiega": "Sulle strisce pedonali sosta e fermata sono sempre vietate.",
+   "voce_r": "Vero. Sugli attraversamenti pedonali la sosta e la fermata sono sempre vietate, anche per un attimo.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/divieto-sosta-fermata/0",
+   "capitolo": "Dove non puoi fermarti"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata è consentita sugli attraversamenti pedonali per far scendere un passeggero",
+   "voce_q": "Domanda diciotto. Vero o falso? La fermata è consentita sugli attraversamenti pedonali per far scendere un passeggero.",
+   "giusta": false,
+   "nome": "STRISCE PEDONALI",
+   "spiega": "Nemmeno un attimo: sulle strisce la fermata è vietata.",
+   "voce_r": "Falso. Sulle strisce pedonali non puoi fermarti nemmeno per far scendere un passeggero. La fermata lì è sempre vietata.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/divieto-sosta-fermata/5"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata è consentita allo sbocco dei passi carrabili",
+   "voce_q": "Domanda diciannove. Vero o falso? La fermata è consentita allo sbocco dei passi carrabili.",
+   "giusta": true,
+   "nome": "PASSO CARRABILE",
+   "spiega": "Davanti al passo carrabile la fermata breve è consentita.",
+   "voce_r": "Vero. Allo sbocco dei passi carrabili la fermata è consentita. Attenzione però: la sosta lì è vietata.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/divieto-sosta-fermata/3"
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta è vietata allo sbocco dei passi carrabili",
+   "voce_q": "Domanda venti. Vero o falso? La sosta è vietata allo sbocco dei passi carrabili.",
+   "giusta": true,
+   "nome": "PASSO CARRABILE",
+   "spiega": "La sosta davanti al passo carrabile è vietata.",
+   "voce_r": "Vero. La sosta allo sbocco dei passi carrabili è vietata. Ricorda la coppia: fermarsi sì, sostare no.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/zone-divieto-fermata/5"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata di breve durata è consentita anche in curva",
+   "voce_q": "Domanda ventuno. Vero o falso? La fermata di breve durata è consentita anche in curva.",
+   "giusta": false,
+   "nome": "IN CURVA",
+   "spiega": "In curva la fermata è vietata, anche se breve.",
+   "voce_r": "Falso. Nelle curve la fermata è vietata, anche se di breve durata. Chi arriva non ti vede in tempo.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-vietata/9"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata è vietata lungo il margine sinistro di una carreggiata a senso unico di circolazione",
+   "voce_q": "Domanda ventidue. Vero o falso? La fermata è vietata lungo il margine sinistro di una carreggiata a senso unico di circolazione.",
+   "giusta": false,
+   "nome": "SENSO UNICO",
+   "spiega": "In città, nel senso unico, puoi fermarti anche a sinistra.",
+   "voce_r": "Falso. Nelle strade urbane a senso unico puoi fermarti e sostare anche sul margine sinistro, purché resti spazio per far passare almeno una fila di veicoli.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-vietata/8"
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta è consentita nelle gallerie illuminate",
+   "voce_q": "Domanda ventitré. Vero o falso? La sosta è consentita nelle gallerie illuminate.",
+   "giusta": false,
+   "nome": "IN GALLERIA",
+   "spiega": "In galleria la sosta è vietata, anche se è illuminata.",
+   "voce_r": "Falso. Nelle gallerie la sosta è vietata, salvo diversa segnalazione. Che sia illuminata non cambia niente.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/zone-vietata-sosta/8"
+  },
+  {
+   "segnale": null,
+   "testo": "In una zona in cui la sosta è regolamentata con parchimetro, non occorre utilizzarlo se ci si ferma soltanto per far salire o scendere un passeggero",
+   "voce_q": "Domanda ventiquattro. Vero o falso? In una zona in cui la sosta è regolamentata con parchimetro, non occorre utilizzarlo se ci si ferma soltanto per far salire o scendere un passeggero.",
+   "giusta": true,
+   "nome": "PARCHIMETRO",
+   "spiega": "Far salire o scendere qualcuno è fermata, non sosta.",
+   "voce_r": "Vero. Se ti fermi solo per far salire o scendere un passeggero è una fermata, quindi il parchimetro non serve.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/disco-orario-parchimetro/2",
+   "capitolo": "Parchimetro, disco orario e punti"
+  },
+  {
+   "segnale": null,
+   "testo": "In una zona in cui la sosta è regolata con parchimetro, non occorre utilizzarlo se la sosta è di breve durata",
+   "voce_q": "Domanda venticinque. Vero o falso? In una zona in cui la sosta è regolata con parchimetro, non occorre utilizzarlo se la sosta è di breve durata.",
+   "giusta": false,
+   "nome": "PARCHIMETRO",
+   "spiega": "Se è sosta, anche breve, il parchimetro va pagato.",
+   "voce_r": "Falso. Se è sosta, anche breve, devi usare il parchimetro. Non pagarlo solo per una fermata, non per una sosta breve.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/zone-spazi-sosta/7"
+  },
+  {
+   "segnale": null,
+   "testo": "Per parcheggiare in una zona regolamentata mediante disco orario, bisogna esporre in modo ben visibile l'orario di arrivo",
+   "voce_q": "Domanda ventisei. Vero o falso? Per parcheggiare in una zona regolamentata mediante disco orario, bisogna esporre in modo ben visibile l'orario di arrivo.",
+   "giusta": true,
+   "nome": "DISCO ORARIO",
+   "spiega": "Sul disco si mette l'ora di arrivo, ben visibile.",
+   "voce_r": "Vero. Con il disco orario devi esporre, ben visibile, l'orario di arrivo.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/disco-orario-parchimetro/1"
+  },
+  {
+   "segnale": null,
+   "testo": "In una zona in cui la sosta è regolamentata mediante disco orario, prima che scada il tempo di validità della sosta è consentito aggiornare l'orario, senza che il veicolo venga spostato",
+   "voce_q": "Domanda ventisette. Vero o falso? In una zona in cui la sosta è regolamentata mediante disco orario, prima che scada il tempo di validità della sosta è consentito aggiornare l'orario, senza che il veicolo venga spostato.",
+   "giusta": false,
+   "nome": "DISCO ORARIO",
+   "spiega": "Spostare la lancetta senza spostare l'auto non è consentito.",
+   "voce_r": "Falso. Non puoi aggiornare l'orario sul disco senza spostare l'auto. Il tempo massimo vale per quella sosta.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/disco-orario-parchimetro/5"
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta negli spazi riservati alla fermata e alla sosta dei veicoli per persone invalide comporta una sanzione pecuniaria, ma non la sottrazione di punti dalla patente del conducente",
+   "voce_q": "Domanda ventotto. Vero o falso? La sosta negli spazi riservati alla fermata e alla sosta dei veicoli per persone invalide comporta una sanzione pecuniaria, ma non la sottrazione di punti dalla patente del conducente.",
+   "giusta": false,
+   "nome": "POSTI PER DISABILI",
+   "spiega": "Sostare lì costa la multa e anche punti dalla patente.",
+   "voce_r": "Falso. Sostare negli spazi riservati ai veicoli delle persone invalide comporta la multa e anche la perdita di punti dalla patente.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/sosta-sottrazione-punti/7"
+  },
+  {
+   "segnale": "parcheggio",
+   "testo": "Questo segnale indica un parcheggio autorizzato",
+   "voce_q": "Domanda ventinove. Vero o falso? Questo segnale indica un parcheggio autorizzato.",
+   "giusta": true,
+   "nome": "PARCHEGGIO",
+   "spiega": "La P bianca su blu indica un parcheggio autorizzato.",
+   "voce_r": "Vero. La P bianca su fondo blu indica un parcheggio autorizzato.",
+   "confronto": null,
+   "fonte": "segnali-divieto/segnale-parcheggio/0"
+  },
+  {
+   "segnale": "parcheggio",
+   "testo": "Questo segnale indica un'area di sosta con parchimetro",
+   "voce_q": "Domanda trenta. Vero o falso? Questo segnale indica un'area di sosta con parchimetro.",
+   "giusta": false,
+   "nome": "PARCHEGGIO",
+   "spiega": "Da solo non dice che si paga: servono pannelli con orari e tariffe.",
+   "voce_r": "Falso. Da solo il segnale non indica il parchimetro. Orari e tariffe si indicano con un pannello integrativo sotto.",
+   "confronto": null,
+   "fonte": "segnali-divieto/segnale-parcheggio/8"
+  }
+ ]
+}
