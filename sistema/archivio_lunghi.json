@@ -71,7 +71,8 @@
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "esperimento": "primo video di prova (1 minuto): misura di base per il canale"
+   "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
+   "views_note": "2 views a 2 giorni (1/12)"
   },
   {
    "data": "2026-11-30",
@@ -86,8 +87,8 @@
    "miniatura": "A",
    "durata_min": 10.36,
    "metricool_uuid": "-3571614218794219479",
-   "link": null,
-   "views_1g": null,
+   "link": "https://www.youtube.com/watch?v=Q0gb0XK2jhU",
+   "views_1g": 8,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
@@ -108,21 +109,24 @@
    "miniatura": "A",
    "durata_min": 9.74,
    "metricool_uuid": "586172608913362508",
-   "link": null,
-   "views_1g": null,
+   "link": "https://www.youtube.com/watch?v=mmMXnuFl9WQ",
+   "views_1g": 3,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)"
+   "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)",
+   "titolo_su_youtube": "Tutti i limiti e le multe in 9 minuti",
+   "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti')."
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-11-30",
+  "aggiornato": "2026-12-01",
   "formati": {},
   "note": [
-   "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti."
+   "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
+   "1/12: a ~1 giorno quiz precedenza (16:00) 8 views, limiti (18:00) 3 views, Parcheggio a S 2 views a 2 giorni. Troppo pochi dati: pesi neutri. Il titolo dei limiti su YouTube e' stato cambiato in 'Tutti i limiti e le multe in 9 minuti' (stesso schema della richiesta 'Tutti i parcheggi spiegati in 10 minuti'). yt-dlp bloccato per like/commenti, vidIQ senza crediti."
   ],
   "pesi_formati": {}
  },
@@ -148,24 +152,26 @@
    "views_7g": null
   },
   {
-   "video": "2026-12-01 12:00",
+   "video": "2026-12-02 12:00",
    "formato": "Quiz / simulazione esame",
    "variabile": "stile della miniatura",
    "base": "titolo-ricerca grande + 3 cartelli (come precedenza_A)",
    "prova": "domanda diretta in miniatura: 'PUOI FERMARTI QUI?' con due cartelli quasi uguali e SÌ/NO (sosta_A)",
    "ipotesi": "una domanda a cui lo spettatore vuole rispondere porta piu' click di un titolo-ricerca",
    "esito": null,
-   "views_7g": null
+   "views_7g": null,
+   "nota": "rimandato dal 1/12 (manca la voce)"
   },
   {
-   "video": "2026-12-01 18:00",
+   "video": "2026-12-02 18:00",
    "formato": "Manovre / parcheggio",
    "variabile": "tipo di hook",
    "base": "hook solo a parole su sfondo fermo",
    "prova": "hook visivo: nei primi secondi un'auto parcheggia a pettine dietro al titolo mentre la voce fa la promessa",
    "ipotesi": "vedere subito la manovra trattiene di piu' nei primi 30 secondi rispetto a uno sfondo fermo",
    "esito": null,
-   "views_7g": null
+   "views_7g": null,
+   "nota": "rimandato dal 1/12 (manca la voce)"
   }
  ],
  "richieste_khadim": [
@@ -205,7 +211,38 @@
     "video/2026-12-01_1200_lungo.mp4",
     "video/2026-12-01_1800_lungo.mp4"
    ],
-   "recuperato": null
+   "recuperato": "rinominati in video/2026-12-02_*: riproposti per il 2/12 (stessi slot), servono ancora la voce"
+  }
+ ],
+ "preparati": [
+  {
+   "per": "2026-12-02 12:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "fermata e sosta (30 domande ministeriali)",
+   "file": "video/2026-12-02_1200_lungo.mp4",
+   "quiz": "sistema/quiz_2026-12-02_1200.json",
+   "titolo": "Fermata e sosta: tutto il quiz patente 2026 in 11 minuti",
+   "titoli_scartati": [
+    "Quiz patente 2026: fermata e sosta in 30 domande",
+    "Fermata e sosta: 30 domande del quiz patente 2026"
+   ],
+   "leva_titolo": "tutto in uno + minuti (schema scelto da Khadim)",
+   "nota_titolo": "i minuti nel titolo si correggono sulla durata vera dopo la voce",
+   "miniatura": "A - PUOI FERMARTI QUI? SI/NO",
+   "voce": false,
+   "durata_senza_voce": "11:13 (stima con voce ~10:45)"
+  },
+  {
+   "per": "2026-12-02 18:00",
+   "formato": "Manovre / parcheggio",
+   "argomento": "richiesta di Khadim: tutti i parcheggi",
+   "file": "video/2026-12-02_1800_lungo.mp4",
+   "titolo": "Tutti i parcheggi spiegati in 10 minuti",
+   "titoli_scartati": [],
+   "leva_titolo": "richiesta di Khadim (titolo esatto)",
+   "miniatura": "A - TUTTI I PARCHEGGI dall'alto",
+   "voce": false,
+   "durata_senza_voce": "9:58 (stima con voce ~9:35)"
   }
  ]
 }

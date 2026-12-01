@@ -12,7 +12,13 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
-## Dati dei nostri video (aggiornato 30/11)
+## Dati dei nostri video (aggiornato 1/12)
+- 1/12: a ~1 giorno quiz precedenza 8 views, limiti 3 views; Parcheggio a S 2 views a 2 giorni. Ancora troppo presto per qualsiasi regola sui numeri.
+- [ipotesi - Khadim, 1/12] Schema di titolo "Tutti i/le ... in N minuti": Khadim l'ha chiesto per i parcheggi e su YouTube il video dei limiti ora si chiama "Tutti i limiti e le multe in 9 minuti" (prima "Limiti di velocita' 2026: tutti i limiti e le multe in un video"). Usarlo come leva di base per i video "tutto in uno"; i minuti nel titolo devono essere quelli veri (ffprobe dopo la voce). 2 casi su 3 per diventare confermata.
+- 1/12: nessuna novita' ufficiale sul Codice della Strada oggi (nuovo CdS ancora in iter, entrata prevista 2028; aumenti multe bloccati dal Milleproroghe): nessun video "novita'".
+- 1/12: i 2 video del 1/12 (senza voce) sono riproposti per il 2/12 negli stessi slot: inutile preparare altri video muti finche' manca la chiave Lumenon.
+
+## Dati dei nostri video (30/11)
 - 30/11: sul canale c'e' ancora solo il Parcheggio a S da 1 minuto (1 view a 1 giorno). I 2 lunghi del 30/11 escono alle 16:00 e alle 18:00: i primi numeri veri arrivano dal 1/12. yt-dlp resta bloccato per like e commenti ("Sign in to confirm you're not a bot"): commenti non leggibili da qui.
 - [ipotesi - 30/11] Nuovo Codice della Strada 2026: per ora solo testo in consultazione/approvazione preliminare (MIT 8/8/2026, Open 14/10/2026), NON in vigore. Nei video usare le regole attuali (quiz ministeriali + legge 177/2024); le "novita' 2026" si raccontano solo quando c'e' la Gazzetta Ufficiale.
 
