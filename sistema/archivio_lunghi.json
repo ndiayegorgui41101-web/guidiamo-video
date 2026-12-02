@@ -212,6 +212,19 @@
     "video/2026-12-01_1800_lungo.mp4"
    ],
    "recuperato": "rinominati in video/2026-12-02_*: riproposti per il 2/12 (stessi slot), servono ancora la voce"
+  },
+  {
+   "data": "2026-12-02",
+   "video": [
+    "12:00 quiz fermata e sosta",
+    "18:00 Tutti i parcheggi spiegati in 10 minuti (richiesta di Khadim)"
+   ],
+   "motivo": "manca la voce (chiave Lumenon assente, Khadim non ha risposto entro le 10:30): un video senza voce non si pubblica",
+   "file": [
+    "video/2026-12-02_1200_lungo.mp4",
+    "video/2026-12-02_1800_lungo.mp4"
+   ],
+   "recuperato": null
   }
  ],
  "preparati": [
