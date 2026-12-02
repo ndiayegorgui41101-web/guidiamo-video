@@ -12,7 +12,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
-## Dati dei nostri video (aggiornato 1/12)
+## Dati dei nostri video (aggiornato 2/12)
+- 2/12: views ferme (quiz precedenza 8, limiti 3 a ~2 giorni; Parcheggio a S 2 a 3 giorni). Nessuna novita' ufficiale sul CdS (nuovo Codice previsto dal 2028, aumenti multe bloccati). Terzo giorno senza chiave Lumenon: i 2 video pronti (fermata e sosta; Tutti i parcheggi) riproposti per il 3/12 negli stessi slot, nessun nuovo video muto.
+- [ipotesi - 2/12] Il canale e' fermo da 3 giorni per la voce: la cosa che conta di piu' adesso e' avere la chiave, non nuove idee. Con 3 soli video online i numeri non bastano per nessuna regola.
 - 1/12: a ~1 giorno quiz precedenza 8 views, limiti 3 views; Parcheggio a S 2 views a 2 giorni. Ancora troppo presto per qualsiasi regola sui numeri.
 - [ipotesi - Khadim, 1/12] Schema di titolo "Tutti i/le ... in N minuti": Khadim l'ha chiesto per i parcheggi e su YouTube il video dei limiti ora si chiama "Tutti i limiti e le multe in 9 minuti" (prima "Limiti di velocita' 2026: tutti i limiti e le multe in un video"). Usarlo come leva di base per i video "tutto in uno"; i minuti nel titolo devono essere quelli veri (ffprobe dopo la voce). 2 casi su 3 per diventare confermata.
 - 1/12: nessuna novita' ufficiale sul Codice della Strada oggi (nuovo CdS ancora in iter, entrata prevista 2028; aumenti multe bloccati dal Milleproroghe): nessun video "novita'".
