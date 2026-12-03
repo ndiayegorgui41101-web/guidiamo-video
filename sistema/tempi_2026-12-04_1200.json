@@ -1,0 +1,29 @@
+{
+ "durata": 678.1,
+ "capitoli": [
+  {
+   "t": 0,
+   "titolo": "Come funziona la sfida"
+  },
+  {
+   "t": 14.3,
+   "titolo": "Arresto, fermata o sosta?"
+  },
+  {
+   "t": 130.1,
+   "titolo": "Il divieto di sosta"
+  },
+  {
+   "t": 257.3,
+   "titolo": "Il divieto di fermata"
+  },
+  {
+   "t": 356.2,
+   "titolo": "Dove non puoi fermarti"
+  },
+  {
+   "t": 500.0,
+   "titolo": "Parchimetro, disco orario e punti"
+  }
+ ]
+}

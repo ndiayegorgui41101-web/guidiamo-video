@@ -257,8 +257,11 @@
    "leva_titolo": "tutto in uno + minuti (schema scelto da Khadim)",
    "nota_titolo": "i minuti nel titolo si correggono sulla durata vera dopo la voce",
    "miniatura": "A - PUOI FERMARTI QUI? SI/NO",
-   "voce": false,
-   "durata_senza_voce": "11:13 (stima con voce ~10:45)"
+   "voce": true,
+   "durata_senza_voce": "11:13 (stima con voce ~10:45)",
+   "durata": "11:18",
+   "tempi": "sistema/tempi_2026-12-04_1200.json",
+   "nota_voce": "voce generata il 3/12 sera su richiesta di Khadim (\"pubblica oggi\")"
   },
   {
    "per": "2026-12-04 18:00",
@@ -269,8 +272,11 @@
    "titoli_scartati": [],
    "leva_titolo": "richiesta di Khadim (titolo esatto)",
    "miniatura": "A - TUTTI I PARCHEGGI dall'alto",
-   "voce": false,
-   "durata_senza_voce": "9:58 (stima con voce ~9:35)"
+   "voce": true,
+   "durata_senza_voce": "9:58 (stima con voce ~9:35)",
+   "durata": "9:39",
+   "tempi": "sistema/tempi_2026-12-04_1800.json",
+   "nota_voce": "voce generata il 3/12 sera su richiesta di Khadim (\"pubblica oggi\")"
   }
  ],
  "idee_prossime": [

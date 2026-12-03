@@ -14,9 +14,17 @@ def durata(path):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
                                 capture_output=True, text=True).stdout)
 
-def _scarica(tid, wav):
+def _nuovo_task(t):
+    return _call('POST', '/v1/labs/task', {'input': t, 'voice_id': VOICE, 'model_id': MODEL, 'speed': SPEED,
+                                          'stability': 0.75, 'similarity': 0.5, 'style': 0, 'use_speaker_boost': True})['task_id']
+
+def _scarica(tid, wav, testo=None, attesa_max=150):
+    # a volte un task Lumenon resta 'processing' per molti minuti: dopo attesa_max secondi lo ricreo (massimo 3 volte)
+    t0, tentativi = time.time(), 0
     while (r := _call('GET', f'/v1/labs/task/{tid}'))['status'] != 'completed':
-        if r['status'] in ('failed', 'error'): raise RuntimeError(f'Lumenon task {tid}: {r}')
+        if r['status'] in ('failed', 'error') and not testo: raise RuntimeError(f'Lumenon task {tid}: {r}')
+        if testo and tentativi < 3 and (r['status'] in ('failed', 'error') or time.time() - t0 > attesa_max):
+            tid, t0, tentativi = _nuovo_task(testo), time.time(), tentativi + 1
         time.sleep(4)
     mp3 = wav[:-4] + '.mp3'
     open(mp3, 'wb').write(urllib.request.urlopen(urllib.request.Request(r['result'], headers={'User-Agent': 'barbara/1.0'})).read())
@@ -37,8 +45,6 @@ def tts_molti(testi, gruppo=15):
     for i in range(0, len(todo), gruppo):
         blocco = []
         for t, wav in todo[i:i + gruppo]:
-            tid = _call('POST', '/v1/labs/task', {'input': t, 'voice_id': VOICE, 'model_id': MODEL, 'speed': SPEED,
-                                                  'stability': 0.75, 'similarity': 0.5, 'style': 0, 'use_speaker_boost': True})['task_id']
-            blocco.append((tid, wav))
-        for tid, wav in blocco: _scarica(tid, wav)
+            blocco.append((_nuovo_task(t), wav, t))
+        for tid, wav, t in blocco: _scarica(tid, wav, t)
     return [(w, durata(w)) if w else (None, 0.0) for w in out]
