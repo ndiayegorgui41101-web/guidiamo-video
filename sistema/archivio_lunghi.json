@@ -72,7 +72,7 @@
    "like": null,
    "commenti": null,
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
-   "views_note": "2 views a 2 giorni (1/12)"
+   "views_note": "3 views a 4 giorni (3/12)"
   },
   {
    "data": "2026-11-30",
@@ -89,7 +89,7 @@
    "metricool_uuid": "-3571614218794219479",
    "link": "https://www.youtube.com/watch?v=Q0gb0XK2jhU",
    "views_1g": 8,
-   "views_3g": null,
+   "views_3g": 8,
    "views_7g": null,
    "views_30g": null,
    "like": null,
@@ -111,7 +111,7 @@
    "metricool_uuid": "586172608913362508",
    "link": "https://www.youtube.com/watch?v=mmMXnuFl9WQ",
    "views_1g": 3,
-   "views_3g": null,
+   "views_3g": 3,
    "views_7g": null,
    "views_30g": null,
    "like": null,
@@ -122,12 +122,13 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
    "1/12: a ~1 giorno quiz precedenza (16:00) 8 views, limiti (18:00) 3 views, Parcheggio a S 2 views a 2 giorni. Troppo pochi dati: pesi neutri. Il titolo dei limiti su YouTube e' stato cambiato in 'Tutti i limiti e le multe in 9 minuti' (stesso schema della richiesta 'Tutti i parcheggi spiegati in 10 minuti'). yt-dlp bloccato per like/commenti, vidIQ senza crediti.",
-   "2/12: views invariate (quiz precedenza 8, limiti 3, Parcheggio a S 2 a 3 giorni). Like/commenti ancora non leggibili (yt-dlp bloccato). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS. Terzo giorno senza chiave Lumenon: video del 2/12 riproposti per il 3/12."
+   "2/12: views invariate (quiz precedenza 8, limiti 3, Parcheggio a S 2 a 3 giorni). Like/commenti ancora non leggibili (yt-dlp bloccato). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS. Terzo giorno senza chiave Lumenon: video del 2/12 riproposti per il 3/12.",
+   "3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale invece fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Il pubblico c'e': i lunghi non vengono ancora spinti. Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12."
   ],
   "pesi_formati": {}
  },
@@ -153,7 +154,7 @@
    "views_7g": null
   },
   {
-   "video": "2026-12-03 12:00",
+   "video": "2026-12-04 12:00",
    "formato": "Quiz / simulazione esame",
    "variabile": "stile della miniatura",
    "base": "titolo-ricerca grande + 3 cartelli (come precedenza_A)",
@@ -161,10 +162,10 @@
    "ipotesi": "una domanda a cui lo spettatore vuole rispondere porta piu' click di un titolo-ricerca",
    "esito": null,
    "views_7g": null,
-   "nota": "rimandato dal 1/12 e dal 2/12 (manca la voce)"
+   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce)"
   },
   {
-   "video": "2026-12-03 18:00",
+   "video": "2026-12-04 18:00",
    "formato": "Manovre / parcheggio",
    "variabile": "tipo di hook",
    "base": "hook solo a parole su sfondo fermo",
@@ -172,7 +173,7 @@
    "ipotesi": "vedere subito la manovra trattiene di piu' nei primi 30 secondi rispetto a uno sfondo fermo",
    "esito": null,
    "views_7g": null,
-   "nota": "rimandato dal 1/12 e dal 2/12 (manca la voce)"
+   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce)"
   }
  ],
  "richieste_khadim": [
@@ -238,15 +239,15 @@
     "video/2026-12-03_1200_lungo.mp4",
     "video/2026-12-03_1800_lungo.mp4"
    ],
-   "recuperato": null
+   "recuperato": "rinominati in video/2026-12-04_*: riproposti per il 4/12 (stessi slot), servono ancora la voce"
   }
  ],
  "preparati": [
   {
-   "per": "2026-12-03 12:00",
+   "per": "2026-12-04 12:00",
    "formato": "Quiz / simulazione esame",
    "argomento": "fermata e sosta (30 domande ministeriali)",
-   "file": "video/2026-12-03_1200_lungo.mp4",
+   "file": "video/2026-12-04_1200_lungo.mp4",
    "quiz": "sistema/quiz_2026-12-02_1200.json",
    "titolo": "Fermata e sosta: tutto il quiz patente 2026 in 11 minuti",
    "titoli_scartati": [
@@ -260,16 +261,24 @@
    "durata_senza_voce": "11:13 (stima con voce ~10:45)"
   },
   {
-   "per": "2026-12-03 18:00",
+   "per": "2026-12-04 18:00",
    "formato": "Manovre / parcheggio",
    "argomento": "richiesta di Khadim: tutti i parcheggi",
-   "file": "video/2026-12-03_1800_lungo.mp4",
+   "file": "video/2026-12-04_1800_lungo.mp4",
    "titolo": "Tutti i parcheggi spiegati in 10 minuti",
    "titoli_scartati": [],
    "leva_titolo": "richiesta di Khadim (titolo esatto)",
    "miniatura": "A - TUTTI I PARCHEGGI dall'alto",
    "voce": false,
    "durata_senza_voce": "9:58 (stima con voce ~9:35)"
+  }
+ ],
+ "idee_prossime": [
+  {
+   "data": "2026-12-03",
+   "idea": "18:00 dopo i parcheggi: rotatorie spiegate dall'alto (freccia, corsia, precedenza) - lo Short 'Rotatoria: quando si mette la freccia?' e' il nostro contenuto piu' visto (3.400 views); regole da verificare su CdS art. 154 e quiz ministeriali",
+   "link": "https://www.youtube.com/shorts/rdSyMfU-QJw",
+   "views": 3400
   }
  ]
 }

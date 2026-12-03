@@ -12,7 +12,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
-## Dati dei nostri video (aggiornato 2/12)
+## Dati dei nostri video (aggiornato 3/12)
+- 3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3 a 3 giorni, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12.
+- [ipotesi - 3/12] Gli argomenti degli Shorts migliori (rotatorie, distanza di sicurezza) sono i candidati piu' forti per i prossimi lunghi delle 18:00: stesso pubblico, interesse gia' dimostrato sul NOSTRO canale. Prossimo 18:00 libero: rotatorie dall'alto (freccia, corsia, precedenza), solo con regole verificate (CdS art. 154 + quiz ministeriali).
 - 2/12: views ferme (quiz precedenza 8, limiti 3 a ~2 giorni; Parcheggio a S 2 a 3 giorni). Nessuna novita' ufficiale sul CdS (nuovo Codice previsto dal 2028, aumenti multe bloccati). Terzo giorno senza chiave Lumenon: i 2 video pronti (fermata e sosta; Tutti i parcheggi) riproposti per il 3/12 negli stessi slot, nessun nuovo video muto.
 - [ipotesi - 2/12] Il canale e' fermo da 3 giorni per la voce: la cosa che conta di piu' adesso e' avere la chiave, non nuove idee. Con 3 soli video online i numeri non bastano per nessuna regola.
 - 1/12: a ~1 giorno quiz precedenza 8 views, limiti 3 views; Parcheggio a S 2 views a 2 giorni. Ancora troppo presto per qualsiasi regola sui numeri.
