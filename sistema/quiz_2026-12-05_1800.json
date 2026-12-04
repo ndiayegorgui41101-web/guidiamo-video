@@ -1,0 +1,172 @@
+{
+ "titolo": "QUIZ ROTATORIA",
+ "capitolo_intro": "Quiz finale: 12 domande ministeriali",
+ "sottotitolo": "12 domande dei quiz ministeriali",
+ "segnali_intro": [
+  [
+   "rotatoria",
+   null
+  ],
+  [
+   "precedenza",
+   null
+  ]
+ ],
+ "intro": "Dodici domande. Quattro secondi per ognuna. Conta i tuoi errori.",
+ "outro": "Ricorda: con il dare precedenza passa chi è nell'anello. Senza, precedenza a destra. Freccia a destra per uscire, e mai la retromarcia. Quante ne hai indovinate? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "segnale": "rotatoria",
+   "testo": "Il segnale raffigurato presegnala un incrocio regolato con circolazione rotatoria",
+   "voce_q": "Domanda uno. Vero o falso? Il segnale raffigurato presegnala un incrocio regolato con circolazione rotatoria.",
+   "giusta": true,
+   "nome": "ROTATORIA",
+   "spiega": "Segnale di obbligo: incrocio con circolazione rotatoria.",
+   "voce_r": "Vero. È il segnale rotatoria: ti avvisa che stai arrivando a un incrocio con circolazione rotatoria.",
+   "confronto": null,
+   "fonte": "segnali-obbligo/rotatoria/0"
+  },
+  {
+   "segnale": "rotatoria",
+   "testo": "Il segnale raffigurato prescrive un obbligo di ROTATORIA solo per le autovetture",
+   "voce_q": "Domanda due. Vero o falso? Il segnale raffigurato prescrive un obbligo di ROTATORIA solo per le autovetture.",
+   "giusta": false,
+   "nome": "VALE PER TUTTI",
+   "spiega": "Nessuna eccezione per tipo di veicolo.",
+   "voce_r": "Falso. Il segnale vale per tutti i veicoli, non solo per le autovetture.",
+   "confronto": null,
+   "fonte": "segnali-obbligo/rotatoria/14"
+  },
+  {
+   "segnale": "rotatoria",
+   "testo": "Il segnale raffigurato è collocato sulla colonnina luminosa posta al centro di una rotatoria",
+   "voce_q": "Domanda tre. Vero o falso? Il segnale raffigurato è collocato sulla colonnina luminosa posta al centro di una rotatoria.",
+   "giusta": false,
+   "nome": "SI METTE PRIMA DELL'INGRESSO",
+   "spiega": "Va prima dello sbocco nella rotatoria.",
+   "voce_r": "Falso. Il segnale si trova prima dello sbocco nell'area con circolazione rotatoria, non sulla colonnina al centro.",
+   "confronto": null,
+   "fonte": "segnali-obbligo/rotatoria/11"
+  },
+  {
+   "segnale": "rotatoria",
+   "testo": "È obbligatorio dare la precedenza a destra e a sinistra in presenza del segnale ROTATORIA",
+   "voce_q": "Domanda quattro. Vero o falso? È obbligatorio dare la precedenza a destra e a sinistra in presenza del segnale rotatoria.",
+   "giusta": false,
+   "nome": "DA SOLO NON BASTA",
+   "spiega": "La precedenza la decide il dare precedenza, se c'è.",
+   "voce_r": "Falso. Il segnale rotatoria, da solo, non impone di dare la precedenza a destra e a sinistra.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/obbligo-precedenza/7"
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Giungendo ad un incrocio in cui la circolazione è regolata con rotatoria, bisogna dare la precedenza ai veicoli provenienti da sinistra, solo se vi è il segnale DARE PRECEDENZA",
+   "voce_q": "Domanda cinque. Vero o falso? Arrivando a una rotatoria, bisogna dare la precedenza ai veicoli provenienti da sinistra, solo se c'è il segnale dare precedenza.",
+   "giusta": true,
+   "nome": "SOLO CON IL DARE PRECEDENZA",
+   "spiega": "Con il triangolo passa chi è già nell'anello.",
+   "voce_r": "Vero. Precedenza a chi arriva da sinistra, cioè a chi è già nell'anello, solo se c'è il segnale dare precedenza.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/0"
+  },
+  {
+   "segnale": null,
+   "testo": "Negli incroci regolati con circolazione rotatoria, in assenza di specifico segnale, vale la regola generale di dare la precedenza a destra",
+   "voce_q": "Domanda sei. Vero o falso? Negli incroci regolati con circolazione rotatoria, in assenza di specifico segnale, vale la regola generale di dare la precedenza a destra.",
+   "giusta": true,
+   "nome": "PRECEDENZA A DESTRA",
+   "spiega": "Senza cartello passa chi entra: arriva da destra.",
+   "voce_r": "Vero. Senza un segnale specifico vale la regola generale: precedenza a destra. E per chi è nell'anello, chi entra arriva da destra.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/1",
+   "figura": {
+    "tipo": "rotatoria",
+    "variante": "destra",
+    "etichetta": "NESSUN DARE PRECEDENZA"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Per immettersi in un incrocio, regolato con circolazione rotatoria, bisogna dare sempre la precedenza ai veicoli già circolanti all'interno della rotatoria",
+   "voce_q": "Domanda sette. Vero o falso? Per entrare in una rotatoria bisogna dare sempre la precedenza ai veicoli che circolano già all'interno.",
+   "giusta": false,
+   "nome": "SEMPRE? NO",
+   "spiega": "Solo se c'è il segnale dare precedenza.",
+   "voce_r": "Falso. È la trappola più famosa. Sempre no: solo se all'ingresso c'è il dare precedenza.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/8",
+   "figura": {
+    "tipo": "rotatoria"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Giungendo ad un incrocio in cui la circolazione è regolata con rotatoria, è obbligatorio dare la precedenza ai veicoli provenienti da sinistra",
+   "voce_q": "Domanda otto. Vero o falso? Arrivando a una rotatoria è obbligatorio dare la precedenza ai veicoli provenienti da sinistra.",
+   "giusta": false,
+   "nome": "DIPENDE DAL CARTELLO",
+   "spiega": "Senza dare precedenza vale la destra.",
+   "voce_r": "Falso. Detto così è sbagliato: la precedenza a sinistra c'è solo con il segnale dare precedenza.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/7",
+   "figura": {
+    "tipo": "rotatoria"
+   }
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "In presenza del segnale DARE PRECEDENZA, se occorre arrestarsi, bisogna che ciò avvenga in corrispondenza della striscia trasversale, formata da una serie di triangoli bianchi",
+   "voce_q": "Domanda nove. Vero o falso? Con il segnale dare precedenza, se bisogna fermarsi, ci si ferma sulla striscia trasversale formata da una serie di triangoli bianchi.",
+   "giusta": true,
+   "nome": "SULLA STRISCIA A TRIANGOLI",
+   "spiega": "Non oltre: lì ti fermi se serve.",
+   "voce_r": "Vero. Se devi fermarti, lo fai sulla striscia di triangoli bianchi.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/6"
+  },
+  {
+   "segnale": null,
+   "testo": "In un incrocio regolato con circolazione rotatoria, i veicoli circolanti nell'anello possono effettuare manovre di retromarcia",
+   "voce_q": "Domanda dieci. Vero o falso? In una rotatoria, i veicoli che circolano nell'anello possono fare retromarcia.",
+   "giusta": false,
+   "nome": "RETROMARCIA: NO",
+   "spiega": "Uscita mancata? Fai un altro giro.",
+   "voce_r": "Falso. Nell'anello niente retromarcia. Se hai mancato l'uscita, fai un altro giro.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/9",
+   "figura": {
+    "tipo": "rotatoria"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Giungendo ad un incrocio, regolato con circolazione rotatoria, prima di immettersi è opportuno moderare la velocità ed usare la massima prudenza, controllando nel contempo il comportamento degli altri utenti",
+   "voce_q": "Domanda undici. Vero o falso? Arrivando a una rotatoria, prima di entrare è opportuno moderare la velocità e usare la massima prudenza, controllando il comportamento degli altri.",
+   "giusta": true,
+   "nome": "RALLENTA E GUARDA",
+   "spiega": "Prima di entrare, controlla cosa fanno gli altri.",
+   "voce_r": "Vero. Prima di entrare si rallenta e si guarda bene cosa fanno gli altri.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/incroci-circolazione-rotatoria/4",
+   "figura": {
+    "tipo": "rotatoria"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Si devono usare gli indicatori di direzione ogni volta che si deve effettuare una manovra di svolta",
+   "voce_q": "Domanda dodici. Vero o falso? Si devono usare gli indicatori di direzione ogni volta che si deve effettuare una manovra di svolta.",
+   "giusta": true,
+   "nome": "OGNI SVOLTA = FRECCIA",
+   "spiega": "Anche quando esci dalla rotatoria.",
+   "voce_r": "Vero. Ogni svolta si segnala con la freccia. Anche l'uscita dalla rotatoria.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/utilizzo-degli-indicatori-direzione/2",
+   "figura": {
+    "tipo": "rotatoria",
+    "etichetta": "FRECCIA A DESTRA PER USCIRE"
+   }
+  }
+ ]
+}

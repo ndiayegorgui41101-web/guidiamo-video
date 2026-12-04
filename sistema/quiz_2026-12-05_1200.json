@@ -1,0 +1,434 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "29 domande sulla distanza di sicurezza",
+ "capitolo_intro": "Come funziona la sfida",
+ "segnali_intro": [],
+ "intro": "A cinquanta all'ora, quanti metri fai in un solo secondo? E se raddoppi la velocità, quanto si allunga la frenata? Ventinove domande sulla distanza di sicurezza, prese dai quiz ministeriali della patente. Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori.",
+ "outro": "Ricapitoliamo. La distanza di sicurezza non è mai un numero fisso e vale sempre. Per i metri al secondo, dividi la velocità per tre virgola sei. Velocità doppia, frenata quattro volte più lunga. E dalla sgombraneve in azione, venti metri. Quanti errori hai fatto? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza deve essere mantenuta per evitare il tamponamento",
+   "voce_q": "Domanda uno. Vero o falso? La distanza di sicurezza deve essere mantenuta per evitare il tamponamento.",
+   "giusta": true,
+   "nome": "SERVE A NON TAMPONARE",
+   "spiega": "Se chi ti precede frena, devi riuscire a fermarti senza colpirlo.",
+   "voce_r": "Vero. La distanza di sicurezza serve proprio a questo: se chi ti sta davanti frena all'improvviso, tu riesci a fermarti senza tamponarlo.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-reazione/1",
+   "capitolo": "Cos'è la distanza di sicurezza"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza deve essere mantenuta per evitare lo scontro frontale",
+   "voce_q": "Domanda due. Vero o falso? La distanza di sicurezza deve essere mantenuta per evitare lo scontro frontale.",
+   "giusta": false,
+   "nome": "SOLO CON CHI TI PRECEDE",
+   "spiega": "Riguarda il veicolo davanti a te, nella tua stessa direzione.",
+   "voce_r": "Falso. La distanza di sicurezza riguarda il veicolo che ti precede, nella tua stessa direzione. Lo scontro frontale non c'entra.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-reazione/3"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza è una distanza fissa",
+   "voce_q": "Domanda tre. Vero o falso? La distanza di sicurezza è una distanza fissa.",
+   "giusta": false,
+   "nome": "CAMBIA OGNI VOLTA",
+   "spiega": "Dipende da velocità, strada, meteo, veicolo e da te.",
+   "voce_r": "Falso. Non esiste un numero fisso. La distanza cambia con la velocità, con la strada, con il tempo che fa, con il veicolo e con le tue condizioni.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-sicurezza/7"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza non deve essere rispettata a velocità di marcia inferiori ai 50 km/h",
+   "voce_q": "Domanda quattro. Vero o falso? La distanza di sicurezza non deve essere rispettata a velocità inferiori ai cinquanta chilometri orari.",
+   "giusta": false,
+   "nome": "VALE SEMPRE",
+   "spiega": "Anche in città e anche piano: va sempre rispettata.",
+   "voce_r": "Falso. La distanza di sicurezza va rispettata sempre, anche in città e anche quando vai piano.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "kmh": 30
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/27"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente deve valutare la distanza di sicurezza anche sulla base della velocità del veicolo di cui è alla guida",
+   "voce_q": "Domanda cinque. Vero o falso? Il conducente deve valutare la distanza di sicurezza anche sulla base della velocità del veicolo di cui è alla guida.",
+   "giusta": true,
+   "nome": "LA TUA VELOCITÀ CONTA",
+   "spiega": "Più vai veloce, più spazio ti serve per fermarti.",
+   "voce_r": "Vero. Più vai veloce, più strada fai prima di fermarti. Quindi più distanza devi lasciare.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "kmh": 90
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/1",
+   "capitolo": "Da cosa dipende"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente deve commisurare la distanza di sicurezza anche in base alla propria prontezza di riflessi",
+   "voce_q": "Domanda sei. Vero o falso? Il conducente deve commisurare la distanza di sicurezza anche in base alla propria prontezza di riflessi.",
+   "giusta": true,
+   "nome": "I TUOI RIFLESSI CONTANO",
+   "spiega": "Stanchezza e distrazione allungano i tempi di reazione.",
+   "voce_r": "Vero. Se sei stanco o distratto, reagisci più tardi. E in quel tempo l'auto continua ad andare avanti.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/2"
+  },
+  {
+   "segnale": null,
+   "testo": "Il valore della distanza di sicurezza deve essere stabilito anche in base alle condizioni atmosferiche",
+   "voce_q": "Domanda sette. Vero o falso? Il valore della distanza di sicurezza deve essere stabilito anche in base alle condizioni atmosferiche.",
+   "giusta": true,
+   "nome": "PIOGGIA, NEVE, NEBBIA",
+   "spiega": "Con l'asfalto bagnato o innevato ti fermi in più metri.",
+   "voce_r": "Vero. Con pioggia, neve o ghiaccio le gomme fanno meno presa e ti fermi in più metri. Quindi la distanza va aumentata.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/5"
+  },
+  {
+   "segnale": null,
+   "testo": "Il valore della distanza di sicurezza deve essere stabilito anche in base al tipo di alimentazione del motore",
+   "voce_q": "Domanda otto. Vero o falso? Il valore della distanza di sicurezza deve essere stabilito anche in base al tipo di alimentazione del motore.",
+   "giusta": false,
+   "nome": "BENZINA O DIESEL: NON CONTA",
+   "spiega": "Il carburante non cambia lo spazio per fermarsi.",
+   "voce_r": "Falso. Benzina, gasolio o GPL non cambiano niente. Conta quanto ti serve per fermarti, non cosa c'è nel serbatoio.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/15"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente ha l'obbligo di controllare che il veicolo che lo segue rispetti la distanza di sicurezza",
+   "voce_q": "Domanda nove. Vero o falso? Il conducente ha l'obbligo di controllare che il veicolo che lo segue rispetti la distanza di sicurezza.",
+   "giusta": false,
+   "nome": "OGNUNO PENSA ALLA SUA",
+   "spiega": "La distanza la tiene chi sta dietro, non chi sta davanti.",
+   "voce_r": "Falso. La distanza la deve tenere chi sta dietro. Tu sei responsabile della distanza dal veicolo che hai davanti.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/20"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza è commisurata anche al limite di velocità riportato sul retro del veicolo che ci precede",
+   "voce_q": "Domanda dieci. Vero o falso? La distanza di sicurezza è commisurata anche al limite di velocità riportato sul retro del veicolo che ci precede.",
+   "giusta": false,
+   "nome": "TRAPPOLA DEL QUIZ",
+   "spiega": "Il disco sul retro dei mezzi pesanti non decide la tua distanza.",
+   "voce_r": "Falso. È una trappola classica. Il disco con il limite sul retro di alcuni veicoli non c'entra con la distanza che devi tenere tu.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-sicurezza/6"
+  },
+  {
+   "segnale": null,
+   "testo": "In un secondo, si percorrono circa 14 m se si viaggia a 50 km/h",
+   "voce_q": "Domanda undici. Vero o falso? In un secondo si percorrono circa quattordici metri, se si viaggia a cinquanta chilometri orari.",
+   "giusta": true,
+   "nome": "≈ 14 METRI IN 1 SECONDO",
+   "spiega": "Trucco: dividi i km/h per 3,6. 50 : 3,6 fa circa 14.",
+   "voce_r": "Vero. A cinquanta all'ora fai circa quattordici metri ogni secondo. Il trucco: dividi la velocità per tre virgola sei.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 50
+   },
+   "fonte": "distanza-di-sicurezza/spazio-secondo/0",
+   "capitolo": "Quanti metri in un secondo"
+  },
+  {
+   "segnale": null,
+   "testo": "In un secondo, si percorrono circa 10 m se si viaggia a 100 km/h",
+   "voce_q": "Domanda dodici. Vero o falso? In un secondo si percorrono circa dieci metri, se si viaggia a cento chilometri orari.",
+   "giusta": false,
+   "nome": "SONO ≈ 28 METRI",
+   "spiega": "100 : 3,6 fa circa 28 metri al secondo.",
+   "voce_r": "Falso. A cento all'ora fai circa ventotto metri al secondo. Cento diviso tre virgola sei.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 100
+   },
+   "fonte": "distanza-di-sicurezza/spazio-secondo/6"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza minima di sicurezza se si viaggia a 30 km/h è di circa 9 metri",
+   "voce_q": "Domanda tredici. Vero o falso? La distanza minima di sicurezza, se si viaggia a trenta chilometri orari, è di circa nove metri.",
+   "giusta": true,
+   "nome": "≈ 9 METRI A 30 KM/H",
+   "spiega": "Il quiz usa lo spazio fatto in circa 1 secondo di reazione.",
+   "voce_r": "Vero. Il quiz considera come distanza minima lo spazio che fai in circa un secondo, il tempo di reazione. A trenta all'ora sono circa nove metri.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "kmh": 30
+   },
+   "fonte": "distanza-di-sicurezza/distanza-minima/0"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza minima di sicurezza se si viaggia a 130 km/h deve essere di circa 20 metri",
+   "voce_q": "Domanda quattordici. Vero o falso? La distanza minima di sicurezza, se si viaggia a centotrenta chilometri orari, deve essere di circa venti metri.",
+   "giusta": false,
+   "nome": "SONO ≈ 36 METRI",
+   "spiega": "130 : 3,6 fa circa 36 metri.",
+   "voce_r": "Falso. A centotrenta all'ora la distanza minima è di circa trentasei metri. Venti metri sono troppo pochi.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "kmh": 130
+   },
+   "fonte": "distanza-di-sicurezza/distanza-minima/8"
+  },
+  {
+   "segnale": null,
+   "testo": "In un secondo, si percorrono circa 42 m se si viaggia a 150 km/h",
+   "voce_q": "Domanda quindici. Vero o falso? In un secondo si percorrono circa quarantadue metri, se si viaggia a centocinquanta chilometri orari.",
+   "giusta": true,
+   "nome": "≈ 42 METRI IN 1 SECONDO",
+   "spiega": "150 : 3,6 fa circa 42 metri.",
+   "voce_r": "Vero. Centocinquanta diviso tre virgola sei fa circa quarantadue metri, in un solo secondo.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 150
+   },
+   "fonte": "distanza-di-sicurezza/spazio-secondo/3"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio percorso nel tempo di reazione è quello percorso dal momento della percezione di una situazione di pericolo a quello di inizio della frenata",
+   "voce_q": "Domanda sedici. Vero o falso? Lo spazio percorso nel tempo di reazione è quello percorso dal momento della percezione di una situazione di pericolo a quello di inizio della frenata.",
+   "giusta": true,
+   "nome": "VEDI IL PERICOLO → FRENI",
+   "spiega": "È la strada che fai prima ancora di toccare il freno.",
+   "voce_r": "Vero. Il tempo di reazione va da quando vedi il pericolo a quando inizi a frenare. In quel tempo l'auto va avanti alla stessa velocità.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-reazione/0",
+   "capitolo": "Reazione, frenata, arresto"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio totale di arresto è pari allo spazio percorso nel tempo di reazione più quello percorso durante la frenata",
+   "voce_q": "Domanda diciassette. Vero o falso? Lo spazio totale di arresto è pari allo spazio percorso nel tempo di reazione più quello percorso durante la frenata.",
+   "giusta": true,
+   "nome": "REAZIONE + FRENATA",
+   "spiega": "Lo spazio di arresto è la somma dei due pezzi.",
+   "voce_r": "Vero. Spazio di arresto uguale spazio di reazione più spazio di frenata. Sono due pezzi, uno dopo l'altro.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/spazio-arresto/0"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio totale di arresto è pari allo spazio percorso durante la frenata",
+   "voce_q": "Domanda diciotto. Vero o falso? Lo spazio totale di arresto è pari allo spazio percorso durante la frenata.",
+   "giusta": false,
+   "nome": "MANCA LA REAZIONE",
+   "spiega": "Prima di frenare c'è il tempo di reazione.",
+   "voce_r": "Falso. Manca un pezzo: lo spazio che fai mentre reagisci, prima ancora di frenare.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/spazio-arresto/7"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio di frenatura si quadruplica se la velocità si raddoppia",
+   "voce_q": "Domanda diciannove. Vero o falso? Lo spazio di frenatura si quadruplica se la velocità si raddoppia.",
+   "giusta": true,
+   "nome": "VELOCITÀ ×2 → FRENATA ×4",
+   "spiega": "La frenata cresce con il quadrato della velocità.",
+   "voce_r": "Vero. Se raddoppi la velocità, lo spazio di frenata diventa quattro volte più lungo. Non il doppio: quattro volte.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 100
+   },
+   "fonte": "distanza-di-sicurezza/spazio-frenatura/1"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio di frenatura si raddoppia se la velocità si raddoppia",
+   "voce_q": "Domanda venti. Vero o falso? Lo spazio di frenatura si raddoppia se la velocità si raddoppia.",
+   "giusta": false,
+   "nome": "NON IL DOPPIO: ×4",
+   "spiega": "Velocità doppia, frenata quattro volte più lunga.",
+   "voce_r": "Falso. È la trappola della domanda di prima. Velocità doppia, frenata quattro volte più lunga.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 100
+   },
+   "fonte": "distanza-di-sicurezza/spazio-frenatura/5"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio di frenatura diventa nove volte maggiore se la velocità si triplica",
+   "voce_q": "Domanda ventuno. Vero o falso? Lo spazio di frenatura diventa nove volte maggiore se la velocità si triplica.",
+   "giusta": true,
+   "nome": "VELOCITÀ ×3 → FRENATA ×9",
+   "spiega": "Tre per tre fa nove.",
+   "voce_r": "Vero. Stessa regola: tre volte la velocità, tre per tre, nove volte lo spazio di frenata.",
+   "confronto": null,
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 150
+   },
+   "fonte": "distanza-di-sicurezza/spazio-frenatura/2"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio di frenatura diminuisce se le ruote si bloccano",
+   "voce_q": "Domanda ventidue. Vero o falso? Lo spazio di frenatura diminuisce se le ruote si bloccano.",
+   "giusta": false,
+   "nome": "RUOTE BLOCCATE = PIÙ METRI",
+   "spiega": "Una ruota che striscia frena peggio di una che gira.",
+   "voce_r": "Falso. Con le ruote bloccate l'auto striscia, frena peggio e non sterza. Lo spazio di frenata aumenta.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/diminuzione-aumento-frenatura/6"
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio di frenatura aumenta se la strada è in discesa",
+   "voce_q": "Domanda ventitré. Vero o falso? Lo spazio di frenatura aumenta se la strada è in discesa.",
+   "giusta": true,
+   "nome": "IN DISCESA SERVE PIÙ SPAZIO",
+   "spiega": "La discesa spinge l'auto in avanti mentre freni.",
+   "voce_r": "Vero. In discesa il peso dell'auto la spinge in avanti mentre freni. Ti servono più metri per fermarti.",
+   "confronto": null,
+   "figura": {
+    "tipo": "arresto"
+   },
+   "fonte": "distanza-di-sicurezza/diminuzione-aumento-frenatura/3"
+  },
+  {
+   "segnale": null,
+   "testo": "Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 20 metri",
+   "voce_q": "Domanda ventiquattro. Vero o falso? Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 20 metri.",
+   "giusta": true,
+   "nome": "SGOMBRANEVE: 20 METRI",
+   "spiega": "Vale anche per la spanditrice di sale in azione.",
+   "voce_r": "Vero. Da una macchina sgombraneve in azione si stanno ad almeno venti metri. Lo stesso vale per la macchina che sparge il sale.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "etichetta": "20 METRI"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/9",
+   "capitolo": "Casi speciali"
+  },
+  {
+   "segnale": null,
+   "testo": "Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 10 metri",
+   "voce_q": "Domanda venticinque. Vero o falso? Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 10 metri.",
+   "giusta": false,
+   "nome": "NO: SONO 20 METRI",
+   "spiega": "Dieci metri sono la metà del necessario.",
+   "voce_r": "Falso. Non dieci: venti metri. È uno dei numeri che il quiz ti chiede spesso.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "etichetta": "20 METRI"
+   },
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/21"
+  },
+  {
+   "segnale": null,
+   "testo": "Quando si circola in autostrada, è possibile diminuire la distanza di sicurezza, in quanto non ci si aspetta una frenata improvvisa dal veicolo che precede",
+   "voce_q": "Domanda ventisei. Vero o falso? Quando si circola in autostrada, è possibile diminuire la distanza di sicurezza, in quanto non ci si aspetta una frenata improvvisa dal veicolo che precede.",
+   "giusta": false,
+   "nome": "IN AUTOSTRADA MAI MENO",
+   "spiega": "Si va più veloci: la distanza deve essere maggiore.",
+   "voce_r": "Falso. In autostrada si va più veloci, quindi la distanza deve essere più grande, non più piccola. E una frenata improvvisa può sempre arrivare.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza",
+    "kmh": 130
+   },
+   "fonte": "distanza-di-sicurezza/distanza-sicurezza-veicoli/3"
+  },
+  {
+   "segnale": null,
+   "testo": "Se il veicolo che precede è un autocarro, si deve diminuire la distanza di sicurezza, in quanto i veicoli pesanti hanno uno spazio di frenatura molto più lungo rispetto agli altri veicoli",
+   "voce_q": "Domanda ventisette. Vero o falso? Se il veicolo che precede è un autocarro, si deve diminuire la distanza di sicurezza, in quanto i veicoli pesanti hanno uno spazio di frenatura molto più lungo rispetto agli altri veicoli.",
+   "giusta": false,
+   "nome": "DIETRO AI CAMION NON SI STRINGE",
+   "spiega": "Stargli attaccato ti toglie anche la visuale.",
+   "voce_r": "Falso. Dietro a un camion non si accorcia la distanza. Anzi, stargli attaccato ti toglie la visuale della strada davanti.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-sicurezza-veicoli/4"
+  },
+  {
+   "segnale": null,
+   "testo": "Quando si marcia in colonna, conviene aumentare la distanza di sicurezza, per evitare tamponamenti a catena",
+   "voce_q": "Domanda ventotto. Vero o falso? Quando si marcia in colonna, conviene aumentare la distanza di sicurezza, per evitare tamponamenti a catena.",
+   "giusta": true,
+   "nome": "IN COLONNA: PIÙ SPAZIO",
+   "spiega": "Così eviti i tamponamenti a catena.",
+   "voce_r": "Vero. In colonna basta che uno freni perché frenino tutti. Più spazio lasci, più tempo hai per non finire nel tamponamento a catena.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/sicurezza-dipendenza/3"
+  },
+  {
+   "segnale": null,
+   "testo": "La distanza di sicurezza deve essere di almeno 100 metri in caso di nevicata in atto",
+   "voce_q": "Domanda ventinove. Vero o falso? La distanza di sicurezza deve essere di almeno cento metri in caso di nevicata in atto.",
+   "giusta": false,
+   "nome": "NESSUN NUMERO FISSO",
+   "spiega": "Con la neve va aumentata, ma non esiste la regola dei 100 metri.",
+   "voce_r": "Falso. Con la neve la distanza va aumentata, ma non esiste una regola dei cento metri. Ricorda: la distanza di sicurezza non è mai un numero fisso.",
+   "confronto": null,
+   "figura": {
+    "tipo": "distanza"
+   },
+   "fonte": "distanza-di-sicurezza/distanza-situazioni/3"
+  }
+ ]
+}

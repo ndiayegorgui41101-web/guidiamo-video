@@ -2,7 +2,7 @@
 Uso: python3 lungo_quiz_cartelli.py out.mp4 [--quiz quiz.json] [--senza-voce]
 quiz.json: {"titolo": "QUIZ CARTELLI", "sottotitolo": "...", "intro": voce, "outro": voce, "domande": [
   {"segnale": tipo di segnali.ELENCO o null, "valore": 50 (solo limite), "testo": "...", "voce_q": "...", "giusta": true/false,
-   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null}]}
+   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria", "kmh": 50, "etichetta": "..."} o assente}]}
 Versione "spiegata": un elemento con "tipo": "spiega" e' una scheda senza timer (segnale, "nome" come titolo, "spiega" come testo,
 "voce_q" come voce, "extra": [[tipo, valore, "ETICHETTA"], ...] cartelli piccoli in basso); "capitolo": "..." su un elemento apre un capitolo.
 --tempi tempi.json salva l'inizio di ogni capitolo (per i capitoli della descrizione)."""
@@ -95,6 +95,59 @@ def segnale(tipo, d):
     a[..., :3] = np.clip(a[..., :3] * (1 - L * 0.4) + 255 * L * 0.4, 0, 255).astype(np.uint8)
     im = Image.fromarray(a)
     return im.resize((im.width // S, im.height // S), Image.LANCZOS)
+
+
+# ---------- figure per le domande senza cartello (dall'alto, stesse auto delle manovre) ----------
+def figura(fg):
+    """fg: {"tipo": "distanza"|"secondo"|"arresto", "kmh": 50, "etichetta": "..."} -> RGBA ~900x620 (centro = centro del disegno)."""
+    import lungo_parcheggio_s as LP
+    Wf, Hf = 900, 620; im = Image.new('RGBA', (Wf, Hf), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    tipo = fg.get('tipo', 'distanza')
+    d.rounded_rectangle([0, 0, Wf - 1, Hf - 1], 36, fill=(14, 24, 44, 150))           # fondo scuro: la figura si legge su ogni sfondo
+    def strada(y0, y1):
+        d.rounded_rectangle([10, y0, Wf - 10, y1], 26, fill=(62, 65, 70, 245))
+        d.rectangle([10, y0 + 8, Wf - 10, y0 + 14], fill=(235, 235, 230)); d.rectangle([10, y1 - 14, Wf - 10, y1 - 8], fill=(235, 235, 230))
+    def auto(col, cx, cy):
+        ppm, LP.PPM = LP.PPM, 70.0; sp = LP.auto_sprite(col); LP.PPM = ppm; sp = sp.resize((int(sp.width * 0.82), int(sp.height * 0.82)), Image.LANCZOS)
+        a = np.array(sp.split()[3]); om = Image.fromarray((a * 0.5).astype(np.uint8)).filter(ImageFilter.GaussianBlur(7))
+        nero = Image.new('RGBA', sp.size, (0, 0, 0, 255)); nero.putalpha(om)
+        im.alpha_composite(nero, (int(cx - sp.width / 2 + 8), int(cy - sp.height / 2 + 10)))
+        im.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+    def freccia(x0, x1, y, col=GIALLO):
+        d.line([x0 + 18, y, x1 - 18, y], fill=col, width=9)
+        d.polygon([(x0, y), (x0 + 30, y - 20), (x0 + 30, y + 20)], fill=col); d.polygon([(x1, y), (x1 - 30, y - 20), (x1 - 30, y + 20)], fill=col)
+    def badge(x, y, t, fondo=BIANCO, col=SCURO):
+        f = F_Q; tw = d.textlength(t, font=f)
+        d.rounded_rectangle([x - tw / 2 - 26, y - 44, x + tw / 2 + 26, y + 44], 22, fill=fondo); d.text((x, y), t, font=f, fill=col, anchor='mm')
+    if tipo in ('distanza', 'secondo'):
+        strada(150, 400)
+        if tipo == 'distanza':
+            auto((238, 238, 232), 720, 275); auto(LP.ROSSO, 190, 275)
+            freccia(318, 592, 470); d.text((455, 530), fg.get('etichetta', 'DISTANZA DI SICUREZZA'), font=F_XS, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        else:
+            auto(LP.ROSSO, 190, 275); freccia(318, 860, 470)
+            d.text((595, 530), 'IN 1 SECONDO', font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        if fg.get('kmh'): badge(190, 80, f"{fg['kmh']} km/h", GIALLO)
+    elif tipo == 'rotatoria':                # la rotatoria dall'alto del video lungo_rotatoria (stessa grafica)
+        import lungo_rotatoria as R
+        global _ROT
+        if '_ROT' not in globals() or _ROT is None: _ROT = R.costruisci_maschera()[1]
+        sf = R.sfondo(_ROT, fg.get('variante', 'precedenza')).crop((W / 2 - 700, H / 2 - 470, W / 2 + 700, H / 2 + 470)).resize((860, 578), Image.LANCZOS)
+        mk = Image.new('L', sf.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, sf.width - 1, sf.height - 1], 30, fill=255)
+        im.paste(sf, (20, 21), mk)
+        if fg.get('etichetta'):
+            tw = d.textlength(fg['etichetta'], font=F_SM)
+            d.rounded_rectangle([450 - tw / 2 - 24, 530, 450 + tw / 2 + 24, 600], 20, fill=GIALLO); d.text((450, 565), fg['etichetta'], font=F_SM, fill=SCURO, anchor='mm')
+    elif tipo == 'arresto':
+        d.text((450, 60), fg.get('etichetta', 'SPAZIO DI ARRESTO'), font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        x0, x1 = 40, 860; xm = x0 + (x1 - x0) * 0.34
+        d.rounded_rectangle([x0, 200, xm, 300], 18, fill=GIALLO); d.rounded_rectangle([xm + 8, 200, x1, 300], 18, fill=ROSSO_UI)
+        d.text(((x0 + xm) / 2, 250), 'REAZIONE', font=F_XS, fill=SCURO, anchor='mm'); d.text(((xm + x1) / 2, 250), 'FRENATA', font=F_XS, fill=BIANCO, anchor='mm')
+        d.text(((x0 + xm) / 2, 330), 'vedi il pericolo', font=F_XS, fill=BIANCO, anchor='mt', stroke_width=3, stroke_fill=(0, 0, 0))
+        d.text(((xm + x1) / 2, 330), 'premi il freno', font=F_XS, fill=BIANCO, anchor='mt', stroke_width=3, stroke_fill=(0, 0, 0))
+        freccia(x0, x1, 430, BIANCO)
+        d.text((450, 490), 'REAZIONE + FRENATA = ARRESTO', font=F_SM, fill=GIALLO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+    return im
 
 def con_ombra(sp, off=(14, 18), blur=14, op=0.45):
     a = np.array(sp.split()[3]).astype(np.float32) * op
@@ -203,6 +256,7 @@ def main(out, senza_voce, quiz=None):
     for k in intro_segni:
         if k not in piccoli: piccoli[k] = SG.con_ombra(SG.segnale(k[0], 190, k[1]), (6, 8), 6)
     XS, YS = 520, 430                                  # centro del cartello
+    figure = {json.dumps(q['figura'], sort_keys=True): figura(q['figura']) for q in dom if q.get('figura')}
 
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', MIXN, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
@@ -231,6 +285,8 @@ def main(out, senza_voce, quiz=None):
             if q.get('segnale'): palo(frm, XS, yy + 200)
             if q.get('segnale'):
                 sp, pad = grande[(q['segnale'], q.get('valore'))]; frm.alpha_composite(sp, (int(XS - sp.width / 2 + pad / 2), int(yy - sp.height / 2 + pad / 2)))
+            elif q.get('figura'):   # domanda senza cartello ma con figura (auto dall'alto, schema)
+                fi = figure[json.dumps(q['figura'], sort_keys=True)]; frm.alpha_composite(fi, (int(XS - fi.width / 2), int(yy - fi.height / 2)))
             else:   # domanda senza cartello: grande punto di domanda
                 ImageDraw.Draw(frm).text((XS, yy), '?', font=font(420, 900), fill=GIALLO, anchor='mm', stroke_width=14, stroke_fill=SCURO)
             d = ImageDraw.Draw(frm, 'RGBA')

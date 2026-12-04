@@ -1,0 +1,161 @@
+"""Costruisce quiz_2026-12-05_1200.json (distanza di sicurezza) dalle domande ministeriali e controlla che ogni V/F
+coincida con la banca dati (quizPatenteB2023.json, repo Ed0ardo/QuizPatenteB). Uso: python3 ... /tmp/qdb/q.json"""
+import json, sys
+DB = json.load(open(sys.argv[1]))
+NUM = ['zero', 'uno', 'due', 'tre', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove', 'dieci', 'undici', 'dodici', 'tredici',
+       'quattordici', 'quindici', 'sedici', 'diciassette', 'diciotto', 'diciannove', 'venti', 'ventuno', 'ventidue', 'ventitré',
+       'ventiquattro', 'venticinque', 'ventisei', 'ventisette', 'ventotto', 'ventinove', 'trenta', 'trentuno', 'trentadue', 'trentatré']
+D = 'distanza-di-sicurezza/'
+# (fonte, testo a schermo, testo per la voce (domanda), nome, spiega, voce risposta, figura, capitolo)
+Q = [
+ (D+'distanza-reazione/1', "La distanza di sicurezza deve essere mantenuta per evitare il tamponamento", None,
+  "SERVE A NON TAMPONARE", "Se chi ti precede frena, devi riuscire a fermarti senza colpirlo.",
+  "Vero. La distanza di sicurezza serve proprio a questo: se chi ti sta davanti frena all'improvviso, tu riesci a fermarti senza tamponarlo.",
+  {'tipo': 'distanza'}, "Cos'è la distanza di sicurezza"),
+ (D+'distanza-reazione/3', "La distanza di sicurezza deve essere mantenuta per evitare lo scontro frontale", None,
+  "SOLO CON CHI TI PRECEDE", "Riguarda il veicolo davanti a te, nella tua stessa direzione.",
+  "Falso. La distanza di sicurezza riguarda il veicolo che ti precede, nella tua stessa direzione. Lo scontro frontale non c'entra.",
+  {'tipo': 'distanza'}, None),
+ (D+'distanza-sicurezza/7', "La distanza di sicurezza è una distanza fissa", None,
+  "CAMBIA OGNI VOLTA", "Dipende da velocità, strada, meteo, veicolo e da te.",
+  "Falso. Non esiste un numero fisso. La distanza cambia con la velocità, con la strada, con il tempo che fa, con il veicolo e con le tue condizioni.",
+  {'tipo': 'distanza'}, None),
+ (D+'condizioni-sicurezza/27', "La distanza di sicurezza non deve essere rispettata a velocità di marcia inferiori ai 50 km/h",
+  "La distanza di sicurezza non deve essere rispettata a velocità inferiori ai cinquanta chilometri orari",
+  "VALE SEMPRE", "Anche in città e anche piano: va sempre rispettata.",
+  "Falso. La distanza di sicurezza va rispettata sempre, anche in città e anche quando vai piano.",
+  {'tipo': 'distanza', 'kmh': 30}, None),
+ (D+'condizioni-sicurezza/1', "Il conducente deve valutare la distanza di sicurezza anche sulla base della velocità del veicolo di cui è alla guida", None,
+  "LA TUA VELOCITÀ CONTA", "Più vai veloce, più spazio ti serve per fermarti.",
+  "Vero. Più vai veloce, più strada fai prima di fermarti. Quindi più distanza devi lasciare.",
+  {'tipo': 'distanza', 'kmh': 90}, "Da cosa dipende"),
+ (D+'condizioni-sicurezza/2', "Il conducente deve commisurare la distanza di sicurezza anche in base alla propria prontezza di riflessi", None,
+  "I TUOI RIFLESSI CONTANO", "Stanchezza e distrazione allungano i tempi di reazione.",
+  "Vero. Se sei stanco o distratto, reagisci più tardi. E in quel tempo l'auto continua ad andare avanti.",
+  {'tipo': 'arresto'}, None),
+ (D+'condizioni-sicurezza/5', "Il valore della distanza di sicurezza deve essere stabilito anche in base alle condizioni atmosferiche", None,
+  "PIOGGIA, NEVE, NEBBIA", "Con l'asfalto bagnato o innevato ti fermi in più metri.",
+  "Vero. Con pioggia, neve o ghiaccio le gomme fanno meno presa e ti fermi in più metri. Quindi la distanza va aumentata.",
+  {'tipo': 'distanza'}, None),
+ (D+'condizioni-sicurezza/15', "Il valore della distanza di sicurezza deve essere stabilito anche in base al tipo di alimentazione del motore", None,
+  "BENZINA O DIESEL: NON CONTA", "Il carburante non cambia lo spazio per fermarsi.",
+  "Falso. Benzina, gasolio o GPL non cambiano niente. Conta quanto ti serve per fermarti, non cosa c'è nel serbatoio.",
+  {'tipo': 'distanza'}, None),
+ (D+'condizioni-sicurezza/20', "Il conducente ha l'obbligo di controllare che il veicolo che lo segue rispetti la distanza di sicurezza", None,
+  "OGNUNO PENSA ALLA SUA", "La distanza la tiene chi sta dietro, non chi sta davanti.",
+  "Falso. La distanza la deve tenere chi sta dietro. Tu sei responsabile della distanza dal veicolo che hai davanti.",
+  {'tipo': 'distanza'}, None),
+ (D+'distanza-sicurezza/6', "La distanza di sicurezza è commisurata anche al limite di velocità riportato sul retro del veicolo che ci precede", None,
+  "TRAPPOLA DEL QUIZ", "Il disco sul retro dei mezzi pesanti non decide la tua distanza.",
+  "Falso. È una trappola classica. Il disco con il limite sul retro di alcuni veicoli non c'entra con la distanza che devi tenere tu.",
+  {'tipo': 'distanza'}, None),
+ (D+'spazio-secondo/0', "In un secondo, si percorrono circa 14 m se si viaggia a 50 km/h",
+  "In un secondo si percorrono circa quattordici metri, se si viaggia a cinquanta chilometri orari",
+  "≈ 14 METRI IN 1 SECONDO", "Trucco: dividi i km/h per 3,6. 50 : 3,6 fa circa 14.",
+  "Vero. A cinquanta all'ora fai circa quattordici metri ogni secondo. Il trucco: dividi la velocità per tre virgola sei.",
+  {'tipo': 'secondo', 'kmh': 50}, "Quanti metri in un secondo"),
+ (D+'spazio-secondo/6', "In un secondo, si percorrono circa 10 m se si viaggia a 100 km/h",
+  "In un secondo si percorrono circa dieci metri, se si viaggia a cento chilometri orari",
+  "SONO ≈ 28 METRI", "100 : 3,6 fa circa 28 metri al secondo.",
+  "Falso. A cento all'ora fai circa ventotto metri al secondo. Cento diviso tre virgola sei.",
+  {'tipo': 'secondo', 'kmh': 100}, None),
+ (D+'distanza-minima/0', "La distanza minima di sicurezza se si viaggia a 30 km/h è di circa 9 metri",
+  "La distanza minima di sicurezza, se si viaggia a trenta chilometri orari, è di circa nove metri",
+  "≈ 9 METRI A 30 KM/H", "Il quiz usa lo spazio fatto in circa 1 secondo di reazione.",
+  "Vero. Il quiz considera come distanza minima lo spazio che fai in circa un secondo, il tempo di reazione. A trenta all'ora sono circa nove metri.",
+  {'tipo': 'distanza', 'kmh': 30}, None),
+ (D+'distanza-minima/8', "La distanza minima di sicurezza se si viaggia a 130 km/h deve essere di circa 20 metri",
+  "La distanza minima di sicurezza, se si viaggia a centotrenta chilometri orari, deve essere di circa venti metri",
+  "SONO ≈ 36 METRI", "130 : 3,6 fa circa 36 metri.",
+  "Falso. A centotrenta all'ora la distanza minima è di circa trentasei metri. Venti metri sono troppo pochi.",
+  {'tipo': 'distanza', 'kmh': 130}, None),
+ (D+'spazio-secondo/3', "In un secondo, si percorrono circa 42 m se si viaggia a 150 km/h",
+  "In un secondo si percorrono circa quarantadue metri, se si viaggia a centocinquanta chilometri orari",
+  "≈ 42 METRI IN 1 SECONDO", "150 : 3,6 fa circa 42 metri.",
+  "Vero. Centocinquanta diviso tre virgola sei fa circa quarantadue metri, in un solo secondo.",
+  {'tipo': 'secondo', 'kmh': 150}, None),
+ (D+'distanza-reazione/0', "Lo spazio percorso nel tempo di reazione è quello percorso dal momento della percezione di una situazione di pericolo a quello di inizio della frenata", None,
+  "VEDI IL PERICOLO → FRENI", "È la strada che fai prima ancora di toccare il freno.",
+  "Vero. Il tempo di reazione va da quando vedi il pericolo a quando inizi a frenare. In quel tempo l'auto va avanti alla stessa velocità.",
+  {'tipo': 'arresto'}, "Reazione, frenata, arresto"),
+ (D+'spazio-arresto/0', "Lo spazio totale di arresto è pari allo spazio percorso nel tempo di reazione più quello percorso durante la frenata", None,
+  "REAZIONE + FRENATA", "Lo spazio di arresto è la somma dei due pezzi.",
+  "Vero. Spazio di arresto uguale spazio di reazione più spazio di frenata. Sono due pezzi, uno dopo l'altro.",
+  {'tipo': 'arresto'}, None),
+ (D+'spazio-arresto/7', "Lo spazio totale di arresto è pari allo spazio percorso durante la frenata", None,
+  "MANCA LA REAZIONE", "Prima di frenare c'è il tempo di reazione.",
+  "Falso. Manca un pezzo: lo spazio che fai mentre reagisci, prima ancora di frenare.",
+  {'tipo': 'arresto'}, None),
+ (D+'spazio-frenatura/1', "Lo spazio di frenatura si quadruplica se la velocità si raddoppia", None,
+  "VELOCITÀ ×2 → FRENATA ×4", "La frenata cresce con il quadrato della velocità.",
+  "Vero. Se raddoppi la velocità, lo spazio di frenata diventa quattro volte più lungo. Non il doppio: quattro volte.",
+  {'tipo': 'secondo', 'kmh': 100}, None),
+ (D+'spazio-frenatura/5', "Lo spazio di frenatura si raddoppia se la velocità si raddoppia", None,
+  "NON IL DOPPIO: ×4", "Velocità doppia, frenata quattro volte più lunga.",
+  "Falso. È la trappola della domanda di prima. Velocità doppia, frenata quattro volte più lunga.",
+  {'tipo': 'secondo', 'kmh': 100}, None),
+ (D+'spazio-frenatura/2', "Lo spazio di frenatura diventa nove volte maggiore se la velocità si triplica", None,
+  "VELOCITÀ ×3 → FRENATA ×9", "Tre per tre fa nove.",
+  "Vero. Stessa regola: tre volte la velocità, tre per tre, nove volte lo spazio di frenata.",
+  {'tipo': 'secondo', 'kmh': 150}, None),
+ (D+'diminuzione-aumento-frenatura/6', "Lo spazio di frenatura diminuisce se le ruote si bloccano", None,
+  "RUOTE BLOCCATE = PIÙ METRI", "Una ruota che striscia frena peggio di una che gira.",
+  "Falso. Con le ruote bloccate l'auto striscia, frena peggio e non sterza. Lo spazio di frenata aumenta.",
+  {'tipo': 'arresto'}, None),
+ (D+'diminuzione-aumento-frenatura/3', "Lo spazio di frenatura aumenta se la strada è in discesa", None,
+  "IN DISCESA SERVE PIÙ SPAZIO", "La discesa spinge l'auto in avanti mentre freni.",
+  "Vero. In discesa il peso dell'auto la spinge in avanti mentre freni. Ti servono più metri per fermarti.",
+  {'tipo': 'arresto'}, None),
+ (D+'condizioni-sicurezza/9', "Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 20 metri", None,
+  "SGOMBRANEVE: 20 METRI", "Vale anche per la spanditrice di sale in azione.",
+  "Vero. Da una macchina sgombraneve in azione si stanno ad almeno venti metri. Lo stesso vale per la macchina che sparge il sale.",
+  {'tipo': 'distanza', 'etichetta': '20 METRI'}, "Casi speciali"),
+ (D+'condizioni-sicurezza/21', "Il valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 10 metri", None,
+  "NO: SONO 20 METRI", "Dieci metri sono la metà del necessario.",
+  "Falso. Non dieci: venti metri. È uno dei numeri che il quiz ti chiede spesso.",
+  {'tipo': 'distanza', 'etichetta': '20 METRI'}, None),
+ (D+'distanza-sicurezza-veicoli/3', "Quando si circola in autostrada, è possibile diminuire la distanza di sicurezza, in quanto non ci si aspetta una frenata improvvisa dal veicolo che precede", None,
+  "IN AUTOSTRADA MAI MENO", "Si va più veloci: la distanza deve essere maggiore.",
+  "Falso. In autostrada si va più veloci, quindi la distanza deve essere più grande, non più piccola. E una frenata improvvisa può sempre arrivare.",
+  {'tipo': 'distanza', 'kmh': 130}, None),
+ (D+'distanza-sicurezza-veicoli/4', "Se il veicolo che precede è un autocarro, si deve diminuire la distanza di sicurezza, in quanto i veicoli pesanti hanno uno spazio di frenatura molto più lungo rispetto agli altri veicoli", None,
+  "DIETRO AI CAMION NON SI STRINGE", "Stargli attaccato ti toglie anche la visuale.",
+  "Falso. Dietro a un camion non si accorcia la distanza. Anzi, stargli attaccato ti toglie la visuale della strada davanti.",
+  {'tipo': 'distanza'}, None),
+ (D+'sicurezza-dipendenza/3', "Quando si marcia in colonna, conviene aumentare la distanza di sicurezza, per evitare tamponamenti a catena", None,
+  "IN COLONNA: PIÙ SPAZIO", "Così eviti i tamponamenti a catena.",
+  "Vero. In colonna basta che uno freni perché frenino tutti. Più spazio lasci, più tempo hai per non finire nel tamponamento a catena.",
+  {'tipo': 'distanza'}, None),
+ (D+'distanza-situazioni/3', "La distanza di sicurezza deve essere di almeno 100 metri in caso di nevicata in atto",
+  "La distanza di sicurezza deve essere di almeno cento metri in caso di nevicata in atto",
+  "NESSUN NUMERO FISSO", "Con la neve va aumentata, ma non esiste la regola dei 100 metri.",
+  "Falso. Con la neve la distanza va aumentata, ma non esiste una regola dei cento metri. Ricorda: la distanza di sicurezza non è mai un numero fisso.",
+  {'tipo': 'distanza'}, None),
+]
+
+def prendi(path):
+    c, s, i = path.split('/'); return DB[c][s][int(i)]
+
+dom = []
+for n, (fonte, testo, vq, nome, spiega, vr, fig, cap) in enumerate(Q, 1):
+    rec = prendi(fonte); giusta = bool(rec['a'])
+    assert vr.startswith('Vero' if giusta else 'Falso'), (fonte, vr[:10])
+    norm = lambda t: ''.join(ch for ch in t.lower().replace('m 14', '14 m').replace('m 10', '10 m').replace('m 42', '42 m').replace('’', "'") if ch.isalnum())
+    assert norm(rec['q']) in norm(testo) or norm(testo).endswith(norm(rec['q'])), ('testo diverso', fonte, rec['q'], testo)
+    voce = vq or testo
+    q = {'segnale': None, 'testo': testo, 'voce_q': f"Domanda {NUM[n]}. Vero o falso? {voce}.", 'giusta': giusta, 'nome': nome,
+         'spiega': spiega, 'voce_r': vr, 'confronto': None, 'figura': fig, 'fonte': fonte}
+    if cap: q['capitolo'] = cap
+    dom.append(q)
+
+quiz = {'titolo': 'QUIZ PATENTE 2026', 'sottotitolo': f'{len(dom)} domande sulla distanza di sicurezza', 'capitolo_intro': 'Come funziona la sfida',
+        'segnali_intro': [],
+        'intro': (f"A cinquanta all'ora, quanti metri fai in un solo secondo? E se raddoppi la velocità, quanto si allunga la frenata? "
+                  f"{NUM[len(dom)].capitalize()} domande sulla distanza di sicurezza, prese dai quiz ministeriali della patente. "
+                  "Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori."),
+        'outro': ("Ricapitoliamo. La distanza di sicurezza non è mai un numero fisso e vale sempre. "
+                  "Per i metri al secondo, dividi la velocità per tre virgola sei. Velocità doppia, frenata quattro volte più lunga. "
+                  "E dalla sgombraneve in azione, venti metri. Quanti errori hai fatto? Scrivilo nei commenti."),
+        'domande': dom}
+json.dump(quiz, open('quiz_2026-12-05_1200.json', 'w'), ensure_ascii=False, indent=1)
+print(len(dom), 'domande ok; V =', sum(q['giusta'] for q in dom))

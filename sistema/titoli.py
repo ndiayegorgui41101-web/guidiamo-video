@@ -18,7 +18,8 @@ PROFILO GUIDIAMO (titoli dei video lunghi)
 import argparse, difflib, json, re, sys
 
 PAROLE_CHIAVE = r'quiz|patente|esame|parcheggio|rotatori|rotond|incroc|precedenz|codice della strada|segnal|cartell|multe|multa|' \
-                r'neopatentat|autostrad|retromarcia|manovr|guida|sorpass|semafor|spie|cruscott|limiti di velocit|velocit|autovelox'
+                r'neopatentat|autostrad|retromarcia|manovr|guida|sorpass|semafor|spie|cruscott|limiti di velocit|velocit|autovelox|' \
+                r'distanza di sicurezza|frenata|spazio di arresto|fermata|sosta'
 DATI_OK = ['40%', '8%', '919.868', '30 domande', '20 minuti', '3 errori']
 
 def controlla(t, miniatura='', usati=()):
@@ -38,6 +39,7 @@ def controlla(t, miniatura='', usati=()):
         prob.append('valuta l\'anno 2026 (esame/codice aggiornati)')
     if miniatura:
         comuni = {w for w in re.findall(r'\w{4,}', t.lower())} & {w for w in re.findall(r'\w{4,}', miniatura.lower())}
+        comuni = {w for w in comuni if not re.fullmatch(PAROLE_CHIAVE, w, re.I) and not re.match(PAROLE_CHIAVE, w, re.I)}   # la parola chiave di ricerca puo' stare in entrambi
         if comuni: prob.append(f'ripete la miniatura: {", ".join(sorted(comuni))}'); p -= 1
     for u in usati:
         if difflib.SequenceMatcher(None, t.lower(), u.lower()).ratio() > 0.8: prob.append(f'troppo simile a: {u}'); p -= 4; break

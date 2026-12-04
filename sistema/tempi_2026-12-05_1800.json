@@ -1,0 +1,45 @@
+{
+ "durata": 565.7,
+ "capitoli": [
+  {
+   "t": 0.0,
+   "titolo": "Chi passa per primo?"
+  },
+  {
+   "t": 19.3,
+   "titolo": "Il segnale ROTATORIA"
+  },
+  {
+   "t": 51.8,
+   "titolo": "Con DARE PRECEDENZA"
+  },
+  {
+   "t": 87.7,
+   "titolo": "Senza dare precedenza: precedenza a destra"
+  },
+  {
+   "t": 116.6,
+   "titolo": "La trappola del quiz"
+  },
+  {
+   "t": 139.5,
+   "titolo": "Riassunto"
+  },
+  {
+   "t": 151.8,
+   "titolo": "Nuovo Codice della Strada"
+  },
+  {
+   "t": 168.4,
+   "titolo": "Le uscite e la freccia"
+  },
+  {
+   "t": 248.4,
+   "titolo": "Gli errori da evitare"
+  },
+  {
+   "t": 299.0,
+   "titolo": "Quiz finale: 12 domande ministeriali"
+  }
+ ]
+}

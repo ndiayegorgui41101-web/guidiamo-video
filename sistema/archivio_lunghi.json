@@ -48,6 +48,42 @@
    "titolo": "Eseguire correttamente e saper correggere un parcheggio a S",
    "views": 45000,
    "volte_media": 30.0
+  },
+  {
+   "data": "2026-12-04",
+   "per": "2026-12-05 12:00",
+   "link": "https://www.youtube.com/shorts/BRy4hQ0o-t8",
+   "titolo": "Distanza di sicurezza: la regola dei 2 secondi (nostro Short)",
+   "views": 2300,
+   "volte_media": 1.6,
+   "nota": "volte la mediana dei nostri Shorts (~1.450)"
+  },
+  {
+   "data": "2026-12-04",
+   "per": "2026-12-05 18:00",
+   "link": "https://www.youtube.com/shorts/rdSyMfU-QJw",
+   "titolo": "Rotatoria: quando si mette la freccia? (nostro Short)",
+   "views": 3600,
+   "volte_media": 2.5,
+   "nota": "il nostro contenuto piu' visto; volte la mediana dei nostri Shorts"
+  },
+  {
+   "data": "2026-12-04",
+   "per": "2026-12-05 18:00",
+   "link": "https://www.youtube.com/watch?v=1QXPRz8fffY",
+   "titolo": "SBAGLIARE IN UNA ROTATORIA TI COSTA FINO A 173 EURO!",
+   "views": 356622,
+   "volte_media": null,
+   "nota": "ricerca IT del mese; multe NON usate nel video (nessuna fonte ufficiale verificata oggi)"
+  },
+  {
+   "data": "2026-12-04",
+   "per": "2026-12-05 18:00",
+   "link": "https://www.youtube.com/watch?v=FCOObWo87NY",
+   "titolo": "NUOVO CODICE DELLA STRADA: MULTE FINO A 665€ IN ROTATORIA!",
+   "views": 467019,
+   "volte_media": null,
+   "nota": "ricerca IT del mese; il nuovo Codice non e' in vigore: nel video solo la nota MIT"
   }
  ],
  "video_pubblicati": [
@@ -72,7 +108,7 @@
    "like": null,
    "commenti": null,
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
-   "views_note": "3 views a 4 giorni (3/12)"
+   "views_note": "4 views a 5 giorni (4/12)"
   },
   {
    "data": "2026-11-30",
@@ -94,7 +130,8 @@
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce"
+   "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
+   "views_note": "8 views a 4 giorni (4/12)"
   },
   {
    "data": "2026-11-30",
@@ -118,7 +155,8 @@
    "commenti": null,
    "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)",
    "titolo_su_youtube": "Tutti i limiti e le multe in 9 minuti",
-   "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti')."
+   "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
+   "views_note": "3 views a 4 giorni (4/12)"
   },
   {
    "data": "2026-12-03",
@@ -167,13 +205,14 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-03",
+  "aggiornato": "2026-12-04",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
    "1/12: a ~1 giorno quiz precedenza (16:00) 8 views, limiti (18:00) 3 views, Parcheggio a S 2 views a 2 giorni. Troppo pochi dati: pesi neutri. Il titolo dei limiti su YouTube e' stato cambiato in 'Tutti i limiti e le multe in 9 minuti' (stesso schema della richiesta 'Tutti i parcheggi spiegati in 10 minuti'). yt-dlp bloccato per like/commenti, vidIQ senza crediti.",
    "2/12: views invariate (quiz precedenza 8, limiti 3, Parcheggio a S 2 a 3 giorni). Like/commenti ancora non leggibili (yt-dlp bloccato). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS. Terzo giorno senza chiave Lumenon: video del 2/12 riproposti per il 3/12.",
-   "3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale invece fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Il pubblico c'e': i lunghi non vengono ancora spinti. Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12."
+   "3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale invece fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Il pubblico c'e': i lunghi non vengono ancora spinti. Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12.",
+   "4/12: lunghi a 1-5 giorni: Fermata e sosta 10 views (1 g), Tutti i parcheggi 5 (1 g), quiz precedenza 8 (4 g), limiti 3 (4 g), Parcheggio a S 4 (5 g). Shorts 1.300-3.600 (rotatoria freccia 3.600 il migliore). Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS in vigore (nuovo Codice approvato in CdM il 13/10/2026, non in vigore)."
   ],
   "pesi_formati": {}
  },
@@ -199,7 +238,7 @@
    "views_7g": null
   },
   {
-   "video": "2026-12-04 12:00",
+   "video": "2026-12-03 20:00",
    "formato": "Quiz / simulazione esame",
    "variabile": "stile della miniatura",
    "base": "titolo-ricerca grande + 3 cartelli (come precedenza_A)",
@@ -207,10 +246,10 @@
    "ipotesi": "una domanda a cui lo spettatore vuole rispondere porta piu' click di un titolo-ricerca",
    "esito": null,
    "views_7g": null,
-   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce)"
+   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce); pubblicato il 3/12 alle 20:00 (anticipato da Khadim): esito a 7 giorni il 10/12"
   },
   {
-   "video": "2026-12-04 18:00",
+   "video": "2026-12-03 21:00",
    "formato": "Manovre / parcheggio",
    "variabile": "tipo di hook",
    "base": "hook solo a parole su sfondo fermo",
@@ -218,7 +257,27 @@
    "ipotesi": "vedere subito la manovra trattiene di piu' nei primi 30 secondi rispetto a uno sfondo fermo",
    "esito": null,
    "views_7g": null,
-   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce)"
+   "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce); pubblicato il 3/12 alle 21:00 (anticipato da Khadim): esito a 7 giorni il 10/12"
+  },
+  {
+   "video": "2026-12-05 12:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "leva del titolo",
+   "base": "schema 'tutto il quiz ... in N minuti' (Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti)",
+   "prova": "curiosita' su un numero vero del quiz, in forma di domanda (Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026)",
+   "ipotesi": "una domanda concreta a cui lo spettatore vuole rispondere porta piu' click della promessa 'tutto in N minuti'",
+   "esito": null,
+   "views_7g": null
+  },
+  {
+   "video": "2026-12-05 18:00",
+   "formato": "Rotatorie e incroci",
+   "variabile": "formato",
+   "base": "solo animazione dall'alto (come Tutti i parcheggi)",
+   "prova": "animazione dall'alto (5 min) + quiz finale di 12 domande ministeriali (4 min) nello stesso video",
+   "ipotesi": "il quiz finale tiene le persone fino alla fine e porta commenti con il punteggio",
+   "esito": null,
+   "views_7g": null
   }
  ],
  "richieste_khadim": [
@@ -288,13 +347,92 @@
    "recuperato": "rinominati in video/2026-12-04_*: riproposti per il 4/12 (stessi slot), servono ancora la voce"
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-05",
+   "ora": "12:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "distanza di sicurezza (29 domande ministeriali)",
+   "file": "video/2026-12-05_1200_lungo.mp4",
+   "miniature": [
+    "video/2026-12-05_1200_lungo_A.jpg",
+    "video/2026-12-05_1200_lungo_B.jpg",
+    "video/2026-12-05_1200_lungo_C.jpg"
+   ],
+   "titolo": "Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026",
+   "titoli_scartati": [
+    "Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti",
+    "Distanza di sicurezza: quanta strada fai in 1 secondo a 50 km/h"
+   ],
+   "leva_titolo": "curiosita' su un numero vero (esperimento)",
+   "miniatura": "A - QUIZ PATENTE B, due auto dall'alto, ? METRI, 50 km/h",
+   "descrizione": "Quiz patente B 2026 sulla distanza di sicurezza: 29 domande dei quiz ministeriali, vero o falso, con la spiegazione di ogni risposta. Quanti metri fai in un secondo, come cambia la frenata con la velocità e i casi speciali, come la sgombraneve. Come all'esame, massimo 3 errori: conta i tuoi.\n\nCapitoli\n00:00 Come funziona la sfida\n00:17 Cos'è la distanza di sicurezza\n01:43 Da cosa dipende\n04:00 Quanti metri in un secondo\n05:49 Reazione, frenata, arresto\n08:36 Casi speciali\n\nFonti: domande dei quiz ministeriali per la patente B (vero/falso, argomento Distanza di sicurezza).\n\n#quizpatente #patenteb #distanzadisicurezza #esamepatente #codicedellastrada #patente2026 #guidiamo",
+   "tags": [
+    "quiz patente",
+    "quiz patente b",
+    "distanza di sicurezza",
+    "quiz patente 2026",
+    "esame patente",
+    "spazio di frenata",
+    "spazio di arresto",
+    "codice della strada",
+    "patente b",
+    "teoria patente"
+   ],
+   "durata_s_senza_voce": 687.6,
+   "voce": false,
+   "quiz_json": "sistema/quiz_2026-12-05_1200.json",
+   "esperimento": "leva del titolo (vedi esperimenti)"
+  },
+  {
+   "data": "2026-12-05",
+   "ora": "18:00",
+   "formato": "Rotatorie e incroci",
+   "argomento": "rotatoria dall'alto: precedenza con/senza dare precedenza, uscite, errori + quiz finale 12 domande",
+   "file": "video/2026-12-05_1800_lungo.mp4",
+   "miniature": [
+    "video/2026-12-05_1800_lungo_A.jpg",
+    "video/2026-12-05_1800_lungo_B.jpg",
+    "video/2026-12-05_1800_lungo_C.jpg"
+   ],
+   "titolo": "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti",
+   "titoli_scartati": [
+    "Rotatoria: chi ha la precedenza? Spiegata dall'alto",
+    "Precedenza in rotatoria: la trappola del quiz patente 2026"
+   ],
+   "leva_titolo": "tutto in uno + minuti (schema scelto da Khadim); i minuti vanno confermati con ffprobe dopo la voce",
+   "miniatura": "A - CHI PASSA? dall'alto, rossa al dare precedenza, blu nell'anello, freccia",
+   "descrizione": "Rotatoria spiegata dall'alto: chi ha la precedenza quando c'è il segnale dare precedenza e quando non c'è, come si esce con la freccia a destra e gli errori da evitare. Tutto animato con auto che restano nella loro corsia, e alla fine un quiz con 12 domande dei quiz ministeriali per la patente B.\n\nCapitoli\n00:00 Chi passa per primo?\n00:19 Il segnale ROTATORIA\n00:51 Con DARE PRECEDENZA\n01:27 Senza dare precedenza: precedenza a destra\n01:56 La trappola del quiz\n02:19 Riassunto\n02:31 Nuovo Codice della Strada\n02:48 Le uscite e la freccia\n04:08 Gli errori da evitare\n04:59 Quiz finale: 12 domande ministeriali\n\nFonti: quiz ministeriali patente B (circolazione rotatoria, obbligo di precedenza, indicatori di direzione); Codice della Strada art. 145; MIT, 13/10/2026: nuovo Codice della Strada approvato in Consiglio dei ministri, non ancora in vigore.\n\n#rotatoria #precedenza #patenteb #quizpatente #codicedellastrada #esamepatente #guidiamo",
+   "tags": [
+    "rotatoria",
+    "precedenza in rotatoria",
+    "rotatoria precedenza",
+    "come si esce dalla rotatoria",
+    "freccia in rotatoria",
+    "quiz patente",
+    "patente b",
+    "codice della strada",
+    "esame patente",
+    "dare precedenza"
+   ],
+   "durata_s_senza_voce": 565.7,
+   "voce": false,
+   "generatore": "sistema/lungo_rotatoria.py + quiz_2026-12-05_1800.json + unisci_video.py",
+   "esperimento": "formato animazione + quiz finale (vedi esperimenti)"
+  }
+ ],
  "idee_prossime": [
   {
-   "data": "2026-12-03",
-   "idea": "18:00 dopo i parcheggi: rotatorie spiegate dall'alto (freccia, corsia, precedenza) - lo Short 'Rotatoria: quando si mette la freccia?' e' il nostro contenuto piu' visto (3.400 views); regole da verificare su CdS art. 154 e quiz ministeriali",
-   "link": "https://www.youtube.com/shorts/rdSyMfU-QJw",
-   "views": 3400
+   "data": "2026-12-04",
+   "idea": "segnali di pericolo 'tutti in un video' (Mario Racconta lezione 3: 434K, 11.7x; parte 2: 275K, 5.95x) - prima serve aggiungere i triangoli di pericolo a segnali.py con disegno ufficiale verificato",
+   "link": "https://www.youtube.com/watch?v=akLqV1yPHOY",
+   "views": 434000
+  },
+  {
+   "data": "2026-12-04",
+   "idea": "uscire da un parcheggio stretto (Lamar's Driving Instructor: 689K, 880x la mediana del canale) - riusa lungo_parcheggi_tutti.py",
+   "link": null,
+   "views": 689000
   }
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "durata": 687.6,
+ "capitoli": [
+  {
+   "t": 0,
+   "titolo": "Come funziona la sfida"
+  },
+  {
+   "t": 17.9,
+   "titolo": "Cos'è la distanza di sicurezza"
+  },
+  {
+   "t": 103.1,
+   "titolo": "Da cosa dipende"
+  },
+  {
+   "t": 240.3,
+   "titolo": "Quanti metri in un secondo"
+  },
+  {
+   "t": 349.2,
+   "titolo": "Reazione, frenata, arresto"
+  },
+  {
+   "t": 516.4,
+   "titolo": "Casi speciali"
+  }
+ ]
+}

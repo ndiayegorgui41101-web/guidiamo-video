@@ -315,7 +315,91 @@ def sosta_C():   # muro di cartelli + regola d'esame
     testo_box(img, (TW / 2, 410), 'CE LA FAI?', 118, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo(img); return img
 
-GRUPPI = {'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+
+# ---------- quiz distanza di sicurezza (5/12) ----------
+def _auto_lato(img, col, cx, cy, scala=1.0):
+    ppm, P.PPM = P.PPM, 70.0; sp = P.auto_sprite(col); P.PPM = ppm
+    sp = sp.resize((int(sp.width * scala), int(sp.height * scala)), Image.LANCZOS)
+    a = np.array(sp.split()[3]); om = Image.fromarray((a * 0.55).astype(np.uint8)).filter(ImageFilter.GaussianBlur(9))
+    nero = Image.new('RGBA', sp.size, (0, 0, 0, 255)); nero.putalpha(om)
+    img.alpha_composite(nero, (int(cx - sp.width / 2 + 10), int(cy - sp.height / 2 + 14))); img.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+    return sp.width
+
+def _strada(img, y0, y1):
+    d = ImageDraw.Draw(img); d.rectangle([0, y0, TW, y1], fill=(62, 65, 70))
+    d.rectangle([0, y0 + 10, TW, y0 + 18], fill=(235, 235, 230)); d.rectangle([0, y1 - 18, TW, y1 - 10], fill=(235, 235, 230))
+
+def _freccia_h(img, x0, x1, y, col=GIALLO, sp=22):
+    d = ImageDraw.Draw(img); d.line([x0 + 40, y, x1 - 40, y], fill=SCURO, width=sp + 12); d.line([x0 + 40, y, x1 - 40, y], fill=col, width=sp)
+    for xa, s in ((x0, 1), (x1, -1)):
+        d.polygon([(xa - 6 * s, y), (xa + 66 * s, y - 46), (xa + 66 * s, y + 46)], fill=SCURO)
+        d.polygon([(xa, y), (xa + 58 * s, y - 38), (xa + 58 * s, y + 38)], fill=col)
+
+def distanza_A():   # due auto dall'alto + "? METRI" + velocita'
+    img = sfondo_blu(); _strada(img, 330, 600)
+    _auto_lato(img, P.ROSSO, 250, 465, 1.25); _auto_lato(img, (238, 238, 232), 1060, 465, 1.25)
+    _freccia_h(img, 440, 870, 465)
+    testo_box(img, (655, 380), '? METRI', 76, anchor='mt', fg=SCURO, bg=GIALLO)
+    testo_box(img, (TW / 2, 60), 'QUIZ PATENTE B', 104, fg=BIANCO, bg=ROSSO, anchor='mt')
+    testo_box(img, (110, 225), '50 km/h', 60, fg=SCURO, bg=BIANCO)
+    logo_piccolo(img); return img
+
+def distanza_B():   # troppo vicino: auto attaccate + X rossa
+    img = sfondo_blu(); _strada(img, 330, 600)
+    _auto_lato(img, P.ROSSO, 470, 465, 1.25); _auto_lato(img, (238, 238, 232), 860, 465, 1.25)
+    d = ImageDraw.Draw(img, 'RGBA'); cx, cy = 668, 465
+    for w, c in ((34, SCURO), (22, ROSSO)):
+        d.line([cx - 70, cy - 70, cx + 70, cy + 70], fill=c, width=w); d.line([cx - 70, cy + 70, cx + 70, cy - 70], fill=c, width=w)
+    testo_box(img, (TW / 2, 60), 'TROPPO VICINO?', 104, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo_piccolo(img); return img
+
+def distanza_C():   # sfida d'esame
+    img = sfondo_blu(); _strada(img, 400, 650)
+    _auto_lato(img, P.ROSSO, 300, 525, 1.1); _auto_lato(img, (238, 238, 232), 980, 525, 1.1); _freccia_h(img, 470, 810, 525)
+    testo_box(img, (TW / 2, 60), 'MAX 3 ERRORI', 110, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 220), 'CE LA FAI?', 96, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo_piccolo(img); return img
+
+# ---------- rotatoria dall'alto (5/12): stessa grafica e geometria del video ----------
+def _rot_scena(variante, auto, cx=-4.0, cy=-4.0, zoom=1.45):
+    import lungo_rotatoria as R
+    global _RSD
+    if '_RSD' not in globals(): _RSD = R.costruisci_maschera()[1]
+    base = R.sfondo(_RSD, variante)
+    cache = {}
+    for col, ref_da, ref_a, s, fr in auto:
+        A = R.Auto('x', col, R.riferimento(ref_da, ref_a)[0])
+        cxs = A.traj[:, 0] + R.C_OFF * np.cos(A.traj[:, 2]); cys = A.traj[:, 1] + R.C_OFF * np.sin(A.traj[:, 2])
+        i = int(np.argmin(np.hypot(cxs - s[0], cys - s[1]))); x, y, th, de, _ = A.traj[i]     # s = punto (m) dove sta il centro dell'auto
+        R.incolla(base, R.sprite(col, de, fr, cache), x, y, th)
+    px, py = R.w2s(cx, cy); w, h = 1280 / zoom, 720 / zoom
+    return base.crop((int(px - w / 2), int(py - h / 2), int(px + w / 2), int(py + h / 2))).resize((TW, TH), Image.LANCZOS), R, (px - w / 2, py - h / 2, zoom)
+
+def _rot_freccia(img, R, cam, punti, col=GIALLO, sp=34):
+    ox, oy, z = cam; pts = [((R.w2s(x, y)[0] - ox) * z, (R.w2s(x, y)[1] - oy) * z) for x, y in punti]
+    d = ImageDraw.Draw(img)
+    for w, c in ((sp + 16, SCURO), (sp, col)): d.line(pts[:-1], fill=c, width=w, joint='curve')
+    (x1, y1), (x2, y2) = pts[-3], pts[-1]; a = math.atan2(y2 - y1, x2 - x1); L = 80
+    for k, c in ((1.2, SCURO), (1.0, col)):
+        d.polygon([(x2 + math.cos(a) * 14 * k, y2 + math.sin(a) * 14 * k), (x2 - math.cos(a) * L * k + math.sin(a) * 52 * k, y2 - math.sin(a) * L * k - math.cos(a) * 52 * k),
+                   (x2 - math.cos(a) * L * k - math.sin(a) * 52 * k, y2 - math.sin(a) * L * k + math.cos(a) * 52 * k)], fill=c)
+
+def rotatoria_A():   # chi passa? rossa ferma al dare precedenza, blu nell'anello, freccia della rossa
+    img, R, cam = _rot_scena('precedenza', [(P.ROSSO, 'O', 'E', (-17.6, -2.4), False), ((64, 120, 196), 'N', 'S', (11.25 * math.cos(math.radians(163)), 11.25 * math.sin(math.radians(163))), False)], cx=-6.0, cy=-1.5, zoom=1.25)
+    ang = np.radians(np.linspace(205, 290, 30)); _rot_freccia(img, R, cam, [(-14.8, -2.6), (-12.5, -3.6)] + [(11.25 * math.cos(a), 11.25 * math.sin(a)) for a in ang])
+    etichetta(img, 'CHI PASSA?', 104, y=40); logo_piccolo(img); return img
+
+def rotatoria_B():   # senza dare precedenza: la blu si ferma, la rossa entra
+    img, R, cam = _rot_scena('destra', [(P.ROSSO, 'O', 'E', (11.25 * math.cos(math.radians(212)), 11.25 * math.sin(math.radians(212))), False), ((64, 120, 196), 'N', 'S', (11.25 * math.cos(math.radians(152)), 11.25 * math.sin(math.radians(152))), False)], cx=-6.0, cy=-1.5, zoom=1.25)
+    ang = np.radians(np.linspace(236, 300, 30)); _rot_freccia(img, R, cam, [(11.25 * math.cos(a), 11.25 * math.sin(a)) for a in ang])
+    etichetta(img, 'NON SEMPRE!', 104, y=40); logo_piccolo(img); return img
+
+def rotatoria_C():   # uscita con la freccia
+    img, R, cam = _rot_scena('precedenza', [(P.ROSSO, 'O', 'S', (11.25 * math.cos(math.radians(218)), 11.25 * math.sin(math.radians(218))), 'dx')], cx=-3.0, cy=-5.0, zoom=1.3)
+    ang = np.radians(np.linspace(234, 244, 6)); _rot_freccia(img, R, cam, [(11.25 * math.cos(a), 11.25 * math.sin(a)) for a in ang] + [(-4.3, -12.6), (-3.0, -15.0), (-2.4, -18.0), (-2.4, -21.0)])
+    etichetta(img, 'QUALE FRECCIA?', 104, y=40); logo_piccolo(img); return img
+
+GRUPPI = {'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):
