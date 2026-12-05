@@ -6,13 +6,16 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 
 ## Regole di partenza (28/11/2026, da ricerca e scelte di Khadim)
 - [confermata - Khadim] Miniature delle manovre: vista dall'alto, mai prospettiva 3/4; massimo 2–3 parole in etichetta rossa con testo grande; logo piccolo in basso a sinistra.
-- [confermata - Khadim] 2 video lunghi al giorno: 12:00 e 18:00.
+- [confermata - Khadim, 5/12] 1 SOLO video lungo al giorno, alle 07:00 (Europe/Rome); gli Shorts (3 al giorno) li fa un'altra attivita'. (Prima: 2 lunghi al giorno alle 12:00 e 18:00.)
 - [confermata - Khadim, 30/11] DURATA: minimo assoluto 8:00, obiettivo 8-12 minuti. Misura con ffprobe prima di pubblicare: se un video dura meno di 8:00 NON si pubblica, si allunga il contenuto (più domande, più esempi, più casi), mai rallentando la voce o aggiungendo pause vuote.
 - [ipotesi - ricerca 28/11] I video "tutto in uno" (60/100 segnali, simulazione completa d'esame) battono di molto la media dei canali (fino a 58x).
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
-## Dati dei nostri video (aggiornato 4/12)
+## Dati dei nostri video (aggiornato 5/12)
+- 5/12 pomeriggio: Tutti i parcheggi 23 views in ~2 giorni (1 like) = miglior lungo, il doppio di Fermata e sosta (11 a ~2 g) e del quiz precedenza (11 a 5 g); limiti 4 (5 g), Parcheggio a S 6 (6 g). Nuovo Short 'Rotatoria: chi ha la precedenza?' 119 views appena uscito.
+- [ipotesi - 5/12] Le manovre animate dall'alto partono meglio dei quiz sui lunghi (23 contro 11 a ~2 giorni). 1 caso su 3: da rivedere a 7 giorni (10/12) con la rotatoria del 6/12.
+- 5/12: con 1 lungo al giorno, la rotatoria (gia' pronta, senza voce) esce il 6/12 alle 07:00 e il quiz distanza di sicurezza il 7/12 alle 07:00. Il giro del 5/12 non prepara nuovi video: manca solo la voce.
 - 5/12: video del 5/12 non pubblicati (manca la voce, nessuna risposta entro le 10:30): riproposti per il 6/12 negli stessi slot. Esperimenti spostati al 6/12.
 - 4/12: lunghi ancora bassi: Fermata e sosta 10 views a 1 giorno, Tutti i parcheggi 5 a 1 giorno, quiz precedenza 8 a 4 giorni, limiti 3 a 4 giorni, Parcheggio a S 4 a 5 giorni. Shorts stabili 1.300-3.600 (Rotatoria freccia 3.600). Primi esiti degli esperimenti dal 7/12.
 - [ipotesi - 4/12] Gli argomenti dei 2 Shorts migliori diventano i lunghi del 5/12 (distanza di sicurezza alle 12, rotatoria alle 18): se battono la mediana dei lunghi a 7 giorni, la regola "argomento degli Shorts migliori = lungo" passa a 1 caso su 3.
