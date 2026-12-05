@@ -13,6 +13,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
 ## Dati dei nostri video (aggiornato 4/12)
+- 5/12: video del 5/12 non pubblicati (manca la voce, nessuna risposta entro le 10:30): riproposti per il 6/12 negli stessi slot. Esperimenti spostati al 6/12.
 - 4/12: lunghi ancora bassi: Fermata e sosta 10 views a 1 giorno, Tutti i parcheggi 5 a 1 giorno, quiz precedenza 8 a 4 giorni, limiti 3 a 4 giorni, Parcheggio a S 4 a 5 giorni. Shorts stabili 1.300-3.600 (Rotatoria freccia 3.600). Primi esiti degli esperimenti dal 7/12.
 - [ipotesi - 4/12] Gli argomenti dei 2 Shorts migliori diventano i lunghi del 5/12 (distanza di sicurezza alle 12, rotatoria alle 18): se battono la mediana dei lunghi a 7 giorni, la regola "argomento degli Shorts migliori = lungo" passa a 1 caso su 3.
 - [regola di verifica - 4/12] Rotatoria: oggi (CdS art. 145 + quiz ministeriali) con DARE PRECEDENZA passa chi e' nell'anello; SENZA segnale vale la precedenza a destra, quindi passa chi entra. La stampa (motor1, quifinanza) dice che la bozza del nuovo Codice inverte la regola, ma il MIT non lo scrive nei suoi documenti e il Codice non e' in vigore: nei video si dice solo "approvato in CdM il 13/10/2026, non in vigore". Rivedere quando esce in Gazzetta Ufficiale.

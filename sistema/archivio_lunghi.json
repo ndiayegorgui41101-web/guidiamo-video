@@ -260,24 +260,26 @@
    "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce); pubblicato il 3/12 alle 21:00 (anticipato da Khadim): esito a 7 giorni il 10/12"
   },
   {
-   "video": "2026-12-05 12:00",
+   "video": "2026-12-06 12:00",
    "formato": "Quiz / simulazione esame",
    "variabile": "leva del titolo",
    "base": "schema 'tutto il quiz ... in N minuti' (Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti)",
    "prova": "curiosita' su un numero vero del quiz, in forma di domanda (Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026)",
    "ipotesi": "una domanda concreta a cui lo spettatore vuole rispondere porta piu' click della promessa 'tutto in N minuti'",
    "esito": null,
-   "views_7g": null
+   "views_7g": null,
+   "nota": "rimandato dal 5/12 (manca la voce)"
   },
   {
-   "video": "2026-12-05 18:00",
+   "video": "2026-12-06 18:00",
    "formato": "Rotatorie e incroci",
    "variabile": "formato",
    "base": "solo animazione dall'alto (come Tutti i parcheggi)",
    "prova": "animazione dall'alto (5 min) + quiz finale di 12 domande ministeriali (4 min) nello stesso video",
    "ipotesi": "il quiz finale tiene le persone fino alla fine e porta commenti con il punteggio",
    "esito": null,
-   "views_7g": null
+   "views_7g": null,
+   "nota": "rimandato dal 5/12 (manca la voce)"
   }
  ],
  "richieste_khadim": [
@@ -345,19 +347,32 @@
     "video/2026-12-03_1800_lungo.mp4"
    ],
    "recuperato": "rinominati in video/2026-12-04_*: riproposti per il 4/12 (stessi slot), servono ancora la voce"
+  },
+  {
+   "data": "2026-12-05",
+   "video": [
+    "12:00 quiz distanza di sicurezza",
+    "18:00 rotatoria dall'alto + quiz"
+   ],
+   "motivo": "manca la voce (chiave Lumenon assente, Khadim non ha risposto entro le 10:30): un video senza voce non si pubblica",
+   "file": [
+    "video/2026-12-05_1200_lungo.mp4",
+    "video/2026-12-05_1800_lungo.mp4"
+   ],
+   "recuperato": "rinominati in video/2026-12-06_*: riproposti per il 6/12 (stessi slot), servono ancora la voce"
   }
  ],
  "preparati": [
   {
-   "data": "2026-12-05",
+   "data": "2026-12-06",
    "ora": "12:00",
    "formato": "Quiz / simulazione esame",
    "argomento": "distanza di sicurezza (29 domande ministeriali)",
-   "file": "video/2026-12-05_1200_lungo.mp4",
+   "file": "video/2026-12-06_1200_lungo.mp4",
    "miniature": [
-    "video/2026-12-05_1200_lungo_A.jpg",
-    "video/2026-12-05_1200_lungo_B.jpg",
-    "video/2026-12-05_1200_lungo_C.jpg"
+    "video/2026-12-06_1200_lungo_A.jpg",
+    "video/2026-12-06_1200_lungo_B.jpg",
+    "video/2026-12-06_1200_lungo_C.jpg"
    ],
    "titolo": "Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026",
    "titoli_scartati": [
@@ -385,15 +400,15 @@
    "esperimento": "leva del titolo (vedi esperimenti)"
   },
   {
-   "data": "2026-12-05",
+   "data": "2026-12-06",
    "ora": "18:00",
    "formato": "Rotatorie e incroci",
    "argomento": "rotatoria dall'alto: precedenza con/senza dare precedenza, uscite, errori + quiz finale 12 domande",
-   "file": "video/2026-12-05_1800_lungo.mp4",
+   "file": "video/2026-12-06_1800_lungo.mp4",
    "miniature": [
-    "video/2026-12-05_1800_lungo_A.jpg",
-    "video/2026-12-05_1800_lungo_B.jpg",
-    "video/2026-12-05_1800_lungo_C.jpg"
+    "video/2026-12-06_1800_lungo_A.jpg",
+    "video/2026-12-06_1800_lungo_B.jpg",
+    "video/2026-12-06_1800_lungo_C.jpg"
    ],
    "titolo": "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti",
    "titoli_scartati": [
