@@ -204,6 +204,84 @@
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views"
+  },
+  {
+   "data": "2026-12-06",
+   "ora": "20:00",
+   "formato": "Rotatorie e incroci",
+   "argomento": "rotatoria dall'alto: precedenza con/senza dare precedenza, uscite, errori + quiz finale 12 domande",
+   "file": "video/2026-12-06_2000_lungo.mp4",
+   "miniature": [
+    "video/2026-12-06_0700_lungo_A.jpg",
+    "video/2026-12-06_0700_lungo_B.jpg",
+    "video/2026-12-06_0700_lungo_C.jpg"
+   ],
+   "titolo": "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti",
+   "titoli_scartati": [
+    "Rotatoria: chi ha la precedenza? Spiegata dall'alto",
+    "Precedenza in rotatoria: la trappola del quiz patente 2026"
+   ],
+   "leva_titolo": "tutto in uno + minuti (schema scelto da Khadim); i minuti vanno confermati con ffprobe dopo la voce",
+   "miniatura": "A - CHI PASSA? dall'alto, rossa al dare precedenza, blu nell'anello, freccia",
+   "descrizione": "Rotatoria spiegata dall'alto: chi ha la precedenza quando c'è il segnale dare precedenza e quando non c'è, come si esce con la freccia a destra e gli errori da evitare. Tutto animato con auto che restano nella loro corsia, e alla fine un quiz con 12 domande dei quiz ministeriali per la patente B.\n\nCapitoli\n00:00 Chi passa per primo?\n00:19 Il segnale ROTATORIA\n00:51 Con DARE PRECEDENZA\n01:27 Senza dare precedenza: precedenza a destra\n01:56 La trappola del quiz\n02:19 Riassunto\n02:31 Nuovo Codice della Strada\n02:48 Le uscite e la freccia\n04:08 Gli errori da evitare\n04:59 Quiz finale: 12 domande ministeriali\n\nFonti: quiz ministeriali patente B (circolazione rotatoria, obbligo di precedenza, indicatori di direzione); Codice della Strada art. 145; MIT, 13/10/2026: nuovo Codice della Strada approvato in Consiglio dei ministri, non ancora in vigore.\n\n#rotatoria #precedenza #patenteb #quizpatente #codicedellastrada #esamepatente #guidiamo",
+   "tags": [
+    "rotatoria",
+    "precedenza in rotatoria",
+    "rotatoria precedenza",
+    "come si esce dalla rotatoria",
+    "freccia in rotatoria",
+    "quiz patente",
+    "patente b",
+    "codice della strada",
+    "esame patente",
+    "dare precedenza"
+   ],
+   "durata_s_senza_voce": 565.7,
+   "voce": false,
+   "generatore": "sistema/lungo_rotatoria.py + quiz_2026-12-05_1800.json + unisci_video.py",
+   "esperimento": "formato animazione + quiz finale (vedi esperimenti)",
+   "nota": "voce generata il 6/12 dalla chat con Khadim (nel giro automatico mancava LUMENON_API_KEY)",
+   "durata_min": 9.5,
+   "metricool_uuid": "8539767347384239779"
+  },
+  {
+   "data": "2026-12-07",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "distanza di sicurezza (29 domande ministeriali)",
+   "file": "video/2026-12-07_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-07_0700_lungo_A.jpg",
+    "video/2026-12-07_0700_lungo_B.jpg",
+    "video/2026-12-07_0700_lungo_C.jpg"
+   ],
+   "titolo": "Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026",
+   "titoli_scartati": [
+    "Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti",
+    "Distanza di sicurezza: quanta strada fai in 1 secondo a 50 km/h"
+   ],
+   "leva_titolo": "curiosita' su un numero vero (esperimento)",
+   "miniatura": "A - QUIZ PATENTE B, due auto dall'alto, ? METRI, 50 km/h",
+   "descrizione": "Quiz patente B 2026 sulla distanza di sicurezza: 29 domande dei quiz ministeriali, vero o falso, con la spiegazione di ogni risposta. Quanti metri fai in un secondo, come cambia la frenata con la velocità e i casi speciali, come la sgombraneve. Come all'esame, massimo 3 errori: conta i tuoi.\n\nCapitoli\n00:00 Come funziona la sfida\n00:17 Cos'è la distanza di sicurezza\n01:43 Da cosa dipende\n04:00 Quanti metri in un secondo\n05:49 Reazione, frenata, arresto\n08:36 Casi speciali\n\nFonti: domande dei quiz ministeriali per la patente B (vero/falso, argomento Distanza di sicurezza).\n\n#quizpatente #patenteb #distanzadisicurezza #esamepatente #codicedellastrada #patente2026 #guidiamo",
+   "tags": [
+    "quiz patente",
+    "quiz patente b",
+    "distanza di sicurezza",
+    "quiz patente 2026",
+    "esame patente",
+    "spazio di frenata",
+    "spazio di arresto",
+    "codice della strada",
+    "patente b",
+    "teoria patente"
+   ],
+   "durata_s_senza_voce": 687.6,
+   "voce": false,
+   "quiz_json": "sistema/quiz_2026-12-05_1200.json",
+   "esperimento": "leva del titolo (vedi esperimenti)",
+   "nota": "voce generata il 6/12 dalla chat con Khadim (nel giro automatico mancava LUMENON_API_KEY)",
+   "durata_min": 11.4,
+   "metricool_uuid": "4353226226673273137"
   }
  ],
  "cosa_funziona": {
@@ -363,7 +441,8 @@
     "video/2026-12-05_1200_lungo.mp4",
     "video/2026-12-05_1800_lungo.mp4"
    ],
-   "recuperato": "rinominati in video/2026-12-06_*: riproposti per il 6/12 (stessi slot), servono ancora la voce"
+   "recuperato": "rinominati in video/2026-12-06_*: riproposti per il 6/12 (stessi slot), servono ancora la voce",
+   "recuperato_finale": "6/12: rotatoria pubblicata il 6/12 alle 20:00, quiz distanza il 7/12 alle 07:00, entrambi con la voce"
   },
   {
    "data": "2026-12-06",
@@ -374,85 +453,11 @@
    "file": [
     "video/2026-12-06_0700_lungo.mp4"
    ],
-   "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce); 6/12 pomeriggio: ancora senza voce, la coda e' rotatoria + quiz distanza (7/12 07:00)"
+   "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce); 6/12 pomeriggio: ancora senza voce, la coda e' rotatoria + quiz distanza (7/12 07:00)",
+   "recuperato_finale": "6/12: rotatoria pubblicata il 6/12 alle 20:00, quiz distanza il 7/12 alle 07:00, entrambi con la voce"
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-06",
-   "ora": "07:00",
-   "formato": "Rotatorie e incroci",
-   "argomento": "rotatoria dall'alto: precedenza con/senza dare precedenza, uscite, errori + quiz finale 12 domande",
-   "file": "video/2026-12-06_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-06_0700_lungo_A.jpg",
-    "video/2026-12-06_0700_lungo_B.jpg",
-    "video/2026-12-06_0700_lungo_C.jpg"
-   ],
-   "titolo": "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti",
-   "titoli_scartati": [
-    "Rotatoria: chi ha la precedenza? Spiegata dall'alto",
-    "Precedenza in rotatoria: la trappola del quiz patente 2026"
-   ],
-   "leva_titolo": "tutto in uno + minuti (schema scelto da Khadim); i minuti vanno confermati con ffprobe dopo la voce",
-   "miniatura": "A - CHI PASSA? dall'alto, rossa al dare precedenza, blu nell'anello, freccia",
-   "descrizione": "Rotatoria spiegata dall'alto: chi ha la precedenza quando c'è il segnale dare precedenza e quando non c'è, come si esce con la freccia a destra e gli errori da evitare. Tutto animato con auto che restano nella loro corsia, e alla fine un quiz con 12 domande dei quiz ministeriali per la patente B.\n\nCapitoli\n00:00 Chi passa per primo?\n00:19 Il segnale ROTATORIA\n00:51 Con DARE PRECEDENZA\n01:27 Senza dare precedenza: precedenza a destra\n01:56 La trappola del quiz\n02:19 Riassunto\n02:31 Nuovo Codice della Strada\n02:48 Le uscite e la freccia\n04:08 Gli errori da evitare\n04:59 Quiz finale: 12 domande ministeriali\n\nFonti: quiz ministeriali patente B (circolazione rotatoria, obbligo di precedenza, indicatori di direzione); Codice della Strada art. 145; MIT, 13/10/2026: nuovo Codice della Strada approvato in Consiglio dei ministri, non ancora in vigore.\n\n#rotatoria #precedenza #patenteb #quizpatente #codicedellastrada #esamepatente #guidiamo",
-   "tags": [
-    "rotatoria",
-    "precedenza in rotatoria",
-    "rotatoria precedenza",
-    "come si esce dalla rotatoria",
-    "freccia in rotatoria",
-    "quiz patente",
-    "patente b",
-    "codice della strada",
-    "esame patente",
-    "dare precedenza"
-   ],
-   "durata_s_senza_voce": 565.7,
-   "voce": false,
-   "generatore": "sistema/lungo_rotatoria.py + quiz_2026-12-05_1800.json + unisci_video.py",
-   "esperimento": "formato animazione + quiz finale (vedi esperimenti)",
-   "nota": "5/12: Khadim passa a 1 solo lungo al giorno alle 07:00: questo (rotatoria) esce il 6/12 alle 07:00. Serve ancora la voce (chiave Lumenon)."
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "07:00",
-   "formato": "Quiz / simulazione esame",
-   "argomento": "distanza di sicurezza (29 domande ministeriali)",
-   "file": "video/2026-12-07_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-07_0700_lungo_A.jpg",
-    "video/2026-12-07_0700_lungo_B.jpg",
-    "video/2026-12-07_0700_lungo_C.jpg"
-   ],
-   "titolo": "Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026",
-   "titoli_scartati": [
-    "Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti",
-    "Distanza di sicurezza: quanta strada fai in 1 secondo a 50 km/h"
-   ],
-   "leva_titolo": "curiosita' su un numero vero (esperimento)",
-   "miniatura": "A - QUIZ PATENTE B, due auto dall'alto, ? METRI, 50 km/h",
-   "descrizione": "Quiz patente B 2026 sulla distanza di sicurezza: 29 domande dei quiz ministeriali, vero o falso, con la spiegazione di ogni risposta. Quanti metri fai in un secondo, come cambia la frenata con la velocità e i casi speciali, come la sgombraneve. Come all'esame, massimo 3 errori: conta i tuoi.\n\nCapitoli\n00:00 Come funziona la sfida\n00:17 Cos'è la distanza di sicurezza\n01:43 Da cosa dipende\n04:00 Quanti metri in un secondo\n05:49 Reazione, frenata, arresto\n08:36 Casi speciali\n\nFonti: domande dei quiz ministeriali per la patente B (vero/falso, argomento Distanza di sicurezza).\n\n#quizpatente #patenteb #distanzadisicurezza #esamepatente #codicedellastrada #patente2026 #guidiamo",
-   "tags": [
-    "quiz patente",
-    "quiz patente b",
-    "distanza di sicurezza",
-    "quiz patente 2026",
-    "esame patente",
-    "spazio di frenata",
-    "spazio di arresto",
-    "codice della strada",
-    "patente b",
-    "teoria patente"
-   ],
-   "durata_s_senza_voce": 687.6,
-   "voce": false,
-   "quiz_json": "sistema/quiz_2026-12-05_1200.json",
-   "esperimento": "leva del titolo (vedi esperimenti)",
-   "nota": "5/12: con 1 solo lungo al giorno, il quiz distanza di sicurezza passa al 7/12 alle 07:00 (gia' pronto, serve la voce)."
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",
