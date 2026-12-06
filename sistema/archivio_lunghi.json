@@ -363,6 +363,17 @@
     "video/2026-12-05_1800_lungo.mp4"
    ],
    "recuperato": "rinominati in video/2026-12-06_*: riproposti per il 6/12 (stessi slot), servono ancora la voce"
+  },
+  {
+   "data": "2026-12-06",
+   "video": [
+    "07:00 rotatoria dall'alto + quiz"
+   ],
+   "motivo": "manca la voce (nessuna chiave Lumenon, Khadim non ha risposto entro le 06:30): un video senza voce non si pubblica",
+   "file": [
+    "video/2026-12-06_0700_lungo.mp4"
+   ],
+   "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce)"
   }
  ],
  "preparati": [
