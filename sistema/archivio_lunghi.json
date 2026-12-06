@@ -131,7 +131,7 @@
    "like": null,
    "commenti": null,
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
-   "views_note": "5/12 5 g: 11 views"
+   "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views"
   },
   {
    "data": "2026-11-30",
@@ -156,7 +156,7 @@
    "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)",
    "titolo_su_youtube": "Tutti i limiti e le multe in 9 minuti",
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
-   "views_note": "5/12 5 g: 4 views"
+   "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views"
   },
   {
    "data": "2026-12-03",
@@ -174,14 +174,14 @@
    "metricool_uuid": "1388178005883634944",
    "link": "https://www.youtube.com/watch?v=M_F2pT3WrIw",
    "views_1g": 10,
-   "views_3g": null,
+   "views_3g": 12,
    "views_7g": null,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
-   "views_note": "5/12 ~2 g: 11 views"
+   "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views"
   },
   {
    "data": "2026-12-03",
@@ -196,18 +196,18 @@
    "metricool_uuid": "-2080970402752806252",
    "link": "https://www.youtube.com/watch?v=I6XnL__IuKY",
    "views_1g": 5,
-   "views_3g": null,
+   "views_3g": 45,
    "views_7g": null,
    "views_30g": null,
    "like": 1,
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
-   "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili)"
+   "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views"
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-05",
+  "aggiornato": "2026-12-06",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -215,7 +215,8 @@
    "2/12: views invariate (quiz precedenza 8, limiti 3, Parcheggio a S 2 a 3 giorni). Like/commenti ancora non leggibili (yt-dlp bloccato). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS. Terzo giorno senza chiave Lumenon: video del 2/12 riproposti per il 3/12.",
    "3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale invece fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Il pubblico c'e': i lunghi non vengono ancora spinti. Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12.",
    "4/12: lunghi a 1-5 giorni: Fermata e sosta 10 views (1 g), Tutti i parcheggi 5 (1 g), quiz precedenza 8 (4 g), limiti 3 (4 g), Parcheggio a S 4 (5 g). Shorts 1.300-3.600 (rotatoria freccia 3.600 il migliore). Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS in vigore (nuovo Codice approvato in CdM il 13/10/2026, non in vigore).",
-   "5/12: Tutti i parcheggi sale a 23 views in ~2 giorni (1 like): il miglior lungo finora, 2x Fermata e sosta (11) e il quiz precedenza (11 a 5 g); limiti 4, Parcheggio a S 6. Le manovre dall'alto (formato degli Shorts migliori) partono meglio dei quiz. Shorts: nuovo 'Rotatoria: chi ha la precedenza?' 119 views appena uscito; gli altri 1.300-3.600. Nessun esperimento a 7 giorni (primi esiti 7/12). Like/commenti ancora quasi tutti bloccati. Da oggi 1 solo lungo al giorno alle 07:00 (Khadim): rotatoria 6/12, quiz distanza 7/12, entrambi senza voce."
+   "5/12: Tutti i parcheggi sale a 23 views in ~2 giorni (1 like): il miglior lungo finora, 2x Fermata e sosta (11) e il quiz precedenza (11 a 5 g); limiti 4, Parcheggio a S 6. Le manovre dall'alto (formato degli Shorts migliori) partono meglio dei quiz. Shorts: nuovo 'Rotatoria: chi ha la precedenza?' 119 views appena uscito; gli altri 1.300-3.600. Nessun esperimento a 7 giorni (primi esiti 7/12). Like/commenti ancora quasi tutti bloccati. Da oggi 1 solo lungo al giorno alle 07:00 (Khadim): rotatoria 6/12, quiz distanza 7/12, entrambi senza voce.",
+   "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico."
   ],
   "pesi_formati": {}
  },
@@ -373,7 +374,7 @@
    "file": [
     "video/2026-12-06_0700_lungo.mp4"
    ],
-   "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce)"
+   "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce); 6/12 pomeriggio: ancora senza voce, la coda e' rotatoria + quiz distanza (7/12 07:00)"
   }
  ],
  "preparati": [

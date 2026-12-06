@@ -12,6 +12,11 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
+## Dati dei nostri video (aggiornato 6/12)
+- 6/12: Tutti i parcheggi 45 views a ~3 giorni (23 ieri): il lungo migliore, quasi 4 volte Fermata e sosta (12 a ~3 g) e quiz precedenza (13 a 6 g); limiti 9 e Parcheggio a S 9 a 6-7 giorni. Shorts 1.300-3.700. Like/commenti ancora bloccati da YouTube.
+- [ipotesi rafforzata - 6/12] Le manovre animate dall'alto rendono molto piu' dei quiz sui lunghi: 45 contro 12-13 a parita' di giorni. Resta 1 caso (serve la rotatoria e un'altra manovra per arrivare a 3): quando torna la voce, dare priorita' ai lunghi con animazione dall'alto.
+- 6/12: per il 7/12 07:00 c'e' gia' il quiz distanza pronto (senza voce): il giro del 6/12 non prepara un altro video. Coda senza voce: rotatoria + quiz distanza. Sesto giorno senza LUMENON_API_KEY nel giro automatico.
+
 ## Dati dei nostri video (aggiornato 5/12)
 - 5/12 pomeriggio: Tutti i parcheggi 23 views in ~2 giorni (1 like) = miglior lungo, il doppio di Fermata e sosta (11 a ~2 g) e del quiz precedenza (11 a 5 g); limiti 4 (5 g), Parcheggio a S 6 (6 g). Nuovo Short 'Rotatoria: chi ha la precedenza?' 119 views appena uscito.
 - [ipotesi - 5/12] Le manovre animate dall'alto partono meglio dei quiz sui lunghi (23 contro 11 a ~2 giorni). 1 caso su 3: da rivedere a 7 giorni (10/12) con la rotatoria del 6/12.
