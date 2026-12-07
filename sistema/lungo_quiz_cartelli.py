@@ -2,7 +2,7 @@
 Uso: python3 lungo_quiz_cartelli.py out.mp4 [--quiz quiz.json] [--senza-voce]
 quiz.json: {"titolo": "QUIZ CARTELLI", "sottotitolo": "...", "intro": voce, "outro": voce, "domande": [
   {"segnale": tipo di segnali.ELENCO o null, "valore": 50 (solo limite), "testo": "...", "voce_q": "...", "giusta": true/false,
-   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria", "kmh": 50, "etichetta": "..."} o assente}]}
+   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria"|"immagine" (con "file", "centro", "zoom"), "kmh": 50, "etichetta": "..."} o assente}]}
 Versione "spiegata": un elemento con "tipo": "spiega" e' una scheda senza timer (segnale, "nome" come titolo, "spiega" come testo,
 "voce_q" come voce, "extra": [[tipo, valore, "ETICHETTA"], ...] cartelli piccoli in basso); "capitolo": "..." su un elemento apre un capitolo.
 --tempi tempi.json salva l'inizio di ogni capitolo (per i capitoli della descrizione)."""
@@ -133,6 +133,16 @@ def figura(fg):
         global _ROT
         if '_ROT' not in globals() or _ROT is None: _ROT = R.costruisci_maschera()[1]
         sf = R.sfondo(_ROT, fg.get('variante', 'precedenza')).crop((W / 2 - 700, H / 2 - 470, W / 2 + 700, H / 2 + 470)).resize((860, 578), Image.LANCZOS)
+        mk = Image.new('L', sf.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, sf.width - 1, sf.height - 1], 30, fill=255)
+        im.paste(sf, (20, 21), mk)
+        if fg.get('etichetta'):
+            tw = d.textlength(fg['etichetta'], font=F_SM)
+            d.rounded_rectangle([450 - tw / 2 - 24, 530, 450 + tw / 2 + 24, 600], 20, fill=GIALLO); d.text((450, 565), fg['etichetta'], font=F_SM, fill=SCURO, anchor='mm')
+    elif tipo == 'immagine':                 # fotogramma di un video lungo (es. --figure di lungo_uscita_stretto.py)
+        src = Image.open(fg['file']).convert('RGB'); cx, cy = fg.get('centro', (src.width / 2, src.height / 2)); z = fg.get('zoom', 1.0)
+        w2, h2 = 700 / z, 470 / z
+        cx = min(max(cx, w2), src.width - w2); cy = min(max(cy, h2), src.height - h2)      # il ritaglio resta dentro il fotogramma (niente bande nere)
+        sf = src.crop((int(cx - w2), int(cy - h2), int(cx + w2), int(cy + h2))).resize((860, 578), Image.LANCZOS)
         mk = Image.new('L', sf.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, sf.width - 1, sf.height - 1], 30, fill=255)
         im.paste(sf, (20, 21), mk)
         if fg.get('etichetta'):

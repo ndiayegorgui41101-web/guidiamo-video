@@ -1,0 +1,292 @@
+{
+ "titolo": "QUIZ: USCIRE DAL PARCHEGGIO",
+ "capitolo_intro": "Quiz finale: 14 domande ministeriali",
+ "sottotitolo": "14 domande dei quiz ministeriali",
+ "segnali_intro": [],
+ "intro": "Quattordici domande dei quiz ministeriali. Quattro secondi per ognuna. Conta i tuoi errori.",
+ "outro": "Ricorda: freccia sempre, specchietti e angolo cieco, e precedenza a chi passa, anche alle bici. In retromarcia, precedenza a tutti, e piano. Quante ne hai indovinate? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende immettersi nel flusso della circolazione deve assicurarsi di poter effettuare la manovra senza creare pericolo o intralcio agli altri utenti della strada",
+   "voce_q": "Domanda uno. Vero o falso? Chi vuole immettersi nel flusso della circolazione deve assicurarsi di poter fare la manovra senza creare pericolo o intralcio agli altri.",
+   "giusta": true,
+   "nome": "SENZA PERICOLO NÉ INTRALCIO",
+   "spiega": "Prima ti assicuri, poi parti.",
+   "voce_r": "Vero. Prima di uscire ti assicuri di non creare pericolo o intralcio a nessuno.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/0",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende immettersi nel flusso della circolazione deve azionare l'indicatore di direzione per segnalare con sufficiente anticipo l' intenzione di effettuare tale manovra",
+   "voce_q": "Domanda due. Vero o falso? Chi vuole immettersi nel flusso della circolazione deve azionare la freccia con sufficiente anticipo.",
+   "giusta": true,
+   "nome": "FRECCIA IN ANTICIPO",
+   "spiega": "Prima la freccia, poi la manovra.",
+   "voce_r": "Vero. La freccia si mette con sufficiente anticipo, prima di muoversi.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/2",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0,
+    "etichetta": "FRECCIA A SINISTRA"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende immettersi nel flusso della circolazione può evitare di azionare l'indicatore di direzione se non sopraggiungono altri veicoli",
+   "voce_q": "Domanda tre. Vero o falso? Chi vuole immettersi nel flusso della circolazione può non mettere la freccia, se non arriva nessuno.",
+   "giusta": false,
+   "nome": "LA FRECCIA SI METTE SEMPRE",
+   "spiega": "Anche se la strada sembra vuota.",
+   "voce_r": "Falso. La freccia si mette sempre, anche se sembra che non arrivi nessuno.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/4",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende immettersi nel flusso della circolazione deve dare la precedenza ai veicoli in transito",
+   "voce_q": "Domanda quattro. Vero o falso? Il conducente che intende immettersi nel flusso della circolazione deve dare la precedenza ai veicoli in transito.",
+   "giusta": true,
+   "nome": "PRECEDENZA A CHI PASSA",
+   "spiega": "Chi è già in strada passa prima.",
+   "voce_r": "Vero. Chi esce dal parcheggio dà la precedenza a chi sta già passando.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/3",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende immettersi nel flusso della circolazione deve dare la precedenza ai veicoli in transito solo in presenza di apposito segnale",
+   "voce_q": "Domanda cinque. Vero o falso? Chi vuole immettersi nel flusso della circolazione deve dare la precedenza ai veicoli in transito solo se c'è un apposito segnale.",
+   "giusta": false,
+   "nome": "SERVE UN CARTELLO? NO",
+   "spiega": "La precedenza si dà sempre.",
+   "voce_r": "Falso. Non serve nessun cartello: la precedenza a chi passa si dà sempre.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/5",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che si immette nel flusso della circolazione deve dare la precedenza ai veicoli in transito ad eccezione delle biciclette",
+   "voce_q": "Domanda sei. Vero o falso? Chi si immette nel flusso della circolazione deve dare la precedenza ai veicoli in transito, tranne alle biciclette.",
+   "giusta": false,
+   "nome": "ANCHE ALLE BICI",
+   "spiega": "La bicicletta è un veicolo.",
+   "voce_r": "Falso. La precedenza si dà anche alle biciclette.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/immissione-flusso-della-circolazione/6",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che parte dal margine della carreggiata e si immette nel flusso della circolazione deve accertarsi che la strada sia libera, guardando anche negli specchietti retrovisori",
+   "voce_q": "Domanda sette. Vero o falso? Chi parte dal margine della carreggiata deve accertarsi che la strada sia libera, guardando anche negli specchietti.",
+   "giusta": true,
+   "nome": "GUARDA NEGLI SPECCHIETTI",
+   "spiega": "Prima di partire, controlla.",
+   "voce_r": "Vero. Prima di partire controlli che la strada sia libera, anche negli specchietti.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/partenza-margine-della-carreggiata/3",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Prima di immettere il veicolo nel flusso della circolazione, è necessario controllare lo specchio retrovisore laterale sinistro nonché verificare con un controllo visivo diretto che la strada sia sufficientemente libera dietro e a fianco del veicolo",
+   "voce_q": "Domanda otto. Vero o falso? Prima di immettersi nel flusso della circolazione bisogna controllare lo specchietto sinistro e anche guardare direttamente dietro e a fianco.",
+   "giusta": true,
+   "nome": "SPECCHIETTO + GIRATI",
+   "spiega": "Così copri l'angolo cieco.",
+   "voce_r": "Vero. Specchietto sinistro e poi un'occhiata diretta: così vedi anche l'angolo cieco.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/Posizione-degli-specchi-retrovisori/8",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0,
+    "etichetta": "ANGOLO CIECO"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che parte dal margine della carreggiata e si immette nel flusso della circolazione può allacciare la cintura di sicurezza dopo avere concluso tale manovra",
+   "voce_q": "Domanda nove. Vero o falso? Chi parte dal margine della carreggiata può allacciare la cintura dopo aver finito la manovra.",
+   "giusta": false,
+   "nome": "CINTURA PRIMA DI PARTIRE",
+   "spiega": "Si allaccia prima, non dopo.",
+   "voce_r": "Falso. La cintura si allaccia prima di partire, non a manovra finita.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/partenza-margine-della-carreggiata/4",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "E' obbligatorio dare la precedenza a tutti i veicoli quando si effettua la retromarcia",
+   "voce_q": "Domanda dieci. Vero o falso? È obbligatorio dare la precedenza a tutti i veicoli quando si fa la retromarcia.",
+   "giusta": true,
+   "nome": "IN RETRO: PRECEDENZA A TUTTI",
+   "spiega": "Da destra e da sinistra.",
+   "voce_r": "Vero. In retromarcia dai la precedenza a tutti.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/obbligo-precedenza/3",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/retro_pettine.png",
+    "centro": [
+     855,
+     286
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "L’uso degli indicatori di direzione è necessario quando si effettuano manovre di retromarcia",
+   "voce_q": "Domanda undici. Vero o falso? L'uso della freccia è necessario quando si fa retromarcia.",
+   "giusta": true,
+   "nome": "FRECCIA ANCHE IN RETRO",
+   "spiega": "Gli altri devono capire cosa fai.",
+   "voce_r": "Vero. La freccia serve anche in retromarcia.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/necessita-utilizzo-indicatori-direzione/4",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/retro_pettine.png",
+    "centro": [
+     855,
+     286
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Durante una manovra di parcheggio in retromarcia, non è necessario utilizzare gli specchi retrovisori se il veicolo è dotato di sensori di parcheggio",
+   "voce_q": "Domanda dodici. Vero o falso? Durante un parcheggio in retromarcia, gli specchietti non servono se l'auto ha i sensori di parcheggio.",
+   "giusta": false,
+   "nome": "I SENSORI NON BASTANO",
+   "spiega": "Gli specchietti servono sempre.",
+   "voce_r": "Falso. I sensori aiutano, ma gli specchietti si usano sempre.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/utilizzo-specchi-retrovisori/18",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/retro_pettine.png",
+    "centro": [
+     855,
+     286
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Uscendo con un veicolo da una proprietà privata, bisogna procedere lentamente, specie se in retromarcia",
+   "voce_q": "Domanda tredici. Vero o falso? Uscendo con un veicolo da una proprietà privata, bisogna procedere lentamente, specie se in retromarcia.",
+   "giusta": true,
+   "nome": "PIANO, SOPRATTUTTO IN RETRO",
+   "spiega": "Vedi poco: vai a passo d'uomo.",
+   "voce_r": "Vero. Si esce piano, soprattutto in retromarcia.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/proprieta-privata/5",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/retro_pettine.png",
+    "centro": [
+     855,
+     286
+    ],
+    "zoom": 1.0
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il mancato rispetto delle norme prescritte per immettersi nel flusso della circolazione comporta, tra l'altro, la perdita di punti dalla patente",
+   "voce_q": "Domanda quattordici. Vero o falso? Non rispettare le norme per immettersi nel flusso della circolazione comporta, tra l'altro, la perdita di punti dalla patente.",
+   "giusta": true,
+   "nome": "SI PERDONO PUNTI",
+   "spiega": "Non solo una multa.",
+   "voce_r": "Vero. Oltre alla multa, si perdono punti dalla patente.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/mancato-rispetto-delle-norme/0",
+   "figura": {
+    "tipo": "immagine",
+    "file": "/tmp/g8/fig/esce_s.png",
+    "centro": [
+     875,
+     677
+    ],
+    "zoom": 1.0
+   }
+  }
+ ]
+}

@@ -399,7 +399,60 @@ def rotatoria_C():   # uscita con la freccia
     ang = np.radians(np.linspace(234, 244, 6)); _rot_freccia(img, R, cam, [(11.25 * math.cos(a), 11.25 * math.sin(a)) for a in ang] + [(-4.3, -12.6), (-3.0, -15.0), (-2.4, -18.0), (-2.4, -21.0)])
     etichetta(img, 'QUALE FRECCIA?', 104, y=40); logo_piccolo(img); return img
 
-GRUPPI = {'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- uscire da un parcheggio stretto (stessa geometria di lungo_uscita_stretto.py) ----------
+def _freccia_percorso(base, pts):
+    """freccia grossa gialla con bordo scuro lungo una lista di punti schermo"""
+    (x1, y1), (x2, y2) = pts[-12], pts[-1]; ang = math.atan2(y2 - y1, x2 - x1)
+    S = 3; lay = Image.new('RGBA', (base.width * S, base.height * S), (0, 0, 0, 0)); g = ImageDraw.Draw(lay)
+    punta = lambda r1, r2: [(S * (x2 + r1 * math.cos(ang)), S * (y2 + r1 * math.sin(ang))),
+                            (S * (x2 + r2 * math.cos(ang + 2.1)), S * (y2 + r2 * math.sin(ang + 2.1))),
+                            (S * (x2 + r2 * math.cos(ang - 2.1)), S * (y2 + r2 * math.sin(ang - 2.1)))]
+    for rad, col, tip in ((21, (25, 25, 28, 255), (80, 62)), (13, (255, 176, 20, 255), (64, 46))):
+        for x, y in pts: g.ellipse([S * (x - rad), S * (y - rad), S * (x + rad), S * (y + rad)], fill=col)
+        g.polygon(punta(*tip), fill=col)
+    base.alpha_composite(lay.resize(base.size, Image.LANCZOS))
+
+def _ritaglia(base, zoom, cx, cy):
+    w, h = P.W / zoom, P.H / zoom
+    bx = min(max(0, cx - w / 2), P.W - w); by = min(max(0, cy - h / 2), P.H - h)
+    return base.crop((int(bx), int(by), int(bx + w), int(by + h))).resize((TW, TH), Image.LANCZOS)
+
+def _scena_s_stretto(passo_auto, freccia=True, zoom=2.0, cx=1000, cy=700, x_err=None):
+    import manovre_uscita as U, lungo_parcheggi_tutti as T
+    mo, stat = U.uscita_s_stretta(0.7); g = U.segs_s(mo)
+    P.X_MID, P.Y_TOP = 1.8, 12.1
+    base = P.sfondo().convert('RGBA')
+    for x, y, th, col in stat: P.incolla_auto(base, P.auto_sprite(col), *T.centro2asse(x, y, th))
+    centro = lambda q: P.w2s(q[0] + P.C_OFF * math.cos(q[2]), q[1] + P.C_OFF * math.sin(q[2]))
+    if freccia:
+        pts = [centro(q) for p in (4, 5) for s_ in g[p] for q in s_[0]]
+        _freccia_percorso(base, pts[10:-25])
+    x, y, th, st = g[passo_auto][0][0][0]
+    P.incolla_auto(base, P.auto_sprite(P.ROSSO, st, freccia='sx'), x, y, th)
+    return _ritaglia(base, zoom, cx, cy)
+
+def uscita_A():   # S stretto, auto gia' girata, freccia di uscita: domanda dello spettatore (esperimento 08/12)
+    img = _scena_s_stretto(4, zoom=1.75, cx=1000, cy=560)
+    etichetta(img, 'COME ESCO?', 112, y=40); logo_piccolo(img); return img
+
+def uscita_B():   # stessa scena, promessa con il numero vero di mosse
+    img = _scena_s_stretto(4, zoom=1.75, cx=1000, cy=560)
+    etichetta(img, 'IN 3 MOSSE', 112, y=40); logo_piccolo(img); return img
+
+def uscita_C():   # pettine: uscire in retromarcia, freccia del percorso
+    import manovre_uscita as U, lungo_parcheggi_tutti as T
+    g, st, _ = U.uscita_pettine_retro(0.12)
+    P.X_MID, P.Y_TOP = 1.5, 13.0
+    base = T.sfondo_parcheggio(90); T.auto_ferme(base, st)
+    centro = lambda q: P.w2s(q[0] + P.C_OFF * math.cos(q[2]), q[1] + P.C_OFF * math.sin(q[2]))
+    pts = [centro(q) for p in (2, 3, 4) for s_ in g[p] for q in s_[0]]
+    _freccia_percorso(base, pts[5:-15])
+    x, y, th, s0 = g[1][0][0][0]
+    P.incolla_auto(base, P.auto_sprite(P.ROSSO, 0.0, retro=True), x, y, th)
+    img = _ritaglia(base, 1.3, 1000, 440)
+    etichetta(img, 'ESCI IN RETRO', 104, y=40); logo_piccolo(img); return img
+
+GRUPPI = {'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

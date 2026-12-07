@@ -84,6 +84,15 @@
    "views": 467019,
    "volte_media": null,
    "nota": "ricerca IT del mese; il nuovo Codice non e' in vigore: nel video solo la nota MIT"
+  },
+  {
+   "data": "2026-12-07",
+   "video": "2026-12-08 07:00",
+   "link": "https://www.youtube.com/@LamarsDrivingInstructor",
+   "titolo_ispirazione": "Come USCIRE da un parcheggio STRETTO (Lamar's Driving Instructor)",
+   "views": 690000,
+   "volte_mediana": 712.8,
+   "nota": "argomento preso da idee_lunghi.py (outlier n.1) e da idee_prossime del 4/12; manovre ricalcolate e verificate da noi, regole dai quiz ministeriali"
   }
  ],
  "video_pubblicati": [
@@ -103,12 +112,16 @@
    "link": "https://www.youtube.com/watch?v=EM6K1EHnwoY",
    "views_1g": 1,
    "views_3g": 2,
-   "views_7g": null,
+   "views_7g": 12,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
-   "views_note": "5/12 6 g: 6 views"
+   "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 12
+   }
   },
   {
    "data": "2026-11-30",
@@ -126,12 +139,16 @@
    "link": "https://www.youtube.com/watch?v=Q0gb0XK2jhU",
    "views_1g": 8,
    "views_3g": 8,
-   "views_7g": null,
+   "views_7g": 28,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
-   "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views"
+   "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 28
+   }
   },
   {
    "data": "2026-11-30",
@@ -149,14 +166,18 @@
    "link": "https://www.youtube.com/watch?v=mmMXnuFl9WQ",
    "views_1g": 3,
    "views_3g": 3,
-   "views_7g": null,
+   "views_7g": 11,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)",
    "titolo_su_youtube": "Tutti i limiti e le multe in 9 minuti",
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
-   "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views"
+   "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 11
+   }
   },
   {
    "data": "2026-12-03",
@@ -181,7 +202,11 @@
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
-   "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views"
+   "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 13
+   }
   },
   {
    "data": "2026-12-03",
@@ -203,7 +228,11 @@
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
-   "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views"
+   "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 79
+   }
   },
   {
    "data": "2026-12-06",
@@ -242,7 +271,13 @@
    "esperimento": "formato animazione + quiz finale (vedi esperimenti)",
    "nota": "voce generata il 6/12 dalla chat con Khadim (nel giro automatico mancava LUMENON_API_KEY)",
    "durata_min": 9.5,
-   "metricool_uuid": "8539767347384239779"
+   "metricool_uuid": "8539767347384239779",
+   "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 12
+   },
+   "views_1g": 12
   },
   {
    "data": "2026-12-07",
@@ -281,11 +316,16 @@
    "esperimento": "leva del titolo (vedi esperimenti)",
    "nota": "voce generata il 6/12 dalla chat con Khadim (nel giro automatico mancava LUMENON_API_KEY)",
    "durata_min": 11.4,
-   "metricool_uuid": "4353226226673273137"
+   "metricool_uuid": "4353226226673273137",
+   "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
+   "views_ultima_lettura": {
+    "data": "2026-12-07 15:24",
+    "views": 1
+   }
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-06",
+  "aggiornato": "2026-12-07",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -294,7 +334,8 @@
    "3/12: lunghi quasi fermi (quiz precedenza 8 views a 3 giorni, limiti 3, Parcheggio a S 3 a 4 giorni). Gli Shorts del canale invece fanno 1.300-3.400 views l'uno: il migliore e' 'Rotatoria: quando si mette la freccia?' (3.400), poi 'Distanza di sicurezza: la regola dei 2 secondi' (2.200). Il pubblico c'e': i lunghi non vengono ancora spinti. Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Quarto giorno senza chiave Lumenon: video riproposti per il 4/12.",
    "4/12: lunghi a 1-5 giorni: Fermata e sosta 10 views (1 g), Tutti i parcheggi 5 (1 g), quiz precedenza 8 (4 g), limiti 3 (4 g), Parcheggio a S 4 (5 g). Shorts 1.300-3.600 (rotatoria freccia 3.600 il migliore). Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS in vigore (nuovo Codice approvato in CdM il 13/10/2026, non in vigore).",
    "5/12: Tutti i parcheggi sale a 23 views in ~2 giorni (1 like): il miglior lungo finora, 2x Fermata e sosta (11) e il quiz precedenza (11 a 5 g); limiti 4, Parcheggio a S 6. Le manovre dall'alto (formato degli Shorts migliori) partono meglio dei quiz. Shorts: nuovo 'Rotatoria: chi ha la precedenza?' 119 views appena uscito; gli altri 1.300-3.600. Nessun esperimento a 7 giorni (primi esiti 7/12). Like/commenti ancora quasi tutti bloccati. Da oggi 1 solo lungo al giorno alle 07:00 (Khadim): rotatoria 6/12, quiz distanza 7/12, entrambi senza voce.",
-   "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico."
+   "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico.",
+   "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700."
   ],
   "pesi_formati": {}
  },
@@ -306,8 +347,8 @@
    "base": "hook a domanda generica",
    "prova": "hook 'sfida d'esame': 30 domande, conta i tuoi errori, massimo 3 come all'esame",
    "ipotesi": "la sfida con la regola vera dell'esame tiene di piu' nei primi 30 secondi e porta piu' commenti col punteggio",
-   "esito": null,
-   "views_7g": null
+   "esito": "vince (28 views a 7 g contro mediana 12 dei nostri lunghi a 7 g: 2,3x). Nessun altro quiz ancora a 7 g per il confronto nello stesso formato: da riconfermare il 10/12 con Fermata e sosta.",
+   "views_7g": 28
   },
   {
    "video": "2026-11-30 18:00",
@@ -316,8 +357,8 @@
    "base": "quiz puro (solo domande)",
    "prova": "versione spiegata: schede con la regola + domande dei quiz in mezzo",
    "ipotesi": "per argomenti da ripasso (limiti, multe) spiegare prima e chiedere dopo rende di piu' del quiz puro",
-   "esito": null,
-   "views_7g": null
+   "esito": "pari/perde (11 views a 7 g contro mediana 12 dei nostri lunghi; unico video del formato Codice/multe). Il formato spiegato non ha dato un vantaggio.",
+   "views_7g": 11
   },
   {
    "video": "2026-12-03 20:00",
@@ -362,6 +403,17 @@
    "esito": null,
    "views_7g": null,
    "nota": "rimandato dal 5/12 (manca la voce); spostato al 6/12 07:00 (1 lungo al giorno)"
+  },
+  {
+   "video": "2026-12-08 07:00",
+   "formato": "Manovre / parcheggio",
+   "variabile": "stile della miniatura",
+   "base": "etichetta con la parola chiave/promessa (TUTTI I PARCHEGGI, IN 3 MOSSE = variante B)",
+   "prova": "domanda dello spettatore in prima persona: 'COME ESCO?' sull'auto chiusa tra due auto (variante A)",
+   "ipotesi": "nelle manovre una domanda che descrive il problema dello spettatore porta piu' click di una promessa/parola chiave",
+   "esito": null,
+   "views_7g": null,
+   "nota": "diverso dall'esperimento miniatura del 3/12 (quello era sui quiz). B pronta per 'Prova e confronta' in YouTube Studio."
   }
  ],
  "richieste_khadim": [
@@ -457,19 +509,52 @@
    "recuperato_finale": "6/12: rotatoria pubblicata il 6/12 alle 20:00, quiz distanza il 7/12 alle 07:00, entrambi con la voce"
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-08",
+   "ora": "07:00",
+   "formato": "Manovre / parcheggio",
+   "argomento": "uscire da un parcheggio stretto (S stretto, pettine in retro, spina, in avanti) + quiz finale 14 domande ministeriali",
+   "file": "video/2026-12-08_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-08_0700_lungo_A.jpg",
+    "video/2026-12-08_0700_lungo_B.jpg",
+    "video/2026-12-08_0700_lungo_C.jpg"
+   ],
+   "titolo": "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno",
+   "titoli_scartati": [
+    "Uscire dal parcheggio a S e a pettine: spiegato dall'alto",
+    "Parcheggio stretto? Come uscire senza toccare le altre auto"
+   ],
+   "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
+   "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
+   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:21 Parcheggio a S stretto: tre mosse\n01:49 Ancora più stretto\n02:52 Pettine: uscire in retromarcia\n04:11 Spina di pesce\n04:54 Il più comodo: in avanti\n05:45 Ripasso\n06:12 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
+   "tags": [
+    "uscire dal parcheggio",
+    "parcheggio stretto",
+    "parcheggio a S",
+    "parcheggio a pettine",
+    "retromarcia",
+    "manovre patente",
+    "esame di guida",
+    "patente b",
+    "scuola guida",
+    "quiz patente"
+   ],
+   "durata_s_senza_voce": 658.8,
+   "voce": false,
+   "quiz_json": "sistema/quiz_2026-12-08_0700.json",
+   "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
+   "esperimento": "stile della miniatura (vedi esperimenti)",
+   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce"
+  }
+ ],
  "idee_prossime": [
   {
    "data": "2026-12-04",
    "idea": "segnali di pericolo 'tutti in un video' (Mario Racconta lezione 3: 434K, 11.7x; parte 2: 275K, 5.95x) - prima serve aggiungere i triangoli di pericolo a segnali.py con disegno ufficiale verificato",
    "link": "https://www.youtube.com/watch?v=akLqV1yPHOY",
    "views": 434000
-  },
-  {
-   "data": "2026-12-04",
-   "idea": "uscire da un parcheggio stretto (Lamar's Driving Instructor: 689K, 880x la mediana del canale) - riusa lungo_parcheggi_tutti.py",
-   "link": null,
-   "views": 689000
   }
  ]
 }
