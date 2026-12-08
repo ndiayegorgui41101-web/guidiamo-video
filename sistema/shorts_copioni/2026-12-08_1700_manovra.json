@@ -1,0 +1,9 @@
+{"formato": "manovra_uscita_s", "ding": [4],
+ "battute": [
+  {"voce": "Esci da un parcheggio e arriva un'auto. Chi passa per primo?", "titolo": "CHI PASSA PRIMA?", "sotto": "uscita dal parcheggio", "extra": 0.5},
+  {"voce": "Prima cosa, la freccia a sinistra. Va messa anche quando la strada sembra vuota.", "titolo": "1 · FRECCIA A SINISTRA", "sotto": "anche se non arriva nessuno"},
+  {"voce": "Poi specchietto e angolo cieco. Arriva un'auto? Passa prima lei, perché chi è già in marcia ha la precedenza. Tu aspetti.", "titolo": "2 · SPECCHIETTO E ANGOLO CIECO", "sotto": "chi è già in marcia ha la precedenza", "min": 6.5},
+  {"voce": "Strada libera. Indietro di poco, poi volante tutto a sinistra e avanti piano.", "titolo": "3 · VOLANTE TUTTO A SINISTRA", "sotto": "indietro di poco, poi avanti piano", "min": 5.5},
+  {"voce": "Quando il muso ha superato l'auto davanti, gira il volante a destra e poi raddrizza. Sei nella tua corsia.", "titolo": "4 · VOLANTE A DESTRA, POI DRITTO", "sotto": "sei nella tua corsia", "min": 5.0},
+  {"voce": "Al quiz della patente la trappola è questa: la freccia si può evitare se non arriva nessuno. È falso.", "titolo": "QUIZ: FRECCIA SOLO SE ARRIVA QUALCUNO?", "sotto": "FALSO: la freccia va messa sempre", "extra": 0.6}
+ ]}

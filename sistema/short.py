@@ -1,0 +1,379 @@
+"""Guidiamo - motore degli SHORTS (verticale 1080x1920, 30 fps), in Python puro.
+Uso: python3 short.py copione.json out.mp4 [--senza-voce] [--fotogrammi cartella]
+copione.json: {"formato": "manovra_uscita_s" | "quiz_cartello" | "frenata", "battute": [
+   {"voce": "...", "pausa": 0, "extra": 0.35, "titolo": "TESTO GRANDE IN ALTO", "sotto": "riga piccola"}, ...], ...campi del formato}
+- Riusa sprite, sfondi, modello a bicicletta e controllo collisioni di lungo_parcheggio_s / lungo_parcheggi_tutti, cartelli di segnali.py.
+- Layout: logo in alto, titolo grande (y 150-520), scena (y 540-1460), sottotitoli sincronizzati (y ~1600). Nessun altro testo sotto l'80%.
+- Voce: Chris (voce.tts_molti). Senza LUMENON_API_KEY (o con --senza-voce) i tempi sono stimati (parole / 2,55 s) e il video e' MUTO: non si pubblica.
+- Audio a -14 LUFS (normalizza di lungo_quiz_cartelli), primo suono a 0,0 s (whoosh)."""
+import json, math, os, re, subprocess, sys, wave
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lungo_parcheggio_s as P
+import lungo_parcheggi_tutti as T
+import segnali as SG
+from lungo_quiz_cartelli import normalizza, lufs
+
+W, H, FPS, SR = 1080, 1920, 30, 44100
+SY0, SH = 540, 920                                  # scena: y 540..1460
+GIALLO, BIANCO, SCURO, BLU, ROSSO = P.GIALLO, P.BIANCO, P.SCURO, P.BLU, P.ROSSO
+VERDE, ROSSO_UI, NAVY = (29, 154, 78), (214, 64, 69), (10, 22, 42)
+font = P.font
+F_SUB = font(64, 900)
+
+# ------------------------------------------------------------------ testo che sta sempre nel riquadro
+def a_capo(d, testo, f, larg):
+    righe, riga = [], ''
+    for p in testo.split():
+        prova = (riga + ' ' + p).strip()
+        if d.textlength(prova, font=f) <= larg or not riga: riga = prova
+        else: righe.append(riga); riga = p
+    if riga: righe.append(riga)
+    return righe
+
+def testo_box(d, testo, box, fmax, fmin=34, peso=900, col=BIANCO, stroke=0, sfill=(0, 0, 0), interl=1.12, max_righe=3, centro=True):
+    """scrive testo dentro box (x0,y0,x1,y1) riducendo il font finche' entra. Ritorna il font usato. Errore se non entra."""
+    x0, y0, x1, y1 = box; size = fmax
+    while True:
+        f = font(size, peso); righe = a_capo(d, testo, f, x1 - x0 - 2 * stroke)
+        alt = len(righe) * size * interl
+        if (len(righe) <= max_righe and alt <= y1 - y0 and all(d.textlength(r, font=f) <= x1 - x0 for r in righe)) or size <= fmin: break
+        size -= 2
+    if size <= fmin and (alt > y1 - y0 or len(righe) > max_righe): raise ValueError(f'testo troppo lungo per il riquadro: {testo!r}')
+    y = (y0 + y1) / 2 - alt / 2 + size * interl / 2
+    for r in righe:
+        d.text(((x0 + x1) / 2 if centro else x0, y), r, font=f, fill=col, anchor='mm' if centro else 'lm', stroke_width=stroke, stroke_fill=sfill)
+        y += size * interl
+    return f
+
+# ------------------------------------------------------------------ timeline, voce, sottotitoli
+def tempi_battute(battute, senza_voce):
+    testi = [b.get('voce', '') for b in battute]
+    voci = None
+    if not senza_voce and os.environ.get('LUMENON_API_KEY'):
+        from voce import tts_molti
+        voci = tts_molti(testi)
+    if voci is None: voci = [(None, len(t.split()) / 2.55 if t.strip() else 0.0) for t in testi]
+    t, out = 0.12, []
+    for b, (wav, dur) in zip(battute, voci):
+        lun = max(dur + b.get('extra', 0.35), b.get('pausa', 0), b.get('min', 0))
+        out.append({'t0': t, 't1': t + lun, 'dur': dur, 'wav': wav}); t += lun
+    return out, voci[0][0] is not None or not any(testi)
+
+def pezzi_sottotitoli(testo, dur, t0):
+    """divide la battuta in pezzi di 2-4 parole; tempo proporzionale ai caratteri (la voce di Chris ha ritmo regolare)"""
+    parole = testo.split(); pezzi, cur = [], []
+    for p in parole:
+        cur.append(p)
+        if len(cur) >= 4 or (len(cur) >= 2 and re.search(r'[.,:;?!]$', p)) or len(' '.join(cur)) > 20: pezzi.append(' '.join(cur)); cur = []
+    if cur:
+        if pezzi and len(cur) == 1: pezzi[-1] += ' ' + cur[0]
+        else: pezzi.append(' '.join(cur))
+    tot = sum(len(p) + 3 for p in pezzi) or 1; t, out = t0, []
+    for p in pezzi:
+        dt = dur * (len(p) + 3) / tot; out.append((t, t + dt, p)); t += dt
+    return out
+
+def disegna_sottotitolo(d, testo):
+    f = F_SUB; size = 64
+    while d.textlength(testo, font=f) > 980 and size > 44: size -= 2; f = font(size, 900)
+    righe = a_capo(d, testo, f, 980)
+    y = 1600 - (len(righe) - 1) * size * 0.6
+    for r in righe:
+        d.text((W / 2, y), r, font=f, fill=BIANCO, anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0)); y += size * 1.2
+
+def logo(d):
+    d.rounded_rectangle([W / 2 - 140, 56, W / 2 + 140, 112], 28, fill=BLU)
+    d.text((W / 2, 84), 'GUIDIAMO', font=font(34, 800), fill=BIANCO, anchor='mm')
+
+def titolo_alto(d, b, u):
+    """titolo grande della battuta (box giallo) + riga sotto; entra con un piccolo slide"""
+    if not b.get('titolo'): return
+    k = P.ease(u / 0.3); dy = (1 - k) * 30; a = int(255 * k)
+    box = [50, 150 + dy, W - 50, 400 + dy] if b.get('sotto') else [50, 170 + dy, W - 50, 500 + dy]
+    d.rounded_rectangle(box, 34, fill=GIALLO + (a,))
+    testo_box(d, b['titolo'], (box[0] + 36, box[1] + 18, box[2] - 36, box[3] - 18), 104, 44, 900, SCURO + (a,), max_righe=2)
+    if b.get('sotto'):
+        testo_box(d, b['sotto'], (60, 418 + dy, W - 60, 520 + dy), 54, 34, 800, (255, 255, 255, a), max_righe=2)
+
+# ------------------------------------------------------------------ audio
+def mix_audio(tl, voci, extra_sfx, fine, out_wav):
+    a = np.zeros(int(SR * (fine + 0.5)), np.float32)
+    def metti(t0, s, vol=1.0):
+        i = int(t0 * SR); s = s[:max(0, len(a) - i)]; a[i:i + len(s)] += s * vol
+    metti(0.0, P.whoosh(), 0.55)                                  # primo suono subito
+    for i, (seg, (wav, _)) in enumerate(zip(tl, voci)):
+        if wav: metti(seg['t0'], P.leggi_wav(wav))
+        if i: metti(seg['t0'] - 0.2, P.whoosh(), 0.35)
+    for t0, kind in extra_sfx:
+        metti(t0, {'tick': P.tono(1500, 0.06, 0.35, 40), 'ding': P.ding(), 'click': P.click(), 'buzz': P.tono(180, 0.35, 0.3, 6)}[kind], 0.7)
+    a = np.clip(a, -1, 1)
+    with wave.open(out_wav, 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
+
+# ------------------------------------------------------------------ FORMATO: uscita dal parcheggio a S (vista dall'alto)
+class UscitaS:
+    """auto rossa parcheggiata a S; freccia sinistra, specchietto/angolo cieco, passa un'auto (precedenza), esce e raddrizza nella corsia."""
+    MEZZERIA, CORDOLO = 5.8, 0.0
+    def __init__(self, cp):
+        P.W, P.H, P.PPM, P.Y_TOP = W, SH, 72.0, 11.05
+        gS, statS, xA, xB = T.manovra_s()
+        self.fin = gS[5][-1][0][-1]
+        x, y, th, _ = self.fin
+        cols = T.COLORI
+        self.statici = statS + [(xA + T.L + 1.2, P.Y_PARK, 0.0, cols[4]), (xB - T.L - 1.2, P.Y_PARK, 0.0, cols[2])]
+        self.segs3, self.segs4, info = self.cerca_uscita()
+        P.X_MID = x + P.C_OFF + 3.85
+        self.traffico = {'x0': P.X_MID - 12.5, 'x1': P.X_MID + 12.5, 'y': P.Y_LANE}
+        self.verifica()
+        print('uscita S ok:', info)
+        base = P.sfondo().convert('RGBA'); T.auto_ferme(base, self.statici); self.base = base
+        self.cache = {}
+
+    def cerca_uscita(self):
+        DM, R = P.DELTA_MAX, P.R; x, y, th, _ = self.fin; best = None
+        for ind in (0.3, 0.5, 0.7, 0.9):
+            for ang in range(36, 60):
+                p0 = P.integra(x, y, th, -ind, 0, 30)
+                a1 = P.integra(*p0[-1], math.radians(ang) * R, 1 / R, 90)
+                a2 = P.integra(*a1[-1], math.radians(ang) * R, -1 / R, 90)
+                p3 = P.integra(*a2[-1], 2.5, 0, 30)
+                s3 = [T.m(p0, 0.0, True), T.f(p0[-1], 0, DM, False), T.m(a1, DM, False)]
+                s4 = [T.f(a1[-1], DM, -DM, False), T.m(a2, -DM, False), T.f(a2[-1], -DM, 0, False), T.m(p3, 0.0, False)]
+                ok, _ = T.controlla({3: s3, 4: s4}, self.statici, 0.15, bordo_alto=self.MEZZERIA - 0.15, bordo_basso=self.CORDOLO + 0.15)
+                if not ok: continue
+                err = abs(a2[-1][1] - P.Y_LANE)
+                if best is None or (err, ind) < best[0]: best = ((err, ind), s3, s4, f'indietro {ind} m, sterzata {ang} gradi, errore dal centro corsia {err:.2f} m')
+        if best is None: raise SystemExit('USCITA S: nessuna traiettoria senza urti e dentro la corsia')
+        return best[1], best[2], best[3]
+
+    def verifica(self):
+        """controlli di sicurezza: margine 15 cm dalle auto, cordolo > 15 cm, mai oltre la mezzeria, traffico nella sua corsia e lontano 15 cm"""
+        pts = [q for s in self.segs3 + self.segs4 for q in s[0]]
+        assert min(min(c[1] for c in P.angoli(*q[:3])) for q in pts) > self.CORDOLO + 0.15
+        assert max(max(c[1] for c in P.angoli(*q[:3])) for q in pts) < self.MEZZERIA - 0.15
+        assert min(c[1] for c in P.angoli(*self.fin[:3])) > 0.15, 'auto parcheggiata troppo vicina al cordolo'
+        tr = self.traffico
+        assert 2.45 + P.LAR / 2 < tr['y'] < self.MEZZERIA - P.LAR / 2, 'auto in transito fuori dalla sua corsia'
+        if not T.traffico_ok(self.fin, [tr]): raise SystemExit('traffico troppo vicino alla nostra auto')
+        for x, y, th, _ in self.statici:
+            if not T.traffico_ok(T.centro2asse(x, y, th), [tr]): raise SystemExit('traffico troppo vicino a un\'auto parcheggiata')
+
+    def posa(self, segs, u, durata, T_F=0.6):
+        nf = sum(1 for s in segs if s[1] == 'f'); tm = max(0.6, durata - nf * T_F)
+        lun = [sum(math.dist(a[:2], b[:2]) for a, b in zip(s[0], s[0][1:])) for s in segs if s[1] == 'm']
+        tot = sum(lun) or 1; i_m = 0
+        for pts, k, retro in segs:
+            d = T_F if k == 'f' else tm * lun[i_m] / tot
+            if u < d:
+                fr = u / d if k == 'f' else P.ease(u / d)
+                return (*pts[int(fr * (len(pts) - 1))], retro)
+            u -= d
+            if k == 'm': i_m += 1
+        pts, k, retro = segs[-1]; return (*pts[-1], False)
+
+    def frame(self, tt, i, u, tl):
+        x, y, th, st = self.fin; retro = False
+        if i == 3: x, y, th, st, retro = self.posa(self.segs3, u - 0.3, tl[3]['t1'] - tl[3]['t0'] - 0.5)
+        elif i == 4: x, y, th, st, retro = self.posa(self.segs4, u - 0.2, tl[4]['t1'] - tl[4]['t0'] - 0.2)
+        elif i > 4: x, y, th, st, retro = self.posa(self.segs4, 999, 1)
+        if i > 4: st = 0.0
+        frm = self.base.copy(); d = ImageDraw.Draw(frm, 'RGBA')
+        if i == 2:                                                  # specchietto + angolo cieco, auto che passa
+            # livello trasparente: ImageDraw su un'immagine RGBA sostituisce i pixel (non li fonde), e in dissolvenza
+            # cono e angolo cieco diventavano riquadri scuri (si vedeva il fondo blu). Ora si fondono davvero.
+            ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
+            k = P.ease(u / 0.4); T.disegna_cono(do, (x, y, th), 'sx', k); T.disegna_cieco(do, (x, y, th), k, tt)
+            frm.alpha_composite(ov); d = ImageDraw.Draw(frm, 'RGBA')
+        if i == 2:
+            durp = tl[2]['t1'] - tl[2]['t0']; fr = min(1, max(0, (u - 0.6) / max(1.0, durp - 0.9)))
+            xx = self.traffico['x0'] + (self.traffico['x1'] - self.traffico['x0']) * fr
+            key = ('tr',)
+            if key not in self.cache: self.cache[key] = P.auto_sprite(T.COLORI[5])
+            P.incolla_auto(frm, self.cache[key], *T.centro2asse(xx, self.traffico['y'], 0.0))
+            d = ImageDraw.Draw(frm, 'RGBA')
+            if 0.05 < fr < 0.95:
+                px, py = P.w2s(xx, self.traffico['y'] + 1.75)
+                d.text((px, py), 'PRECEDENZA', font=font(44, 900), fill=GIALLO, anchor='mm', stroke_width=7, stroke_fill=(0, 0, 0))
+        blink = 1 <= i <= 4 and (tt * 1.4) % 1 < 0.5
+        key = (round(math.degrees(st)), retro, blink)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, st, retro, freno=False, freccia='sx' if blink else False)
+        P.incolla_auto(frm, self.cache[key], x, y, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i >= 3:
+            P.volante(d, W - 130, 130, st / P.DELTA_MAX * math.pi * 1.5, 'TUTTO A SINISTRA' if st > 0.2 else 'TUTTO A DESTRA' if st < -0.2 else 'DRITTO')
+            d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
+            d.text((W - 290, 110), 'R' if retro else 'D', font=font(50, 800), fill=(255, 90, 90) if retro else (120, 230, 140), anchor='mm')
+        return frm, (i >= 1 and blink and int(tt * 1.4 * 2) != int((tt - 1 / FPS) * 1.4 * 2))
+
+# ------------------------------------------------------------------ FORMATO: quiz cartello (cosa significa? + vero/falso)
+class QuizCartello:
+    def __init__(self, cp):
+        self.cp = cp
+        sp = SG.segnale(cp['segnale'], 420, cp.get('valore'))
+        self.sp, self.pad = SG.con_ombra(sp)
+        bg = np.zeros((SH, W, 3), np.float32); yy = np.linspace(0, 1, SH)[:, None, None]
+        bg[:] = np.array([18, 52, 96]) * (1 - yy) + np.array([8, 22, 44]) * yy
+        self.bg = Image.fromarray(bg.astype(np.uint8)).convert('RGBA')
+        d = ImageDraw.Draw(self.bg, 'RGBA')
+        for r in range(0, 900, 90): d.ellipse([W / 2 - r, 300 - r, W / 2 + r, 300 + r], outline=(255, 255, 255, 10), width=2)
+
+    def frame(self, tt, i, u, tl):
+        cp = self.cp; frm = self.bg.copy(); d = ImageDraw.Draw(frm, 'RGBA'); sfx = False
+        fasi = cp['fasi']                       # indici: domanda, pausa1, risposta, vf_domanda, pausa2, vf_risposta
+        # cartello: pop-in, poi piu' piccolo nella parte vero/falso
+        k = P.ease((tt - 0.05) / 0.35); scala = (0.6 + 0.4 * k) * (0.62 if i >= fasi['vf'] else 1.0)
+        sp = self.sp.resize((max(1, int(self.sp.width * scala)), max(1, int(self.sp.height * scala))), Image.LANCZOS)
+        cy = 280 if i < fasi['vf'] else 170
+        frm.alpha_composite(sp, (int(W / 2 - sp.width / 2 + 6), int(cy - sp.height / 2 + 8)))
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i < fasi['vf']:
+            rivela = i >= fasi['risposta']
+            for j, opz in enumerate(cp['opzioni']):
+                y0 = 540 + j * 120; kk = P.ease((tt - 0.3 - j * 0.12) / 0.3)
+                giusta = j == cp['giusta']
+                col = (VERDE if giusta else (70, 78, 92)) if rivela else (255, 255, 255)
+                d.rounded_rectangle([90, y0, W - 90, y0 + 100], 26, fill=col + (int(240 * kk),))
+                d.rounded_rectangle([110, y0 + 14, 182, y0 + 86], 18, fill=(BLU if not rivela else (255, 255, 255)) + (int(255 * kk),))
+                d.text((146, y0 + 50), 'ABC'[j], font=font(50, 900), fill=(GIALLO if not rivela else SCURO) + (int(255 * kk),), anchor='mm')
+                testo_box(d, opz, (205, y0 + 8, W - 110, y0 + 92), 52, 34, 800, ((BIANCO if rivela else SCURO) + (int(255 * kk),)), max_righe=1, centro=False)
+        else:
+            rivela = i >= fasi['vf_risposta']
+            d.rounded_rectangle([70, 330, W - 70, 640], 30, fill=(255, 255, 255, 240))
+            testo_box(d, cp['vf_testo'], (110, 350, W - 110, 620), 60, 36, 800, SCURO, max_righe=4)
+            for j, (lab, val) in enumerate((('VERO', True), ('FALSO', False))):
+                x0 = 90 + j * 470; on = rivela and val == cp['vf_giusta']
+                col = (VERDE if val else ROSSO_UI) if on else ((90, 96, 108) if rivela else (255, 255, 255))
+                d.rounded_rectangle([x0, 690, x0 + 430, 820], 30, fill=col + (240,))
+                d.text((x0 + 215, 755), lab, font=font(70, 900), fill=BIANCO if (on or rivela) else SCURO, anchor='mm')
+        # conto alla rovescia nelle pause
+        if i in (fasi['pausa1'], fasi['pausa2']):
+            dur = tl[i]['t1'] - tl[i]['t0']; resta = max(0.0, dur - u); n = int(math.ceil(resta - 1e-6))
+            cx, cyy = (880, 280) if i == fasi['pausa1'] else (860, 170)
+            d.ellipse([cx - 62, cyy - 62, cx + 62, cyy + 62], fill=(255, 198, 41, 245))
+            d.arc([cx - 62, cyy - 62, cx + 62, cyy + 62], -90, -90 + 360 * (resta / dur), fill=ROSSO_UI, width=12)
+            d.text((cx, cyy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
+            sfx = int(u * 1) != int((u - 1 / FPS) * 1) and u > 0.05
+        return frm, sfx
+
+# ------------------------------------------------------------------ FORMATO: frenata 50 vs 100 (due corsie stesso senso, vista dall'alto)
+class Frenata:
+    A = 7.0                                            # decelerazione usata SOLO per l'animazione (a schermo nessun numero in metri)
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM, P.X_MID = W, SH, 14.0, 0.0
+        self.v = [50 / 3.6, 100 / 3.6]; self.xl = [1.75, -1.75]  # 50 nella corsia di destra, 100 in quella di sinistra (stesso senso)
+        self.stop = [v * v / (2 * self.A) for v in self.v]
+        P.Y_TOP = self.stop[1] + P.LUN + 2.5
+        P.PPM = SH / (P.Y_TOP + 6.0)
+        assert abs(self.stop[1] / self.stop[0] - 4) < 1e-9
+        self.base = self.sfondo(); self.cache = {}
+
+    def sfondo(self):
+        rng = np.random.default_rng(3)
+        img = np.zeros((SH, W, 3), np.float32) + np.array([82, 132, 70], np.float32) + rng.normal(0, 6, (SH, W, 1))
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        xa, xb = P.w2s(-4.2, 0)[0], P.w2s(4.2, 0)[0]
+        d.rectangle([xa, 0, xb, SH], fill=(62, 65, 70))
+        for xm in (-3.5, 3.5): x = P.w2s(xm, 0)[0]; d.rectangle([x - 2, 0, x + 2, SH], fill=(235, 235, 230))
+        x = P.w2s(0, 0)[0]
+        for y in range(-30, SH, 70): d.rectangle([x - 2, y, x + 2, y + 40], fill=(235, 235, 230))
+        for yy in range(int(-10), int(P.Y_TOP) + 5, 9):                  # alberi ai lati
+            for xx in (-7.5, 7.5):
+                cx, cy = P.w2s(xx, yy); d.ellipse([cx - 26, cy - 26, cx + 26, cy + 26], fill=(46, 104, 52)); d.ellipse([cx - 15, cy - 18, cx + 10, cy + 6], fill=(70, 140, 72))
+        return im
+
+    def pos(self, j, tw):
+        v = self.v[j]
+        if tw < 0: return v * tw, False
+        tb = v / self.A
+        if tw >= tb: return self.stop[j], tw < tb + 0.4
+        return v * tw - self.A * tw * tw / 2, True
+
+    def frame(self, tt, i, u, tl):
+        f = self.cp['fasi']; frm = self.base.copy(); d = ImageDraw.Draw(frm, 'RGBA')
+        t_frena = tl[f['via']]['t0'] + 1.4
+        t_fine = tl[f['ferme']]['t0'] + self.cp.get('t_stop', 3.0)
+        sp = (self.v[1] / self.A) / max(1.0, t_fine - t_frena)            # secondi reali per secondo a schermo (rallentatore)
+        tw = (tt - t_frena) * sp
+        if i < f['via']: tw = -99
+        yl = P.w2s(0, 0)[1]
+        for xx in range(int(P.w2s(-10.0, 0)[0]), int(P.w2s(3.5, 0)[0]), 30): d.line([xx, yl, xx + 16, yl], fill=GIALLO, width=6)
+        d.text((P.w2s(-10.3, 0)[0], yl), 'FRENA', font=font(40, 900), fill=GIALLO, anchor='rm', stroke_width=6, stroke_fill=(0, 0, 0))
+        for j in range(2):
+            s, freno = self.pos(j, tw)
+            y_front = s
+            yc = y_front - P.LUN / 2; xr, yr = self.xl[j], yc - P.C_OFF
+            if tw > 0:                                                    # scia della frenata: dal punto FRENA al muso
+                col = [(120, 230, 140, 150), (255, 110, 110, 150)][j]
+                xa_, _ = P.w2s(self.xl[j] - 0.9, 0); xb_, _ = P.w2s(self.xl[j] + 0.9, 0)
+                d.rectangle([xa_, P.w2s(0, y_front)[1], xb_, P.w2s(0, 0)[1]], fill=col)
+            key = (j, freno)
+            if key not in self.cache: self.cache[key] = P.auto_sprite([(64, 120, 196), ROSSO][j], 0.0, False, freno=freno)
+            if tw > -98: P.incolla_auto(frm, self.cache[key], xr, yr, math.pi / 2)
+            d = ImageDraw.Draw(frm, 'RGBA')
+            lab = ['50 km/h', '100 km/h'][j]
+            if tw > -98:
+                lato = 1 if j == 0 else -1                                # 50 a destra della strada, 100 a sinistra
+                px, py = P.w2s(lato * 6.0, y_front - P.LUN / 2)
+                if py < SH - 20: d.text((px, py), lab.split()[0], font=font(48, 900), fill=BIANCO, anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0))
+            else:
+                px, py = P.w2s((1 if j == 0 else -1) * 6.0, -3.2); d.text((px, py), lab.split()[0], font=font(44, 900), fill=BIANCO, anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0))
+        if i >= f['ferme'] and tw >= self.v[0] / self.A:                  # parentesi 1x e 4x
+            for j, (lab, col) in enumerate((('1×', (120, 230, 140)), ('4×', (255, 120, 120)))):
+                if j == 1 and tw < self.v[1] / self.A: continue
+                xs = P.w2s(9.5 if j == 0 else -9.5, 0)[0]; y0, y1 = P.w2s(0, 0)[1], P.w2s(0, self.stop[j])[1]
+                d.line([xs, y0, xs, y1], fill=col, width=8)
+                for yy in (y0, y1): d.line([xs - 18, yy, xs + 18, yy], fill=col, width=8)
+                d.text((xs + (24 if j == 0 else -24), (y0 + y1) / 2), lab, font=font(76, 900), fill=col, anchor='lm' if j == 0 else 'rm', stroke_width=7, stroke_fill=(0, 0, 0))
+        return frm, False
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata}
+
+# ------------------------------------------------------------------ montaggio
+def main(cp_path, out, senza_voce=False, fotogrammi=None):
+    cp = json.load(open(cp_path)); bt = cp['battute']
+    scena = FORMATI[cp['formato']](cp)
+    tl, con_voce = tempi_battute(bt, senza_voce)
+    fine = tl[-1]['t1'] + cp.get('coda', 0.5)
+    print(f"{cp['formato']}: durata {fine:.1f} s, voce: {'si' if con_voce else 'NO (stima)'}")
+    if not 30 <= fine <= 60: print('ATTENZIONE: durata fuori da 30-60 s')
+    subs = [p for b, s in zip(bt, tl) if b.get('voce', '').strip() for p in pezzi_sottotitoli(b.get('sottotitolo', b['voce']), s['dur'], s['t0'])]
+    sfx = []
+    base_wav = out + '.mix.wav'
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p', out + '.v.mp4'], stdin=subprocess.PIPE)
+    if fotogrammi: os.makedirs(fotogrammi, exist_ok=True)
+    salva = {int(fine * FPS * q) for q in (0.02, 0.12, 0.25, 0.4, 0.55, 0.7, 0.85, 0.97)}
+    rivelate = set(cp.get('ding', []))
+    for fr in range(int(fine * FPS)):
+        tt = fr / FPS
+        i = max(j for j, s in enumerate(tl) if s['t0'] <= tt) if tt >= tl[0]['t0'] else 0
+        u = tt - tl[i]['t0']
+        img = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(img, 'RGBA')
+        sc, suono = scena.frame(tt, i, u, tl)
+        if suono: sfx.append((tt, 'tick' if cp['formato'] == 'quiz_cartello' else 'click'))
+        if i in rivelate and abs(u) < 0.5 / FPS: sfx.append((tt, 'ding'))
+        img.alpha_composite(sc, (0, SY0)); d = ImageDraw.Draw(img, 'RGBA')
+        d.rectangle([0, SY0 - 4, W, SY0], fill=GIALLO); d.rectangle([0, SY0 + SH, W, SY0 + SH + 4], fill=GIALLO)
+        logo(d); titolo_alto(d, bt[i], u)
+        for a, b_, testo in subs:
+            if a <= tt < b_: disegna_sottotitolo(d, testo)
+        if not con_voce: d.text((W - 20, H - 20), 'BOZZA SENZA VOCE', font=font(26, 700), fill=(255, 120, 120), anchor='rb')
+        rgb = img.convert('RGB')
+        if fotogrammi and fr in salva: rgb.save(os.path.join(fotogrammi, f'f{fr:04d}.jpg'), quality=85)
+        ff.stdin.write(rgb.tobytes())
+    ff.stdin.close(); ff.wait()
+    mix_audio(tl, [(s['wav'], s['dur']) for s in tl], sfx, fine, base_wav)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out + '.v.mp4', '-i', base_wav, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
+                    '-ar', '44100', '-shortest', '-movflags', '+faststart', out], check=True)
+    os.remove(out + '.v.mp4'); os.remove(base_wav)
+    normalizza(out)
+    print('ok', out, f'{lufs(out):.1f} LUFS', 'CON VOCE' if con_voce else 'SENZA VOCE')
+    return con_voce
+
+if __name__ == '__main__':
+    a = sys.argv
+    fot = a[a.index('--fotogrammi') + 1] if '--fotogrammi' in a else None
+    main(a[1], a[2], '--senza-voce' in a, fot)

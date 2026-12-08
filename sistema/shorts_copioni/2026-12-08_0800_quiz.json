@@ -1,0 +1,14 @@
+{"formato": "quiz_cartello", "segnale": "diritto_precedenza",
+ "opzioni": ["Dare precedenza", "Diritto di precedenza", "Pericolo generico"], "giusta": 1,
+ "vf_testo": "Con questo segnale non occorrono particolari cautele, perché si ha la precedenza",
+ "vf_giusta": false,
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Questo cartello giallo lo incontri tutti i giorni. Sai cosa vuol dire?", "titolo": "COSA SIGNIFICA?", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B: strada con diritto di precedenza. Sulle strade che incroci, gli altri trovano il dare precedenza o lo stop.", "titolo": "B · DIRITTO DI PRECEDENZA", "sotto": "chi arriva dalle laterali deve darti la precedenza"},
+  {"voce": "Adesso la domanda che all'esame frega tanti. Con questo cartello non servono particolari cautele, perché hai la precedenza. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. Vicino agli incroci devi comunque moderare la velocità, e controllare che chi arriva dalle laterali ti dia davvero la precedenza.", "titolo": "FALSO", "sotto": "rallenta agli incroci e controlla gli altri", "extra": 0.6}
+ ]}

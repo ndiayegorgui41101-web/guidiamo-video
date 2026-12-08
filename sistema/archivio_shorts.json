@@ -1,0 +1,1013 @@
+{
+ "nota": "Archivio Shorts di Guidiamo. Views 1g/3g/7g riempite una sola volta, mai stimate.",
+ "idee_usate": [
+  {
+   "data": "2026-12-05",
+   "per": "2026-12-08 08:00 (spostato da 6/12 e 7/12: mai pubblicato, niente voce)",
+   "formato": "quiz",
+   "argomento": "Cartello strada con diritto di precedenza + trappola vero/falso",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/VBJbH122Ymk (GuidareOggi, 53.000 views = 3,7x la mediana del canale)"
+   ],
+   "fonti": [
+    "Quiz ministeriali segnali-precedenza/strada-diritto-precedenza: 'non occorrono particolari cautele perche si ha la precedenza' FALSO"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "per": "2026-12-08 12:00",
+   "formato": "argomento",
+   "argomento": "Spazio di frenata: velocita doppia = frenata x4 (+ ABS)",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/5_BJ7xKfqcY (Braking tip for beginner drivers, 256 mln views)",
+    "https://www.youtube.com/shorts/jkcD1p2BUcg (How to brake properly?, 13 mln views)"
+   ],
+   "fonti": [
+    "Quiz ministeriali distanza-di-sicurezza/spazio-frenatura: x4 se raddoppia VERO, x9 se triplica VERO",
+    "frenate-emergenza: con ABS continuare a premere con forza VERO"
+   ]
+  },
+  {
+   "data": "2026-12-05",
+   "per": "2026-12-08 17:00",
+   "formato": "manovra",
+   "argomento": "Uscire dal parcheggio a S: freccia sempre, precedenza a chi e in marcia",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/Dgf6hEqvByM (QUANDO LEI DEVE USCIRE DAL BOX, 1,8 mln views)",
+    "https://www.youtube.com/shorts/y3Y5VJ4BzKs (Parallel Parking: Standard vs Swing-Out, 12 mln views)",
+    "commento su https://www.youtube.com/shorts/rdSyMfU-QJw: dubbi sulla freccia"
+   ],
+   "fonti": [
+    "Quiz ministeriali immissione-flusso-della-circolazione: precedenza ai veicoli in transito VERO; evitare l'indicatore se non arriva nessuno FALSO; CdS art. 154"
+   ]
+  }
+ ],
+ "video_pubblicati": [
+  {
+   "data": "2026-11-28",
+   "ora": "09:05",
+   "formato": "quiz",
+   "argomento": "Quiz patente B: sai rispondere a queste 3 domande? 🚦",
+   "titolo": "Quiz patente B: sai rispondere a queste 3 domande? 🚦",
+   "hook": null,
+   "durata": 32,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/LLqEVEQcQj8",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1389
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 309
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1389,
+     "facebook": 309
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1300,
+     "facebook": 309,
+     "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1300,
+     "facebook": 309,
+     "fb_tempo_medio_s": 7
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-30",
+   "ora": "09:09",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S senza toccare il marciapiede 🚗 #patente",
+   "titolo": "Parcheggio a S senza toccare il marciapiede 🚗 #patente",
+   "hook": null,
+   "durata": 36,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/GpPSuduNpI8",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1500
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 1054
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1520,
+     "facebook": 986
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1500,
+     "facebook": 1021,
+     "fb_tempo_medio_s": 12
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1500,
+     "facebook": 1054,
+     "fb_tempo_medio_s": 12
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-27",
+   "ora": "22:04",
+   "formato": "argomento",
+   "argomento": "Freni in curva? Errore! Ecco come si fa ⚠️ #patente",
+   "titolo": "Freni in curva? Errore! Ecco come si fa ⚠️ #patente",
+   "hook": null,
+   "durata": null,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/-3bhj4dspQw",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1600,
+     "facebook": 437
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1600,
+     "facebook": 437,
+     "fb_tempo_medio_s": 6
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1600,
+     "facebook": 437,
+     "fb_tempo_medio_s": 6
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-28",
+   "ora": "19:30",
+   "formato": "manovra",
+   "argomento": "Rotatoria: chi ha la precedenza? 🔄 #patente",
+   "titolo": "Rotatoria: chi ha la precedenza? 🔄 #patente",
+   "hook": null,
+   "durata": 24,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/wR7Gn0meJ8g",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 119
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 11
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 119,
+     "facebook": 11
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 123,
+     "facebook": 14,
+     "fb_tempo_medio_s": 6
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 126,
+     "facebook": 14,
+     "fb_tempo_medio_s": 6
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-28",
+   "ora": "16:05",
+   "formato": "argomento",
+   "argomento": "Mani sul volante: alle 9 e 15 🖐️ #patente",
+   "titolo": "Mani sul volante: alle 9 e 15 🖐️ #patente",
+   "hook": null,
+   "durata": 22,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/ALKGHkCoM44",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1414
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 369
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1414,
+     "facebook": 369
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1400,
+     "facebook": 372,
+     "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1400,
+     "facebook": 373,
+     "fb_tempo_medio_s": 5
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-28",
+   "ora": "04:01",
+   "formato": "quiz",
+   "argomento": "Quiz patente: 3 domande che sbagliano in tanti 🚦 #patente",
+   "titolo": "Quiz patente: 3 domande che sbagliano in tanti 🚦 #patente",
+   "hook": null,
+   "durata": 54,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/mw4F5_f1OEA",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1457
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 267
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1457,
+     "facebook": 267
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1400,
+     "facebook": 268,
+     "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1400,
+     "facebook": 269,
+     "fb_tempo_medio_s": 5
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-28",
+   "ora": "11:31",
+   "formato": "manovra",
+   "argomento": "Parcheggio a pettine in retromarcia senza ansia 🚗 #patente",
+   "titolo": "Parcheggio a pettine in retromarcia senza ansia 🚗 #patente",
+   "hook": null,
+   "durata": null,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/tCffQrWlJwc",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1500
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 587
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1500,
+     "facebook": 587
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1600,
+     "facebook": 593,
+     "fb_tempo_medio_s": 10
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1600,
+     "facebook": 596,
+     "fb_tempo_medio_s": 10
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "16:06",
+   "formato": "argomento",
+   "argomento": "Distanza di sicurezza: la regola dei 2 secondi ⏱️ #patente",
+   "titolo": "Distanza di sicurezza: la regola dei 2 secondi ⏱️ #patente",
+   "hook": null,
+   "durata": 21,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/BRy4hQ0o-t8",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 2300
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 740
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 2382,
+     "facebook": 724
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 2300,
+     "facebook": 740,
+     "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 2300,
+     "facebook": 746,
+     "fb_tempo_medio_s": 7
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "19:30",
+   "formato": "manovra",
+   "argomento": "Rotatoria: quando si mette la freccia? 🔄 #patente",
+   "titolo": "Rotatoria: quando si mette la freccia? 🔄 #patente",
+   "hook": null,
+   "durata": 21,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/rdSyMfU-QJw",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 3700
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 1239
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 3695,
+     "facebook": 1192
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 3700,
+     "facebook": 1239,
+     "fb_tempo_medio_s": 9
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 3700,
+     "facebook": 1289,
+     "fb_tempo_medio_s": 9
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-29",
+   "ora": "11:30",
+   "formato": "manovra",
+   "argomento": "Inversione di marcia in 3 manovre ↩️ #patente",
+   "titolo": "Inversione di marcia in 3 manovre ↩️ #patente",
+   "hook": null,
+   "durata": 28,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/4pfLgqsCLrI",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1500
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 331
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1563,
+     "facebook": 330
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1500,
+     "facebook": 331,
+     "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1500,
+     "facebook": 333,
+     "fb_tempo_medio_s": 7
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-30",
+   "ora": "11:31",
+   "formato": "quiz",
+   "argomento": "Stop o dare precedenza? Non sono uguali 🛑 #patente",
+   "titolo": "Stop o dare precedenza? Non sono uguali 🛑 #patente",
+   "hook": null,
+   "durata": 21,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/0IHyN4K0Dak",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1500
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 346
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1552,
+     "facebook": 333
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1500,
+     "facebook": 339,
+     "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1500,
+     "facebook": 346,
+     "fb_tempo_medio_s": 5
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-30",
+   "ora": "16:06",
+   "formato": "manovra",
+   "argomento": "Rotatoria a due corsie: quale corsia scegli? 🔄 #patente",
+   "titolo": "Rotatoria a due corsie: quale corsia scegli? 🔄 #patente",
+   "hook": null,
+   "durata": 24,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/jgWj-eOKLl0",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1600
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 475
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1625,
+     "facebook": 450
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1600,
+     "facebook": 465,
+     "fb_tempo_medio_s": 8
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1600,
+     "facebook": 475,
+     "fb_tempo_medio_s": 8
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-11-30",
+   "ora": "19:30",
+   "formato": "manovra",
+   "argomento": "Cambio corsia: controlla l'angolo morto 👀 #patente",
+   "titolo": "Cambio corsia: controlla l'angolo morto 👀 #patente",
+   "hook": null,
+   "durata": 22,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/rNiC2Y8R9Yw",
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": 1400
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": 350
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-05",
+     "youtube": 1493,
+     "facebook": 350
+    },
+    {
+     "data": "2026-12-06",
+     "youtube": 1400,
+     "facebook": 350,
+     "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-07",
+     "youtube": 1400,
+     "facebook": 350,
+     "fb_tempo_medio_s": 5
+    }
+   ],
+   "uuid_metricool": null,
+   "nota": "prima dell'archivio; data/ora = Reel Facebook (Metricool, ricontrollato 7/12); YouTube (yt-dlp) arrotonda alle centinaia sopra 1.000; 7g preso dalla lettura del 7o giorno"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Cartello strada con diritto di precedenza + vero/falso",
+   "titolo": "Questo cartello lo vedi ogni giorno: sai cosa significa? 🔶🤔",
+   "hook": "Questo cartello giallo lo incontri tutti i giorni. Sai cosa vuol dire?",
+   "durata": 39.5,
+   "ispirato_da": "https://www.youtube.com/shorts/VBJbH122Ymk",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "6099620629206681910",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
+   "uuid_metricool_tiktok": "-2351846656455785939"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Spazio di frenata: velocita doppia = frenata x4 (+ ABS)",
+   "titolo": "A 100 km/h freni in 2 volte lo spazio? No, 4! 🚗💥",
+   "hook": "Se vai a cento invece che a cinquanta, per frenare ti serve il doppio della strada? No: quattro volte tanto.",
+   "durata": 36.7,
+   "ispirato_da": "https://www.youtube.com/shorts/5_BJ7xKfqcY",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "9203919550366961388",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
+   "uuid_metricool_tiktok": "7472009540257271099"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Uscire dal parcheggio a S: freccia sempre, precedenza a chi e in marcia",
+   "titolo": "Esci dal parcheggio e arriva un'auto: chi passa prima? 🚗⬅️",
+   "hook": "Esci da un parcheggio e arriva un'auto. Chi passa per primo?",
+   "durata": 37.8,
+   "ispirato_da": "https://www.youtube.com/shorts/Dgf6hEqvByM",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-2710239851841304815",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
+   "uuid_metricool_tiktok": "-6898670689733948240"
+  }
+ ],
+ "esperimenti": [
+  {
+   "video": "2026-12-08 08:00 quiz",
+   "variabile": "formato a due colpi: cartello a 3 opzioni + trappola vero/falso",
+   "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-08 12:00 frenata",
+   "variabile": "hook con numero controintuitivo (doppio? no, quattro volte)",
+   "ipotesi": "batte la mediana argomento YouTube (1.600)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-08 17:00 manovra",
+   "variabile": "hook a dilemma 'chi passa per primo?' invece del 'come si fa'",
+   "ipotesi": "batte la mediana manovre YouTube (1.500)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  }
+ ],
+ "cosa_funziona": {
+  "aggiornato": "2026-12-07",
+  "mediane_youtube": {
+   "quiz": 1400,
+   "manovra": 1500,
+   "argomento": 1600
+  },
+  "mediane_facebook": {
+   "quiz": 309,
+   "manovra": 475,
+   "argomento": 437
+  },
+  "note": [
+   "Tutti i 13 Shorts hanno 7-10 giorni: views ferme dal 5/12 (+0-4%). Uno Short di Guidiamo fa quasi tutto nei primi giorni.",
+   "Facebook tempo medio (Metricool 7/12): parcheggio a S 12 s, pettine 10 s, rotatoria freccia 9 s, rotatoria due corsie 8 s; quiz e consigli 5-7 s.",
+   "Migliore: Rotatoria freccia YT 3.700 / FB 1.289. Peggiore: Rotatoria precedenza 126 / 14.",
+   "Dal 30/11 al 7/12 nessuno Short nuovo: mancava LUMENON_API_KEY nel giro automatico. L'8/12 ripartiti (chiave data da Khadim in chat)."
+  ]
+ },
+ "fonti_ispirazione": {
+  "aggiornato": "2026-12-08",
+  "account": [
+   {
+    "handle": "https://www.tiktok.com/@sottoilcofano.it",
+    "lingua": "it",
+    "nota": "indicata da Khadim 7/12. 16 video dal 23/11, mediana 133.300 views. Animazione 2D dall'alto, strada notturna, auto gialla, sottotitoli parola per parola evidenziati in giallo, 45-65 s. Temi: fari che 'parlano', spie rosse, ordine dei cavi della batteria, scalare con colpo di gas, specchietti, 'chi ha ragione?'. Didascalie brevi con domanda + 🧐.",
+    "top": [
+     "https://www.tiktok.com/@sottoilcofano.it/video/7715391439097679137 (I fari parlano, 266.600, 2,0x)",
+     "https://www.tiktok.com/@sottoilcofano.it/video/7711331528105610528 (spia rossa, 266.600, 2,0x)",
+     "https://www.tiktok.com/@sottoilcofano.it/video/7711362720574033185 (camionisti e luci, 264.400, 2,0x)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@maitreplot",
+    "lingua": "fr",
+    "nota": "indicata da Khadim 7/12. 36 video dal 1/11, mediana 14.550. Formato vincente 'Affaire n°X: qui est en tort?': incrocio/rotatoria dall'alto, auto BLU vs ROSSA, mascotte giudice (cono con parrucca), 'scrivi BLU o ROSSA nei commenti', conto alla rovescia, verdetto con articolo del codice. Seconda serie: personaggio fisso all'esame (Ines) 'promossa o bocciata?'. 34-70 s.",
+    "top": [
+     "https://www.tiktok.com/@maitreplot/video/7703323847142935841 (Affaire n°1 rotatoria senza cartelli, 759.000, 52x)",
+     "https://www.tiktok.com/@maitreplot/video/7704353319518522657 (rotatoria a 2 corsie, uscita dalla corsia interna, 458.100, 31x)",
+     "https://www.tiktok.com/@maitreplot/video/7714404881649503521 (esame finito, promossa?, 304.300, 21x)",
+     "https://www.tiktok.com/@maitreplot/video/7715889778880711975 (rotatoria all'esame, 160.900, 11x)",
+     "https://www.tiktok.com/@maitreplot/video/7713978682317999393 (verde ma arriva il mezzo di soccorso, 108.600, 7,5x, 851 commenti)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@viapatente",
+    "lingua": "it",
+    "nota": "trovata 8/12 con la ricerca TikTok di Khadim. Mediana 41.050. Video CORTISSIMI (18-24 s), prima persona 3D dal posto guida: dilemma 'LO SUPERI? SI/NO' con barra del sondaggio, 'RIAVVOLGIAMO' che mostra il pericolo, regola, 'Tu avresti rischiato? Scrivi nei commenti'.",
+    "top": [
+     "https://www.tiktok.com/@viapatente/video/7703242325576666401 (trattore lento, lo superi?, 939.900, 22,9x, 22 s)",
+     "https://www.tiktok.com/@viapatente/video/7707208915867520288 (divieto di sorpasso: puoi superare una moto?, 907.100, 22x, 20 s)",
+     "https://www.tiktok.com/@viapatente/video/7713535782559993121 (rotatoria: chi ha la precedenza?, 759.300, 18,5x)",
+     "https://www.tiktok.com/@viapatente/video/7702760782286621985 (scuolabus fermo, 645.600, 15,7x)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@cyberciro",
+    "lingua": "it",
+    "nota": "mediana 13.000. Incroci dei quiz ministeriali animati dall'alto con ordine di passaggio numerato (1,2,3,4) e spiegazione: 38x. Anche 'le 9 spie del quiz in una canzone' 26x.",
+    "top": [
+     "https://www.tiktok.com/@cyberciro/video/7698711932097891616 (incrocio animato con tram, 492.400, 37,9x, 22 s)",
+     "https://www.tiktok.com/@cyberciro/video/7706545647494712608 (9 spie del quiz in una canzone, 344.800, 26,5x)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@macchinaspiegata",
+    "lingua": "it",
+    "nota": "mediana 153.600 (la piu' forte). Animazione 2D notturna, storie in seconda persona ('Un'auto ti segue...', 'A 130 ti scoppia una gomma', 'in salita al 20% la tua auto va indietro', 'lascia scaldare il motore'), 50-75 s. Molti temi sono sicurezza/meccanica fuori dal Codice: per noi solo se verificabili su fonti ufficiali o quiz.",
+    "top": [
+     "https://www.tiktok.com/@macchinaspiegata/video/7708815459591785760 (auto che ti segue, 1,2 mln, 7,8x)",
+     "https://www.tiktok.com/@macchinaspiegata/video/7708401962265447713 (gomma che scoppia a 130, 963.100, 6,3x)",
+     "https://www.tiktok.com/@macchinaspiegata/video/7710623487160814880 (partenza in salita, 956.700, 6,2x)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@autospiega",
+    "lingua": "it",
+    "nota": "mediana 9.046. Miti e multe: 'chi tampona ha sempre torto?' 21x, passo carrabile 24x, lampeggiare per avvisare della pattuglia 20x. 30-38 s, strada dall'alto, titoli gialli 'IL MITO'.",
+    "top": [
+     "https://www.tiktok.com/@autospiega/video/7706499130360663328 (passo carrabile, 221.500, 24,5x)",
+     "https://www.tiktok.com/@autospiega/video/7707028367148649760 (chi tampona ha sempre torto?, 195.800, 21,6x)",
+     "https://www.tiktok.com/@autospiega/video/7706924448049270049 (lampeggiare per la pattuglia, 186.100, 20,6x)"
+    ]
+   },
+   {
+    "handle": "https://www.tiktok.com/@professorpatenteb",
+    "lingua": "it",
+    "nota": "mediana 26.750; picchi 2,5 mln (93x) con video veri dall'auto all'esame e scritta 'errore -> BOCCIATO'. Formato reale, non animato: per noi solo l'idea 'l'errore che ti fa bocciare' animata."
+   }
+  ]
+ },
+ "idee_in_coda": [
+  {
+   "formato": "chi_ha_ragione",
+   "titolo_lavoro": "Rotatoria senza cartelli: chi passa, chi è dentro o chi entra?",
+   "ispirato_da": "maitreplot Affaire n°1 (52x)",
+   "da_verificare": "CdS art. 145 e segnaletica delle rotatorie; il nostro Short del 28/11 sulla precedenza in rotatoria è andato male (126 views): verdetto netto solo se la regola è certa"
+  },
+  {
+   "formato": "chi_ha_ragione",
+   "titolo_lavoro": "Rotatoria a 2 corsie: esce dalla corsia interna e taglia, chi ha torto?",
+   "ispirato_da": "maitreplot Affaire n°6 (31x)",
+   "da_verificare": "CdS art. 154 (cambio corsia/svolta) e quiz ministeriali sulle rotatorie a più corsie"
+  },
+  {
+   "formato": "chi_ha_ragione",
+   "titolo_lavoro": "Verde, ma arriva l'ambulanza con sirena: chi deve fermarsi?",
+   "ispirato_da": "maitreplot (7,5x, 851 commenti)",
+   "da_verificare": "CdS art. 177 (veicoli in servizio di emergenza) e quiz ministeriali; multa solo da fonte ufficiale"
+  },
+  {
+   "formato": "chi_ha_ragione",
+   "titolo_lavoro": "Incrocio senza segnali: chi passa? (precedenza a destra)",
+   "ispirato_da": "maitreplot",
+   "da_verificare": "CdS art. 145 c.2"
+  },
+  {
+   "formato": "argomento",
+   "titolo_lavoro": "Il lampeggio dei fari: quando si può usare davvero",
+   "ispirato_da": "sottoilcofano 'I fari parlano' (266.600)",
+   "da_verificare": "CdS art. 153 (uso dei dispositivi di segnalazione luminosa): dire SOLO gli usi previsti dalla legge, niente 'codici' tra camionisti non ufficiali"
+  },
+  {
+   "formato": "argomento",
+   "titolo_lavoro": "Si accende questa spia rossa mentre guidi: cosa fai?",
+   "ispirato_da": "sottoilcofano spia rossa (266.600)",
+   "da_verificare": "quiz ministeriali sulle spie/strumenti di bordo; solo spie e comportamenti presenti nei quiz"
+  },
+  {
+   "formato": "argomento",
+   "titolo_lavoro": "Specchietti regolati male: dove deve stare il bordo dell'auto",
+   "ispirato_da": "sottoilcofano specchietti",
+   "da_verificare": "quiz ministeriali su specchi retrovisori/angolo cieco"
+  },
+  {
+   "formato": "serie_esame",
+   "titolo_lavoro": "Serie con un allievo fisso all'esame di guida: 'promosso o bocciato?'",
+   "ispirato_da": "maitreplot serie Ines (21x)",
+   "da_verificare": "errori dell'esame pratico italiano solo da fonti MIT/Motorizzazione; mai regole francesi"
+  },
+  {
+   "formato": "dilemma_breve",
+   "titolo_lavoro": "Trattore lento in salita: lo superi? SI/NO (20-25 s, poi 'riavvolgiamo')",
+   "ispirato_da": "viapatente 22,9x",
+   "da_verificare": "CdS art. 148 (sorpasso vietato in prossimita' di dossi/curve senza visibilita') + quiz ministeriali sorpasso"
+  },
+  {
+   "formato": "dilemma_breve",
+   "titolo_lavoro": "Scuolabus fermo con i bambini che scendono: lo superi?",
+   "ispirato_da": "viapatente 15,7x",
+   "da_verificare": "quiz ministeriali e CdS sulle fermate degli scuolabus: solo cio' che dice la norma"
+  },
+  {
+   "formato": "quiz",
+   "titolo_lavoro": "Incrocio della figura del quiz ministeriale: in che ordine passano? (1-2-3 numerati)",
+   "ispirato_da": "cyberciro 37,9x",
+   "da_verificare": "usare una figura/incrocio reale della banca dati quiz con la sua risposta ufficiale"
+  },
+  {
+   "formato": "argomento",
+   "titolo_lavoro": "Partenza in salita: l'auto torna indietro, cosa fai?",
+   "ispirato_da": "macchinaspiegata 6,2x",
+   "da_verificare": "quiz ministeriali su freno di stazionamento/partenza in salita"
+  },
+  {
+   "formato": "argomento",
+   "titolo_lavoro": "Mito: chi tampona ha sempre torto?",
+   "ispirato_da": "autospiega 21,6x",
+   "da_verificare": "CdS art. 149 (distanza di sicurezza); niente giurisprudenza non verificata: se non c'e' fonte ufficiale chiara, scartare"
+  }
+ ],
+ "esperimenti_proposti": [
+  {
+   "variabile": "durata",
+   "ipotesi": "un dilemma da 20-25 s (stile viapatente) supera la mediana del suo formato piu' dei nostri 37-40 s",
+   "stato": "da provare in uno dei prossimi giorni, una variabile alla volta"
+  }
+ ]
+}

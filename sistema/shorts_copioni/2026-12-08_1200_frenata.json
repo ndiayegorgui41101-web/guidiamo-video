@@ -1,0 +1,8 @@
+{"formato": "frenata", "fasi": {"via": 1, "ferme": 2}, "t_stop": 3.0, "ding": [2],
+ "battute": [
+  {"voce": "Se vai a cento invece che a cinquanta, per frenare ti serve il doppio della strada? No: quattro volte tanto.", "titolo": "SPAZIO DI FRENATA: IL DOPPIO?", "sotto": "da 50 a 100 km/h"},
+  {"voce": "Guarda. Stessa auto, stessa strada. Una va a cinquanta, l'altra a cento. Cominciano a frenare nello stesso punto.", "titolo": "STESSO PUNTO DI FRENATA", "sotto": "una a 50 km/h, l'altra a 100 km/h"},
+  {"voce": "Quella a cinquanta si ferma qui. Quella a cento continua, e si ferma quattro volte più lontano.", "titolo": "4 VOLTE PIÙ LONTANO", "min": 4.5},
+  {"voce": "Lo dice anche il quiz della patente: se la velocità raddoppia, lo spazio di frenata si quadruplica. Se triplica, diventa nove volte.", "titolo": "VELOCITÀ ×2 = FRENATA ×4", "sotto": "velocità ×3 = frenata ×9"},
+  {"voce": "E se devi frenare di colpo con l'ABS, premi il pedale con forza e non mollarlo.", "titolo": "FRENATA D'EMERGENZA CON ABS", "sotto": "premi con forza, non mollare il pedale", "extra": 0.6}
+ ]}
