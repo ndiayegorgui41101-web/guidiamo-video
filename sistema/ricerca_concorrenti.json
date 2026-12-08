@@ -1,0 +1,110 @@
+{
+ "aggiornato": "2026-12-08",
+ "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti dalla lista. La ricerca quotidiana (13:37) aggiorna questo file; i giri lungo e Shorts lo leggono al PASSO 1.",
+ "canali_seguiti": [
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@sottoilcofano.it",
+   "handle": "sottoilcofano.it",
+   "lingua": "it",
+   "indicato_da_khadim": true,
+   "priorita": "alta",
+   "nota": "Indicato da Khadim 7/12 ('sta spaccando'). Mediana ~133.000 (analisi 8/12). Animazione 2D dall'alto, strada notturna, auto gialla, sottotitoli parola per parola in giallo, 45-65 s. Temi: fari, spie, batteria, specchietti, 'chi ha ragione?'."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@maitreplot",
+   "handle": "maitreplot",
+   "lingua": "fr",
+   "indicato_da_khadim": true,
+   "priorita": "alta",
+   "nota": "Indicato da Khadim 7/12. Mediana ~14.500, picchi fino a 52x. Formato 'Affaire n°X: chi ha torto?': incrocio/rotatoria dall'alto, auto BLU contro ROSSA, giudice mascotte, 'scrivi BLU o ROSSA nei commenti', verdetto con articolo del codice. Serie 'promossa o bocciata?' all'esame. ATTENZIONE: regole francesi, per noi solo la formula."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@viapatente",
+   "handle": "viapatente",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "nota": "Trovato 8/12. Mediana ~41.000. Dilemmi cortissimi 18-24 s in prima persona 3D: 'LO SUPERI? SI/NO', 'riavvolgiamo', 'scrivi nei commenti'. Fino a 23x."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@cyberciro",
+   "handle": "cyberciro",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "nota": "Trovato 8/12. Mediana ~13.000. Incroci dei quiz ministeriali animati dall'alto con ordine di passaggio 1-2-3: 38x."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@macchinaspiegata",
+   "handle": "macchinaspiegata",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "nota": "Trovato 8/12. Mediana ~153.600 (il piu' forte). Animazione 2D notturna, storie in seconda persona, 50-75 s. Solo temi verificabili su fonti ufficiali."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@autospiega",
+   "handle": "autospiega",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "nota": "Trovato 8/12. Mediana ~9.000. Miti e multe ('chi tampona ha sempre torto?' 21x), 30-38 s, titoli gialli 'IL MITO'."
+  },
+  {
+   "piattaforma": "tiktok",
+   "link": "https://www.tiktok.com/@professorpatenteb",
+   "handle": "professorpatenteb",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "nota": "Trovato 8/12. Mediana ~26.700, picchi 93x con video reali all'esame 'errore -> BOCCIATO'. Per noi solo l'idea animata."
+  }
+ ],
+ "outlier": [],
+ "formule": [
+  {
+   "nome": "Chi ha ragione? Caso n°X",
+   "descrizione": "vista dall'alto, auto BLU contro ROSSA, domanda + 'scrivi nei commenti', conto alla rovescia, verdetto con articolo del CdS; serie numerata",
+   "esempi": [
+    "https://www.tiktok.com/@maitreplot/video/7703323847142935841"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Dilemma breve SI/NO",
+   "descrizione": "18-25 s, scelta visibile a schermo, 'riavvolgiamo' per mostrare il pericolo, regola, 'tu cosa avresti fatto?'",
+   "esempi": [
+    "https://www.tiktok.com/@viapatente/video/7703242325576666401"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Ordine di passaggio all'incrocio del quiz",
+   "descrizione": "figura reale dei quiz ministeriali animata dall'alto, numeri 1-2-3 sulle auto",
+   "esempi": [
+    "https://www.tiktok.com/@cyberciro/video/7698711932097891616"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Consiglio di vita in auto con sottotitoli parola per parola",
+   "descrizione": "hook a domanda, animazione 2D, sottotitoli evidenziati in giallo",
+   "esempi": [
+    "https://www.tiktok.com/@sottoilcofano.it/video/7715391439097679137"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  }
+ ],
+ "idee_lunghi": [],
+ "idee_shorts": []
+}
