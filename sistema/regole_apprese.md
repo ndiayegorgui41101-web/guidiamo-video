@@ -5,6 +5,7 @@ Ogni regola ha: data, prova (quali video e numeri), stato (ipotesi / confermata)
 Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, fonti ufficiali, auto nelle corsie, controllo collisioni, niente numeri inventati.
 
 ## Regole di partenza (28/11/2026, da ricerca e scelte di Khadim)
+- [confermata - Khadim, 8/12] Ogni giorno un'attività a parte ("Guidiamo: ricerca canali e video simili", 13:37) studia i canali e i video simili ai nostri (YouTube e TikTok, Italia ed estero) e scrive sistema/ricerca_concorrenti.json: outlier del giorno, PERCHE' funzionano (formula), idee pronte per lunghi e Shorts. I giri del video lungo e degli Shorts LEGGONO questo file al PASSO 1 e prendono da lì le idee e le formule che funzionano (prima delle loro ricerche), sempre verificando i fatti su fonti ufficiali e mai copiando. Quando usano un'idea, la segnano "usata" con la data.
 - [confermata - Khadim] Miniature delle manovre: vista dall'alto, mai prospettiva 3/4; massimo 2–3 parole in etichetta rossa con testo grande; logo piccolo in basso a sinistra.
 - [confermata - Khadim, 5/12] 1 SOLO video lungo al giorno, alle 07:00 (Europe/Rome); gli Shorts (3 al giorno) li fa un'altra attivita'. (Prima: 2 lunghi al giorno alle 12:00 e 18:00.)
 - [confermata - Khadim, 30/11] DURATA: minimo assoluto 8:00, obiettivo 8-12 minuti. Misura con ffprobe prima di pubblicare: se un video dura meno di 8:00 NON si pubblica, si allunga il contenuto (più domande, più esempi, più casi), mai rallentando la voce o aggiungendo pause vuote.
