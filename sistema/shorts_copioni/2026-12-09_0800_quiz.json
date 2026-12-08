@@ -1,0 +1,15 @@
+{"formato": "quiz_cartello", "segnale": "senso_unico",
+ "opzioni": ["Obbligo di svoltare a destra", "Senso unico parallelo", "Parcheggio a destra"], "giusta": 1,
+ "vf_testo": "Il segnale indica che è vietato proseguire diritto",
+ "vf_giusta": false,
+ "confronto": {"segnali": ["senso_unico", "destra"], "nomi": ["SENSO UNICO PARALLELO", "DIREZIONE OBBLIGATORIA"], "note": ["non ti obbliga a girare", "ti obbliga a svoltare a destra"]},
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Freccia bianca su un rettangolo blu. Ti obbliga a girare? Scegli la risposta giusta.", "titolo": "COSA SIGNIFICA?", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B: senso unico parallelo. Se svolti verso la freccia, in quella strada non incroci veicoli che arrivano dal senso opposto.", "titolo": "B · SENSO UNICO PARALLELO", "sotto": "la strada verso la freccia è a senso unico"},
+  {"voce": "Ora la trappola dell'esame. Questo cartello vieta di andare dritto. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso, non vieta di andare dritto. Ti obbliga a svoltare a destra quello rotondo, la direzione obbligatoria. Tu lo sapevi? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "non vieta di andare dritto", "extra": 0.8}
+ ]}

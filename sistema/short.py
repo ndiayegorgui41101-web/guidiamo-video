@@ -223,6 +223,7 @@ class QuizCartello:
         cp = self.cp; frm = self.bg.copy(); d = ImageDraw.Draw(frm, 'RGBA'); sfx = False
         fasi = cp['fasi']                       # indici: domanda, pausa1, risposta, vf_domanda, pausa2, vf_risposta
         # cartello: pop-in, poi piu' piccolo nella parte vero/falso
+        if cp.get('confronto') and i >= fasi['vf_risposta']: return self.frame_confronto(i, u, tl)
         k = P.ease((tt - 0.05) / 0.35); scala = (0.6 + 0.4 * k) * (0.62 if i >= fasi['vf'] else 1.0)
         sp = self.sp.resize((max(1, int(self.sp.width * scala)), max(1, int(self.sp.height * scala))), Image.LANCZOS)
         cy = 280 if i < fasi['vf'] else 170
@@ -256,6 +257,25 @@ class QuizCartello:
             d.text((cx, cyy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
             sfx = int(u * 1) != int((u - 1 / FPS) * 1) and u > 0.05
         return frm, sfx
+
+    def frame_confronto(self, i, u, tl):
+        """finale: i due cartelli che si confondono, affiancati, con il loro nome ufficiale (cp['confronto'])"""
+        cf = self.cp['confronto']; frm = self.bg.copy(); d = ImageDraw.Draw(frm, 'RGBA')
+        if not hasattr(self, 'sp2'):
+            self.sp2 = [SG.con_ombra(SG.segnale(t, 340, cf.get('valori', [None, None])[j]))[0] for j, t in enumerate(cf['segnali'])]
+        for j, (sp, nome, nota) in enumerate(zip(self.sp2, cf['nomi'], cf['note'])):
+            k = P.ease((u - 0.15 - j * 0.35) / 0.4); cx = 280 + j * 520
+            if k <= 0: continue
+            spk = sp.resize((max(1, int(sp.width * (0.7 + 0.3 * k))), max(1, int(sp.height * (0.7 + 0.3 * k)))), Image.LANCZOS)
+            a = Image.new('RGBA', spk.size, (0, 0, 0, 0)); spk = Image.blend(a, spk, k)
+            frm.alpha_composite(spk, (int(cx - spk.width / 2), int(300 - spk.height / 2)))
+            d = ImageDraw.Draw(frm, 'RGBA')
+            col = (VERDE if j == cf.get('evidenzia', -1) else (255, 255, 255))
+            d.rounded_rectangle([cx - 240, 520, cx + 240, 640], 26, fill=col + (int(235 * k),))
+            testo_box(d, nome, (cx - 220, 528, cx + 220, 632), 50, 30, 900, (SCURO if col == (255, 255, 255) else BIANCO) + (int(255 * k),), max_righe=2)
+            testo_box(d, nota, (cx - 240, 660, cx + 240, 800), 44, 28, 800, (255, 255, 255, int(255 * k)), max_righe=3)
+        d.line([W / 2, 140, W / 2, 800], fill=(255, 255, 255, 60), width=4)
+        return frm, False
 
 # ------------------------------------------------------------------ FORMATO: frenata 50 vs 100 (due corsie stesso senso, vista dall'alto)
 class Frenata:
@@ -329,7 +349,154 @@ class Frenata:
                 d.text((xs + (24 if j == 0 else -24), (y0 + y1) / 2), lab, font=font(76, 900), fill=col, anchor='lm' if j == 0 else 'rm', stroke_width=7, stroke_fill=(0, 0, 0))
         return frm, False
 
-FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata}
+# ------------------------------------------------------------------ utilita' comune: posa lungo una lista di tratti (punti, tipo, retro)
+def posa_segs(segs, u, durata, T_F=0.6):
+    """posa (x, y, th, sterzo, retro) dopo u secondi su una lista di tratti che dura 'durata' s (fermate 'f' a durata fissa)"""
+    if u <= 0: pts, k, retro = segs[0]; return (*pts[0], retro)
+    nf = sum(1 for s in segs if s[1] == 'f'); tm = max(0.6, durata - nf * T_F)
+    lun = [sum(math.dist(a[:2], b[:2]) for a, b in zip(s[0], s[0][1:])) for s in segs if s[1] == 'm']
+    tot = sum(lun) or 1; i_m = 0
+    for pts, k, retro in segs:
+        d = T_F if k == 'f' else tm * lun[i_m] / tot
+        if u < d:
+            fr = u / d if k == 'f' else P.ease(u / d)
+            return (*pts[int(fr * (len(pts) - 1))], retro)
+        u -= d
+        if k == 'm': i_m += 1
+    pts, k, retro = segs[-1]; return (*pts[-1], retro)
+
+# ------------------------------------------------------------------ FORMATO: pettine in retromarcia entrato storto + correzione in 3 mosse (vista dall'alto)
+class CorrezionePettine:
+    """riusa T.manovra_correzione (ricerca automatica + controllo: 15 cm dalle auto, mai oltre il fondo/la fila opposta).
+    battute: 0 arrivo, 1 entra storto (si ferma, linea in rosso), 2 avanti tutto a sinistra, 3 indietro tutto a destra, 4 dritto in fondo, 5+ fermo."""
+    def __init__(self, cp):
+        self.cp = cp
+        T.W, T.H = W, SH
+        P.W, P.H, P.PPM, P.X_MID, P.Y_TOP = W, SH, 80.0, 0.75, 11.3
+        _, self.statici = T.manovra_pettine_retro()
+        g = T.manovra_correzione(self.statici)
+        ok, msg = T.controlla(g, self.statici, 0.15, bordo_alto=11.4, bordo_basso=0.1)
+        if not ok: raise SystemExit('CORREZIONE: ' + msg)
+        s1 = g[1]
+        self.fasi = {0: s1[:2], 1: s1[2:], 2: g[2], 3: g[3], 4: g[4]}
+        fin1 = s1[-1][0][-1]
+        dist = {lx: min(abs(c[0] - lx) for c in P.angoli(*fin1[:3])) for lx in (-1.25, 1.25)}
+        self.linea = min(dist, key=dist.get)                         # la linea che si avvicina (si colora di rosso)
+        self.d_avanti = sum(math.dist(a[:2], b[:2]) for a, b in zip(g[2][-1][0], g[2][-1][0][1:]))
+        print(f'correzione ok: linea vicina x={self.linea} a {dist[self.linea]:.2f} m, avanti {self.d_avanti:.2f} m')
+        base = T.sfondo_parcheggio(90); T.auto_ferme(base, self.statici); self.base = base; self.cache = {}
+
+    def frame(self, tt, i, u, tl):
+        dur = tl[min(i, len(tl) - 1)]['t1'] - tl[min(i, len(tl) - 1)]['t0']
+        if i in self.fasi: x, y, th, st, retro = posa_segs(self.fasi[i], u - 0.2, dur - (0.9 if i == 1 else 0.6))
+        else: x, y, th, st, retro = posa_segs(self.fasi[4], 999, 1); st = 0.0
+        frm = self.base.copy()
+        if i == 1 and u > dur * 0.55:                                 # la linea che si avvicina lampeggia in rosso
+            ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
+            a = int(200 * (0.5 + 0.5 * math.sin(tt * 9)))
+            do.line([P.w2s(self.linea, 0), P.w2s(self.linea, 5)], fill=(255, 60, 60, a), width=16)
+            frm.alpha_composite(ov)
+        key = (round(math.degrees(st)), retro)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, st, retro)
+        P.incolla_auto(frm, self.cache[key], x, y, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i == 1 and u > dur * 0.55:
+            px, py = P.w2s(self.linea + (1.6 if self.linea > 0 else -1.6), 6.2)
+            d.text((px, py), 'STORTO!', font=font(54, 900), fill=(255, 80, 80), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        if 2 <= i <= 4:
+            P.volante(d, W - 130, 130, st / P.DELTA_MAX * math.pi * 1.5, 'TUTTO A SINISTRA' if st > 0.2 else 'TUTTO A DESTRA' if st < -0.2 else 'DRITTO')
+            d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
+            d.text((W - 290, 110), 'R' if retro else '1ª', font=font(46, 800), fill=(255, 90, 90) if retro else (120, 230, 140), anchor='mm')
+        return frm, False
+
+# ------------------------------------------------------------------ FORMATO: pioggia in autostrada (limite 110, aquaplaning) - vista dall'alto
+class Pioggia:
+    """autostrada a 2 corsie + corsia d'emergenza, guida a destra: l'auto resta al centro della corsia di destra.
+    cp['fasi']: limite (compare il cartello 110 e il tachimetro scende), gomma (una gomma che scivola sull'acqua),
+    confronto (gomma nuova vs consumata), fine. Solo fatti dei quiz ministeriali (aquaplaning, limiti con pioggia)."""
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM, P.X_MID, P.Y_TOP = W, SH, 64.0, 0.0, SH / 64.0
+        self.xc = 1.875                                           # centro della corsia di destra (corsie 0..3,75 m)
+        assert 0 < self.xc - P.LAR / 2 and self.xc + P.LAR / 2 < 3.75, 'auto fuori dalla corsia di destra'
+        rng = np.random.default_rng(7)
+        self.gocce = rng.uniform([0, 0], [W + 200, SH], (240, 2)); self.vg = rng.uniform(1400, 2000, 240)
+        self.base = self.sfondo(); self.cache = {}
+
+    def sfondo(self):
+        rng = np.random.default_rng(5)
+        img = np.zeros((SH, W, 3), np.float32) + np.array([70, 112, 62], np.float32) + rng.normal(0, 6, (SH, W, 1))
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        X = lambda xm: P.w2s(xm, 0)[0]
+        d.rectangle([X(-4.6), 0, X(6.6), SH], fill=(58, 62, 68))           # asfalto bagnato: piu' scuro
+        d.rectangle([X(-5.2), 0, X(-4.6), SH], fill=(170, 172, 176))       # guardrail spartitraffico
+        for xm in (-3.75, 6.25): d.rectangle([X(xm) - 4, 0, X(xm) + 4, SH], fill=(235, 235, 230))   # linee continue di margine
+        d.rectangle([X(3.75) - 4, 0, X(3.75) + 4, SH], fill=(235, 235, 230))                       # linea continua corsia d'emergenza
+        return im
+
+    def tachimetro(self, d, v, col):
+        cx, cy = 140, 140
+        d.ellipse([cx - 100, cy - 100, cx + 100, cy + 100], fill=(18, 22, 30, 225), outline=col, width=10)
+        d.text((cx, cy - 10), str(v), font=font(78, 900), fill=col, anchor='mm')
+        d.text((cx, cy + 52), 'km/h', font=font(30, 800), fill=BIANCO, anchor='mm')
+
+    def gomma(self, d, box, nuova, titolo, col_tit, tt=0.0):
+        """ruota vista di lato su asfalto bagnato (marcia verso destra). nuova: battistrada profondo, la ruota appoggia
+        sull'asfalto e l'acqua resta ai lati. consumata: battistrada quasi liscio, la ruota sale sullo strato d'acqua."""
+        x0, y0, x1, y1 = box; BLU_A, NERO = (70, 150, 230), (30, 30, 34)
+        d.rounded_rectangle(box, 28, fill=(255, 255, 255, 236))
+        testo_box(d, titolo, (x0 + 16, y0 + 10, x1 - 16, y0 + 80), 44, 28, 900, col_tit, max_righe=1)
+        ya, acqua = y1 - 60, 24; cx = (x0 + x1) / 2
+        r = min(125, (x1 - x0) / 2 - 50, (ya - y0 - 110) / 2)
+        d.rectangle([x0 + 18, ya, x1 - 18, y1 - 20], fill=(70, 72, 78))              # asfalto
+        cy = ya - r if nuova else ya - acqua - r
+        if nuova:                                                                      # acqua ai lati, sotto la ruota asfalto
+            d.rectangle([x0 + 18, ya - acqua, cx - r * 0.45, ya], fill=BLU_A); d.rectangle([cx + r * 0.45, ya - acqua, x1 - 18, ya], fill=BLU_A)
+            for k in range(5):                                                         # spruzzi dietro la ruota
+                a = math.radians(200 + k * 12); rr = r + 18 + 10 * ((tt * 3 + k) % 1)
+                d.ellipse([cx + rr * math.cos(a) - 7, cy - rr * math.sin(a) * 0.4 + r * 0.55 - 7, cx + rr * math.cos(a) + 7, cy - rr * math.sin(a) * 0.4 + r * 0.55 + 7], fill=BLU_A)
+        else:                                                                          # strato continuo + cuneo d'acqua davanti
+            d.rectangle([x0 + 18, ya - acqua, x1 - 18, ya], fill=BLU_A)
+            d.polygon([(cx + r * 0.15, ya - acqua), (cx + r * 1.05, ya - acqua), (cx + r * 0.55, ya - acqua - 26)], fill=BLU_A)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=NERO)
+        prof = 22 if nuova else 5; n = 24; rot = tt * 2.0
+        for k in range(n):                                                             # tacche del battistrada
+            a = rot + 2 * math.pi * k / n; ca, sa = math.cos(a), math.sin(a)
+            d.line([cx + (r - prof) * ca, cy + (r - prof) * sa, cx + r * ca, cy + r * sa], fill=(110, 112, 118), width=7)
+        d.ellipse([cx - r * 0.55, cy - r * 0.55, cx + r * 0.55, cy + r * 0.55], fill=(176, 180, 188))
+        d.ellipse([cx - r * 0.16, cy - r * 0.16, cx + r * 0.16, cy + r * 0.16], fill=(120, 124, 132))
+        return cy
+
+
+    def frame(self, tt, i, u, tl):
+        f = self.cp['fasi']; frm = self.base.copy()
+        ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
+        X = lambda xm: P.w2s(xm, 0)[0]
+        off = (tt * 22.0 * P.PPM * 0.35) % 160                            # tratteggio che scorre (l'auto avanza)
+        for y in range(-160, SH + 160, 160):
+            yy = y + off; do.rectangle([X(0) - 4, yy, X(0) + 4, yy + 90], fill=(235, 235, 230, 255))
+        for k in range(0, SH, 46): do.line([X(-5.2), (k + off * 2) % SH, X(-4.6), (k + off * 2) % SH], fill=(120, 122, 126, 255), width=3)
+        frm.alpha_composite(ov)
+        # niente cartello a bordo strada: con la pioggia il limite di 110 vale anche senza segnale (salvo cartelli diversi)
+        if 'auto' not in self.cache: self.cache['auto'] = P.auto_sprite(ROSSO)
+        yc = P.Y_TOP - 330 / P.PPM
+        P.incolla_auto(frm, self.cache['auto'], self.xc, yc - P.C_OFF, math.pi / 2)
+        ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)   # pioggia su livello trasparente
+        for (gx, gy), v in zip(self.gocce, self.vg):
+            yy = (gy + tt * v) % (SH + 60) - 30; xx = (gx - tt * v * 0.18) % (W + 200) - 100
+            do.line([xx, yy, xx + 9, yy - 48], fill=(220, 230, 255, 120), width=3)
+        frm.alpha_composite(ov); d = ImageDraw.Draw(frm, 'RGBA')
+        v = 130 if i < f['limite'] else (110 if u > 1.0 or i > f['limite'] else 130)
+        self.tachimetro(d, v, (255, 90, 90) if v > 110 else (120, 230, 140))
+        if i == f['gomma']:
+            self.gomma(d, (240, 430, 840, 900), False, "SCIVOLA SULL'ACQUA", ROSSO_UI, tt)
+        elif i == f['confronto']:
+            k = P.ease(u / 0.4)
+            self.gomma(d, (40, 430, 525, 900), True, 'GOMMA NUOVA', VERDE, tt)
+            if k > 0.5: self.gomma(d, (555, 430, 1040, 900), False, 'GOMMA CONSUMATA', ROSSO_UI, tt)
+        return frm, False
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia}
 
 # ------------------------------------------------------------------ montaggio
 def main(cp_path, out, senza_voce=False, fotogrammi=None):

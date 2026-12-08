@@ -1,0 +1,9 @@
+{"formato": "correzione_pettine", "ding": [4],
+ "battute": [
+  {"voce": "Entri nel parcheggio in retromarcia e ti accorgi di essere storto. Che fai?", "titolo": "ENTRATO STORTO?", "sotto": "parcheggio a pettine in retromarcia", "min": 4.5},
+  {"voce": "L'errore tipico è raddrizzare le ruote troppo presto. L'auto entra storta e una linea si avvicina. Fermati subito.", "titolo": "RUOTE DRITTE TROPPO PRESTO", "sotto": "fermati subito", "min": 7.0},
+  {"voce": "Prima mossa. Metti la prima, volante tutto a sinistra e avanti piano, poco più di un metro.", "titolo": "1 · AVANTI, TUTTO A SINISTRA", "sotto": "poco più di un metro", "min": 5.5},
+  {"voce": "Seconda mossa. Retromarcia, volante tutto a destra, e indietro finché l'auto è parallela alle linee.", "titolo": "2 · INDIETRO, TUTTO A DESTRA", "sotto": "finché sei parallelo alle linee", "min": 5.5},
+  {"voce": "Terza mossa. Ruote dritte e indietro piano, fino in fondo.", "titolo": "3 · RUOTE DRITTE, IN FONDO", "min": 5.0},
+  {"voce": "Una correzione in più è meglio di un'auto toccata. Salva il video per il prossimo parcheggio.", "titolo": "CORREGGI IN 3 MOSSE", "sotto": "salva il video", "extra": 0.8}
+ ]}

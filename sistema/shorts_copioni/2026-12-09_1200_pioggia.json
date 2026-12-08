@@ -1,0 +1,9 @@
+{"formato": "pioggia", "fasi": {"limite": 1, "gomma": 2, "confronto": 3}, "ding": [1],
+ "battute": [
+  {"voce": "Piove e sei in autostrada a centotrenta? Sei già oltre il limite.", "titolo": "PIOVE IN AUTOSTRADA?", "sotto": "a 130 km/h sei oltre il limite", "extra": 0.3},
+  {"voce": "Con la pioggia, salvo cartelli diversi, il limite in autostrada scende a centodieci. Sulle extraurbane principali scende a novanta.", "titolo": "PIOGGIA: 110 IN AUTOSTRADA", "sotto": "90 sulle extraurbane principali"},
+  {"voce": "Il motivo si chiama aquaplaning: le ruote scivolano sopra lo strato d'acqua. E succede più facilmente quando vai veloce.", "titolo": "AQUAPLANING", "sotto": "le ruote scivolano sull'acqua", "min": 6.0},
+  {"voce": "Con le gomme consumate succede prima, anche a velocità più bassa. Il battistrada di un'auto deve avere almeno un virgola sei millimetri.", "titolo": "GOMME CONSUMATE = PIÙ RISCHIO", "sotto": "battistrada minimo 1,6 mm", "min": 6.5},
+  {"voce": "E le auto più leggere ci finiscono più facilmente delle pesanti.", "titolo": "AUTO LEGGERA = PIÙ RISCHIO"},
+  {"voce": "Quindi, quando piove: in autostrada centodieci al massimo, e gomme in ordine. Lo sapevi? Scrivilo nei commenti.", "titolo": "PIOGGIA: 110 E GOMME OK", "extra": 0.8}
+ ]}

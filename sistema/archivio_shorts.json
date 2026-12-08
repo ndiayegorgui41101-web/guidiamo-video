@@ -40,6 +40,46 @@
    "fonti": [
     "Quiz ministeriali immissione-flusso-della-circolazione: precedenza ai veicoli in transito VERO; evitare l'indicatore se non arriva nessuno FALSO; CdS art. 154"
    ]
+  },
+  {
+   "data": "2026-12-08",
+   "per": "2026-12-09 08:00",
+   "formato": "quiz",
+   "argomento": "Senso unico parallelo vs direzione obbligatoria (vero/falso: vieta di proseguire diritto? FALSO)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600 (2,5 mln, 104x, confusione tra cartelli blu con freccia)"
+   ],
+   "fonti": [
+    "Quiz ministeriali segnali-indicazione/senso-unico: 'svoltando nel senso della freccia non si incrociano veicoli dal senso opposto' VERO; 'vietato proseguire diritto' FALSO; 'obbligatorio svoltare' FALSO",
+    "segnali-obbligo/direzione-destra: 'obbligo di svoltare a destra' VERO"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "per": "2026-12-09 12:00",
+   "formato": "argomento",
+   "argomento": "Pioggia in autostrada: limite 110 (90 extraurbane principali) e aquaplaning",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712188531526978855 (643.700, 10,5x, aquaplaning)"
+   ],
+   "fonti": [
+    "Quiz ministeriali: pioggia autostrade 110 VERO, extraurbane principali 90 VERO (autovettura)",
+    "incidenti-stradali-comportamenti/aquaplanning: ruote scivolano sullo strato d'acqua VERO; a bassa velocita' FALSO; pneumatico consumato a velocita' piu' bassa VERO; veicoli piu' leggeri VERO",
+    "battistrada minimo autoveicolo 1,6 mm VERO"
+   ]
+  },
+  {
+   "data": "2026-12-08",
+   "per": "2026-12-09 17:00",
+   "formato": "manovra",
+   "argomento": "Pettine in retromarcia entrato storto: correzione in 3 mosse",
+   "ispirato_da": [
+    "regole_apprese: parcheggi trattengono di piu' su Facebook (12 s e 10 s)",
+    "sezione 'Se entri storto' del lungo Tutti i parcheggi (88 views, miglior lungo)"
+   ],
+   "fonti": [
+    "tecnica dalla simulazione con controllo collisioni (T.manovra_correzione: avanti 1,2 m tutto a sinistra, indietro 1,24 m tutto a destra, poi dritto), nessuna regola di legge citata"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -89,6 +129,11 @@
      "youtube": 1300,
      "facebook": 309,
      "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1400,
+     "facebook": 309
     }
    ],
    "uuid_metricool": null,
@@ -140,6 +185,11 @@
      "youtube": 1500,
      "facebook": 1054,
      "fb_tempo_medio_s": 12
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1500,
+     "facebook": 1063
     }
    ],
    "uuid_metricool": null,
@@ -191,6 +241,11 @@
      "youtube": 1600,
      "facebook": 437,
      "fb_tempo_medio_s": 6
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1600,
+     "facebook": 437
     }
    ],
    "uuid_metricool": null,
@@ -242,6 +297,11 @@
      "youtube": 126,
      "facebook": 14,
      "fb_tempo_medio_s": 6
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 131,
+     "facebook": 14
     }
    ],
    "uuid_metricool": null,
@@ -293,6 +353,11 @@
      "youtube": 1400,
      "facebook": 373,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1400,
+     "facebook": 373
     }
    ],
    "uuid_metricool": null,
@@ -344,6 +409,11 @@
      "youtube": 1400,
      "facebook": 269,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1400,
+     "facebook": 269
     }
    ],
    "uuid_metricool": null,
@@ -395,6 +465,11 @@
      "youtube": 1600,
      "facebook": 596,
      "fb_tempo_medio_s": 10
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1600,
+     "facebook": 598
     }
    ],
    "uuid_metricool": null,
@@ -446,6 +521,11 @@
      "youtube": 2300,
      "facebook": 746,
      "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 2400,
+     "facebook": 747
     }
    ],
    "uuid_metricool": null,
@@ -497,6 +577,11 @@
      "youtube": 3700,
      "facebook": 1289,
      "fb_tempo_medio_s": 9
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 3700,
+     "facebook": 1293
     }
    ],
    "uuid_metricool": null,
@@ -548,6 +633,11 @@
      "youtube": 1500,
      "facebook": 333,
      "fb_tempo_medio_s": 7
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1500,
+     "facebook": 334
     }
    ],
    "uuid_metricool": null,
@@ -599,6 +689,11 @@
      "youtube": 1500,
      "facebook": 346,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1500,
+     "facebook": 346
     }
    ],
    "uuid_metricool": null,
@@ -650,6 +745,11 @@
      "youtube": 1600,
      "facebook": 475,
      "fb_tempo_medio_s": 8
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1600,
+     "facebook": 479
     }
    ],
    "uuid_metricool": null,
@@ -701,6 +801,11 @@
      "youtube": 1400,
      "facebook": 350,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-08",
+     "youtube": 1400,
+     "facebook": 350
     }
    ],
    "uuid_metricool": null,
@@ -716,8 +821,8 @@
    "durata": 39.5,
    "ispirato_da": "https://www.youtube.com/shorts/VBJbH122Ymk",
    "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_tiktok": "https://www.tiktok.com/@Guidiamo/video/7716825259348938006",
+   "link_facebook": "https://facebook.com/reel/1130052590082614",
    "views": {
     "youtube": {
      "1g": null,
@@ -735,9 +840,14 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-08 16:50",
+     "tiktok": 468
+    }
+   ],
    "uuid_metricool": "6099620629206681910",
-   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat. YouTube NON pubblicato: Metricool errore quota 'Video Uploads per day' (8/12 08:00)",
    "uuid_metricool_tiktok": "-2351846656455785939"
   },
   {
@@ -749,9 +859,9 @@
    "hook": "Se vai a cento invece che a cinquanta, per frenare ti serve il doppio della strada? No: quattro volte tanto.",
    "durata": 36.7,
    "ispirato_da": "https://www.youtube.com/shorts/5_BJ7xKfqcY",
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/gSEspWUbnKk",
+   "link_tiktok": "https://www.tiktok.com/@Guidiamo/video/7716887011373698326",
+   "link_facebook": "https://facebook.com/reel/2026133844728031",
    "views": {
     "youtube": {
      "1g": null,
@@ -769,7 +879,13 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-08 16:50",
+     "youtube": 935,
+     "tiktok": 80
+    }
+   ],
    "uuid_metricool": "9203919550366961388",
    "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
    "uuid_metricool_tiktok": "7472009540257271099"
@@ -805,7 +921,7 @@
    },
    "letture": [],
    "uuid_metricool": "-2710239851841304815",
-   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat. Alle 16:50 dell'8/12 ancora in attesa (17:00)",
    "uuid_metricool_tiktok": "-6898670689733948240"
   }
  ],
@@ -830,10 +946,31 @@
    "ipotesi": "batte la mediana manovre YouTube (1.500)",
    "esito_il": "7 giorni dopo l'uscita",
    "esito": null
+  },
+  {
+   "video": "2026-12-09 08:00 quiz",
+   "variabile": "finale con i due cartelli che si confondono affiancati (confronto) invece del solo vero/falso",
+   "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-09 12:00 pioggia",
+   "variabile": "argomento stagionale (pioggia d'inverno) con legge poco nota nell'hook",
+   "ipotesi": "batte la mediana argomento YouTube (1.600)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-09 17:00 manovra",
+   "variabile": "'errore + correzione' invece della manovra spiegata da zero",
+   "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-08",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -848,7 +985,8 @@
    "Tutti i 13 Shorts hanno 7-10 giorni: views ferme dal 5/12 (+0-4%). Uno Short di Guidiamo fa quasi tutto nei primi giorni.",
    "Facebook tempo medio (Metricool 7/12): parcheggio a S 12 s, pettine 10 s, rotatoria freccia 9 s, rotatoria due corsie 8 s; quiz e consigli 5-7 s.",
    "Migliore: Rotatoria freccia YT 3.700 / FB 1.289. Peggiore: Rotatoria precedenza 126 / 14.",
-   "Dal 30/11 al 7/12 nessuno Short nuovo: mancava LUMENON_API_KEY nel giro automatico. L'8/12 ripartiti (chiave data da Khadim in chat)."
+   "Dal 30/11 al 7/12 nessuno Short nuovo: mancava LUMENON_API_KEY nel giro automatico. L'8/12 ripartiti (chiave data da Khadim in chat).",
+   "8/12: primo giorno su TikTok di Guidiamo: quiz cartello 468 views in ~9 h, frenata 80 in ~5 h. YouTube: frenata 935 views in ~5 h (partenza piu' veloce di tutti i nostri Shorts). Il quiz delle 08:00 NON e' uscito su YouTube: quota giornaliera di upload dell'API (progetto Metricool) superata."
   ]
  },
  "fonti_ispirazione": {
