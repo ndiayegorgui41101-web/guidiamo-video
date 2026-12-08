@@ -14,6 +14,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
 ## Dati dei nostri video (aggiornato 7/12, resoconto settimanale)
+- 8/12 15:30: Tutti i parcheggi 88 views a ~5 g (2 like) = 6-7 volte gli altri lunghi; quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g (partenza migliore di tutti i quiz a 1 g: 19 contro 8-10; titolo-domanda, esito il 14/12). Like/commenti ancora bloccati.
+- [ipotesi - 8/12] La Rotatoria (manovra dall'alto) parte come un quiz (12 a 2 g), non come Tutti i parcheggi (45 a 3 g): forse conta l'argomento "parcheggio" piu' del formato animato. Si decide con la rotatoria a 7 g (13/12) e l'uscita dal parcheggio.
+- 8/12: il giro dell'8/12 non prepara un nuovo lungo: l'uscita dal parcheggio stretto e' pronta (senza voce) e proposta per il 9/12 07:00. Ottavo giro senza LUMENON_API_KEY. Lo Short delle 08:00 dell'8/12 NON e' uscito su YouTube (Metricool: quota giornaliera 'Video Uploads' superata).
 - 8/12 06:30: lungo 'Uscire da un parcheggio stretto' NON pubblicato (senza voce). Resta pronto in coda: il giro dell'8/12 NON prepara un altro video finche' questo non ha la voce, a meno che Khadim dica altro.
 - 7/12: primi lunghi a 7 giorni: quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g) -> mediana 7 g = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 dopo 8 ore. Shorts 1.300-3.700.
 - [ipotesi forte - 7/12] Le manovre animate dall'alto sono il formato migliore sui lunghi: Tutti i parcheggi 79 a 4 g contro 12-28 di tutti gli altri a 4-7 g. 1 video su 3 a favore (servono la rotatoria e l'uscita dal parcheggio a 7 g per la conferma, il 13/12 e il 15/12). Fino ad allora: un giorno manovra, un giorno quiz, e se possibile la manovra prima.

@@ -119,8 +119,8 @@
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
    "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 12
+    "data": "2026-12-08 15:30",
+    "views": 16
    }
   },
   {
@@ -146,8 +146,8 @@
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
    "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 28
+    "data": "2026-12-08 15:30",
+    "views": 37
    }
   },
   {
@@ -175,8 +175,8 @@
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
    "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 11
+    "data": "2026-12-08 15:30",
+    "views": 18
    }
   },
   {
@@ -204,8 +204,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 13
+    "data": "2026-12-08 15:30",
+    "views": 14
    }
   },
   {
@@ -224,14 +224,14 @@
    "views_3g": 45,
    "views_7g": null,
    "views_30g": null,
-   "like": 1,
+   "like": 2,
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 79
+    "data": "2026-12-08 15:30",
+    "views": 88
    }
   },
   {
@@ -274,7 +274,7 @@
    "metricool_uuid": "8539767347384239779",
    "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
+    "data": "2026-12-08 15:30",
     "views": 12
    },
    "views_1g": 12
@@ -319,13 +319,15 @@
    "metricool_uuid": "4353226226673273137",
    "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
    "views_ultima_lettura": {
-    "data": "2026-12-07 15:24",
-    "views": 1
-   }
+    "data": "2026-12-08 15:30",
+    "views": 19
+   },
+   "views_1g": 19,
+   "views_note": " 8/12 ~1,4 g: 19 views"
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-08",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -335,7 +337,8 @@
    "4/12: lunghi a 1-5 giorni: Fermata e sosta 10 views (1 g), Tutti i parcheggi 5 (1 g), quiz precedenza 8 (4 g), limiti 3 (4 g), Parcheggio a S 4 (5 g). Shorts 1.300-3.600 (rotatoria freccia 3.600 il migliore). Like/commenti ancora non leggibili (yt-dlp: 'Sign in to confirm you're not a bot'). Nessun formato con 2 video a 7 giorni: pesi neutri. Nessuna novita' ufficiale sul CdS in vigore (nuovo Codice approvato in CdM il 13/10/2026, non in vigore).",
    "5/12: Tutti i parcheggi sale a 23 views in ~2 giorni (1 like): il miglior lungo finora, 2x Fermata e sosta (11) e il quiz precedenza (11 a 5 g); limiti 4, Parcheggio a S 6. Le manovre dall'alto (formato degli Shorts migliori) partono meglio dei quiz. Shorts: nuovo 'Rotatoria: chi ha la precedenza?' 119 views appena uscito; gli altri 1.300-3.600. Nessun esperimento a 7 giorni (primi esiti 7/12). Like/commenti ancora quasi tutti bloccati. Da oggi 1 solo lungo al giorno alle 07:00 (Khadim): rotatoria 6/12, quiz distanza 7/12, entrambi senza voce.",
    "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico.",
-   "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700."
+   "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700.",
+   "8/12: Tutti i parcheggi 88 views a ~5 g (2 like), quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g. Nessun formato con 2 video a 7 giorni: pesi neutri. Commenti/like ancora bloccati da YouTube ('not a bot'). Lungo uscita parcheggio stretto ancora senza voce (ottavo giro senza LUMENON_API_KEY): proposto per il 9/12 07:00."
   ],
   "pesi_formati": {}
  },
@@ -557,7 +560,8 @@
    "quiz_json": "sistema/quiz_2026-12-08_0700.json",
    "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
    "esperimento": "stile della miniatura (vedi esperimenti)",
-   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero"
+   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce",
+   "slot_proposto": "2026-12-09 07:00"
   }
  ],
  "idee_prossime": [
