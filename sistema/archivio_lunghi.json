@@ -507,6 +507,17 @@
    ],
    "recuperato": "resta in coda: esce appena arriva la chiave (il 7/12 alle 07:00 c'e' gia' il quiz distanza, anche lui senza voce); 6/12 pomeriggio: ancora senza voce, la coda e' rotatoria + quiz distanza (7/12 07:00)",
    "recuperato_finale": "6/12: rotatoria pubblicata il 6/12 alle 20:00, quiz distanza il 7/12 alle 07:00, entrambi con la voce"
+  },
+  {
+   "data": "2026-12-08",
+   "video": [
+    "07:00 Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno"
+   ],
+   "motivo": "manca la voce (LUMENON_API_KEY assente nel giro automatico, nessuna risposta di Khadim entro le 06:30): un video senza voce non si pubblica",
+   "file": [
+    "video/2026-12-08_0700_lungo.mp4"
+   ],
+   "recuperato": null
   }
  ],
  "preparati": [
@@ -546,7 +557,7 @@
    "quiz_json": "sistema/quiz_2026-12-08_0700.json",
    "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
    "esperimento": "stile della miniatura (vedi esperimenti)",
-   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce"
+   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero"
   }
  ],
  "idee_prossime": [

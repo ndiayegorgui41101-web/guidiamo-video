@@ -14,6 +14,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
 ## Dati dei nostri video (aggiornato 7/12, resoconto settimanale)
+- 8/12 06:30: lungo 'Uscire da un parcheggio stretto' NON pubblicato (senza voce). Resta pronto in coda: il giro dell'8/12 NON prepara un altro video finche' questo non ha la voce, a meno che Khadim dica altro.
 - 7/12: primi lunghi a 7 giorni: quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g) -> mediana 7 g = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 dopo 8 ore. Shorts 1.300-3.700.
 - [ipotesi forte - 7/12] Le manovre animate dall'alto sono il formato migliore sui lunghi: Tutti i parcheggi 79 a 4 g contro 12-28 di tutti gli altri a 4-7 g. 1 video su 3 a favore (servono la rotatoria e l'uscita dal parcheggio a 7 g per la conferma, il 13/12 e il 15/12). Fino ad allora: un giorno manovra, un giorno quiz, e se possibile la manovra prima.
 - [esito - 7/12] Hook "sfida d'esame" (quiz precedenza, 30/11): vince, 28 views a 7 g = 2,3x la mediana. Unico quiz a 7 g: da riconfermare con Fermata e sosta (10/12).
