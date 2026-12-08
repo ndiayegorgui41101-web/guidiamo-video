@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-08",
- "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti dalla lista. La ricerca quotidiana (13:37) aggiorna questo file; i giri lungo e Shorts lo leggono al PASSO 1.",
+ "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
    "piattaforma": "tiktok",
@@ -9,7 +9,12 @@
    "lingua": "it",
    "indicato_da_khadim": true,
    "priorita": "alta",
-   "nota": "Indicato da Khadim 7/12 ('sta spaccando'). Mediana ~133.000 (analisi 8/12). Animazione 2D dall'alto, strada notturna, auto gialla, sottotitoli parola per parola in giallo, 45-65 s. Temi: fari, spie, batteria, specchietti, 'chi ha ragione?'."
+   "nota": "Indicato da Khadim 7/12 ('sta spaccando'). Mediana ~133.000 (analisi 8/12). Animazione 2D dall'alto, strada notturna, auto gialla, sottotitoli parola per parola in giallo, 45-65 s. Temi: fari, spie, batteria, specchietti, 'chi ha ragione?'.",
+   "tipo": "shorts",
+   "stile": "animazione 2D dall'alto, notturna, sottotitoli parola per parola gialli",
+   "iscritti": null,
+   "mediana_views": 134300.0,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -18,7 +23,12 @@
    "lingua": "fr",
    "indicato_da_khadim": true,
    "priorita": "alta",
-   "nota": "Indicato da Khadim 7/12. Mediana ~14.500, picchi fino a 52x. Formato 'Affaire n°X: chi ha torto?': incrocio/rotatoria dall'alto, auto BLU contro ROSSA, giudice mascotte, 'scrivi BLU o ROSSA nei commenti', verdetto con articolo del codice. Serie 'promossa o bocciata?' all'esame. ATTENZIONE: regole francesi, per noi solo la formula."
+   "nota": "Indicato da Khadim 7/12. Mediana ~14.500, picchi fino a 52x. Formato 'Affaire n°X: chi ha torto?': incrocio/rotatoria dall'alto, auto BLU contro ROSSA, giudice mascotte, 'scrivi BLU o ROSSA nei commenti', verdetto con articolo del codice. Serie 'promossa o bocciata?' all'esame. ATTENZIONE: regole francesi, per noi solo la formula.",
+   "tipo": "shorts",
+   "stile": "animazione dall'alto, auto BLU vs ROSSA, mascotte cono; serie esame con allieva fissa",
+   "iscritti": null,
+   "mediana_views": 17850.0,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -27,7 +37,12 @@
    "lingua": "it",
    "indicato_da_khadim": false,
    "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~41.000. Dilemmi cortissimi 18-24 s in prima persona 3D: 'LO SUPERI? SI/NO', 'riavvolgiamo', 'scrivi nei commenti'. Fino a 23x."
+   "nota": "Trovato 8/12. Mediana ~41.000. Dilemmi cortissimi 18-24 s in prima persona 3D: 'LO SUPERI? SI/NO', 'riavvolgiamo', 'scrivi nei commenti'. Fino a 23x.",
+   "tipo": "shorts",
+   "stile": "prima persona 3D dal posto guida + rotatorie dall'alto 3D, 18-48 s",
+   "iscritti": null,
+   "mediana_views": 57150.0,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -36,7 +51,12 @@
    "lingua": "it",
    "indicato_da_khadim": false,
    "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~13.000. Incroci dei quiz ministeriali animati dall'alto con ordine di passaggio 1-2-3: 38x."
+   "nota": "Trovato 8/12. Mediana ~13.000. Incroci dei quiz ministeriali animati dall'alto con ordine di passaggio 1-2-3: 38x.",
+   "tipo": "shorts",
+   "stile": "incroci del quiz dall'alto, spie animate, canzoni",
+   "iscritti": null,
+   "mediana_views": 20300.0,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -45,7 +65,12 @@
    "lingua": "it",
    "indicato_da_khadim": false,
    "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~153.600 (il piu' forte). Animazione 2D notturna, storie in seconda persona, 50-75 s. Solo temi verificabili su fonti ufficiali."
+   "nota": "Trovato 8/12. Mediana ~153.600 (il piu' forte). Animazione 2D notturna, storie in seconda persona, 50-75 s. Solo temi verificabili su fonti ufficiali.",
+   "tipo": "shorts",
+   "stile": "animazione 2D, seconda persona \"cosa succede se\", 50-80 s",
+   "iscritti": null,
+   "mediana_views": 61400.0,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -54,7 +79,12 @@
    "lingua": "it",
    "indicato_da_khadim": false,
    "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~9.000. Miti e multe ('chi tampona ha sempre torto?' 21x), 30-38 s, titoli gialli 'IL MITO'."
+   "nota": "Trovato 8/12. Mediana ~9.000. Miti e multe ('chi tampona ha sempre torto?' 21x), 30-38 s, titoli gialli 'IL MITO'.",
+   "tipo": "shorts",
+   "stile": "animazione 2D, miti e multe, titolo giallo",
+   "iscritti": null,
+   "mediana_views": 2645.5,
+   "mediana_aggiornata": "2026-12-08"
   },
   {
    "piattaforma": "tiktok",
@@ -63,25 +93,1177 @@
    "lingua": "it",
    "indicato_da_khadim": false,
    "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~26.700, picchi 93x con video reali all'esame 'errore -> BOCCIATO'. Per noi solo l'idea animata."
+   "nota": "Trovato 8/12. Mediana ~26.700, picchi 93x con video reali all'esame 'errore -> BOCCIATO'. Per noi solo l'idea animata.",
+   "tipo": "shorts",
+   "stile": "reale: camera in auto all'esame, scritta \"BOCCIATO\"",
+   "iscritti": null,
+   "mediana_views": 23950.0,
+   "mediana_aggiornata": "2026-12-08"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@MarioRacconta",
+   "handle": "@MarioRacconta",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "lezioni di teoria con lavagna/slide",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 36000.0,
+    "shorts": 1850.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@GuidareOggi-AndreaBrusadin",
+   "handle": "@GuidareOggi-AndreaBrusadin",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "quiz a schede con voce, istruttore",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 16500.0,
+    "shorts": 14500.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@AutoscuolaMARINOBorotto",
+   "handle": "@AutoscuolaMARINOBorotto",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "reale in auto, istruttore",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 94500.0,
+    "shorts": 2400
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@AngeloGreco",
+   "handle": "@AngeloGreco",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "avvocato, notizie CdS/multe (molti temi fuori nicchia)",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 12500.0,
+    "shorts": 19500.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@Aspirantiallaguida",
+   "handle": "@Aspirantiallaguida",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, consigli esame",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 1450.0,
+    "shorts": 19000
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@AutoscuolaJolanda",
+   "handle": "@AutoscuolaJolanda",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "shorts",
+   "stile": "reale, autoscuola",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 707.0,
+    "shorts": 4900.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@GuidaeVai_QuizPatente",
+   "handle": "@GuidaeVai_QuizPatente",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "quiz a schede",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 1550.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@PortalePatente",
+   "handle": "@PortalePatente",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "consigli teoria, parlato",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 669.0,
+    "shorts": 1400.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@lorenzo.balboni-driving.school",
+   "handle": "@lorenzo.balboni-driving.school",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "reale in auto",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 26500.0,
+    "shorts": 8650.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@autoscuolautoclub",
+   "handle": "@autoscuolautoclub",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "reale, autoscuola",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 72000
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@ConquerDriving",
+   "handle": "@ConquerDriving",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, istruttore UK, telecamere auto",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 76000.0,
+    "shorts": 22500.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@ZedDrivingSchool",
+   "handle": "@ZedDrivingSchool",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, istruttore",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 46000.0,
+    "shorts": 38000
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@ParkingTutorial",
+   "handle": "@ParkingTutorial",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "animazione 3D dall'alto delle manovre",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 68500.0,
+    "shorts": 3200
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@dmvpermitpracticetest",
+   "handle": "@dmvpermitpracticetest",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "quiz a schede",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 7800.0,
+    "shorts": 2700.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@roadsignsfordrivingtest",
+   "handle": "@roadsignsfordrivingtest",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "quiz cartelli",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 7100.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@worlddriving",
+   "handle": "@worlddriving",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "animazione 3D prima persona",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 22000.0,
+    "shorts": 21500.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@ConduiteFacile",
+   "handle": "@ConduiteFacile",
+   "lingua": "fr",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "animazione/reale, Francia",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 15000.0,
+    "shorts": 10000.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@smartdrivetest",
+   "handle": "@smartdrivetest",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, consigli esame",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 3300.0,
+    "shorts": 5550.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@DrivingTV1111",
+   "handle": "@DrivingTV1111",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 13500.0,
+    "shorts": 2950.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@LamarsDrivingInstructor",
+   "handle": "@LamarsDrivingInstructor",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "reale, istruttore UK",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 35000.0,
+    "shorts": 38.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@TorontoDrivers",
+   "handle": "@TorontoDrivers",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, Canada",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 3650.0,
+    "shorts": 3750.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": ""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@sgpatente",
+   "handle": "@sgpatente",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "quiz patente B a puntate (30 domande, con/senza spiegazioni)",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 2650.0,
+    "shorts": 202.5
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: compare in 64 risultati di ricerca IT (quiz patente): e' il concorrente diretto piu' visibile in ricerca sui quiz a 30 domande"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@pitstoppatentebquiz",
+   "handle": "@pitstoppatentebquiz",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "quiz patente quotidiano numerato (n.404), focus per argomento",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 172.5,
+    "shorts": 61.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: quiz quotidiano numerato con \"focus\" per argomento (precedenze e incroci), stessa idea dei nostri quiz"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@autoscuolaviola-consigli-esami",
+   "handle": "@autoscuolaviola-consigli-esami",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "lavagna/animazione rotatorie, consigli esame",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 2150.0,
+    "shorts": 3300.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: video lunghi sulle rotatorie (destra/sinistra) in italiano"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@carbonangel",
+   "handle": "@carbonangel",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "serie \"PATENTE FACILE\" a slide (spie, sorpasso); canale misto",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 238.5,
+    "shorts": 980.5
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: \"SPIE E SIMBOLI - PATENTE FACILE\" 16.000 views = 67x la mediana del canale (17 min)"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@pagaremenotasse",
+   "handle": "@pagaremenotasse",
+   "lingua": "it",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi",
+   "stile": "notizie CdS/multe con titoli MAIUSCOLI allarmistici (anche temi fuori nicchia)",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 12500.0,
+    "shorts": 3469.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: notizie CdS/multe, \"nuovo Codice e Telepass\" 86.000 = 6,9x"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@DGNDriving",
+   "handle": "@DGNDriving",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale + grafiche, \"regole che infrangi senza saperlo\"",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 30000.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: mediana 30.000 sui lunghi, \"12 regole sul parcheggio che infrangi senza saperlo\""
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@DrivingSchoolTV",
+   "handle": "@DrivingSchoolTV",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, prove d'esame UK",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 23500.0,
+    "shorts": 18500.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: Short \"This would fail your driving test instantly\" 161.000 = 8,7x"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@ClearviewDriving",
+   "handle": "@ClearviewDriving",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "POV reale Londra, testo a schermo",
+   "iscritti": null,
+   "mediana_views": {},
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: Shorts POV con mediana 69.500"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@Zutobi_US",
+   "handle": "@Zutobi_US",
+   "lingua": "en",
+   "indicato_da_khadim": false,
+   "priorita": "normale",
+   "tipo": "lunghi+shorts",
+   "stile": "animazione/infografica, app di quiz",
+   "iscritti": null,
+   "mediana_views": {
+    "lunghi": 8100.0,
+    "shorts": 3050.0
+   },
+   "mediana_aggiornata": "2026-12-08",
+   "nota": "trovato 8/12: quiz/infografiche animate"
   }
  ],
- "outlier": [],
+ "outlier": [
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-09",
+   "piattaforma": "tiktok",
+   "canale": "professorpatenteb",
+   "titolo": "#patenteb #neipertee #quizpatenteufficiale #esamipatente ",
+   "link": "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600",
+   "views": 2500000,
+   "mediana": 23950.0,
+   "punteggio": 104.38,
+   "durata": 51,
+   "commenti": 4433,
+   "formato": "reale_esame",
+   "formula": "Hook: scritta verde fissa 'Confonde il cartello senso unico con obbligo di svolta. BOCCIATO' dal primo fotogramma (spoiler del finale). Struttura: audio vero esaminatore-allievo, l'errore, 'non idoneo'. 51 s. Titolo = solo hashtag. 4.433 commenti: la gente discute se e' giusto bocciare. Per noi: l'errore preciso che fa bocciare, ANIMATO.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-09",
+   "piattaforma": "youtube",
+   "canale": "@carbonangel",
+   "titolo": "SPIE E SIMBOLI - PATENTE FACILE",
+   "link": "https://www.youtube.com/watch?v=gYZt_wkXWdA",
+   "views": 16000,
+   "mediana": 238.5,
+   "punteggio": 67.09,
+   "durata": 1022,
+   "commenti": 27,
+   "formato": "lunghi",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-28",
+   "piattaforma": "tiktok",
+   "canale": "autospiega",
+   "titolo": "Esci in retromarcia dal parcheggio e arriva un'auto: chi ha ragione? ...",
+   "link": "https://www.tiktok.com/@autospiega/video/7713173649494117671",
+   "views": 61900,
+   "mediana": 2645.5,
+   "punteggio": 23.4,
+   "durata": 34,
+   "commenti": 5,
+   "formato": "chi_ha_ragione",
+   "formula": "Hook: 'Esci dal parcheggio del supermercato in retromarcia e arriva una macchina: chi ha ragione?' Struttura: mito ('il parcheggio e' privato, il Codice non vale') -> sbagliato -> regola (chi fa retromarcia cede) -> eccezione (se l'altro corre, colpa divisa) -> 'mandalo a chi esce senza guardare'. 34 s, scena dall'alto con cartello SUPERMERCATO.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-01",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "Inès a fini son examen… et l'inspecteur ne lui dit RIEN 😱 Elle a son ...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7714404881649503521",
+   "views": 306300,
+   "mediana": 17850.0,
+   "punteggio": 17.16,
+   "durata": 67,
+   "commenti": 213,
+   "formato": "serie_esame",
+   "formula": "Ultimo episodio della serie 'Le jour J' (allieva fissa Ines): l'esaminatore non dice niente -> riepilogo degli errori a schermo -> 'scrivi SI o NO nei commenti: ha la patente?' -> 3-2-1 -> verdetto con punteggio. 67 s. Serie a episodi = il pubblico torna per il finale.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-10",
+   "piattaforma": "tiktok",
+   "canale": "cyberciro",
+   "titolo": "💥 Le 9 spie del quiz patente in una canzone: blu, verdi e rosse, e tu...",
+   "link": "https://www.tiktok.com/@cyberciro/video/7706545647494712608",
+   "views": 345400,
+   "mediana": 20300.0,
+   "punteggio": 17.01,
+   "durata": 63,
+   "commenti": 78,
+   "formato": "canzone_spie",
+   "formula": "Hook: 'Nove spie, nove tranelli' cantato, griglia 3x3 di spie su sfondo blu notte. Ogni spia = una rima con il significato del quiz. 63 s. 'Salvala e riascoltala' = video da salvare (salvataggi altissimi).",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-12",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "C’è un divieto di sorpasso. Puoi superare una moto? 🏍️🚗 Vedi il segna...",
+   "link": "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+   "views": 921600,
+   "mediana": 57150.0,
+   "punteggio": 16.13,
+   "durata": 20,
+   "commenti": 164,
+   "formato": "dilemma_breve",
+   "formula": "Hook: 'Divieto di sorpasso: questa moto la superi?' + SI/NO a schermo. Prima persona 3D, risposta in 1 frase (il segnale consente di superare la moto, ma non oltrepassare la linea continua), 'tu lo sapevi?'. 20 s soltanto.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-29",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Rotatoria: chi ha la precedenza? 🚗🔄 Chi è già nella rotatoria ha semp...",
+   "link": "https://www.tiktok.com/@viapatente/video/7713535782559993121",
+   "views": 767700,
+   "mediana": 57150.0,
+   "punteggio": 13.43,
+   "durata": 48,
+   "commenti": 142,
+   "formato": "casi_a_raffica",
+   "formula": "Hook: 'Rotatoria: chi passa per primo?' Rotatoria 3D dall'alto, 5 casi di fila (dare precedenza, nessun cartello = destra, stop, due auto affiancate, uscita con auto a destra -> altro giro). 48 s. Chiusura: 'te la cavi con le precedenze?'.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-26",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Metti la retromarcia a 100 km/h… che succede? 😱 Con l'automatico, il ...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7712578924957502753",
+   "views": 711800,
+   "mediana": 61400.0,
+   "punteggio": 11.59,
+   "durata": 57,
+   "commenti": 88,
+   "formato": "cosa_succede_se",
+   "formula": "Hook: 'Retromarcia a 100 km/h: che succede?' in grande sopra il cambio animato. Seconda persona, prima la risposta facile (automatico: si rifiuta) poi quella spettacolare (manuale). 57 s, 88 commenti. Tema curiosita' meccanica: per noi solo la formula 'cosa succede se'.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-28",
+   "piattaforma": "tiktok",
+   "canale": "autospiega",
+   "titolo": "Apri la portiera e colpisci l'auto accanto: anche tu lasci il bigliet...",
+   "link": "https://www.tiktok.com/@autospiega/video/7713339515011665191",
+   "views": 30300,
+   "mediana": 2645.5,
+   "punteggio": 11.45,
+   "durata": 35,
+   "commenti": 26,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-09",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "C’è un divieto di sosta, ma la passeggera ti chiede di fermarti. Cosa...",
+   "link": "https://www.tiktok.com/@viapatente/video/7706088634662898976",
+   "views": 609500,
+   "mediana": 57150.0,
+   "punteggio": 10.66,
+   "durata": 18,
+   "commenti": 181,
+   "formato": "dilemma_breve",
+   "formula": "Hook: passeggera 'mi fermi qui?' davanti al divieto di sosta -> 'ti fermi?' SI/NO -> 'il divieto di sosta non vieta la fermata' -> 'tu ti saresti fermato?'. 18 s, 181 commenti.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-25",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Vai a 110 sotto la pioggia… e all'improvviso la tua auto galleggia. I...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7712188531526978855",
+   "views": 643700,
+   "mediana": 61400.0,
+   "punteggio": 10.48,
+   "durata": 80,
+   "commenti": 151,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-24",
+   "piattaforma": "tiktok",
+   "canale": "autospiega",
+   "titolo": "Lasci le chiavi vicino alla porta di casa? Con due apparecchi i ladri...",
+   "link": "https://www.tiktok.com/@autospiega/video/7711668661601193255",
+   "views": 27600,
+   "mediana": 2645.5,
+   "punteggio": 10.43,
+   "durata": 48,
+   "commenti": 4,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-30",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Quella rotellina, da 0 a 3… la tocchi mai? Magari sono anni che abbag...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7713975651270757671",
+   "views": 588600,
+   "mediana": 61400.0,
+   "punteggio": 9.59,
+   "durata": 74,
+   "commenti": 87,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-05",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Andare in riserva… rovina davvero la tua auto? ⛽ Non è lo sporco sul ...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7715773080223714593",
+   "views": 586900,
+   "mediana": 61400.0,
+   "punteggio": 9.56,
+   "durata": 68,
+   "commenti": 163,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-05",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "Il a raté son permis à ce rond-point… et il revient 😬 Il rate sa sort...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7715889778880711975",
+   "views": 167900,
+   "mediana": 17850.0,
+   "punteggio": 9.41,
+   "durata": 52,
+   "commenti": 77,
+   "formato": "serie_esame",
+   "formula": "'Il a rate' son permis a ce rond-point... et il revient': stagione 2, fratello dell'allieva; barra di avanzamento dell'esame (rotatoria, precedenza, ...), 'commenta VERDE o ROSSO' prima del verdetto. 52 s.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-19",
+   "piattaforma": "youtube",
+   "canale": "@DrivingSchoolTV",
+   "titolo": "This would fail your driving test instantly",
+   "link": "https://www.youtube.com/shorts/rYBopc2v0aA",
+   "views": 161000,
+   "mediana": 18500.0,
+   "punteggio": 8.7,
+   "durata": null,
+   "commenti": null,
+   "formato": "reale_esame",
+   "formula": "Titolo 'This would fail your driving test instantly': errore che boccia subito, mostrato in 1 scena. Stessa formula dei 'BOCCIATO' italiani, su YouTube Shorts UK.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-30",
+   "piattaforma": "tiktok",
+   "canale": "autospiega",
+   "titolo": "Fai sempre benzina nello stesso posto o cerchi il distributore più ec...",
+   "link": "https://www.tiktok.com/@autospiega/video/7713884206073400609",
+   "views": 20800,
+   "mediana": 2645.5,
+   "punteggio": 7.86,
+   "durata": 37,
+   "commenti": 7,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-30",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "A 50 in sesta: risparmi benzina… o stai rovinando il motore? La rispo...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7714052966298209569",
+   "views": 462800,
+   "mediana": 61400.0,
+   "punteggio": 7.54,
+   "durata": 74,
+   "commenti": 92,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-26",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Quale corsia devi utilizzare in una rotatoria a due corsie? 🚗🔄 Corsia...",
+   "link": "https://www.tiktok.com/@viapatente/video/7712436942452854055",
+   "views": 402500,
+   "mediana": 57150.0,
+   "punteggio": 7.04,
+   "durata": 38,
+   "commenti": 140,
+   "formato": "casi_a_raffica",
+   "formula": "Rotatoria a due corsie dall'alto con corsia interna evidenziata in arancio; uscita di fronte e a sinistra dalla corsia interna, 'la freccia non ti da' la precedenza', altro giro se a destra e' occupato. 38 s.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-26",
+   "piattaforma": "youtube",
+   "canale": "@pagaremenotasse",
+   "titolo": "IL NUOVO CODICE DELLA STRADA CAMBIA LE REGOLE... CHI NON HA IL TELEPASS POTREBBE PAGARE DI MENO!",
+   "link": "https://www.youtube.com/watch?v=TlSTwdNvp08",
+   "views": 86000,
+   "mediana": 12500.0,
+   "punteggio": 6.88,
+   "durata": 375,
+   "commenti": 63,
+   "formato": "lunghi",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-29",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Si gela. Vai a 80 all'ora… e di colpo l'auto si mette di traverso. Ch...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7713658020420504865",
+   "views": 395700,
+   "mediana": 61400.0,
+   "punteggio": 6.44,
+   "durata": 83,
+   "commenti": 145,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-14",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "Ligne continue + cycliste : le candidat met deux roues sur la ligne p...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7707936675460025632",
+   "views": 110200,
+   "mediana": 17850.0,
+   "punteggio": 6.17,
+   "durata": 52,
+   "commenti": 82,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-30",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "Elle a le feu vert… mais le camion de pompiers arrive, sirène et gyro...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7713978682317999393",
+   "views": 108800,
+   "mediana": 17850.0,
+   "punteggio": 6.1,
+   "durata": 61,
+   "commenti": 852,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-02",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Perché il rimorchio colpisce la panchina, mentre l’auto passa senza p...",
+   "link": "https://www.tiktok.com/@viapatente/video/7714663342341672231",
+   "views": 285500,
+   "mediana": 57150.0,
+   "punteggio": 5.0,
+   "durata": 30,
+   "commenti": 18,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-25",
+   "piattaforma": "tiktok",
+   "canale": "professorpatenteb",
+   "titolo": "#patenteb #esamipatente #neipertee #patente ",
+   "link": "https://www.tiktok.com/@professorpatenteb/video/7712002254538100001",
+   "views": 118800,
+   "mediana": 23950.0,
+   "punteggio": 4.96,
+   "durata": 40,
+   "commenti": 115,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-06",
+   "piattaforma": "tiktok",
+   "canale": "professorpatenteb",
+   "titolo": "Non riconosce il cartello con pannello integrativo. BOCCIATA#patenteb...",
+   "link": "https://www.tiktok.com/@professorpatenteb/video/7716142764810947873",
+   "views": 112200,
+   "mediana": 23950.0,
+   "punteggio": 4.68,
+   "durata": 66,
+   "commenti": 176,
+   "formato": "reale_esame",
+   "formula": "'Non riconosce il cartello con pannello integrativo. BOCCIATA': senso vietato con pannello '50 m' -> lite con l'esaminatore. 66 s, 176 commenti. Tema cartello + pannello integrativo.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-16",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Parcheggi l’auto in discesa. Sei sicuro che non si muoverà? 🚗⛰️ Lasci...",
+   "link": "https://www.tiktok.com/@viapatente/video/7708644430575734039",
+   "views": 259800,
+   "mediana": 57150.0,
+   "punteggio": 4.55,
+   "durata": 21,
+   "commenti": 53,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-19",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "🔄 LE JOUR J · Épisode 2 : le rond-point Inès arrive au cédez-le-passa...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7709852431500250400",
+   "views": 80600,
+   "mediana": 17850.0,
+   "punteggio": 4.52,
+   "durata": 57,
+   "commenti": 41,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-26",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Cambi solo due gomme. Su quale asse monteresti quelle nuove? In una c...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7712527904604769569",
+   "views": 274500,
+   "mediana": 61400.0,
+   "punteggio": 4.47,
+   "durata": 81,
+   "commenti": 118,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-01",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Esci dall'autostrada: spegni subito il motore… o aspetti? 🔥 Tuo suoce...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7714394592493309223",
+   "views": 268100,
+   "mediana": 61400.0,
+   "punteggio": 4.37,
+   "durata": 77,
+   "commenti": 82,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-24",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Riparti mentre il pedone sta ancora attraversando? Rischi di essere b...",
+   "link": "https://www.tiktok.com/@viapatente/video/7711660395903159585",
+   "views": 247000,
+   "mediana": 57150.0,
+   "punteggio": 4.32,
+   "durata": 18,
+   "commenti": 78,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-16",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "🚨 L'INTERRO DE L'INSPECTEUR n°1 : la fiche du triangle ⚠️ 3 questions...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7708853102824246560",
+   "views": 72900,
+   "mediana": 17850.0,
+   "punteggio": 4.08,
+   "durata": 71,
+   "commenti": 39,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-21",
+   "piattaforma": "tiktok",
+   "canale": "cyberciro",
+   "titolo": "💥 La distanza di sicurezza in una canzone.🎵🚗 📌 Salvala e riascoltala ...",
+   "link": "https://www.tiktok.com/@cyberciro/video/7710623960022437153",
+   "views": 74500,
+   "mediana": 20300.0,
+   "punteggio": 3.67,
+   "durata": 87,
+   "commenti": 40,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-06",
+   "piattaforma": "tiktok",
+   "canale": "maitreplot",
+   "titolo": "🚨 L'INTERRO DE L'INSPECTEUR n°2 : le pneu usé 🛞 À l'examen, l'inspect...",
+   "link": "https://www.tiktok.com/@maitreplot/video/7716273807404567847",
+   "views": 61100,
+   "mediana": 17850.0,
+   "punteggio": 3.42,
+   "durata": 49,
+   "commenti": 8,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-12-02",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Il volante è ben dritto… e la tua auto va da un lato? 😳 Forse è colpa...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7714671487445175591",
+   "views": 209100,
+   "mediana": 61400.0,
+   "punteggio": 3.41,
+   "durata": 61,
+   "commenti": 18,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-25",
+   "piattaforma": "tiktok",
+   "canale": "macchinaspiegata",
+   "titolo": "Questo rumore sulla tua auto ti costerà 400 €… a meno che tu non cono...",
+   "link": "https://www.tiktok.com/@macchinaspiegata/video/7712107310604127527",
+   "views": 200600,
+   "mediana": 61400.0,
+   "punteggio": 3.27,
+   "durata": 62,
+   "commenti": 20,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-23",
+   "piattaforma": "tiktok",
+   "canale": "viapatente",
+   "titolo": "Perché la polizia ti impedisce di sorpassare? 🚔🚨 Stai guidando quando...",
+   "link": "https://www.tiktok.com/@viapatente/video/7711234677339671830",
+   "views": 169800,
+   "mediana": 57150.0,
+   "punteggio": 2.97,
+   "durata": 17,
+   "commenti": 8,
+   "formato": "tiktok",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-10",
+   "piattaforma": "youtube",
+   "canale": "@pagaremenotasse",
+   "titolo": "NIENTE PIÙ PATENTE E LIBRETTO MA OCCHIO ALLA TRAPPOLA: E SPESSO POTREBBE SERVIRE UN ALTRO DOCUMENTO!",
+   "link": "https://www.youtube.com/watch?v=iK5IsEn9wQs",
+   "views": 35000,
+   "mediana": 12500.0,
+   "punteggio": 2.8,
+   "durata": 516,
+   "commenti": 64,
+   "formato": "lunghi",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-12",
+   "piattaforma": "youtube",
+   "canale": "@pagaremenotasse",
+   "titolo": "REVISIONE BOCCIATA E MULTE SALATE! CONTROLLA OGGI STESSO SE NON VUOI RESTARE A PIEDI!",
+   "link": "https://www.youtube.com/watch?v=ZaRnvbhK4Kk",
+   "views": 34000,
+   "mediana": 12500.0,
+   "punteggio": 2.72,
+   "durata": 451,
+   "commenti": 39,
+   "formato": "lunghi",
+   "formula": null,
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-08",
+   "data_pubblicato": "2026-11-24",
+   "piattaforma": "youtube",
+   "canale": "@DrivingTV",
+   "titolo": "She Failed Her Mock Driving Test With 6 Serious Faults | Full UK Mock Test",
+   "link": "https://www.youtube.com/watch?v=zH97fVFIhmU",
+   "views": 29000,
+   "mediana": 11500.0,
+   "punteggio": 2.52,
+   "durata": 2574,
+   "commenti": 56,
+   "formato": "lunghi",
+   "formula": null,
+   "usato_da_noi": false
+  }
+ ],
  "formule": [
   {
    "nome": "Chi ha ragione? Caso n°X",
    "descrizione": "vista dall'alto, auto BLU contro ROSSA, domanda + 'scrivi nei commenti', conto alla rovescia, verdetto con articolo del CdS; serie numerata",
    "esempi": [
-    "https://www.tiktok.com/@maitreplot/video/7703323847142935841"
+    "https://www.tiktok.com/@maitreplot/video/7703323847142935841",
+    "https://www.tiktok.com/@autospiega/video/7713173649494117671"
    ],
-   "stato": "da provare",
-   "risultato_nostro": null
+   "stato": "in prova",
+   "risultato_nostro": "in prova: Short dell'8/12 17:00 'Esci dal parcheggio e arriva un'auto: chi passa prima?' (hook a dilemma). Esito a 7 giorni il 15/12."
   },
   {
    "nome": "Dilemma breve SI/NO",
    "descrizione": "18-25 s, scelta visibile a schermo, 'riavvolgiamo' per mostrare il pericolo, regola, 'tu cosa avresti fatto?'",
    "esempi": [
-    "https://www.tiktok.com/@viapatente/video/7703242325576666401"
+    "https://www.tiktok.com/@viapatente/video/7703242325576666401",
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+    "https://www.tiktok.com/@viapatente/video/7706088634662898976"
    ],
    "stato": "da provare",
    "risultato_nostro": null
@@ -103,8 +1285,165 @@
    ],
    "stato": "da provare",
    "risultato_nostro": null
+  },
+  {
+   "nome": "Bocciato all'esame: l'errore preciso",
+   "descrizione": "La scritta con l'errore e 'BOCCIATO' gia' nel primo fotogramma, poi la scena che lo mostra, poi la regola. Funziona reale (professorpatenteb 104x e 4,7x), animata a serie (maitreplot 17x e 9,4x) e su YouTube Shorts UK (DrivingSchoolTV 8,7x). Per noi animata, con errori dell'esame italiano da fonte MIT/Motorizzazione.",
+   "esempi": [
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600",
+    "https://www.tiktok.com/@maitreplot/video/7714404881649503521",
+    "https://www.youtube.com/shorts/rYBopc2v0aA"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Casi a raffica sullo stesso incrocio",
+   "descrizione": "Stessa rotatoria/incrocio dall'alto, 4-5 situazioni di fila in 40-50 s, una regola per caso, chiusura 'te la cavi?'. viapatente 13,4x (rotatoria) e 7x (due corsie); 'quattro incidenti, quattro errori: quante ne indovini? 1/4..4/4'.",
+   "esempi": [
+    "https://www.tiktok.com/@viapatente/video/7713535782559993121",
+    "https://www.tiktok.com/@viapatente/video/7712436942452854055"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Spie del quiz tutte insieme",
+   "descrizione": "Griglia di spie con colore e significato del quiz: Short in rima/canzone (cyberciro 17x, 'salvala') e lungo 'tutte le spie' (carbonangel 67x). Contenuto da salvare = salvataggi e ricerca.",
+   "esempi": [
+    "https://www.tiktok.com/@cyberciro/video/7706545647494712608",
+    "https://www.youtube.com/watch?v=gYZt_wkXWdA"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Seconda persona 'cosa succede se...'",
+   "descrizione": "Hook 'Fai X a Y km/h... che succede?' in grande, risposta facile poi quella sorprendente, 50-80 s. macchinaspiegata: 9 video su 30 sopra 3x (retromarcia a 100, pioggia a 110, riserva, rotellina dei fari).",
+   "esempi": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712578924957502753",
+    "https://www.tiktok.com/@macchinaspiegata/video/7712188531526978855"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
   }
  ],
- "idee_lunghi": [],
- "idee_shorts": []
+ "idee_lunghi": [
+  {
+   "titolo_lavoro": "Tutte le spie del cruscotto del quiz patente in 10 minuti (colore = cosa fare)",
+   "formato": "Quiz / simulazione esame (spiegato)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=gYZt_wkXWdA",
+    "https://www.tiktok.com/@cyberciro/video/7706545647494712608"
+   ],
+   "perche_funziona": "carbonangel 67x con un lungo 'spie e simboli', cyberciro 17x con le 9 spie: argomento cercato e da salvare; noi non l'abbiamo mai fatto. Schema 'Tutte le ... in N minuti' gia' usato da noi.",
+   "da_verificare": "solo spie e significati presenti nella banca dati quiz ministeriali (argomento strumentazione/spie); disegni delle spie fedeli ai simboli ISO dei quiz",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Sorpasso: tutte le regole e i divieti del quiz, animati dall'alto",
+   "formato": "Manovre animate + quiz",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+    "https://www.tiktok.com/@viapatente/video/7711234677339671830"
+   ],
+   "perche_funziona": "viapatente: 'puoi superare una moto col divieto di sorpasso?' 16x (921.600 views), 'perche' la polizia ti impedisce di sorpassare' 3x. Le manovre dall'alto partono meglio dei quiz sui nostri lunghi (ipotesi 5/12).",
+   "da_verificare": "CdS artt. 148-149 e segnale divieto di sorpasso (eccezione per motocicli/ciclomotori a due ruote: confermare sul testo del regolamento art. 116 e sui quiz), linea continua, dossi/curve",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Chi ha ragione? 10 incidenti visti dall'alto (precedenze, retromarcia, cambio corsia)",
+   "formato": "Rotatorie e incroci / chi ha ragione",
+   "ispirato_da": [
+    "https://www.tiktok.com/@autospiega/video/7713173649494117671",
+    "https://www.tiktok.com/@viapatente/video/7716867013896949025",
+    "https://www.tiktok.com/@maitreplot/video/7703323847142935841"
+   ],
+   "perche_funziona": "Formula 'chi ha ragione?' in 3 canali diversi (autospiega 23x, maitreplot fino a 52x, viapatente 'quattro incidenti, quattro errori'): in un lungo diventa 'conta i tuoi punti su 10' come la sfida d'esame che ha funzionato il 30/11.",
+   "da_verificare": "ogni verdetto su articolo preciso del CdS (145 precedenza, 154 retromarcia/cambio corsia, 149 distanza); se la responsabilita' dipende da giurisprudenza (es. concorso di colpa) dirlo solo se c'e' fonte ufficiale, altrimenti scartare il caso",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "I 10 errori che fanno bocciare all'esame di guida (animati)",
+   "formato": "Esame pratico",
+   "ispirato_da": [
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600",
+    "https://www.youtube.com/shorts/rYBopc2v0aA",
+    "https://www.youtube.com/watch?v=zH97fVFIhmU"
+   ],
+   "perche_funziona": "professorpatenteb 2,5 mln (104x), DrivingSchoolTV 8,7x, DrivingTV mock test 2,5x: il momento 'bocciato' attira in tutte le lingue. Da noi in versione animata e con le regole italiane.",
+   "da_verificare": "errori dell'esame pratico B solo da fonti ufficiali MIT/Motorizzazione (D.Lgs. 59/2011 allegato e circolari sull'esame); niente regole UK/FR",
+   "stato": "nuova"
+  }
+ ],
+ "idee_shorts": [
+  {
+   "titolo_lavoro": "C'e' il divieto di sorpasso: puoi superare una moto? SI/NO",
+   "formato": "dilemma_breve (20-25 s)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288"
+   ],
+   "perche_funziona": "viapatente 16x, 921.600 views, 165 commenti; dubbio diffuso, risposta in una frase",
+   "da_verificare": "regolamento CdS art. 116 fig. II.48 e quiz ministeriali 'segnali di divieto'; ricordare che la linea continua non si supera mai",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Divieto di sosta: puoi fermarti per far scendere un passeggero?",
+   "formato": "dilemma_breve",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7706088634662898976"
+   ],
+   "perche_funziona": "viapatente 10,7x, 181 commenti; da noi c'e' solo il lungo fermata e sosta, nessuno Short",
+   "da_verificare": "CdS art. 157 (definizioni fermata/sosta) + art. 158; quiz fermata-sosta",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Senso unico o obbligo di svolta? Il cartello che fa bocciare",
+   "formato": "quiz_cartello (2 cartelli a confronto)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600"
+   ],
+   "perche_funziona": "104x, 2,5 mln, 4.433 commenti: confusione reale tra due cartelli blu con freccia; noi abbiamo gia' quiz_cartello e segnali.py",
+   "da_verificare": "figure ufficiali: senso unico parallelo/frontale (fig. II.348-349) vs direzione obbligatoria (fig. II.80): disegni da aggiungere a segnali.py solo fedeli",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Parcheggi in discesa: dove giri le ruote e che marcia lasci?",
+   "formato": "manovra dall'alto/lato",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7708644430575734039"
+   ],
+   "perche_funziona": "viapatente 4,6x (259.800); i parcheggi trattengono di piu' su Facebook (ipotesi 6/12)",
+   "da_verificare": "quiz ministeriali su sosta in pendenza (ruote sterzate verso il marciapiede, freno di stazionamento, marcia inserita): usare solo le frasi VERO della banca dati",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Retromarcia dal parcheggio del supermercato: chi ha ragione?",
+   "formato": "chi_ha_ragione",
+   "ispirato_da": [
+    "https://www.tiktok.com/@autospiega/video/7713173649494117671"
+   ],
+   "perche_funziona": "autospiega 23x; abbatte un mito (\"nel parcheggio privato il Codice non vale\")",
+   "da_verificare": "CdS art. 2 (strade e aree di uso pubblico) e art. 154 (retromarcia: dare precedenza); la parte 'colpa divisa' solo se c'e' fonte ufficiale, altrimenti toglierla",
+   "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Sotto la pioggia a 110: aquaplaning, cosa fai?",
+   "formato": "cosa_succede_se",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712188531526978855"
+   ],
+   "perche_funziona": "macchinaspiegata 10,5x (643.700), 151 commenti; tema stagionale (inverno)",
+   "da_verificare": "quiz ministeriali 'aquaplaning' (cause, comportamento: non frenare di colpo, volante dritto, togliere gas) + limite 110 in autostrada con pioggia (CdS art. 142)",
+   "stato": "nuova"
+  }
+ ],
+ "esclusi": [
+  "@gianfalco4990",
+  "@TolfidoGiosi",
+  "@ilredellepatenti",
+  "@AutoscuolaMantica",
+  "@portalepatente"
+ ],
+ "nota_iscritti": "iscritti non leggibili da qui: YouTube blocca i metadati completi a yt-dlp (\"not a bot\") e TikTok non li dà nella lista; mediane calcolate sugli ultimi 20 video/Shorts (concorrenti.py)."
 }
