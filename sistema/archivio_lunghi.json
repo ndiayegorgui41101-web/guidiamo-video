@@ -378,6 +378,50 @@
    "views_30g": null,
    "like": null,
    "commenti": null
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "sorpasso (30 domande ministeriali: prima di sorpassare, manovra, chi viene sorpassato, divieti, a destra, cartello divieto/fine divieto)",
+   "file": "video/2026-12-10_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-10_0700_lungo_A.jpg",
+    "video/2026-12-10_0700_lungo_B.jpg",
+    "video/2026-12-10_0700_lungo_C.jpg"
+   ],
+   "titolo": "Sorpasso: le 30 domande del quiz patente 2026 che fanno bocciare",
+   "titoli_scartati": [
+    "Quiz patente 2026 sul sorpasso: 30 domande, massimo 3 errori",
+    "Divieto di sorpasso e linea continua: quiz patente 2026"
+   ],
+   "leva_titolo": "errore che fa bocciare (stessa leva del quiz precedenza, il quiz migliore: 28 a 7 g)",
+   "miniatura": "A - cartello divieto di sorpasso + 'LA MOTO LA SUPERI?' SI/NO (lega la miniatura all'hook)",
+   "descrizione": "Quiz patente 2026 sul sorpasso: 30 domande vere dei quiz ministeriali della patente B, vero o falso, con la spiegazione di ogni risposta. Prima di sorpassare, la manovra, chi viene sorpassato, quando il sorpasso è vietato, quando si sorpassa a destra e il cartello del divieto di sorpasso. Come all'esame, puoi sbagliarne al massimo 3: conta i tuoi errori.\n\nCapitoli\n00:00 La domanda della moto e la sfida\n00:17 Prima di sorpassare\n02:06 La manovra\n04:22 Chi viene sorpassato\n05:22 Quando è vietato\n08:00 A destra: quando sì\n08:56 Il cartello del divieto\n\nFonti: domande della banca dati dei quiz ministeriali patente B (argomenti Sorpasso e Segnali di divieto: divieto di sorpasso, fine del divieto di sorpasso). Cartelli disegnati sul modello delle figure dei quiz ministeriali.\n\n#quizpatente #patenteb #sorpasso #esamepatente #codicedellastrada #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "sorpasso",
+    "divieto di sorpasso",
+    "quiz patente b",
+    "esame patente",
+    "linea continua",
+    "codice della strada",
+    "patente b",
+    "scuola guida",
+    "quiz sorpasso"
+   ],
+   "durata_s_senza_voce": 642.6,
+   "voce": true,
+   "quiz_json": "sistema/quiz_2026-12-10_0700.json",
+   "generatore": "sistema/quiz_2026-12-10_0700_build.py + lungo_quiz_cartelli.py",
+   "esperimento": "tipo di hook: dilemma dei concorrenti (moto con il divieto di sorpasso) nei primi 5 s, risposta promessa e data alla domanda 29, poi sfida d'esame",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288 (921.600 views, 16x)",
+    "ricerca_concorrenti.json idee_lunghi 9/12: Sorpasso"
+   ],
+   "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce; 9/12 sera: voce Chris rigenerata dal thread 'Rifare voce video in coda' (ambiente Default), 10:42, capitoli ricalcolati; programmato in Metricool per il 10/12 alle 07:00 (miniatura A)",
+   "durata_s": 641.6,
+   "uuid_metricool": "-2647406367704790306"
   }
  ],
  "cosa_funziona": {
@@ -597,51 +641,7 @@
    "recuperato": null
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-10",
-   "ora": "07:00",
-   "formato": "Quiz / simulazione esame",
-   "argomento": "sorpasso (30 domande ministeriali: prima di sorpassare, manovra, chi viene sorpassato, divieti, a destra, cartello divieto/fine divieto)",
-   "file": "video/2026-12-10_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-10_0700_lungo_A.jpg",
-    "video/2026-12-10_0700_lungo_B.jpg",
-    "video/2026-12-10_0700_lungo_C.jpg"
-   ],
-   "titolo": "Sorpasso: le 30 domande del quiz patente 2026 che fanno bocciare",
-   "titoli_scartati": [
-    "Quiz patente 2026 sul sorpasso: 30 domande, massimo 3 errori",
-    "Divieto di sorpasso e linea continua: quiz patente 2026"
-   ],
-   "leva_titolo": "errore che fa bocciare (stessa leva del quiz precedenza, il quiz migliore: 28 a 7 g)",
-   "miniatura": "A - cartello divieto di sorpasso + 'LA MOTO LA SUPERI?' SI/NO (lega la miniatura all'hook)",
-   "descrizione": "Quiz patente 2026 sul sorpasso: 30 domande vere dei quiz ministeriali della patente B, vero o falso, con la spiegazione di ogni risposta. Prima di sorpassare, la manovra, chi viene sorpassato, quando il sorpasso è vietato, quando si sorpassa a destra e il cartello del divieto di sorpasso. Come all'esame, puoi sbagliarne al massimo 3: conta i tuoi errori.\n\nCapitoli\n00:00 La domanda della moto e la sfida\n00:17 Prima di sorpassare\n02:06 La manovra\n04:22 Chi viene sorpassato\n05:22 Quando è vietato\n08:00 A destra: quando sì\n08:56 Il cartello del divieto\n\nFonti: domande della banca dati dei quiz ministeriali patente B (argomenti Sorpasso e Segnali di divieto: divieto di sorpasso, fine del divieto di sorpasso). Cartelli disegnati sul modello delle figure dei quiz ministeriali.\n\n#quizpatente #patenteb #sorpasso #esamepatente #codicedellastrada #scuolaguida #guidiamo",
-   "tags": [
-    "quiz patente 2026",
-    "sorpasso",
-    "divieto di sorpasso",
-    "quiz patente b",
-    "esame patente",
-    "linea continua",
-    "codice della strada",
-    "patente b",
-    "scuola guida",
-    "quiz sorpasso"
-   ],
-   "durata_s_senza_voce": 642.6,
-   "voce": true,
-   "quiz_json": "sistema/quiz_2026-12-10_0700.json",
-   "generatore": "sistema/quiz_2026-12-10_0700_build.py + lungo_quiz_cartelli.py",
-   "esperimento": "tipo di hook: dilemma dei concorrenti (moto con il divieto di sorpasso) nei primi 5 s, risposta promessa e data alla domanda 29, poi sfida d'esame",
-   "ispirato_da": [
-    "https://www.tiktok.com/@viapatente/video/7707208915867520288 (921.600 views, 16x)",
-    "ricerca_concorrenti.json idee_lunghi 9/12: Sorpasso"
-   ],
-   "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce; 9/12 sera: voce Chris rigenerata dal thread 'Rifare voce video in coda' (ambiente Default), 10:42, capitoli ricalcolati",
-   "durata_s": 641.6
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",
