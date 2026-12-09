@@ -452,7 +452,47 @@ def uscita_C():   # pettine: uscire in retromarcia, freccia del percorso
     img = _ritaglia(base, 1.3, 1000, 440)
     etichetta(img, 'ESCI IN RETRO', 104, y=40); logo_piccolo(img); return img
 
-GRUPPI = {'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- quiz sorpasso (10/12) ----------
+def _strada_sorpasso(img, y0, y1, continua=False):
+    d = ImageDraw.Draw(img); _strada(img, y0, y1); ym = (y0 + y1) / 2
+    if continua: d.rectangle([0, ym - 6, TW, ym + 6], fill=(240, 240, 235))
+    else:
+        for x in range(10, TW, 120): d.rectangle([x, ym - 6, x + 70, ym + 6], fill=(240, 240, 235))
+    return (y0 + ym) / 2, (ym + y1) / 2
+
+def sorpasso_A():   # la domanda dell'hook: con il divieto puoi superare la moto? SI / NO (esperimento 10/12)
+    img = sfondo_blu()
+    incolla_segnale(img, 'divieto_sorpasso', 1010, 340, 440, 4)
+    testo_box(img, (60, 70), 'QUIZ PATENTE B', 70, fg=BIANCO, bg=ROSSO)
+    testo_box(img, (60, 215), 'LA MOTO', 104, fg=BIANCO, bg=None)
+    testo_box(img, (60, 345), 'LA SUPERI?', 104, fg=SCURO, bg=GIALLO)
+    testo_box(img, (90, 520), 'SI', 92, fg=BIANCO, bg=VERDE); testo_box(img, (330, 520), 'NO', 92, fg=BIANCO, bg=ROSSO)
+    logo_piccolo(img); return img
+
+def sorpasso_B():   # dall'alto: sorpasso sulla linea continua con X rossa
+    img = sfondo_blu(); ys, yg = _strada_sorpasso(img, 300, 660, continua=True)
+    _auto_lato(img, (238, 238, 232), 760, yg, 1.15); _auto_lato(img, P.ROSSO, 300, yg, 1.15)
+    d = ImageDraw.Draw(img)
+    tr = [(430, yg), (460, yg), (600, ys), (1000, ys), (1140, yg), (1240, yg)]; C = []
+    for (xa, ya), (xb, yb) in zip(tr[:-1], tr[1:]):
+        for k in range(20): u = k / 20; C.append((xa + (xb - xa) * u, ya + (yb - ya) * (1 - math.cos(math.pi * u)) / 2))
+    d.line(C, fill=SCURO, width=34, joint='curve'); d.line(C, fill=GIALLO, width=22, joint='curve')
+    cx, cy = 560, (ys + yg) / 2
+    for w, c in ((40, SCURO), (26, ROSSO)):
+        d.line([cx - 75, cy - 75, cx + 75, cy + 75], fill=c, width=w); d.line([cx - 75, cy + 75, cx + 75, cy - 75], fill=c, width=w)
+    etichetta(img, 'SORPASSO', 104, y=60); logo_piccolo(img); return img
+
+def sorpasso_C():   # muro di cartelli + sfida d'esame
+    img = sfondo_blu(); rng = np.random.default_rng(10); tipi = ['divieto_sorpasso', 'fine_divieto_sorpasso']
+    for i in range(16):
+        r, c = divmod(i, 8)
+        incolla_segnale(img, tipi[(i + r) % 2], 90 + c * 157, 170 + r * 330 + (c % 2) * 50, 165, int(rng.integers(-8, 8)))
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 90)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 230), 'MAX 3 ERRORI', 118, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 410), 'CE LA FAI?', 118, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+GRUPPI = {'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

@@ -93,6 +93,15 @@
    "views": 690000,
    "volte_mediana": 712.8,
    "nota": "argomento preso da idee_lunghi.py (outlier n.1) e da idee_prossime del 4/12; manovre ricalcolate e verificate da noi, regole dai quiz ministeriali"
+  },
+  {
+   "data": "2026-12-09",
+   "video": "2026-12-10 07:00",
+   "link": "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+   "titolo_ispirazione": "viapatente: puoi superare una moto col divieto di sorpasso?",
+   "views": 921600,
+   "volte_mediana": 16,
+   "nota": "argomento da ricerca_concorrenti.json (idee_lunghi 9/12); risposta verificata sulle domande ministeriali divieto-sorpasso 0, 12, 13"
   }
  ],
  "video_pubblicati": [
@@ -324,10 +333,55 @@
    },
    "views_1g": 19,
    "views_note": " 8/12 ~1,4 g: 19 views"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "07:00",
+   "formato": "Manovre / parcheggio",
+   "argomento": "uscire da un parcheggio stretto (S stretto, pettine in retro, spina, in avanti) + quiz finale 14 domande ministeriali",
+   "file": "video/2026-12-08_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-08_0700_lungo_A.jpg",
+    "video/2026-12-08_0700_lungo_B.jpg",
+    "video/2026-12-08_0700_lungo_C.jpg"
+   ],
+   "titolo": "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno",
+   "titoli_scartati": [
+    "Uscire dal parcheggio a S e a pettine: spiegato dall'alto",
+    "Parcheggio stretto? Come uscire senza toccare le altre auto"
+   ],
+   "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
+   "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
+   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:21 Parcheggio a S stretto: tre mosse\n01:49 Ancora più stretto\n02:52 Pettine: uscire in retromarcia\n04:11 Spina di pesce\n04:54 Il più comodo: in avanti\n05:45 Ripasso\n06:12 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
+   "tags": [
+    "uscire dal parcheggio",
+    "parcheggio stretto",
+    "parcheggio a S",
+    "parcheggio a pettine",
+    "retromarcia",
+    "manovre patente",
+    "esame di guida",
+    "patente b",
+    "scuola guida",
+    "quiz patente"
+   ],
+   "voce": true,
+   "quiz_json": "sistema/quiz_2026-12-08_0700.json",
+   "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
+   "esperimento": "stile della miniatura (vedi esperimenti)",
+   "nota": "pubblicato il 9/12 alle 07:00 con la voce (giro notturno del 9/12); capitoli ricalcolati dopo la voce (vedi Metricool)",
+   "metricool_uuid": "4669137366949841245",
+   "link": "https://www.youtube.com/watch?v=IkJh7qptLjo",
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-08",
+  "aggiornato": "2026-12-09",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -338,9 +392,19 @@
    "5/12: Tutti i parcheggi sale a 23 views in ~2 giorni (1 like): il miglior lungo finora, 2x Fermata e sosta (11) e il quiz precedenza (11 a 5 g); limiti 4, Parcheggio a S 6. Le manovre dall'alto (formato degli Shorts migliori) partono meglio dei quiz. Shorts: nuovo 'Rotatoria: chi ha la precedenza?' 119 views appena uscito; gli altri 1.300-3.600. Nessun esperimento a 7 giorni (primi esiti 7/12). Like/commenti ancora quasi tutti bloccati. Da oggi 1 solo lungo al giorno alle 07:00 (Khadim): rotatoria 6/12, quiz distanza 7/12, entrambi senza voce.",
    "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico.",
    "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700.",
-   "8/12: Tutti i parcheggi 88 views a ~5 g (2 like), quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g. Nessun formato con 2 video a 7 giorni: pesi neutri. Commenti/like ancora bloccati da YouTube ('not a bot'). Lungo uscita parcheggio stretto ancora senza voce (ottavo giro senza LUMENON_API_KEY): proposto per il 9/12 07:00."
+   "8/12: Tutti i parcheggi 88 views a ~5 g (2 like), quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g. Nessun formato con 2 video a 7 giorni: pesi neutri. Commenti/like ancora bloccati da YouTube ('not a bot'). Lungo uscita parcheggio stretto ancora senza voce (ottavo giro senza LUMENON_API_KEY): proposto per il 9/12 07:00.",
+   "9/12: YouTube bloccato da questo ambiente (Built-in, nessun host permesso). Metricool (dati in ritardo di 1-2 giorni): Tutti i parcheggi 79, precedenza 27, Fermata e sosta 13, Parparcheggio a S 12, limiti 11, Rotatoria 12; like: parcheggi 2, precedenza 2. NUOVO: durata media di visualizzazione per video (precedenza 203 s, limiti 109, Fermata e sosta 77, parcheggi 67, Parcheggio a S 41, Rotatoria 24). Nessun formato con 2 video a 7 g: pesi neutri."
   ],
-  "pesi_formati": {}
+  "pesi_formati": {},
+  "durata_media_s": {
+   "nota": "Metricool YTVV08 (durata media di visualizzazione, s), letto il 9/12",
+   "Segnali di precedenza (quiz)": 203,
+   "Limiti (spiegato)": 109,
+   "Fermata e sosta (quiz)": 77,
+   "Tutti i parcheggi": 67,
+   "Parcheggio a S": 41,
+   "Rotatoria": 24
+  }
  },
  "esperimenti": [
   {
@@ -417,6 +481,16 @@
    "esito": null,
    "views_7g": null,
    "nota": "diverso dall'esperimento miniatura del 3/12 (quello era sui quiz). B pronta per 'Prova e confronta' in YouTube Studio."
+  },
+  {
+   "video": "2026-12-10 07:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "tipo di hook",
+   "base": "hook 'sfida d'esame' (vincente il 7/12)",
+   "prova": "dilemma nei primi 5 s ('c'e' il divieto di sorpasso e davanti una moto: la superi?') con la risposta promessa dentro il video, poi la sfida d'esame",
+   "ipotesi": "un dubbio concreto tiene di piu' nei primi 30 s: durata media di visualizzazione (Metricool) sopra quella dei quiz (precedenza 203 s, fermata e sosta 77 s) e views 7 g sopra la mediana dei quiz",
+   "esito": null,
+   "esito_il": "2026-12-17"
   }
  ],
  "richieste_khadim": [
@@ -525,43 +599,46 @@
  ],
  "preparati": [
   {
-   "data": "2026-12-08",
+   "data": "2026-12-10",
    "ora": "07:00",
-   "formato": "Manovre / parcheggio",
-   "argomento": "uscire da un parcheggio stretto (S stretto, pettine in retro, spina, in avanti) + quiz finale 14 domande ministeriali",
-   "file": "video/2026-12-08_0700_lungo.mp4",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "sorpasso (30 domande ministeriali: prima di sorpassare, manovra, chi viene sorpassato, divieti, a destra, cartello divieto/fine divieto)",
+   "file": "video/2026-12-10_0700_lungo.mp4",
    "miniature": [
-    "video/2026-12-08_0700_lungo_A.jpg",
-    "video/2026-12-08_0700_lungo_B.jpg",
-    "video/2026-12-08_0700_lungo_C.jpg"
+    "video/2026-12-10_0700_lungo_A.jpg",
+    "video/2026-12-10_0700_lungo_B.jpg",
+    "video/2026-12-10_0700_lungo_C.jpg"
    ],
-   "titolo": "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno",
+   "titolo": "Sorpasso: le 30 domande del quiz patente 2026 che fanno bocciare",
    "titoli_scartati": [
-    "Uscire dal parcheggio a S e a pettine: spiegato dall'alto",
-    "Parcheggio stretto? Come uscire senza toccare le altre auto"
+    "Quiz patente 2026 sul sorpasso: 30 domande, massimo 3 errori",
+    "Divieto di sorpasso e linea continua: quiz patente 2026"
    ],
-   "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
-   "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
-   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:21 Parcheggio a S stretto: tre mosse\n01:49 Ancora più stretto\n02:52 Pettine: uscire in retromarcia\n04:11 Spina di pesce\n04:54 Il più comodo: in avanti\n05:45 Ripasso\n06:12 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
+   "leva_titolo": "errore che fa bocciare (stessa leva del quiz precedenza, il quiz migliore: 28 a 7 g)",
+   "miniatura": "A - cartello divieto di sorpasso + 'LA MOTO LA SUPERI?' SI/NO (lega la miniatura all'hook)",
+   "descrizione": "Quiz patente 2026 sul sorpasso: 30 domande vere dei quiz ministeriali della patente B, vero o falso, con la spiegazione di ogni risposta. Prima di sorpassare, la manovra, chi viene sorpassato, quando il sorpasso è vietato, quando si sorpassa a destra e il cartello del divieto di sorpasso. Come all'esame, puoi sbagliarne al massimo 3: conta i tuoi errori.\n\nCapitoli\n00:00 La domanda della moto e la sfida\n00:19 Prima di sorpassare\n02:09 La manovra\n04:28 Chi viene sorpassato\n05:23 Quando è vietato\n08:00 A destra: quando sì\n08:58 Il cartello del divieto\n\nFonti: domande della banca dati dei quiz ministeriali patente B (argomenti Sorpasso e Segnali di divieto: divieto di sorpasso, fine del divieto di sorpasso). Cartelli disegnati sul modello delle figure dei quiz ministeriali.\n\n#quizpatente #patenteb #sorpasso #esamepatente #codicedellastrada #scuolaguida #guidiamo",
    "tags": [
-    "uscire dal parcheggio",
-    "parcheggio stretto",
-    "parcheggio a S",
-    "parcheggio a pettine",
-    "retromarcia",
-    "manovre patente",
-    "esame di guida",
+    "quiz patente 2026",
+    "sorpasso",
+    "divieto di sorpasso",
+    "quiz patente b",
+    "esame patente",
+    "linea continua",
+    "codice della strada",
     "patente b",
     "scuola guida",
-    "quiz patente"
+    "quiz sorpasso"
    ],
-   "durata_s_senza_voce": 658.8,
+   "durata_s_senza_voce": 642.6,
    "voce": false,
-   "quiz_json": "sistema/quiz_2026-12-08_0700.json",
-   "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
-   "esperimento": "stile della miniatura (vedi esperimenti)",
-   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce",
-   "slot_proposto": "2026-12-09 07:00"
+   "quiz_json": "sistema/quiz_2026-12-10_0700.json",
+   "generatore": "sistema/quiz_2026-12-10_0700_build.py + lungo_quiz_cartelli.py",
+   "esperimento": "tipo di hook: dilemma dei concorrenti (moto con il divieto di sorpasso) nei primi 5 s, risposta promessa e data alla domanda 29, poi sfida d'esame",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288 (921.600 views, 16x)",
+    "ricerca_concorrenti.json idee_lunghi 9/12: Sorpasso"
+   ],
+   "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce"
   }
  ],
  "idee_prossime": [

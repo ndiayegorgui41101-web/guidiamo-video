@@ -19,6 +19,7 @@ ELENCO = {
     'passaggio_destra': 'Passaggio obbligatorio a destra', 'rotatoria': 'Rotatoria', 'parcheggio': 'Parcheggio',
     'senso_unico': 'Senso unico parallelo', 'alternato_dare': 'Dare precedenza nel senso unico alternato',
     'alternato_diritto': 'Diritto di precedenza nel senso unico alternato',
+    'divieto_sorpasso': 'Divieto di sorpasso', 'fine_divieto_sorpasso': 'Fine del divieto di sorpasso',
 }
 
 def _font(size, peso=800):
@@ -52,6 +53,19 @@ def _lucido(im, forza=0.35):
     a = np.array(im).astype(np.float32); L = np.array(lum)[..., None].astype(np.float32) / 255
     a[..., :3] = np.clip(a[..., :3] * (1 - L * forza) + 255 * L * forza, 0, 255)
     return Image.fromarray(a.astype(np.uint8))
+
+def _auto_fronte(g, cx, cy, w, col, fondo=BIANCO):
+    """auto vista di fronte come nei segnali di divieto di sorpasso (fig. II.48/II.49): tetto basso con parabrezza, corpo largo con griglia, due ruote"""
+    top, mid, bot = cy - w * 0.30, cy - w * 0.08, cy + w * 0.20
+    g.polygon([(cx - w * 0.40, mid + w * 0.02), (cx - w * 0.29, top), (cx + w * 0.29, top), (cx + w * 0.40, mid + w * 0.02)], fill=col)   # tetto
+    g.polygon([(cx - w * 0.32, mid), (cx - w * 0.24, top + w * 0.05), (cx + w * 0.24, top + w * 0.05), (cx + w * 0.32, mid)], fill=fondo)  # parabrezza
+    g.rounded_rectangle([cx - w * 0.5, mid, cx + w * 0.5, bot], int(w * 0.05), fill=col)                              # corpo
+    for k in range(4):                                                                                              # griglia
+        y = mid + w * 0.05 + k * w * 0.04
+        g.rectangle([cx - w * 0.46, y, cx - w * 0.17, y + w * 0.018], fill=fondo); g.rectangle([cx + w * 0.17, y, cx + w * 0.46, y + w * 0.018], fill=fondo)
+    g.rectangle([cx - w * 0.12, mid + w * 0.06, cx + w * 0.12, mid + w * 0.13], fill=fondo)                         # targa
+    for sx in (-1, 1):                                                                                              # ruote
+        g.rectangle([cx + sx * w * 0.38 - w * 0.07, bot - w * 0.01, cx + sx * w * 0.38 + w * 0.07, bot + w * 0.11], fill=col)
 
 def segnale(tipo, d=300, valore=None):
     if tipo not in ELENCO: raise KeyError(f'segnale {tipo!r} non nella libreria: {sorted(ELENCO)}')
@@ -133,6 +147,18 @@ def segnale(tipo, d=300, valore=None):
         if tipo == 'senso_unico': _freccia(g, c, c, lato * 0.7, hh * 0.22, 90, BIANCO)
         if tipo == 'alternato_diritto':   # nostra freccia bianca in su a destra, quella di fronte rossa in giu' a sinistra
             _freccia(g, c - lato * 0.17, c, lato * 0.62, lato * 0.1, 180, ROSSO); _freccia(g, c + lato * 0.17, c, lato * 0.62, lato * 0.1, 0, BIANCO)
+    elif tipo == 'divieto_sorpasso':      # fig. II.48: auto ROSSA a sinistra, auto NERA a destra (disegno dei quiz ministeriali)
+        disco(r, METAL); disco(r * 0.965, BIANCO); disco(r * 0.92, ROSSO); r3 = r * 0.72; disco(r3, BIANCO)
+        _auto_fronte(g, c - r3 * 0.5, c, r3 * 0.82, ROSSO); _auto_fronte(g, c + r3 * 0.5, c, r3 * 0.82, NERO)
+    elif tipo == 'fine_divieto_sorpasso': # fig. II.49: fondo bianco, bordo sottile, auto grigie, banda nera obliqua
+        GR = (150, 152, 156)
+        disco(r, METAL); disco(r * 0.965, NERO); disco(r * 0.945, BIANCO); r3 = r * 0.72
+        _auto_fronte(g, c - r * 0.5, c, r * 0.58, GR); _auto_fronte(g, c + r * 0.5, c, r * 0.58, GR)
+        msk = Image.new('L', im.size, 0); gm = ImageDraw.Draw(msk); gm.ellipse([c - r * 0.945, c - r * 0.945, c + r * 0.945, c + r * 0.945], fill=255)
+        band = Image.new('RGBA', im.size, (0, 0, 0, 0)); gb = ImageDraw.Draw(band); bw = r * 0.2; a = math.radians(-79)
+        ux, uy = math.cos(a), math.sin(a); nx, ny = -uy * bw / 2, ux * bw / 2; L = r * 1.2
+        gb.polygon([(c - ux * L + nx, c - uy * L + ny), (c + ux * L + nx, c + uy * L + ny), (c + ux * L - nx, c + uy * L - ny), (c - ux * L - nx, c - uy * L - ny)], fill=NERO + (255,))
+        band.putalpha(Image.fromarray(np.minimum(np.array(band.split()[3]), np.array(msk)))); im.alpha_composite(band); g = ImageDraw.Draw(im)
     im = _lucido(im)
     return im.resize((W // S, W // S), Image.LANCZOS)
 

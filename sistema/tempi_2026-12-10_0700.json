@@ -1,0 +1,33 @@
+{
+ "durata": 642.6,
+ "capitoli": [
+  {
+   "t": 0,
+   "titolo": "La domanda della moto e la sfida"
+  },
+  {
+   "t": 19.4,
+   "titolo": "Prima di sorpassare"
+  },
+  {
+   "t": 129.1,
+   "titolo": "La manovra"
+  },
+  {
+   "t": 268.0,
+   "titolo": "Chi viene sorpassato"
+  },
+  {
+   "t": 323.3,
+   "titolo": "Quando è vietato"
+  },
+  {
+   "t": 480.0,
+   "titolo": "A destra: quando sì"
+  },
+  {
+   "t": 538.8,
+   "titolo": "Il cartello del divieto"
+  }
+ ]
+}
