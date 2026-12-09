@@ -324,6 +324,47 @@
    },
    "views_1g": 19,
    "views_note": " 8/12 ~1,4 g: 19 views"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "07:00",
+   "formato": "Manovre / parcheggio",
+   "argomento": "uscire da un parcheggio stretto (S stretto, pettine in retro, spina, in avanti) + quiz finale 14 domande ministeriali",
+   "file": "video/2026-12-08_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-08_0700_lungo_A.jpg",
+    "video/2026-12-08_0700_lungo_B.jpg",
+    "video/2026-12-08_0700_lungo_C.jpg"
+   ],
+   "titolo": "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno",
+   "titoli_scartati": [
+    "Uscire dal parcheggio a S e a pettine: spiegato dall'alto",
+    "Parcheggio stretto? Come uscire senza toccare le altre auto"
+   ],
+   "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
+   "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
+   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:18 Parcheggio a S stretto: tre mosse\n01:44 Ancora più stretto\n02:44 Pettine: uscire in retromarcia\n04:02 Spina di pesce\n04:46 Il più comodo: in avanti\n05:34 Ripasso\n06:03 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
+   "tags": [
+    "uscire dal parcheggio",
+    "parcheggio stretto",
+    "parcheggio a S",
+    "parcheggio a pettine",
+    "retromarcia",
+    "manovre patente",
+    "esame di guida",
+    "patente b",
+    "scuola guida",
+    "quiz patente"
+   ],
+   "durata_s_senza_voce": 658.8,
+   "voce": true,
+   "quiz_json": "sistema/quiz_2026-12-08_0700.json",
+   "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
+   "esperimento": "stile della miniatura (vedi esperimenti)",
+   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce; 9/12 00:10: voce Chris rigenerata (chiave nell'ambiente Default + lumenon.ai tra i siti permessi), 10:56, capitoli ricalcolati; programmato in Metricool per il 9/12 alle 07:00 (miniatura A) dalla chat di notte",
+   "durata_s": 656.3,
+   "uuid_metricool": "4669137366949841245",
+   "link_raw": "https://raw.githubusercontent.com/ndiayegorgui41101-web/guidiamo-video/claude/project-thread-brwic4/video/2026-12-08_0700_lungo.mp4"
   }
  ],
  "cosa_funziona": {
@@ -520,51 +561,10 @@
    "file": [
     "video/2026-12-08_0700_lungo.mp4"
    ],
-   "recuperato": null
+   "recuperato": "9/12 00:12: voce rigenerata, programmato in Metricool per il 9/12 alle 07:00"
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-08",
-   "ora": "07:00",
-   "formato": "Manovre / parcheggio",
-   "argomento": "uscire da un parcheggio stretto (S stretto, pettine in retro, spina, in avanti) + quiz finale 14 domande ministeriali",
-   "file": "video/2026-12-08_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-08_0700_lungo_A.jpg",
-    "video/2026-12-08_0700_lungo_B.jpg",
-    "video/2026-12-08_0700_lungo_C.jpg"
-   ],
-   "titolo": "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno",
-   "titoli_scartati": [
-    "Uscire dal parcheggio a S e a pettine: spiegato dall'alto",
-    "Parcheggio stretto? Come uscire senza toccare le altre auto"
-   ],
-   "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
-   "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
-   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:18 Parcheggio a S stretto: tre mosse\n01:44 Ancora più stretto\n02:44 Pettine: uscire in retromarcia\n04:02 Spina di pesce\n04:46 Il più comodo: in avanti\n05:34 Ripasso\n06:03 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
-   "tags": [
-    "uscire dal parcheggio",
-    "parcheggio stretto",
-    "parcheggio a S",
-    "parcheggio a pettine",
-    "retromarcia",
-    "manovre patente",
-    "esame di guida",
-    "patente b",
-    "scuola guida",
-    "quiz patente"
-   ],
-   "durata_s_senza_voce": 658.8,
-   "voce": true,
-   "quiz_json": "sistema/quiz_2026-12-08_0700.json",
-   "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
-   "esperimento": "stile della miniatura (vedi esperimenti)",
-   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce; 9/12 00:10: voce Chris rigenerata (chiave nell'ambiente Default + lumenon.ai tra i siti permessi), 10:56, capitoli ricalcolati",
-   "slot_proposto": "2026-12-09 07:00",
-   "durata_s": 656.3
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",

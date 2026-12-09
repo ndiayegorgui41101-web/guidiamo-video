@@ -923,6 +923,111 @@
    "uuid_metricool": "-2710239851841304815",
    "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat. Alle 16:50 dell'8/12 ancora in attesa (17:00)",
    "uuid_metricool_tiktok": "-6898670689733948240"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Senso unico parallelo vs direzione obbligatoria",
+   "titolo": "Questo cartello ti obbliga a girare? In tanti sbagliano ➡️🤔",
+   "hook": null,
+   "durata": 39.3,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-1763868781366589786",
+   "uuid_metricool_tiktok": "-1191766694803454761",
+   "vidiq_upload_id": "82754828-9187-48e9-a8d1-007867af960a",
+   "nota": "voce Chris generata la notte del 9/12 (chiave nell'ambiente Default, lumenon.ai aggiunto ai siti permessi); programmato in Metricool: YouTube Short + Reel Facebook in un post, TikTok in un post a parte"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Pioggia in autostrada: limite 110 (90 extraurbane principali) e aquaplaning",
+   "titolo": "Piove e vai a 130 in autostrada? Sei già oltre il limite 🌧️🚗",
+   "hook": null,
+   "durata": 41.8,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-3445682729170942527",
+   "uuid_metricool_tiktok": "-7854030494049286935",
+   "vidiq_upload_id": "acf0ca32-4a29-43aa-9436-d3e3495e41d5",
+   "nota": "voce Chris generata la notte del 9/12 (chiave nell'ambiente Default, lumenon.ai aggiunto ai siti permessi); programmato in Metricool: YouTube Short + Reel Facebook in un post, TikTok in un post a parte"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Pettine in retromarcia entrato storto: correzione in 3 mosse",
+   "titolo": "Entrato storto nel parcheggio? Si corregge in 3 mosse 🚗↩️",
+   "hook": null,
+   "durata": 37.9,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-5968139214372321289",
+   "uuid_metricool_tiktok": "3029720387966026573",
+   "vidiq_upload_id": "e643477e-7062-4101-b510-222ca0af2367",
+   "nota": "voce Chris generata la notte del 9/12 (chiave nell'ambiente Default, lumenon.ai aggiunto ai siti permessi); programmato in Metricool: YouTube Short + Reel Facebook in un post, TikTok in un post a parte"
   }
  ],
  "esperimenti": [
