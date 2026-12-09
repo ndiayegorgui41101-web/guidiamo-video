@@ -496,7 +496,162 @@ class Pioggia:
             if k > 0.5: self.gomma(d, (555, 430, 1040, 900), False, 'GOMMA CONSUMATA', ROSSO_UI, tt)
         return frm, False
 
-FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia}
+# ------------------------------------------------------------------ FORMATO: parcheggio a S, prima l'errore (ruota sul marciapiede) poi i 4 passi giusti
+class ParcheggioSErrore:
+    """riusa T.manovra_s (modello a bicicletta, controllo 15 cm) e T.errore_s (traiettoria sbagliata troncata appena la
+    ruota posteriore destra arriva sul cordolo: mai mostrata oltre). battute: 0 errore (hook), 1 errore fermo + motivo,
+    2..5 passi 1-4 giusti (gS[1], gS[2], gS[3], gS[4]), 6 centrati (gS[5]) e fine."""
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM, P.Y_TOP = W, SH, 66.0, 11.7
+        # con la mezzeria a 5,8 m (corsia 3,35 m) il muso, girando tutto a destra in retromarcia, la supera di ~21 cm (misurato 9/12):
+        # qui la corsia di marcia e' 3,85 m (mezzeria a 6,3; corsia opposta 3,0 m) e il controllo vuole 15 cm di margine dalla mezzeria
+        P.Y_MEZZERIA = 6.3
+        self.g, self.statici, xA, xB = T.manovra_s()
+        P.X_MID = (xA + T.L / 2 + xB - T.L / 2) / 2
+        assert (xA + T.L / 2 - P.X_MID) * P.PPM < W / 2 - 10 and (P.X_MID - xB + T.L / 2) * P.PPM < W / 2 - 10, 'auto ferme fuori inquadratura'
+        ok, msg = T.controlla({k: v for k, v in self.g.items()}, self.statici, 0.15, bordo_alto=P.Y_MEZZERIA - 0.15, bordo_basso=0.15)
+        if not ok: raise SystemExit('PARCHEGGIO S: ' + msg)
+        self.err, self.punto = T.errore_s(self.g, self.statici)
+        print(f'parcheggio S ok; errore: ruota sul cordolo in x={self.punto[0]:.2f}')
+        base = P.sfondo().convert('RGBA'); T.auto_ferme(base, self.statici); self.base = base; self.cache = {}
+        self.fasi = {2: self.g[1], 3: self.g[2], 4: self.g[3], 5: self.g[4], 6: self.g[5]}
+
+    def frame(self, tt, i, u, tl):
+        dur = tl[min(i, len(tl) - 1)]['t1'] - tl[min(i, len(tl) - 1)]['t0']
+        errore = i <= 1
+        if i == 0: x, y, th, st, retro = posa_segs(self.err, u - 0.4, dur - 0.5)
+        elif i == 1: x, y, th, st, retro = posa_segs(self.err, 999, 1)
+        elif i in self.fasi: x, y, th, st, retro = posa_segs(self.fasi[i], u - 0.2, dur - 0.5)
+        else: x, y, th, st, retro = posa_segs(self.g[5], 999, 1); st = 0.0
+        frm = self.base.copy()
+        blink = (errore or 2 <= i <= 5) and (tt * 1.4) % 1 < 0.5
+        key = (round(math.degrees(st)), retro, blink)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, st, retro, freccia=True if blink else False)
+        P.incolla_auto(frm, self.cache[key], x, y, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i == 0 and u > dur - 0.6 or i == 1:
+            k = P.ease(((u - (dur - 0.6)) if i == 0 else u + 0.6) / 0.3)
+            T.disegna_x(d, self.punto, min(1, k), tt)
+            px, py = P.w2s(self.punto[0], -1.0)
+            d.text((px, py), 'MARCIAPIEDE!', font=font(52, 900), fill=(255, 80, 80), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        if not errore and i <= 6:
+            P.volante(d, W - 130, 130, st / P.DELTA_MAX * math.pi * 1.5, 'TUTTO A SINISTRA' if st > 0.2 else 'TUTTO A DESTRA' if st < -0.2 else 'DRITTO')
+            d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
+            d.text((W - 290, 110), 'R' if retro else '1ª', font=font(46, 800), fill=(255, 90, 90) if retro else (120, 230, 140), anchor='mm')
+        if errore:
+            d.rounded_rectangle([40, 40, 330, 120], 22, fill=(214, 64, 69, 235))
+            d.text((185, 80), 'SBAGLIATO', font=font(44, 900), fill=BIANCO, anchor='mm')
+        elif i <= 6:
+            d.rounded_rectangle([40, 40, 290, 120], 22, fill=VERDE + (235,))
+            d.text((165, 80), 'GIUSTO', font=font(46, 900), fill=BIANCO, anchor='mm')
+        return frm, False
+
+# ------------------------------------------------------------------ FORMATO: dilemma SI/NO, pedone fermo a meta' delle strisce (vista dall'alto)
+class DilemmaStrisce:
+    """strada urbana a doppio senso (2 corsie da 3,0 m), guida a destra: la nostra auto (rossa) al centro della corsia di destra,
+    sale verso l'alto e si ferma prima delle strisce; il pedone parte dal marciapiede di sinistra, si ferma sulla mezzeria
+    (in mezzo alle strisce), poi riprende e finisce di attraversare; l'auto riparte solo quando il pedone e' sul marciapiede.
+    Fonte: quiz ministeriali (vicinanza-pedonale: 'se il pedone si e' fermato in mezzo alle strisce ha rinunciato al suo diritto
+    di passare' FALSO; 'il pedone potrebbe ... tornare indietro' VERO; attraversamento-pedoni: non dare precedenza = sottrazione punti VERO).
+    cp['fasi']: domanda, pausa, verdetto, regola, fine."""
+    CORSIA, XC = 3.0, 1.5
+    Y_STR0, Y_STR1 = 16.0, 20.0                               # strisce (in metri lungo la strada)
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM, P.X_MID = W, SH, 55.0, 0.0
+        P.Y_TOP = self.Y_STR1 + 3.0
+        assert 0 < self.XC - P.LAR / 2 and self.XC + P.LAR / 2 < self.CORSIA, 'auto fuori dalla corsia di destra'
+        self.y_stop = self.Y_STR0 - 1.2                       # muso fermo 1,2 m prima delle strisce
+        self.base = self.sfondo(); self.cache = {}
+
+    def sfondo(self):
+        rng = np.random.default_rng(11)
+        img = np.zeros((SH, W, 3), np.float32) + np.array([58, 61, 66], np.float32) + rng.normal(0, 6, (SH, W, 1))
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        X = lambda xm: P.w2s(xm, 0)[0]
+        for a, b in ((-99, -self.CORSIA), (self.CORSIA, 99)):  # marciapiedi
+            d.rectangle([max(0, X(a)), 0, min(W, X(b)), SH], fill=(196, 190, 178))
+            for yy in range(0, SH, 84): d.line([max(0, X(a)), yy, min(W, X(b)), yy], fill=(176, 170, 158), width=2)
+        for xm in (-self.CORSIA, self.CORSIA): d.rectangle([X(xm) - 7, 0, X(xm) + 7, SH], fill=(222, 218, 210))
+        ya, yb = P.w2s(0, self.Y_STR1)[1], P.w2s(0, self.Y_STR0)[1]
+        x = -self.CORSIA + 0.25                                # zebre: bande bianche da 50 cm, intervallo 50 cm
+        while x + 0.5 <= self.CORSIA - 0.2: d.rectangle([X(x), ya, X(x + 0.5), yb], fill=(238, 238, 232)); x += 1.0
+        xm = X(0)                                              # mezzeria tratteggiata, interrotta sulle strisce
+        for y in range(-40, SH, 90):
+            if ya - 10 < y + 45 and y < yb + 10: continue
+            d.rectangle([xm - 3, y, xm + 3, y + 45], fill=(235, 235, 230))
+        return im
+
+    def tempi(self, tl):
+        f = self.cp['fasi']
+        t_arrivo = tl[f['domanda']]['t0'] + 2.6               # auto ferma
+        t_mezzo = tl[f['domanda']]['t0'] + 3.0                # pedone in mezzo
+        t_riparte = tl[f['verdetto']]['t0'] + 1.6             # pedone riprende
+        t_fuori = t_riparte + (self.CORSIA + 0.9) / 1.2       # pedone sul marciapiede di destra
+        t_auto = max(t_fuori + 0.4, tl[f['regola']]['t1'] - 1.6)
+        return t_arrivo, t_mezzo, t_riparte, t_fuori, t_auto
+
+    def pedone_x(self, tt, tl):
+        _, t_mezzo, t_riparte, t_fuori, _ = self.tempi(tl)
+        x0 = -self.CORSIA - 0.9
+        if tt < t_mezzo: return x0 + (0 - x0) * P.ease(tt / t_mezzo), True
+        if tt < t_riparte: return 0.0, False
+        if tt < t_fuori: return (self.CORSIA + 0.9) * (tt - t_riparte) / (t_fuori - t_riparte), True
+        return self.CORSIA + 0.9, False
+
+    def muso_y(self, tt, tl):
+        t_arrivo, _, _, _, t_auto = self.tempi(tl)
+        y0 = self.y_stop - 9.0
+        if tt < t_arrivo: return y0 + 9.0 * (1 - (1 - tt / t_arrivo) ** 2), tt > t_arrivo - 1.6
+        if tt < t_auto: return self.y_stop, True
+        s = tt - t_auto; return self.y_stop + 1.5 * s * s, False
+
+    def verifica(self, tl, fine):
+        """sicurezza: mentre il pedone e' sulla carreggiata il muso resta prima delle strisce"""
+        for k in range(int(fine * FPS)):
+            tt = k / FPS; px, _ = self.pedone_x(tt, tl); my, _ = self.muso_y(tt, tl)
+            if -self.CORSIA - 0.3 < px < self.CORSIA + 0.3: assert my <= self.Y_STR0 - 0.5, f'auto sulle strisce con il pedone a t={tt:.2f}'
+
+    def pedone(self, d, x, cammina, tt):
+        px, py = P.w2s(x, (self.Y_STR0 + self.Y_STR1) / 2)
+        passo = math.sin(tt * 9) * 14 if cammina else 0
+        d.ellipse([px - 14 + passo, py - 34, px + 14 + passo, py - 6], fill=(40, 40, 46))       # piedi (vista dall'alto)
+        d.ellipse([px - 14 - passo, py + 6, px + 14 - passo, py + 34], fill=(40, 40, 46))
+        d.ellipse([px - 26, py - 40, px + 26, py + 40], fill=(40, 110, 200))                      # spalle
+        d.ellipse([px - 19, py - 19, px + 19, py + 19], fill=(92, 62, 44))                        # testa
+
+    def frame(self, tt, i, u, tl):
+        f = self.cp['fasi']
+        if not hasattr(self, 'ok'): self.verifica(tl, tl[-1]['t1'] + 0.5); self.ok = True
+        frm = self.base.copy()
+        my, freno = self.muso_y(tt, tl)
+        if 'auto' not in self.cache: self.cache['auto'] = P.auto_sprite(ROSSO); self.cache['freno'] = P.auto_sprite(ROSSO, freno=True)
+        yc = my - P.LUN / 2
+        P.incolla_auto(frm, self.cache['freno' if freno else 'auto'], self.XC, yc - P.C_OFF, math.pi / 2)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        px, cammina = self.pedone_x(tt, tl); self.pedone(d, px, cammina, tt)
+        if i in (f['domanda'], f['pausa']) and tt > self.tempi(tl)[1]:
+            qx, qy = P.w2s(0, self.Y_STR1 + 1.4)
+            d.text((qx, qy), '?', font=font(90, 900), fill=GIALLO, anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        rivela = i >= f['verdetto']
+        if i <= f['verdetto']:                               # pulsanti SI / NO in basso nella scena
+            for j, lab in enumerate(('SI', 'NO')):                # ai lati della strada: non coprono mai l'auto
+                x0 = 40 + j * 710; on = rivela and lab == 'NO'
+                col = (VERDE if on else (90, 96, 108)) if rivela else (255, 255, 255)
+                d.rounded_rectangle([x0, SH - 210, x0 + 290, SH - 70], 30, fill=col + (235,))
+                d.text((x0 + 145, SH - 140), lab, font=font(84, 900), fill=BIANCO if rivela else SCURO, anchor='mm')
+        sfx = False
+        if i == f['pausa']:
+            dur = tl[i]['t1'] - tl[i]['t0']; resta = max(0.0, dur - u); n = int(math.ceil(resta - 1e-6))
+            cx, cy = 900, 130
+            d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=(255, 198, 41, 245))
+            d.arc([cx - 62, cy - 62, cx + 62, cy + 62], -90, -90 + 360 * (resta / dur), fill=ROSSO_UI, width=12)
+            d.text((cx, cy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
+            sfx = int(u) != int(u - 1 / FPS) and u > 0.05
+        return frm, sfx
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce}
 
 # ------------------------------------------------------------------ montaggio
 def main(cp_path, out, senza_voce=False, fotogrammi=None):
@@ -520,7 +675,7 @@ def main(cp_path, out, senza_voce=False, fotogrammi=None):
         u = tt - tl[i]['t0']
         img = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(img, 'RGBA')
         sc, suono = scena.frame(tt, i, u, tl)
-        if suono: sfx.append((tt, 'tick' if cp['formato'] == 'quiz_cartello' else 'click'))
+        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce') else 'click'))
         if i in rivelate and abs(u) < 0.5 / FPS: sfx.append((tt, 'ding'))
         img.alpha_composite(sc, (0, SY0)); d = ImageDraw.Draw(img, 'RGBA')
         d.rectangle([0, SY0 - 4, W, SY0], fill=GIALLO); d.rectangle([0, SY0 + SH, W, SY0 + SH + 4], fill=GIALLO)

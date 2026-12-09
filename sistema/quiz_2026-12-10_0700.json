@@ -1,0 +1,489 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "30 domande sul sorpasso",
+ "capitolo_intro": "La domanda della moto e la sfida",
+ "segnali_intro": [
+  [
+   "divieto_sorpasso",
+   null
+  ]
+ ],
+ "intro": "C'è il divieto di sorpasso, e davanti a te c'è una moto. La puoi superare? Tieni a mente la tua risposta: la scopri in questo video. Trenta domande sul sorpasso, prese dai quiz ministeriali della patente. Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori.",
+ "outro": "Ricapitoliamo. Prima di sorpassare controlli davanti, dietro e chi arriva di fronte. Si sorpassa a sinistra, con la freccia, e si rientra senza tagliare la strada. La linea continua non si supera mai. E con il divieto di sorpasso, la moto la puoi superare. Quanti errori hai fatto? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende sorpassare deve accertarsi che la visibilità sia tale da consentire la manovra",
+   "voce_q": "Domanda uno. Vero o falso? Il conducente che intende sorpassare deve accertarsi che la visibilità sia tale da consentire la manovra.",
+   "giusta": true,
+   "nome": "PRIMA DI TUTTO: VISIBILITÀ",
+   "spiega": "Se non vedi abbastanza strada, non sorpassi.",
+   "voce_r": "Vero. Prima di sorpassare devi vedere abbastanza strada libera per finire la manovra.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/0",
+   "testo_ufficiale": "Il conducente che intende sorpassare deve accertarsi che la visibilità sia tale da consentire la manovra",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "frontale"
+   },
+   "capitolo": "Prima di sorpassare"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende sorpassare deve accertarsi semplicemente che nessun veicolo provenga dalla direzione opposta",
+   "voce_q": "Domanda due. Vero o falso? Il conducente che intende sorpassare deve accertarsi semplicemente che nessun veicolo provenga dalla direzione opposta.",
+   "giusta": false,
+   "nome": "NON BASTA GUARDARE DAVANTI",
+   "spiega": "Controlli anche dietro, chi ti precede e i cartelli.",
+   "voce_r": "Falso. Quel semplicemente è la trappola. Non basta che non arrivi nessuno di fronte: controlli anche chi ti segue, chi ti precede e i segnali.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/10",
+   "testo_ufficiale": "Il conducente che intende sorpassare deve accertarsi semplicemente che nessun veicolo provenga dalla direzione opposta",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "frontale"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende sorpassare ha come unico obbligo quello di azionare l'indicatore di direzione (frecce)",
+   "voce_q": "Domanda tre. Vero o falso? Chi vuole sorpassare ha come unico obbligo quello di mettere la freccia.",
+   "giusta": false,
+   "nome": "LA FRECCIA NON BASTA",
+   "spiega": "Freccia sì, ma prima tutti i controlli.",
+   "voce_r": "Falso. La freccia è obbligatoria, ma non è l'unico obbligo. Prima devi assicurarti che il sorpasso si possa fare in sicurezza.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/11",
+   "testo_ufficiale": "Il conducente che intende sorpassare ha come unico obbligo quello di azionare l'indicatore di direzione (frecce)",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo precede nella stessa corsia non abbia segnalato di voler compiere analoga manovra",
+   "voce_q": "Domanda quattro. Vero o falso? Chi vuole sorpassare deve accertarsi che chi lo precede nella stessa corsia non abbia segnalato di voler fare la stessa manovra.",
+   "giusta": true,
+   "nome": "CHI È DAVANTI STA GIÀ SORPASSANDO?",
+   "spiega": "Se ha messo la freccia a sinistra, aspetti.",
+   "voce_r": "Vero. Se chi ti sta davanti ha già messo la freccia per sorpassare, aspetti il tuo turno.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/2",
+   "testo_ufficiale": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo precede nella stessa corsia non abbia segnalato di voler compiere analoga manovra",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo segue sulla stessa carreggiata non abbia iniziato il sorpasso",
+   "voce_q": "Domanda cinque. Vero o falso? Chi vuole sorpassare deve accertarsi che chi lo segue non abbia già iniziato il sorpasso.",
+   "giusta": true,
+   "nome": "GUARDA ANCHE DIETRO",
+   "spiega": "Specchietti: qualcuno ti sta già superando?",
+   "voce_r": "Vero. Prima di spostarti guardi negli specchietti: se qualcuno dietro di te ha già iniziato a sorpassare, aspetti.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/3",
+   "testo_ufficiale": "Il conducente che intende sorpassare deve accertarsi che il conducente che lo segue sulla stessa carreggiata non abbia iniziato il sorpasso",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "La manovra di sorpasso si effettua, di norma, a sinistra",
+   "voce_q": "Domanda sei. Vero o falso? La manovra di sorpasso si effettua, di norma, a sinistra.",
+   "giusta": true,
+   "nome": "DI NORMA A SINISTRA",
+   "spiega": "La regola è sinistra: la destra è un'eccezione.",
+   "voce_r": "Vero. Di norma il sorpasso si fa a sinistra. A destra solo in casi precisi, che vediamo più avanti.",
+   "confronto": null,
+   "fonte": "sorpasso/manovra-sorpasso/1",
+   "testo_ufficiale": "La manovra di sorpasso si effettua, di norma, a sinistra",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   },
+   "capitolo": "La manovra"
+  },
+  {
+   "segnale": null,
+   "testo": "Prima di iniziare una manovra di sorpasso occorre azionare l'indicatore di direzione",
+   "voce_q": "Domanda sette. Vero o falso? Prima di iniziare un sorpasso bisogna mettere la freccia.",
+   "giusta": true,
+   "nome": "FRECCIA PRIMA DI PARTIRE",
+   "spiega": "Gli altri devono capire cosa fai.",
+   "voce_r": "Vero. La freccia a sinistra si mette prima di iniziare il sorpasso.",
+   "confronto": null,
+   "fonte": "sorpasso/manovra-sorpasso/0",
+   "testo_ufficiale": "Prima di iniziare una manovra di sorpasso occorre azionare l'indicatore di direzione",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente che intende effettuare il sorpasso ha l'obbligo di azionare il segnale acustico",
+   "voce_q": "Domanda otto. Vero o falso? Chi vuole sorpassare ha l'obbligo di suonare il clacson.",
+   "giusta": false,
+   "nome": "IL CLACSON NON È OBBLIGATORIO",
+   "spiega": "Obbligatoria è la freccia, non il clacson.",
+   "voce_r": "Falso. Non c'è nessun obbligo di suonare. L'obbligo è la freccia.",
+   "confronto": null,
+   "fonte": "sorpasso/manovra-sorpasso/8",
+   "testo_ufficiale": "Il conducente che intende effettuare il sorpasso ha l'obbligo di azionare il segnale acustico",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Per eseguire la manovra di sorpasso nei centri urbani si possono momentaneamente superare i limiti di velocità",
+   "voce_q": "Domanda nove. Vero o falso? Per sorpassare in città si possono superare per un momento i limiti di velocità.",
+   "giusta": false,
+   "nome": "I LIMITI VALGONO SEMPRE",
+   "spiega": "Anche durante il sorpasso.",
+   "voce_r": "Falso. Il limite di velocità vale anche mentre sorpassi. Se per sorpassare devi superarlo, non sorpassi.",
+   "confronto": null,
+   "fonte": "sorpasso/sorpasso-vietato/2",
+   "testo_ufficiale": "Per eseguire la manovra di sorpasso nei centri urbani si possono momentaneamente superare i limiti di velocità",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio necessario al sorpasso è maggiore se vi è poca differenza di velocità tra i veicoli",
+   "voce_q": "Domanda dieci. Vero o falso? Lo spazio necessario al sorpasso è maggiore se vi è poca differenza di velocità tra i veicoli.",
+   "giusta": true,
+   "nome": "POCA DIFFERENZA = PIÙ STRADA",
+   "spiega": "Se vai poco più veloce, ti serve molto più spazio.",
+   "voce_r": "Vero. Se vai solo un po' più veloce di chi sorpassi, resti affiancato più a lungo e ti serve molta più strada.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/23",
+   "testo_ufficiale": "Lo spazio necessario al sorpasso è maggiore se vi è poca differenza di velocità tra i veicoli",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Lo spazio necessario al sorpasso aumenta se il veicolo da sorpassare accelera",
+   "voce_q": "Domanda undici. Vero o falso? Lo spazio necessario al sorpasso aumenta se il veicolo da sorpassare accelera.",
+   "giusta": true,
+   "nome": "SE LUI ACCELERA, SERVE PIÙ SPAZIO",
+   "spiega": "La manovra si allunga.",
+   "voce_r": "Vero. Se il veicolo che stai sorpassando accelera, ti serve più strada per superarlo.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/20",
+   "testo_ufficiale": "Lo spazio necessario al sorpasso aumenta se il veicolo da sorpassare accelera",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Dopo il sorpasso il veicolo può immediatamente spostarsi a destra se taglia la strada a quello sorpassato",
+   "voce_q": "Domanda dodici. Vero o falso? Dopo il sorpasso ci si può spostare subito a destra anche se si taglia la strada a chi è stato sorpassato.",
+   "giusta": false,
+   "nome": "RIENTRA SENZA TAGLIARE",
+   "spiega": "Torni a destra solo con spazio sufficiente.",
+   "voce_r": "Falso. Rientri a destra appena possibile, ma senza tagliare la strada a chi hai sorpassato. Prima controlli nello specchietto.",
+   "confronto": null,
+   "fonte": "sorpasso/manovra-sorpasso/10",
+   "testo_ufficiale": "Dopo il sorpasso il veicolo può immediatamente spostarsi a destra se taglia la strada a quello sorpassato",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "rientro"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente del veicolo che viene sorpassato deve agevolare la manovra di sorpasso e non accelerare",
+   "voce_q": "Domanda tredici. Vero o falso? Chi viene sorpassato deve agevolare il sorpasso e non accelerare.",
+   "giusta": true,
+   "nome": "CHI È SORPASSATO NON ACCELERA",
+   "spiega": "Gli rendi la manovra più facile.",
+   "voce_r": "Vero. Se qualcuno ti sorpassa, non acceleri e gli lasci fare la manovra.",
+   "confronto": null,
+   "fonte": "sorpasso/manovra-sorpasso/4",
+   "testo_ufficiale": "Il conducente del veicolo che viene sorpassato deve agevolare la manovra di sorpasso e non accelerare",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   },
+   "capitolo": "Chi viene sorpassato"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente del veicolo da sorpassare ha l'obbligo di ridurre sempre la propria velocità",
+   "voce_q": "Domanda quattordici. Vero o falso? Chi viene sorpassato ha l'obbligo di ridurre sempre la velocità.",
+   "giusta": false,
+   "nome": "NON SEMPRE RALLENTARE",
+   "spiega": "L'obbligo è non accelerare.",
+   "voce_r": "Falso. Quel sempre lo rende falso. L'obbligo è non accelerare, non rallentare in ogni caso.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-veicolo-sorpassare/6",
+   "testo_ufficiale": "Il conducente del veicolo da sorpassare ha l'obbligo di ridurre sempre la propria velocità",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente del veicolo da sorpassare ha l'obbligo di portarsi al centro della carreggiata per evitare sorpassi in scia",
+   "voce_q": "Domanda quindici. Vero o falso? Chi viene sorpassato deve portarsi al centro della carreggiata per evitare sorpassi in scia.",
+   "giusta": false,
+   "nome": "RESTA A DESTRA",
+   "spiega": "Al centro chiudi la strada a chi sorpassa.",
+   "voce_r": "Falso. Chi viene sorpassato resta il più possibile vicino al margine destro, non al centro.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-veicolo-sorpassare/4",
+   "testo_ufficiale": "Il conducente del veicolo da sorpassare ha l'obbligo di portarsi al centro della carreggiata per evitare sorpassi in scia",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il sorpasso è vietato in prossimità delle curve su strade a due corsie a doppio senso di marcia",
+   "voce_q": "Domanda sedici. Vero o falso? Il sorpasso è vietato vicino alle curve, sulle strade a due corsie a doppio senso.",
+   "giusta": true,
+   "nome": "IN CURVA NO",
+   "spiega": "Non vedi chi arriva di fronte.",
+   "voce_r": "Vero. Su una strada a due corsie a doppio senso, vicino alle curve non si sorpassa.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/0",
+   "testo_ufficiale": "Il sorpasso è vietato in prossimità delle curve su strade a due corsie a doppio senso di marcia",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "frontale"
+   },
+   "capitolo": "Quando è vietato"
+  },
+  {
+   "segnale": null,
+   "testo": "Il sorpasso è consentito in curva se la strada è a due carreggiate separate con almeno due corsie per ogni senso di marcia",
+   "voce_q": "Domanda diciassette. Vero o falso? Il sorpasso in curva è consentito se la strada ha due carreggiate separate con almeno due corsie per senso.",
+   "giusta": true,
+   "nome": "CARREGGIATE SEPARATE: SÌ",
+   "spiega": "Nessuno arriva di fronte.",
+   "voce_r": "Vero. Con due carreggiate separate e almeno due corsie per senso, nessuno arriva di fronte: in curva si può sorpassare.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/3",
+   "testo_ufficiale": "Il sorpasso è consentito in curva se la strada è a due carreggiate separate con almeno due corsie per ogni senso di marcia",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "autostrada"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "E' vietato il sorpasso se si deve valicare la striscia longitudinale bianca continua semplice o doppia",
+   "voce_q": "Domanda diciotto. Vero o falso? È vietato sorpassare se bisogna oltrepassare la striscia bianca continua, semplice o doppia.",
+   "giusta": true,
+   "nome": "LA CONTINUA NON SI SUPERA",
+   "spiega": "Mai, né semplice né doppia.",
+   "voce_r": "Vero. La striscia continua non si oltrepassa. Se per sorpassare devi superarla, non sorpassi.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/19",
+   "testo_ufficiale": "E' vietato il sorpasso se si deve valicare la striscia longitudinale bianca continua semplice o doppia",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "continua"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il sorpasso è vietato se si è costretti a superare la linea longitudinale tratteggiata",
+   "voce_q": "Domanda diciannove. Vero o falso? Il sorpasso è vietato se si deve superare la linea tratteggiata.",
+   "giusta": false,
+   "nome": "LA TRATTEGGIATA SI PUÒ SUPERARE",
+   "spiega": "È quella che lo permette.",
+   "voce_r": "Falso. La linea tratteggiata si può superare. È proprio la linea che permette il sorpasso, se ci sono le condizioni.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/47",
+   "testo_ufficiale": "Il sorpasso è vietato se si è costretti a superare la linea longitudinale tratteggiata",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "E' vietato il sorpasso di un veicolo che si sia arrestato in corrispondenza di un passaggio pedonale per consentire l'attraversamento di pedoni",
+   "voce_q": "Domanda venti. Vero o falso? È vietato sorpassare un veicolo fermo alle strisce pedonali per far attraversare i pedoni.",
+   "giusta": true,
+   "nome": "FERMO PER I PEDONI: NO",
+   "spiega": "Dietro di lui c'è qualcuno che attraversa.",
+   "voce_r": "Vero. Se un veicolo si è fermato alle strisce per far passare i pedoni, non lo sorpassi.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/16",
+   "testo_ufficiale": "E' vietato il sorpasso di un veicolo che si sia arrestato in corrispondenza di un passaggio pedonale per consentire l'attraversamento di pedoni",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "continua"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "E' vietato il sorpasso nelle strade a senso unico",
+   "voce_q": "Domanda ventuno. Vero o falso? E' vietato il sorpasso nelle strade a senso unico.",
+   "giusta": false,
+   "nome": "NEI SENSI UNICI SI PUÒ",
+   "spiega": "Nessuno arriva di fronte.",
+   "voce_r": "Falso. Nelle strade a senso unico il sorpasso non è vietato.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/39",
+   "testo_ufficiale": "E' vietato il sorpasso nelle strade a senso unico",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "autostrada"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "È vietato il sorpasso degli autobus in servizio pubblico di linea",
+   "voce_q": "Domanda ventidue. Vero o falso? È vietato il sorpasso degli autobus in servizio pubblico di linea.",
+   "giusta": false,
+   "nome": "L'AUTOBUS SI PUÒ SORPASSARE",
+   "spiega": "Non esiste un divieto per gli autobus di linea.",
+   "voce_r": "Falso. Non c'è un divieto di sorpassare gli autobus di linea. Valgono le regole normali del sorpasso.",
+   "confronto": null,
+   "fonte": "sorpasso/sorpasso-vietato/6",
+   "testo_ufficiale": "È vietato il sorpasso degli autobus in servizio pubblico di linea",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "E' vietato il sorpasso di veicoli della polizia",
+   "voce_q": "Domanda ventitré. Vero o falso? E' vietato il sorpasso di veicoli della polizia.",
+   "giusta": false,
+   "nome": "LA POLIZIA SI PUÒ SORPASSARE",
+   "spiega": "Se non è in servizio di emergenza.",
+   "voce_r": "Falso. Un'auto della polizia si può sorpassare, se non è in servizio di emergenza.",
+   "confronto": null,
+   "fonte": "sorpasso/spazio-necessario-sorpasso/40",
+   "testo_ufficiale": "E' vietato il sorpasso di veicoli della polizia",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "sinistra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "La manovra di sorpasso deve essere eseguita a destra se il conducente del veicolo da sorpassare ha segnalato l'intenzione di voler svoltare a sinistra",
+   "voce_q": "Domanda ventiquattro. Vero o falso? Il sorpasso si deve fare a destra se chi ci precede ha segnalato che vuole svoltare a sinistra.",
+   "giusta": true,
+   "nome": "A DESTRA SE LUI GIRA A SINISTRA",
+   "spiega": "Si è spostato a sinistra: passi a destra.",
+   "voce_r": "Vero. Se chi ti precede ha messo la freccia a sinistra per svoltare, lo superi a destra.",
+   "confronto": null,
+   "fonte": "sorpasso/tram-sorpassi/1",
+   "testo_ufficiale": "La manovra di sorpasso deve essere eseguita a destra se il conducente del veicolo da sorpassare ha segnalato l'intenzione di voler svoltare a sinistra",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "destra",
+    "etichetta": "FRECCIA A SINISTRA"
+   },
+   "capitolo": "A destra: quando sì"
+  },
+  {
+   "segnale": null,
+   "testo": "E' sempre vietato effettuare la manovra di sorpasso a destra",
+   "voce_q": "Domanda venticinque. Vero o falso? E' sempre vietato effettuare la manovra di sorpasso a destra.",
+   "giusta": false,
+   "nome": "A DESTRA, A VOLTE, SÌ",
+   "spiega": "Quel sempre è la trappola.",
+   "voce_r": "Falso. Di norma si sorpassa a sinistra, ma ci sono casi in cui si deve sorpassare a destra, come quello di prima.",
+   "confronto": null,
+   "fonte": "sorpasso/tram-sorpassi/7",
+   "testo_ufficiale": "E' sempre vietato effettuare la manovra di sorpasso a destra",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "destra"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "La manovra di sorpasso può, di norma, effettuarsi a destra sulle autostrade",
+   "voce_q": "Domanda ventisei. Vero o falso? In autostrada, di norma, si può sorpassare a destra.",
+   "giusta": false,
+   "nome": "IN AUTOSTRADA A SINISTRA",
+   "spiega": "La regola resta la sinistra.",
+   "voce_r": "Falso. Anche in autostrada di norma si sorpassa a sinistra.",
+   "confronto": null,
+   "fonte": "sorpasso/tram-sorpassi/8",
+   "testo_ufficiale": "La manovra di sorpasso può, di norma, effettuarsi a destra sulle autostrade",
+   "figura": {
+    "tipo": "sorpasso",
+    "variante": "autostrada"
+   }
+  },
+  {
+   "segnale": "divieto_sorpasso",
+   "testo": "Questo segnale vieta di sorpassare autocarri",
+   "voce_q": "Domanda ventisette. Vero o falso? Questo segnale vieta di sorpassare gli autocarri.",
+   "giusta": true,
+   "nome": "DIVIETO DI SORPASSO",
+   "spiega": "Vieta di sorpassare i veicoli a motore.",
+   "voce_r": "Vero. Con il divieto di sorpasso non superi i veicoli a motore, e un autocarro è un veicolo a motore.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sorpasso/3",
+   "testo_ufficiale": "Il segnale raffigurato vieta di sorpassare autocarri",
+   "capitolo": "Il cartello del divieto"
+  },
+  {
+   "segnale": "divieto_sorpasso",
+   "testo": "Con questo segnale è vietato sorpassare qualsiasi veicolo",
+   "voce_q": "Domanda ventotto. Vero o falso? Con questo segnale è vietato sorpassare qualsiasi veicolo.",
+   "giusta": false,
+   "nome": "NON TUTTI I VEICOLI",
+   "spiega": "Bici, moto e ciclomotori a due ruote sì.",
+   "voce_r": "Falso. Non vale per qualsiasi veicolo. Le biciclette, per esempio, si possono sorpassare.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sorpasso/25",
+   "testo_ufficiale": "In presenza del segnale raffigurato è vietato sorpassare qualsiasi veicolo"
+  },
+  {
+   "segnale": "divieto_sorpasso",
+   "testo": "Questo segnale consente ad un'autovettura di sorpassare un motociclo",
+   "voce_q": "Domanda ventinove. Vero o falso? Questo segnale permette a un'autovettura di sorpassare una moto.",
+   "giusta": true,
+   "nome": "LA MOTO SI PUÒ SUPERARE",
+   "spiega": "Il divieto non vale per motocicli e ciclomotori a due ruote.",
+   "voce_r": "Vero. Ecco la risposta all'inizio del video. Con il divieto di sorpasso puoi superare una moto, perché il divieto non vale per motocicli e ciclomotori a due ruote. Sempre senza superare la linea continua.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sorpasso/0",
+   "testo_ufficiale": "Il segnale raffigurato consente ad un'autovettura di sorpassare un motociclo"
+  },
+  {
+   "segnale": "fine_divieto_sorpasso",
+   "testo": "Con questo segnale è vietato il sorpasso se deve essere oltrepassata la striscia continua",
+   "voce_q": "Domanda trenta. Vero o falso? Dopo questo segnale, è vietato sorpassare se si deve oltrepassare la striscia continua.",
+   "giusta": true,
+   "nome": "FINE DIVIETO, MA LA CONTINUA RESTA",
+   "spiega": "Il divieto finisce, la linea continua no.",
+   "voce_r": "Vero. È la fine del divieto di sorpasso. Ma se c'è la striscia continua, non la puoi superare lo stesso.",
+   "confronto": [
+    "divieto_sorpasso",
+    "DIVIETO DI SORPASSO"
+   ],
+   "fonte": "segnali-divieto/fine-divieto-sorpasso/1",
+   "testo_ufficiale": "In presenza del segnale raffigurato è vietato il sorpasso se deve essere oltrepassata la striscia continua"
+  }
+ ]
+}

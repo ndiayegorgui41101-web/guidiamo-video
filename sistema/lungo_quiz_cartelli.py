@@ -2,7 +2,7 @@
 Uso: python3 lungo_quiz_cartelli.py out.mp4 [--quiz quiz.json] [--senza-voce]
 quiz.json: {"titolo": "QUIZ CARTELLI", "sottotitolo": "...", "intro": voce, "outro": voce, "domande": [
   {"segnale": tipo di segnali.ELENCO o null, "valore": 50 (solo limite), "testo": "...", "voce_q": "...", "giusta": true/false,
-   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria"|"immagine" (con "file", "centro", "zoom"), "kmh": 50, "etichetta": "..."} o assente}]}
+   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria"|"sorpasso" (con "variante": sinistra|continua|frontale|rientro|autostrada|destra)|"immagine" (con "file", "centro", "zoom"), "kmh": 50, "etichetta": "..."} o assente}]}
 Versione "spiegata": un elemento con "tipo": "spiega" e' una scheda senza timer (segnale, "nome" come titolo, "spiega" come testo,
 "voce_q" come voce, "extra": [[tipo, valore, "ETICHETTA"], ...] cartelli piccoli in basso); "capitolo": "..." su un elemento apre un capitolo.
 --tempi tempi.json salva l'inizio di ogni capitolo (per i capitoli della descrizione)."""
@@ -148,6 +148,49 @@ def figura(fg):
         if fg.get('etichetta'):
             tw = d.textlength(fg['etichetta'], font=F_SM)
             d.rounded_rectangle([450 - tw / 2 - 24, 530, 450 + tw / 2 + 24, 600], 20, fill=GIALLO); d.text((450, 565), fg['etichetta'], font=F_SM, fill=SCURO, anchor='mm')
+    elif tipo == 'sorpasso':                 # strada a doppio senso dall'alto: noi nella corsia in basso verso destra (guida a destra)
+        var = fg.get('variante', 'sinistra'); autos = var in ('autostrada', 'destra')
+        y0, y1 = 110, 490; ym = (y0 + y1) / 2; ys, yg = (y0 + ym) / 2, (ym + y1) / 2          # centro corsia di sinistra / di destra
+        d.rounded_rectangle([10, y0, Wf - 10, y1], 26, fill=(62, 65, 70, 245))
+        for yb in (y0 + 10, y1 - 16): d.rectangle([10, yb, Wf - 10, yb + 6], fill=(235, 235, 230))
+        if var == 'continua': d.rectangle([10, ym - 4, Wf - 10, ym + 4], fill=(240, 240, 235))
+        else:
+            for x in range(30, Wf - 30, 90): d.rectangle([x, ym - 4, x + 50, ym + 4], fill=(240, 240, 235))
+        def curva(tratti, col=GIALLO, w=10):
+            """tratti: [(x0, y0), (x1, y1), ...]: tra due punti con y diverse il passaggio e' una S morbida (coseno), cosi' il tratto in corsia resta al centro"""
+            C = []
+            for (xa, ya), (xb, yb) in zip(tratti[:-1], tratti[1:]):
+                for k in range(25):
+                    u = k / 25; C.append((xa + (xb - xa) * u, ya + (yb - ya) * (1 - math.cos(math.pi * u)) / 2))
+            C.append(tratti[-1]); xb, yb = C[-1]; xa, ya = C[-3]; ang = math.atan2(yb - ya, xb - xa)
+            d.line(C[:-2], fill=col, width=w, joint='curve')
+            d.polygon([(xb + 8 * math.cos(ang), yb + 8 * math.sin(ang)), (xb - 30 * math.cos(ang) + 20 * math.sin(ang), yb - 30 * math.sin(ang) - 20 * math.cos(ang)),
+                       (xb - 30 * math.cos(ang) - 20 * math.sin(ang), yb - 30 * math.sin(ang) + 20 * math.cos(ang))], fill=col)
+        def auto_g(col, cx, cy, gira=False, freccia=False):
+            ppm, LP.PPM = LP.PPM, 70.0; sp = LP.auto_sprite(col, freccia=freccia); LP.PPM = ppm; sp = sp.resize((int(sp.width * 0.74), int(sp.height * 0.74)), Image.LANCZOS)
+            if gira: sp = sp.rotate(180)
+            im.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+        if var in ('sinistra', 'continua', 'autostrada'):
+            auto_g((238, 238, 232), 560, yg); auto_g(LP.ROSSO, 200, yg)
+            curva([(300, yg), (320, yg), (440, ys), (690, ys), (810, yg), (870, yg)])
+            if var == 'continua':
+                xc, yc = 470, ym; d.line([xc - 50, yc - 50, xc + 50, yc + 50], fill=ROSSO_UI, width=22); d.line([xc - 50, yc + 50, xc + 50, yc - 50], fill=ROSSO_UI, width=22)
+            if var == 'autostrada':
+                d.text((Wf / 2, y0 - 46), '→ STESSO SENSO DI MARCIA →', font=F_XS, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        elif var == 'destra':                # senso unico a due corsie: chi precede svolta a sinistra (freccia sx), si supera a destra
+            auto_g((238, 238, 232), 600, ys, freccia='sx'); auto_g(LP.ROSSO, 200, yg)
+            curva([(300, yg), (870, yg)])
+            d.text((Wf / 2, y0 - 46), '→ STESSO SENSO DI MARCIA →', font=F_XS, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        elif var == 'frontale':
+            auto_g((238, 238, 232), 280, yg); auto_g(LP.ROSSO, 300, ys); auto_g((70, 120, 200), 740, ys, gira=True)
+            badge(520, ys, '!', ROSSO_UI, BIANCO)
+        elif var == 'rientro':
+            auto_g((238, 238, 232), 250, yg); auto_g(LP.ROSSO, 520, ys)
+            curva([(630, ys), (660, ys), (800, yg), (870, yg)])
+        lab = fg.get('etichetta')
+        if lab:
+            tw = d.textlength(lab, font=F_SM)
+            d.rounded_rectangle([450 - tw / 2 - 24, 528, 450 + tw / 2 + 24, 598], 20, fill=GIALLO); d.text((450, 563), lab, font=F_SM, fill=SCURO, anchor='mm')
     elif tipo == 'arresto':
         d.text((450, 60), fg.get('etichetta', 'SPAZIO DI ARRESTO'), font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
         x0, x1 = 40, 860; xm = x0 + (x1 - x0) * 0.34

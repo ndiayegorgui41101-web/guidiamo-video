@@ -33,6 +33,7 @@ R, D1 = 4.0, 0.6                             # raggio di sterzata dell'asse post
 DELTA_MAX = math.atan(PASSO / R)             # angolo ruote anteriori a fine corsa
 Y_PARK, CLEAR_LAT = 1.25, 1.0                # centro auto parcheggiate; distanza laterale in affiancamento
 Y_LANE = Y_PARK + LAR + CLEAR_LAT
+Y_MEZZERIA = 5.8                             # mezzeria disegnata (gli Shorts la spostano a 6,3: vedi short.ParcheggioSErrore)
 
 def integra(x, y, th, ds, k, n=200):
     pts = []
@@ -137,7 +138,7 @@ def sfondo():
     # linee: bordo corsia di sosta (tratteggio bianco sottile), mezzeria tratteggiata
     yb = w2s(0, 2.45)[1]
     d.rectangle([0, yb - 3, W, yb + 3], fill=(225, 225, 220))
-    ym = w2s(0, 5.8)[1]
+    ym = w2s(0, Y_MEZZERIA)[1]
     for x in range(-40, W, 210): d.rectangle([x, ym - 6, x + 125, ym + 6], fill=(240, 240, 235))
     # alberi sul marciapiede in alto (ombra + chioma con sfumatura)
     alberi = Image.new('RGBA', (W, H), (0, 0, 0, 0)); da = ImageDraw.Draw(alberi)
