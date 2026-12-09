@@ -542,7 +542,7 @@
    ],
    "leva_titolo": "parola chiave + numero vero di mosse + risultato (senza toccare)",
    "miniatura": "A - S stretto dall'alto, freccia di uscita, etichetta 'COME ESCO?'",
-   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:21 Parcheggio a S stretto: tre mosse\n01:49 Ancora più stretto\n02:52 Pettine: uscire in retromarcia\n04:11 Spina di pesce\n04:54 Il più comodo: in avanti\n05:45 Ripasso\n06:12 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
+   "descrizione": "Come uscire da un parcheggio stretto senza toccare le altre auto: lo vedi dall'alto, mossa per mossa. Parcheggio a S stretto in 3 mosse (e quando è ancora più stretto), uscita dal pettine in retromarcia, spina di pesce e uscita in avanti. Alla fine un quiz con 14 domande ministeriali della patente B.\n\nCapitoli\n00:00 Cosa vedrai\n00:18 Parcheggio a S stretto: tre mosse\n01:44 Ancora più stretto\n02:44 Pettine: uscire in retromarcia\n04:02 Spina di pesce\n04:46 Il più comodo: in avanti\n05:34 Ripasso\n06:03 Quiz finale: 14 domande ministeriali\n\nFonti: domande dei quiz ministeriali patente B (immissione nel flusso della circolazione, retromarcia, specchi retrovisori). Le manovre sono simulate con un modello realistico di sterzata (auto di 4,30 m) e controllate contro gli urti.\n\n#parcheggio #patenteb #esamedipatente #scuolaguida #manovre #quizpatente #guidiamo",
    "tags": [
     "uscire dal parcheggio",
     "parcheggio stretto",
@@ -556,12 +556,13 @@
     "quiz patente"
    ],
    "durata_s_senza_voce": 658.8,
-   "voce": false,
+   "voce": true,
    "quiz_json": "sistema/quiz_2026-12-08_0700.json",
    "generatore": "sistema/lungo_uscita_stretto.py + lungo_quiz_cartelli.py + unisci_video.py",
    "esperimento": "stile della miniatura (vedi esperimenti)",
-   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce",
-   "slot_proposto": "2026-12-09 07:00"
+   "nota": "manca LUMENON_API_KEY nel giro automatico: video pronto SENZA voce; capitoli da ricalcolare dopo la voce; 8/12 06:30: NON pubblicato (senza voce), resta in coda: appena arriva la chiave, voce + rigenerazione + pubblicazione al primo slot 07:00 libero; 8/12 15:30: proposto per il 9/12 07:00 (nessun altro lungo preparato), serve ancora la voce; 9/12 00:10: voce Chris rigenerata (chiave nell'ambiente Default + lumenon.ai tra i siti permessi), 10:56, capitoli ricalcolati",
+   "slot_proposto": "2026-12-09 07:00",
+   "durata_s": 656.3
   }
  ],
  "idee_prossime": [
