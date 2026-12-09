@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-09",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -1374,6 +1374,42 @@
    "perche_funziona": "professorpatenteb 2,5 mln (104x), DrivingSchoolTV 8,7x, DrivingTV mock test 2,5x: il momento 'bocciato' attira in tutte le lingue. Da noi in versione animata e con le regole italiane.",
    "da_verificare": "errori dell'esame pratico B solo da fonti ufficiali MIT/Motorizzazione (D.Lgs. 59/2011 allegato e circolari sull'esame); niente regole UK/FR",
    "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Cartelli gemelli: 20 coppie di segnali del quiz che si confondono (e fanno bocciare)",
+   "formato": "Quiz / simulazione esame (confronto a coppie)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600",
+    "https://www.tiktok.com/@professorpatenteb/video/7716142764810947873"
+   ],
+   "perche_funziona": "professorpatenteb 104x (senso unico confuso con obbligo di svolta) e 4,7x (pannello integrativo non capito): l'errore preciso su cartelli simili e' la cosa che la gente discute (4.433 commenti). Per noi: coppie animate fianco a fianco, poi la domanda del quiz.",
+   "da_verificare": "ogni coppia e ogni risposta dalla banca dati quiz ministeriali (segnali di obbligo, indicazione, divieto, pannelli integrativi); figure fedeli al Regolamento CdS",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Ambulanza, polizia, scuolabus: chi devi far passare e cosa fai, visto dall'alto",
+   "formato": "Manovra animata dall'alto + quiz finale",
+   "ispirato_da": [
+    "https://www.tiktok.com/@maitreplot/video/7713978682317999393",
+    "https://www.tiktok.com/@viapatente/video/7711234677339671830"
+   ],
+   "perche_funziona": "maitreplot 6,1x (verde ma arrivano i pompieri) e viapatente 3x (perche' la polizia ti impedisce di sorpassare): situazioni rare che nessuno sa gestire, perfette dall'alto; noi non le abbiamo mai fatte.",
+   "da_verificare": "CdS art. 177 (veicoli in servizio di emergenza) e quiz ministeriali su sirena/lampeggiante blu e scuolabus; nessuna multa senza fonte ufficiale",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Guidare d'inverno: ghiaccio, neve, catene e gomme invernali (quiz 2026)",
+   "formato": "Codice della strada / quiz spiegato",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7713658020420504865",
+    "https://www.tiktok.com/@macchinaspiegata/video/7712188531526978855"
+   ],
+   "perche_funziona": "macchinaspiegata 6,4x (ghiaccio, auto di traverso) e 10,5x (aquaplaning): il meteo spaventa e siamo in dicembre, argomento di stagione con ricerca alta.",
+   "da_verificare": "quiz ministeriali su ghiaccio/neve/sbandamento e catene; obbligo catene o pneumatici invernali solo dove c'e' il segnale (CdS art. 6 e direttiva MIT), periodo 15/11-15/4 da fonte MIT",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
   }
  ],
  "idee_shorts": [
@@ -1436,6 +1472,61 @@
    "perche_funziona": "macchinaspiegata 10,5x (643.700), 151 commenti; tema stagionale (inverno)",
    "da_verificare": "quiz ministeriali 'aquaplaning' (cause, comportamento: non frenare di colpo, volante dritto, togliere gas) + limite 110 in autostrada con pioggia (CdS art. 142)",
    "stato": "nuova"
+  },
+  {
+   "titolo_lavoro": "Il pedone e' ancora sulle strisce: puoi ripartire? SI/NO",
+   "formato": "dilemma_breve (20-25 s)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7711660395903159585"
+   ],
+   "perche_funziona": "viapatente 4,3x (247.000): dubbio quotidiano, risposta in una frase",
+   "da_verificare": "CdS art. 191 e quiz ministeriali sul comportamento verso i pedoni",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Strada ghiacciata: l'auto parte di traverso, cosa fai?",
+   "formato": "argomento in seconda persona (40-50 s)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7713658020420504865"
+   ],
+   "perche_funziona": "macchinaspiegata 6,4x (395.700), formula 'cosa succede se', di stagione",
+   "da_verificare": "solo i comportamenti dei quiz ministeriali su ghiaccio e sbandamento",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Il cartellino sotto il segnale: vale anche per te?",
+   "formato": "quiz (pannello integrativo)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@professorpatenteb/video/7716142764810947873"
+   ],
+   "perche_funziona": "professorpatenteb 4,7x (112.200): bocciata per il pannello integrativo, errore preciso",
+   "da_verificare": "quiz ministeriali sui pannelli integrativi (orari, categorie di veicoli, distanze)",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Catene o gomme invernali: quando sono obbligatorie?",
+   "formato": "argomento (30-40 s)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712527904604769569"
+   ],
+   "perche_funziona": "temi pratici su gomme e meteo vanno forte su macchinaspiegata (4,5x-10,5x); a dicembre la domanda e' reale",
+   "da_verificare": "segnale di obbligo catene/pneumatici invernali, CdS art. 6, direttiva MIT; date solo da fonte MIT",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Ciclista e linea continua: puoi superarlo? SI/NO",
+   "formato": "dilemma_breve (20-25 s)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@maitreplot/video/7707936675460025632"
+   ],
+   "perche_funziona": "maitreplot 6,2x (110.200) sullo stesso dubbio; da noi solo la regola italiana",
+   "da_verificare": "CdS art. 148 e distanza laterale dai ciclisti (legge 177/2024); linea continua mai superabile; quiz ministeriali sorpasso",
+   "stato": "nuova",
+   "trovata": "2026-12-09 (dati 8/12)"
   }
  ],
  "esclusi": [
@@ -1445,5 +1536,12 @@
   "@AutoscuolaMantica",
   "@portalepatente"
  ],
- "nota_iscritti": "iscritti non leggibili da qui: YouTube blocca i metadati completi a yt-dlp (\"not a bot\") e TikTok non li dà nella lista; mediane calcolate sugli ultimi 20 video/Shorts (concorrenti.py)."
+ "nota_iscritti": "iscritti non leggibili da qui: YouTube blocca i metadati completi a yt-dlp (\"not a bot\") e TikTok non li dà nella lista; mediane calcolate sugli ultimi 20 video/Shorts (concorrenti.py).",
+ "giri": [
+  {
+   "data": "2026-12-09",
+   "esito": "parziale",
+   "nota": "YouTube e TikTok bloccati dalla rete dell'ambiente (proxy 403): niente canali nuovi, niente outlier nuovi, mediane non aggiornate. vidIQ: 2 crediti (ogni ricerca ne costa 5). Idee di oggi ricavate dagli outlier dell'8/12 (ancora negli ultimi 30 giorni). concorrenti.py ora si ferma con 'ERRORE RETE' invece di dare 0 outlier."
+  }
+ ]
 }

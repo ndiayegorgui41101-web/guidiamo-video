@@ -150,12 +150,30 @@ def dettagli(v):
     return v
 
 
+def rete_ok():
+    """YouTube e TikTok raggiungibili? Se il proxy li blocca, yt-dlp restituisce liste vuote e il giro
+    sembrerebbe '0 outlier': meglio fermarsi e dirlo (9/12: rete dell'ambiente senza YouTube/TikTok)."""
+    import urllib.request
+    esito = {}
+    for host in ('https://www.youtube.com', 'https://www.tiktok.com'):
+        try:
+            urllib.request.urlopen(host, timeout=20)
+            esito[host] = True
+        except Exception as e:
+            esito[host] = 'HTTP' in type(e).__name__   # una risposta HTTP (anche 4xx) vuol dire che il sito si raggiunge
+    return esito
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True)
     ap.add_argument('--giorni', type=int, default=30)
     ap.add_argument('--no-scoperta', action='store_true')
     a = ap.parse_args()
+    rete = rete_ok()
+    if not any(rete.values()):
+        print(f'ERRORE RETE: YouTube e TikTok non raggiungibili da questo ambiente {rete}. Nessun risultato scritto.')
+        raise SystemExit(2)
     seg = canali_seguiti()
     nuovi = [] if a.no_scoperta else scopri(seg)
     print(f'{len(seg)} canali seguiti, {len(nuovi)} candidati nuovi')
