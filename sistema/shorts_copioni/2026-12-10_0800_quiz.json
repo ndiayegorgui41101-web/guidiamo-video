@@ -1,0 +1,15 @@
+{"formato": "quiz_cartello", "segnale": "sosta",
+ "opzioni": ["Divieto di fermata", "Divieto di sosta", "Divieto di transito"], "giusta": 1,
+ "vf_testo": "Questo segnale vieta la sospensione temporanea della marcia per la salita e discesa dei passeggeri",
+ "vf_giusta": false,
+ "confronto": {"segnali": ["sosta", "fermata"], "nomi": ["DIVIETO DI SOSTA", "DIVIETO DI FERMATA"], "note": ["fermarti per far scendere qualcuno si può", "non puoi fermarti nemmeno un attimo"], "evidenzia": 0},
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Devi far scendere un amico e c'è questo cartello. Puoi fermarti un attimo? Prima dimmi cosa significa.", "titolo": "PUOI FERMARTI QUI?", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B: divieto di sosta. Un solo segno obliquo. Vieta di lasciare l'auto parcheggiata, non di fermarsi.", "titolo": "B · DIVIETO DI SOSTA", "sotto": "un solo segno obliquo"},
+  {"voce": "Ora la trappola dell'esame. Questo segnale ti vieta di fermarti per far salire o scendere i passeggeri. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. La fermata è consentita. Non puoi fermarti nemmeno un attimo solo con la croce: il divieto di fermata. Tu lo sapevi? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "la fermata è consentita", "extra": 0.8}
+ ]}

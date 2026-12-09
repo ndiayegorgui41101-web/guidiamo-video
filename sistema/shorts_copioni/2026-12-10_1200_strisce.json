@@ -1,0 +1,44 @@
+{
+ "formato": "dilemma_strisce",
+ "fasi": {
+  "domanda": 0,
+  "pausa": 1,
+  "verdetto": 2,
+  "regola": 3,
+  "fine": 4
+ },
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Il pedone si ferma in mezzo alle strisce. La tua corsia è libera. Tu puoi passare?",
+   "titolo": "PUOI PASSARE?",
+   "sotto": "il pedone si è fermato a metà",
+   "min": 4.2
+  },
+  {
+   "voce": "",
+   "pausa": 4,
+   "titolo": "SCRIVI SI O NO",
+   "sotto": "nei commenti"
+  },
+  {
+   "voce": "No. Se si ferma a metà, non ha rinunciato a passare. Può ripartire, o tornare indietro all'improvviso.",
+   "titolo": "NO, ASPETTA",
+   "sotto": "non ha rinunciato a passare",
+   "min": 6.0
+  },
+  {
+   "voce": "Lo lasci finire di attraversare, e solo dopo riparti. Chi non dà la precedenza ai pedoni sulle strisce perde punti della patente.",
+   "titolo": "ASPETTA CHE FINISCA",
+   "sotto": "altrimenti perdi punti",
+   "min": 6.5
+  },
+  {
+   "voce": "Tu avresti aspettato? Scrivilo nei commenti.",
+   "titolo": "TU AVRESTI ASPETTATO?",
+   "extra": 1.4
+  }
+ ]
+}

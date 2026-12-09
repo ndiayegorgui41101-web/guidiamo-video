@@ -80,6 +80,45 @@
    "fonti": [
     "tecnica dalla simulazione con controllo collisioni (T.manovra_correzione: avanti 1,2 m tutto a sinistra, indietro 1,24 m tutto a destra, poi dritto), nessuna regola di legge citata"
    ]
+  },
+  {
+   "data": "2026-12-09",
+   "per": "2026-12-10 08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di sosta: puoi fermarti per far scendere un passeggero? (vero/falso: vieta la fermata per salita/discesa passeggeri? FALSO) + confronto con divieto di fermata",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7706088634662898976 (viapatente 10,7x, 181 commenti)"
+   ],
+   "fonti": [
+    "Quiz ministeriali segnali-divieto/divieto-sosta: vieta la sosta ma non la fermata VERO; vieta la sospensione temporanea della marcia per la salita e discesa dei passeggeri FALSO",
+    "segnali-divieto/divieto-fermata: consente la fermata per far salire o scendere passeggeri FALSO"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "per": "2026-12-10 12:00",
+   "formato": "argomento (dilemma SI/NO)",
+   "argomento": "Pedone fermo in mezzo alle strisce: puoi passare? NO",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7711660395903159585 (viapatente 4,3x, 247.000)"
+   ],
+   "fonti": [
+    "Quiz ministeriali vicinanza-pedonale: 'se il pedone si e' fermato in mezzo alle strisce ha rinunciato al suo diritto di passare' FALSO; 'il pedone ... puo' ritornare improvvisamente indietro' VERO; 'potrebbe fermarsi improvvisamente sulle strisce' VERO",
+    "attraversamento-pedoni: non dare la precedenza ai pedoni sulle strisce = sottrazione di punti VERO"
+   ]
+  },
+  {
+   "data": "2026-12-09",
+   "per": "2026-12-10 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S: prima l'errore (troppo indietro prima di girare a sinistra -> ruota sul marciapiede), poi i 4 passi",
+   "ispirato_da": [
+    "formula ricerca 8/12 \"errore preciso\" (professorpatenteb 104x, maitreplot 17x, DrivingSchoolTV 8,7x)",
+    "nostro Short parcheggio a S 30/11: miglior manovra su Facebook (1.073, 12 s)"
+   ],
+   "fonti": [
+    "manovra simulata con modello a bicicletta (lungo_parcheggio_s), controllo 15 cm da auto, cordolo e mezzeria; errore troncato quando la ruota tocca il cordolo"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -830,12 +869,12 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 242,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 821,
      "3g": null,
      "7g": null
     }
@@ -844,6 +883,12 @@
     {
      "data": "2026-12-08 16:50",
      "tiktok": 468
+    },
+    {
+     "data": "2026-12-09 16:50",
+     "facebook": 242,
+     "tiktok": 821,
+     "fb_tempo_medio_s": 6
     }
    ],
    "uuid_metricool": "6099620629206681910",
@@ -869,12 +914,12 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 547,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 81,
      "3g": null,
      "7g": null
     }
@@ -884,6 +929,12 @@
      "data": "2026-12-08 16:50",
      "youtube": 935,
      "tiktok": 80
+    },
+    {
+     "data": "2026-12-09 16:50",
+     "facebook": 547,
+     "tiktok": 81,
+     "fb_tempo_medio_s": 11
     }
    ],
    "uuid_metricool": "9203919550366961388",
@@ -899,6 +950,113 @@
    "hook": "Esci da un parcheggio e arriva un'auto. Chi passa per primo?",
    "durata": 37.8,
    "ispirato_da": "https://www.youtube.com/shorts/Dgf6hEqvByM",
+   "link_youtube": null,
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7716964760767450390",
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": 261,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": 99,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-09 16:50",
+     "facebook": 261,
+     "tiktok": 99,
+     "fb_tempo_medio_s": 9
+    }
+   ],
+   "uuid_metricool": "-2710239851841304815",
+   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat. Alle 16:50 dell'8/12 ancora in attesa (17:00). Uscito su Facebook e TikTok (Metricool 9/12); YouTube non ancora nei dati Metricool",
+   "uuid_metricool_tiktok": "-6898670689733948240"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Senso unico parallelo vs direzione obbligatoria",
+   "titolo": "Questo cartello ti obbliga a girare? In tanti sbagliano ➡️🤔",
+   "hook": null,
+   "durata": null,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/lFDgYDrP-Lw",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717196414744333590",
+   "link_facebook": "https://facebook.com/reel/2219791929410682",
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-1763868781366589786",
+   "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Pioggia in autostrada: 110 e aquaplaning",
+   "titolo": "Piove e vai a 130 in autostrada? Sei già oltre il limite 🌧️🚗",
+   "hook": null,
+   "durata": null,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/TNQv6rGqnpc",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717258404774890774",
+   "link_facebook": "https://facebook.com/reel/29537238065933393",
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-3445682729170942527",
+   "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
+  },
+  {
+   "data": "2026-12-09",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Pettine in retromarcia entrato storto: correzione in 3 mosse",
+   "titolo": "Entrato storto nel parcheggio? Si corregge in 3 mosse 🚗↩️",
+   "hook": null,
+   "durata": null,
+   "ispirato_da": null,
    "link_youtube": null,
    "link_tiktok": null,
    "link_facebook": null,
@@ -920,9 +1078,8 @@
     }
    },
    "letture": [],
-   "uuid_metricool": "-2710239851841304815",
-   "nota": "programmato in Metricool la notte dell'8/12: YouTube Short + Reel Facebook in un post, TikTok di Guidiamo in un post a parte; voce generata con la chiave data da Khadim in chat. Alle 16:50 dell'8/12 ancora in attesa (17:00)",
-   "uuid_metricool_tiktok": "-6898670689733948240"
+   "uuid_metricool": "-5968139214372321289",
+   "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
   }
  ],
  "esperimenti": [
@@ -964,6 +1121,27 @@
   {
    "video": "2026-12-09 17:00 manovra",
    "variabile": "'errore + correzione' invece della manovra spiegata da zero",
+   "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-10 08:00 quiz",
+   "variabile": "hook con situazione quotidiana ('devi far scendere un amico: puoi fermarti?') invece di 'cosa significa?'",
+   "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400) e piu' commenti",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-10 12:00 strisce",
+   "variabile": "durata corta (~30 s, il minimo permesso) in formato dilemma SI/NO",
+   "ipotesi": "tempo medio e views sopra la mediana argomenti (YouTube 1.600)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-10 17:00 manovra",
+   "variabile": "l'errore mostrato nei primi 2 secondi (formula 'errore preciso') prima della manovra giusta",
    "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
    "esito_il": "7 giorni dopo l'uscita",
    "esito": null
@@ -1145,7 +1323,7 @@
   {
    "variabile": "durata",
    "ipotesi": "un dilemma da 20-25 s (stile viapatente) supera la mediana del suo formato piu' dei nostri 37-40 s",
-   "stato": "da provare in uno dei prossimi giorni, una variabile alla volta"
+   "stato": "in prova il 10/12 12:00 con ~30 s (sotto i 30 s non si va: regola della routine 30-60 s)"
   }
  ]
 }
