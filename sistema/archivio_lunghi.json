@@ -616,7 +616,7 @@
    ],
    "leva_titolo": "errore che fa bocciare (stessa leva del quiz precedenza, il quiz migliore: 28 a 7 g)",
    "miniatura": "A - cartello divieto di sorpasso + 'LA MOTO LA SUPERI?' SI/NO (lega la miniatura all'hook)",
-   "descrizione": "Quiz patente 2026 sul sorpasso: 30 domande vere dei quiz ministeriali della patente B, vero o falso, con la spiegazione di ogni risposta. Prima di sorpassare, la manovra, chi viene sorpassato, quando il sorpasso è vietato, quando si sorpassa a destra e il cartello del divieto di sorpasso. Come all'esame, puoi sbagliarne al massimo 3: conta i tuoi errori.\n\nCapitoli\n00:00 La domanda della moto e la sfida\n00:19 Prima di sorpassare\n02:09 La manovra\n04:28 Chi viene sorpassato\n05:23 Quando è vietato\n08:00 A destra: quando sì\n08:58 Il cartello del divieto\n\nFonti: domande della banca dati dei quiz ministeriali patente B (argomenti Sorpasso e Segnali di divieto: divieto di sorpasso, fine del divieto di sorpasso). Cartelli disegnati sul modello delle figure dei quiz ministeriali.\n\n#quizpatente #patenteb #sorpasso #esamepatente #codicedellastrada #scuolaguida #guidiamo",
+   "descrizione": "Quiz patente 2026 sul sorpasso: 30 domande vere dei quiz ministeriali della patente B, vero o falso, con la spiegazione di ogni risposta. Prima di sorpassare, la manovra, chi viene sorpassato, quando il sorpasso è vietato, quando si sorpassa a destra e il cartello del divieto di sorpasso. Come all'esame, puoi sbagliarne al massimo 3: conta i tuoi errori.\n\nCapitoli\n00:00 La domanda della moto e la sfida\n00:17 Prima di sorpassare\n02:06 La manovra\n04:22 Chi viene sorpassato\n05:22 Quando è vietato\n08:00 A destra: quando sì\n08:56 Il cartello del divieto\n\nFonti: domande della banca dati dei quiz ministeriali patente B (argomenti Sorpasso e Segnali di divieto: divieto di sorpasso, fine del divieto di sorpasso). Cartelli disegnati sul modello delle figure dei quiz ministeriali.\n\n#quizpatente #patenteb #sorpasso #esamepatente #codicedellastrada #scuolaguida #guidiamo",
    "tags": [
     "quiz patente 2026",
     "sorpasso",
@@ -630,7 +630,7 @@
     "quiz sorpasso"
    ],
    "durata_s_senza_voce": 642.6,
-   "voce": false,
+   "voce": true,
    "quiz_json": "sistema/quiz_2026-12-10_0700.json",
    "generatore": "sistema/quiz_2026-12-10_0700_build.py + lungo_quiz_cartelli.py",
    "esperimento": "tipo di hook: dilemma dei concorrenti (moto con il divieto di sorpasso) nei primi 5 s, risposta promessa e data alla domanda 29, poi sfida d'esame",
@@ -638,7 +638,8 @@
     "https://www.tiktok.com/@viapatente/video/7707208915867520288 (921.600 views, 16x)",
     "ricerca_concorrenti.json idee_lunghi 9/12: Sorpasso"
    ],
-   "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce"
+   "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce; 9/12 sera: voce Chris rigenerata dal thread 'Rifare voce video in coda' (ambiente Default), 10:42, capitoli ricalcolati",
+   "durata_s": 641.6
   }
  ],
  "idee_prossime": [
