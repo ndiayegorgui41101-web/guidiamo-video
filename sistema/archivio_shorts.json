@@ -119,6 +119,44 @@
    "fonti": [
     "manovra simulata con modello a bicicletta (lungo_parcheggio_s), controllo 15 cm da auto, cordolo e mezzeria; errore troncato quando la ruota tocca il cordolo"
    ]
+  },
+  {
+   "data": "2026-12-10",
+   "per": "2026-12-11 08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di transito (cerchio vuoto) + trappola bici + confronto con senso vietato",
+   "ispirato_da": [
+    "nostro quiz senso unico 9/12: 4.545 views su Facebook a ~1 g (record del canale) con confronto tra due cartelli"
+   ],
+   "fonti": [
+    "Quiz ministeriali segnali-divieto/divieto-transito: vieta la circolazione nei due sensi VERO; vieta il transito a tutti i veicoli VERO; consente il transito alle biciclette FALSO",
+    "senso-vietato: vieta di entrare in una strada accessibile invece dall'altra parte VERO"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "per": "2026-12-11 12:00",
+   "formato": "argomento (dilemma SI/NO)",
+   "argomento": "L'auto davanti si ferma prima delle strisce: la superi? NO",
+   "ispirato_da": [
+    "viapatente dilemmi SI/NO (fino a 23x)",
+    "seguito del nostro Short strisce 10/12"
+   ],
+   "fonti": [
+    "Quiz ministeriali spazio-necessario-sorpasso: vietato il sorpasso di un veicolo arrestato/che abbia rallentato in corrispondenza di un passaggio pedonale per far attraversare i pedoni VERO; anche fuori dagli attraversamenti pedonali VERO"
+   ]
+  },
+  {
+   "data": "2026-12-10",
+   "per": "2026-12-11 17:00",
+   "formato": "manovra",
+   "argomento": "Spina di pesce: entrata in avanti e uscita in retromarcia con precedenza (prima volta negli Shorts)",
+   "ispirato_da": [
+    "nostro lungo Tutti i parcheggi (miglior lungo); Facebook: i parcheggi trattengono di piu' (9/12 correzione pettine 12 s)"
+   ],
+   "fonti": [
+    "manovra simulata (T.manovra_spina, T.manovra_uscita_spina) con controllo 15 cm; precedenza a chi transita in uscita: quiz immissione nel flusso / retromarcia"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -889,6 +927,12 @@
      "facebook": 242,
      "tiktok": 821,
      "fb_tempo_medio_s": 6
+    },
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "facebook": 246,
+     "tiktok": 840
     }
    ],
    "uuid_metricool": "6099620629206681910",
@@ -935,6 +979,13 @@
      "facebook": 547,
      "tiktok": 81,
      "fb_tempo_medio_s": 11
+    },
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "youtube_periodo": 1797,
+     "facebook": 575,
+     "tiktok": 85
     }
    ],
    "uuid_metricool": "9203919550366961388",
@@ -976,6 +1027,13 @@
      "facebook": 261,
      "tiktok": 99,
      "fb_tempo_medio_s": 9
+    },
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "youtube_periodo": 1622,
+     "facebook": 1219,
+     "tiktok": 135
     }
    ],
    "uuid_metricool": "-2710239851841304815",
@@ -1001,17 +1059,25 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 4545,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 89,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "facebook": 4545,
+     "tiktok": 89,
+     "fb_tempo_medio_s": 5
+    }
+   ],
    "uuid_metricool": "-1763868781366589786",
    "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
   },
@@ -1034,17 +1100,25 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1836,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 82,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "facebook": 1836,
+     "tiktok": 82,
+     "fb_tempo_medio_s": 8
+    }
+   ],
    "uuid_metricool": "-3445682729170942527",
    "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
   },
@@ -1058,7 +1132,7 @@
    "durata": null,
    "ispirato_da": null,
    "link_youtube": null,
-   "link_tiktok": null,
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717336152461593878",
    "link_facebook": null,
    "views": {
     "youtube": {
@@ -1067,17 +1141,25 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 944,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 80,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-10 16:50",
+     "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
+     "facebook": 944,
+     "tiktok": 80,
+     "fb_tempo_medio_s": 12
+    }
+   ],
    "uuid_metricool": "-5968139214372321289",
    "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
   },
@@ -1248,6 +1330,27 @@
    "video": "2026-12-10 17:00 manovra",
    "variabile": "l'errore mostrato nei primi 2 secondi (formula 'errore preciso') prima della manovra giusta",
    "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-11 08:00 quiz",
+   "variabile": "hook di curiosita' ('sembra vuoto, sembra che non dica niente')",
+   "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-11 12:00 sorpasso strisce",
+   "variabile": "pericolo nascosto rivelato dopo la risposta (pedone che esce da davanti all'auto ferma)",
+   "ipotesi": "piu' commenti e views del dilemma strisce del 10/12",
+   "esito_il": "7 giorni dopo l'uscita",
+   "esito": null
+  },
+  {
+   "video": "2026-12-11 17:00 spina",
+   "variabile": "manovra mai fatta negli Shorts (spina di pesce) con entrata + uscita",
+   "ipotesi": "tempo medio FB >= 10 s e views sopra la mediana manovre",
    "esito_il": "7 giorni dopo l'uscita",
    "esito": null
   }

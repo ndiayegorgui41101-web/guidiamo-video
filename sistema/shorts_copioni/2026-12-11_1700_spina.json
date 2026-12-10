@@ -1,0 +1,10 @@
+{"formato": "spina_pesce", "ding": [3],
+ "battute": [
+  {"voce": "Spina di pesce: entri in un colpo solo. Ed esci così.", "titolo": "SPINA DI PESCE", "sotto": "il parcheggio più facile", "min": 3.5},
+  {"voce": "Uno. Resta largo nella corsia e metti la freccia a destra. I posti sono già girati nel tuo senso di marcia.", "titolo": "1 · LARGO, FRECCIA A DESTRA", "sotto": "posti inclinati verso di te", "min": 5.0},
+  {"voce": "Due. Arrivato al posto, gira il volante a destra. L'auto entra già inclinata.", "titolo": "2 · VOLANTE A DESTRA", "sotto": "entri inclinato", "min": 5.0},
+  {"voce": "Tre. Ruote dritte, e avanti piano fino in fondo al posto.", "titolo": "3 · RUOTE DRITTE", "sotto": "avanti piano fino in fondo", "min": 4.5},
+  {"voce": "Per uscire vai in retromarcia, e chi passa nella corsia ha la precedenza. Aspetta.", "titolo": "USCITA: PRECEDENZA", "sotto": "chi passa ha la precedenza", "min": 5.5},
+  {"voce": "Indietro piano, guardando dietro e negli specchietti, con il volante a destra finché sei nel senso di marcia.", "titolo": "INDIETRO, VOLANTE A DESTRA", "sotto": "fino al senso di marcia", "min": 6.0},
+  {"voce": "Poi ruote dritte e avanti. Salva il video per il prossimo parcheggio.", "titolo": "E VIA!", "sotto": "salva il video", "extra": 0.8}
+ ]}

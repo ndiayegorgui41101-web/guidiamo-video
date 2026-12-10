@@ -651,7 +651,141 @@ class DilemmaStrisce:
             sfx = int(u) != int(u - 1 / FPS) and u > 0.05
         return frm, sfx
 
-FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce}
+# ------------------------------------------------------------------ FORMATO: spina di pesce (entrata in avanti + uscita in retromarcia con precedenza)
+class SpinaPesce:
+    """riusa T.manovra_spina e T.manovra_uscita_spina (modello a bicicletta, controllo 15 cm, mai oltre la fila opposta);
+    l'auto che passa durante l'attesa resta al centro della corsia (traffico_ok). Il volante mostra 'TUTTO' solo se lo sterzo
+    e' davvero a fine corsa (qui la spina usa un raggio di 6,5 m: volante a destra, non tutto).
+    battute: 0 arrivo, 1 freccia (fine arrivo), 2 volante a destra, 3 ruote dritte in fondo, 4 attesa (passa un'auto), 5 retro, 6 avanti."""
+    def __init__(self, cp):
+        self.cp = cp
+        T.W, T.H = W, SH
+        P.W, P.H, P.PPM, P.X_MID, P.Y_TOP = W, SH, 68.0, -1.5, 13.0
+        self.g, self.statici = T.manovra_spina()
+        ok, msg = T.controlla(self.g, self.statici, 0.15, bordo_alto=11.4)
+        if not ok: raise SystemExit('SPINA: ' + msg)
+        self.u = T.manovra_uscita_spina(self.g, self.statici)
+        ok, msg = T.controlla(self.u, self.statici, 0.15, bordo_alto=11.4)
+        if not ok: raise SystemExit('USCITA SPINA: ' + msg)
+        self.parcheggiata = self.g[3][-1][0][-1]
+        self.traffico = {'x0': P.X_MID - 11.0, 'x1': P.X_MID + 11.0, 'y': 8.25}
+        if not T.traffico_ok(self.parcheggiata, [self.traffico]): raise SystemExit('traffico troppo vicino alla nostra auto')
+        for x, y, th, _ in self.statici:
+            if not T.traffico_ok(T.centro2asse(x, y, th), [self.traffico]): raise SystemExit('traffico troppo vicino a un\'auto parcheggiata')
+        a1 = self.g[1][0][0]; self.split = int(len(a1) * 0.8)     # arrivo diviso in due battute
+        self.fasi = {0: [(a1[:self.split], 'm', False)], 1: [(a1[self.split - 1:], 'm', False)], 2: self.g[2], 3: self.g[3], 5: self.u[2], 6: self.u[3]}
+        base = T.sfondo_parcheggio(45); T.auto_ferme(base, self.statici); self.base = base; self.cache = {}
+
+    def frame(self, tt, i, u, tl):
+        dur = tl[min(i, len(tl) - 1)]['t1'] - tl[min(i, len(tl) - 1)]['t0']
+        if i in self.fasi: x, y, th, st, retro = posa_segs(self.fasi[i], u - (0.0 if i in (0, 1) else 0.2), dur - (0.0 if i in (0, 1) else 0.5))
+        elif i == 4: x, y, th, st, retro = (*self.parcheggiata, False)
+        else: x, y, th, st, retro = posa_segs(self.fasi[6], 999, 1); st = 0.0
+        frm = self.base.copy()
+        if i == 4:                                                   # passa un'auto: precedenza
+            fr = min(1, max(0, (u - 0.5) / max(1.0, dur - 1.0)))
+            xx = self.traffico['x0'] + (self.traffico['x1'] - self.traffico['x0']) * fr
+            if 'tr' not in self.cache: self.cache['tr'] = P.auto_sprite(T.COLORI[0])
+            P.incolla_auto(frm, self.cache['tr'], *T.centro2asse(xx, self.traffico['y'], 0.0))
+            d = ImageDraw.Draw(frm, 'RGBA')
+            if 0.05 < fr < 0.95:
+                px, py = P.w2s(xx, self.traffico['y'] + 1.7)
+                d.text((px, py), 'PRECEDENZA', font=font(44, 900), fill=GIALLO, anchor='mm', stroke_width=7, stroke_fill=(0, 0, 0))
+        blink = i in (1, 2) and (tt * 1.4) % 1 < 0.5
+        key = (round(math.degrees(st)), retro, blink)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, st, retro, freccia=True if blink else False)
+        P.incolla_auto(frm, self.cache[key], x, y, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i >= 1:
+            k = st / P.DELTA_MAX
+            lab = ('TUTTO A SINISTRA' if k > 0.9 else 'A SINISTRA') if k > 0.1 else ('TUTTO A DESTRA' if k < -0.9 else 'A DESTRA') if k < -0.1 else 'DRITTO'
+            P.volante(d, W - 130, 130, k * math.pi * 1.5, lab)
+            d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
+            d.text((W - 290, 110), 'R' if retro else '1ª', font=font(46, 800), fill=(255, 90, 90) if retro else (120, 230, 140), anchor='mm')
+        return frm, False
+
+# ------------------------------------------------------------------ FORMATO: dilemma SI/NO, l'auto davanti si ferma per i pedoni: la superi? (vista dall'alto)
+class DilemmaSorpassoStrisce(DilemmaStrisce):
+    """stessa strada di DilemmaStrisce. Auto BLU davanti si ferma prima delle strisce, la nostra ROSSA si ferma dietro.
+    Al verdetto: un pedone esce da davanti all'auto blu e attraversa; la traiettoria del sorpasso (solo tratteggiata, l'auto
+    non la percorre mai) finisce sul pedone con la X. Le auto ripartono solo quando il pedone e' sul marciapiede.
+    Fonte: quiz ministeriali (spazio-necessario-sorpasso: vietato il sorpasso di un veicolo arrestato o che abbia rallentato
+    in corrispondenza di un passaggio pedonale per far attraversare i pedoni VERO; anche fuori dagli attraversamenti VERO)."""
+    def __init__(self, cp):
+        super().__init__(cp)
+        P.PPM, P.Y_TOP = 45.0, self.Y_STR1 + 2.5
+        self.y_stop_r = self.y_stop - P.LUN - 2.0                 # la rossa resta 2 m dietro la blu
+        self.base = self.sfondo(); self.cache = {}
+
+    def tempi(self, tl):
+        f = self.cp['fasi']
+        t_blu, t_rossa = 2.4, 3.2                                 # auto ferme
+        t_ped = tl[f['verdetto']]['t0'] + 0.3                     # il pedone esce da davanti alla blu
+        t_fuori = t_ped + (2 * self.CORSIA + 1.8) / 1.2
+        t_auto = max(t_fuori + 0.4, tl[f['regola']]['t1'] - 1.4)
+        return t_blu, t_rossa, t_ped, t_fuori, t_auto
+
+    def pedone_x(self, tt, tl):
+        _, _, t_ped, t_fuori, _ = self.tempi(tl)
+        x0, x1 = self.CORSIA + 0.9, -self.CORSIA - 0.9
+        if tt < t_ped: return None, False
+        if tt < t_fuori: return x0 + (x1 - x0) * (tt - t_ped) / (t_fuori - t_ped), True
+        return x1, False
+
+    def musi(self, tt, tl):
+        t_blu, t_rossa, _, _, t_auto = self.tempi(tl); out = []
+        for y_stop, t_stop, t_via in ((self.y_stop, t_blu, t_auto), (self.y_stop_r, t_rossa, t_auto + 0.8)):
+            y0 = y_stop - 12.0
+            if tt < t_stop: out.append((y0 + 12.0 * (1 - (1 - tt / t_stop) ** 2), tt > t_stop - 1.6))
+            elif tt < t_via: out.append((y_stop, True))
+            else: s = tt - t_via; out.append((y_stop + 1.5 * s * s, False))
+        return out
+
+    def verifica(self, tl, fine):
+        for k in range(int(fine * FPS)):
+            tt = k / FPS; px, _ = self.pedone_x(tt, tl); (yb, _), (yr, _) = self.musi(tt, tl)
+            assert yr <= yb - P.LUN - 1.0, f'rossa troppo vicina alla blu a t={tt:.2f}'
+            if px is not None and -self.CORSIA - 0.3 < px < self.CORSIA + 0.3:
+                assert yb <= self.Y_STR0 - 0.5 and yr <= self.Y_STR0 - 0.5, f'auto sulle strisce con il pedone a t={tt:.2f}'
+
+    def frame(self, tt, i, u, tl):
+        f = self.cp['fasi']
+        if not hasattr(self, 'ok'): self.verifica(tl, tl[-1]['t1'] + 0.5); self.ok = True
+        frm = self.base.copy()
+        for j, ((my, freno), col) in enumerate(zip(self.musi(tt, tl), ((64, 120, 196), ROSSO))):
+            key = (j, freno)
+            if key not in self.cache: self.cache[key] = P.auto_sprite(col, freno=freno)
+            P.incolla_auto(frm, self.cache[key], self.XC, my - P.LUN / 2 - P.C_OFF, math.pi / 2)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        px, cammina = self.pedone_x(tt, tl)
+        if px is not None: self.pedone(d, px, cammina, tt)
+        if i == f['verdetto'] and u > 0.8:                        # sorpasso SOLO disegnato: tratteggio rosso che finisce sul pedone
+            k = min(1.0, (u - 0.8) / 0.8); ym = (self.Y_STR0 + self.Y_STR1) / 2
+            pts = []
+            for n in range(41):
+                s_ = n / 40 * k; yy = self.y_stop_r + (ym - self.y_stop_r) * s_
+                xx = self.XC + (-self.XC - self.XC) * min(1, s_ * 2.2)
+                pts.append(P.w2s(xx, yy))
+            for a, b in list(zip(pts, pts[1:]))[::2]: d.line([a, b], fill=(255, 70, 70, 230), width=10)
+            if k >= 1: T.disegna_x(d, (-self.XC, ym), 1.0, tt)
+        rivela = i >= f['verdetto']
+        if i <= f['verdetto']:
+            for j, lab in enumerate(('SI', 'NO')):
+                x0 = 40 + j * 710; on = rivela and lab == 'NO'
+                col = (VERDE if on else (90, 96, 108)) if rivela else (255, 255, 255)
+                d.rounded_rectangle([x0, SH - 210, x0 + 290, SH - 70], 30, fill=col + (235,))
+                d.text((x0 + 145, SH - 140), lab, font=font(84, 900), fill=BIANCO if rivela else SCURO, anchor='mm')
+        sfx = False
+        if i == f['pausa']:
+            dur = tl[i]['t1'] - tl[i]['t0']; resta = max(0.0, dur - u); n = int(math.ceil(resta - 1e-6))
+            cx, cy = 900, 130
+            d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=(255, 198, 41, 245))
+            d.arc([cx - 62, cy - 62, cx + 62, cy + 62], -90, -90 + 360 * (resta / dur), fill=ROSSO_UI, width=12)
+            d.text((cx, cy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
+            sfx = int(u) != int(u - 1 / FPS) and u > 0.05
+        return frm, sfx
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce, 'spina_pesce': SpinaPesce, 'dilemma_sorpasso_strisce': DilemmaSorpassoStrisce}
 
 # ------------------------------------------------------------------ montaggio
 def main(cp_path, out, senza_voce=False, fotogrammi=None):
@@ -675,7 +809,7 @@ def main(cp_path, out, senza_voce=False, fotogrammi=None):
         u = tt - tl[i]['t0']
         img = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(img, 'RGBA')
         sc, suono = scena.frame(tt, i, u, tl)
-        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce') else 'click'))
+        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce', 'dilemma_sorpasso_strisce') else 'click'))
         if i in rivelate and abs(u) < 0.5 / FPS: sfx.append((tt, 'ding'))
         img.alpha_composite(sc, (0, SY0)); d = ImageDraw.Draw(img, 'RGBA')
         d.rectangle([0, SY0 - 4, W, SY0], fill=GIALLO); d.rectangle([0, SY0 + SH, W, SY0 + SH + 4], fill=GIALLO)

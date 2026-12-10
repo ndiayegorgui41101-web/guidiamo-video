@@ -1,0 +1,10 @@
+{"formato": "dilemma_sorpasso_strisce",
+ "fasi": {"domanda": 0, "pausa": 1, "verdetto": 2, "regola": 3, "fine": 4},
+ "ding": [2],
+ "battute": [
+  {"voce": "L'auto davanti a te si ferma prima delle strisce. L'altra corsia è libera. La superi?", "titolo": "LA SUPERI?", "sotto": "l'auto davanti si è fermata", "min": 4.5},
+  {"voce": "", "pausa": 4, "titolo": "SCRIVI SI O NO", "sotto": "nei commenti"},
+  {"voce": "No. Se si è fermata per far attraversare un pedone, superarla è vietato. Davanti a lei c'è qualcuno che tu non vedi.", "titolo": "NO, NON SUPERARLA", "sotto": "davanti c'è un pedone che non vedi", "min": 6.5},
+  {"voce": "Ti fermi anche tu e aspetti. Il divieto vale anche fuori dalle strisce, se si è fermata per i pedoni.", "titolo": "FERMATI ANCHE TU", "sotto": "vale anche fuori dalle strisce", "min": 6.5},
+  {"voce": "Tu l'avresti superata? Scrivilo nei commenti.", "titolo": "TU L'AVRESTI SUPERATA?", "extra": 1.4}
+ ]}

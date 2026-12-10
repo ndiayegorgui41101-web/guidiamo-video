@@ -1,0 +1,15 @@
+{"formato": "quiz_cartello", "segnale": "transito",
+ "opzioni": ["Senso vietato", "Divieto di transito", "Strada chiusa per lavori"], "giusta": 1,
+ "vf_testo": "Questo segnale consente il transito alle biciclette",
+ "vf_giusta": false,
+ "confronto": {"segnali": ["transito", "senso"], "nomi": ["DIVIETO DI TRANSITO", "SENSO VIETATO"], "note": ["vietato in tutti e due i sensi", "non entri da qui, ma dall'altra parte sì"], "evidenzia": 0},
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Un cerchio bianco con il bordo rosso. Vuoto. Sembra che non dica niente. Cosa significa?", "titolo": "COSA SIGNIFICA?", "sotto": "sembra vuoto", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B: divieto di transito. Vieta la circolazione a tutti i veicoli, in tutti e due i sensi.", "titolo": "B · DIVIETO DI TRANSITO", "sotto": "vietato a tutti i veicoli"},
+  {"voce": "Ora la trappola dell'esame. Con questo segnale in bici puoi passare. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. Anche la bici è un veicolo. Non confonderlo con il senso vietato: lì non entri da quella parte, ma dall'altra sì. Tu lo sapevi? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "anche la bici è un veicolo", "extra": 0.8}
+ ]}
