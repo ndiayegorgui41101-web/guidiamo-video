@@ -1080,6 +1080,111 @@
    "letture": [],
    "uuid_metricool": "-5968139214372321289",
    "nota": "programmato in Metricool la notte del 9/12 (voce fatta fuori dal giro automatico); 08:00 e 12:00 pubblicati su YouTube, Facebook, TikTok; 17:00 in attesa alle 16:50"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di sosta: fermata consentita per far salire/scendere",
+   "titolo": "Divieto di sosta: puoi fermarti per far scendere qualcuno? 🚫🚗",
+   "hook": null,
+   "durata": 41.6,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "912162940771451129",
+   "uuid_metricool_tiktok": "-1556907298382395878",
+   "vidiq_upload_id": "56311e96-6f62-44ac-8c14-c0ca19e900d7",
+   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Pedone fermo a metà delle strisce: si aspetta",
+   "titolo": "Il pedone si ferma a metà delle strisce: puoi passare? 🚶🤔",
+   "hook": null,
+   "durata": 30.1,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-8063279942441679114",
+   "uuid_metricool_tiktok": "3916643042286715527",
+   "vidiq_upload_id": "bf7b02e7-8f51-42ec-95de-a87d138ca94f",
+   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S: errore troppo indietro (ruota sul cordolo) e metodo giusto",
+   "titolo": "Parcheggio a S: perché finisci sul marciapiede? 🚗❌",
+   "hook": null,
+   "durata": 43.3,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "7023766363320174099",
+   "uuid_metricool_tiktok": "8598158263314304857",
+   "vidiq_upload_id": "f668b3c7-4950-4c9b-90da-4457a7f91a60",
+   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
   }
  ],
  "esperimenti": [
