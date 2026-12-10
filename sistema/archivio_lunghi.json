@@ -130,7 +130,8 @@
    "views_ultima_lettura": {
     "data": "2026-12-08 15:30",
     "views": 16
-   }
+   },
+   "durata_media_s": 41
   },
   {
    "data": "2026-11-30",
@@ -150,14 +151,15 @@
    "views_3g": 8,
    "views_7g": 28,
    "views_30g": null,
-   "like": null,
+   "like": 4,
    "commenti": null,
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
    "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
    "views_ultima_lettura": {
     "data": "2026-12-08 15:30",
     "views": 37
-   }
+   },
+   "durata_media_s": 245
   },
   {
    "data": "2026-11-30",
@@ -177,7 +179,7 @@
    "views_3g": 3,
    "views_7g": 11,
    "views_30g": null,
-   "like": null,
+   "like": 2,
    "commenti": null,
    "esperimento": "formato spiegato contro quiz puro (vedi esperimenti)",
    "titolo_su_youtube": "Tutti i limiti e le multe in 9 minuti",
@@ -186,7 +188,8 @@
    "views_ultima_lettura": {
     "data": "2026-12-08 15:30",
     "views": 18
-   }
+   },
+   "durata_media_s": 259
   },
   {
    "data": "2026-12-03",
@@ -205,9 +208,9 @@
    "link": "https://www.youtube.com/watch?v=M_F2pT3WrIw",
    "views_1g": 10,
    "views_3g": 12,
-   "views_7g": null,
+   "views_7g": 16,
    "views_30g": null,
-   "like": null,
+   "like": 1,
    "commenti": null,
    "esperimento": "",
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
@@ -215,7 +218,8 @@
    "views_ultima_lettura": {
     "data": "2026-12-08 15:30",
     "views": 14
-   }
+   },
+   "durata_media_s": 197
   },
   {
    "data": "2026-12-03",
@@ -231,7 +235,7 @@
    "link": "https://www.youtube.com/watch?v=I6XnL__IuKY",
    "views_1g": 5,
    "views_3g": 45,
-   "views_7g": null,
+   "views_7g": 97,
    "views_30g": null,
    "like": 2,
    "commenti": null,
@@ -241,7 +245,8 @@
    "views_ultima_lettura": {
     "data": "2026-12-08 15:30",
     "views": 88
-   }
+   },
+   "durata_media_s": 86
   },
   {
    "data": "2026-12-06",
@@ -286,7 +291,9 @@
     "data": "2026-12-08 15:30",
     "views": 12
    },
-   "views_1g": 12
+   "views_1g": 12,
+   "views_3g": 13,
+   "durata_media_s": 22
   },
   {
    "data": "2026-12-07",
@@ -332,7 +339,10 @@
     "views": 19
    },
    "views_1g": 19,
-   "views_note": " 8/12 ~1,4 g: 19 views"
+   "views_note": " 8/12 ~1,4 g: 19 views",
+   "views_3g": 54,
+   "like": 1,
+   "durata_media_s": 45
   },
   {
    "data": "2026-12-09",
@@ -425,7 +435,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-10",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -437,18 +447,24 @@
    "6/12: Tutti i parcheggi 45 views a ~3 giorni (raddoppiato da ieri): quasi 4 volte Fermata e sosta (12 a ~3 g) e il quiz precedenza (13 a 6 g); limiti 9 (6 g), Parcheggio a S 9. Shorts stabili 1.300-3.700 (Rotatoria freccia 3.700). Nessun esperimento ancora a 7 giorni (primi esiti 7/12 sera: quiz precedenza e limiti). Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Nessuna novita' ufficiale sul CdS. Il 7/12 alle 07:00 c'e' gia' il quiz distanza pronto (senza voce): nessun nuovo video preparato. Sesto giorno senza LUMENON_API_KEY nel giro automatico.",
    "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700.",
    "8/12: Tutti i parcheggi 88 views a ~5 g (2 like), quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g. Nessun formato con 2 video a 7 giorni: pesi neutri. Commenti/like ancora bloccati da YouTube ('not a bot'). Lungo uscita parcheggio stretto ancora senza voce (ottavo giro senza LUMENON_API_KEY): proposto per il 9/12 07:00.",
-   "9/12: YouTube bloccato da questo ambiente (Built-in, nessun host permesso). Metricool (dati in ritardo di 1-2 giorni): Tutti i parcheggi 79, precedenza 27, Fermata e sosta 13, Parcheggio a S 12, limiti 11, Rotatoria 12; like: parcheggi 2, precedenza 2. NUOVO: durata media di visualizzazione per video (precedenza 203 s, limiti 109, Fermata e sosta 77, parcheggi 67, Parcheggio a S 41, Rotatoria 24). Nessun formato con 2 video a 7 g: pesi neutri."
+   "9/12: YouTube bloccato da questo ambiente (Built-in, nessun host permesso). Metricool (dati in ritardo di 1-2 giorni): Tutti i parcheggi 79, precedenza 27, Fermata e sosta 13, Parcheggio a S 12, limiti 11, Rotatoria 12; like: parcheggi 2, precedenza 2. NUOVO: durata media di visualizzazione per video (precedenza 203 s, limiti 109, Fermata e sosta 77, parcheggi 67, Parcheggio a S 41, Rotatoria 24). Nessun formato con 2 video a 7 g: pesi neutri.",
+   "10/12 (Metricool, ritardo 1-2 g): Tutti i parcheggi 97 (7 g), distanza 54 (~3 g, il quiz che parte meglio di tutti), precedenza 42, limiti 24, Parcheggio a S 20, fermata e sosta 16 (7 g), rotatoria 13. Durata media: limiti 259 s, precedenza 245, fermata e sosta 197, parcheggi 86, distanza 45, S 41, rotatoria 22. Pesi formati calcolati per la prima volta: quiz 1,38, manovre 2,0."
   ],
-  "pesi_formati": {},
+  "pesi_formati": {
+   "Quiz / simulazione esame": 1.38,
+   "Manovre / parcheggio": 2.0
+  },
   "durata_media_s": {
-   "nota": "Metricool YTVV08 (durata media di visualizzazione, s), letto il 9/12",
-   "Segnali di precedenza (quiz)": 203,
-   "Limiti (spiegato)": 109,
-   "Fermata e sosta (quiz)": 77,
-   "Tutti i parcheggi": 67,
+   "nota": "Metricool YTVV08, letto il 10/12",
+   "Segnali di precedenza (quiz)": 245,
+   "Limiti (spiegato)": 259,
+   "Fermata e sosta (quiz)": 197,
+   "Tutti i parcheggi": 86,
    "Parcheggio a S": 41,
-   "Rotatoria": 24
-  }
+   "Rotatoria": 22,
+   "Distanza (quiz)": 45
+  },
+  "pesi_nota": "10/12: views a 7 g (Metricool): quiz precedenza 28, fermata e sosta 16 -> mediana 22; manovre Parcheggio a S 12, Tutti i parcheggi 97 -> mediana 54,5; mediana di tutti (28,11,16,12,97) = 16. Pesi: quiz 22/16 = 1,38; manovre 54,5/16 = 3,4 -> 2,0 (tetto)."
  },
  "esperimenti": [
   {
@@ -478,7 +494,7 @@
    "base": "titolo-ricerca grande + 3 cartelli (come precedenza_A)",
    "prova": "domanda diretta in miniatura: 'PUOI FERMARTI QUI?' con due cartelli quasi uguali e SÌ/NO (sosta_A)",
    "ipotesi": "una domanda a cui lo spettatore vuole rispondere porta piu' click di un titolo-ricerca",
-   "esito": null,
+   "esito": "perde (16 views a 7 g contro 28 del quiz precedenza, unico altro quiz a 7 g; mediana di tutti i lunghi a 7 g = 16: pari). Durata media 197 s (buona). La miniatura SI/NO non ha portato piu' clic.",
    "views_7g": null,
    "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce); pubblicato il 3/12 alle 20:00 (anticipato da Khadim): esito a 7 giorni il 10/12"
   },
@@ -489,7 +505,7 @@
    "base": "hook solo a parole su sfondo fermo",
    "prova": "hook visivo: nei primi secondi un'auto parcheggia a pettine dietro al titolo mentre la voce fa la promessa",
    "ipotesi": "vedere subito la manovra trattiene di piu' nei primi 30 secondi rispetto a uno sfondo fermo",
-   "esito": null,
+   "esito": "vince (97 views a 7 g contro 12 del Parcheggio a S, unica altra manovra a 7 g: 8x; mediana di tutti i lunghi 16: 6x). Hook visivo: auto che parcheggia gia' nei primi secondi.",
    "views_7g": null,
    "nota": "rimandato dal 1/12, 2/12 e 3/12 (manca la voce); pubblicato il 3/12 alle 21:00 (anticipato da Khadim): esito a 7 giorni il 10/12"
   },
@@ -535,6 +551,16 @@
    "ipotesi": "un dubbio concreto tiene di piu' nei primi 30 s: durata media di visualizzazione (Metricool) sopra quella dei quiz (precedenza 203 s, fermata e sosta 77 s) e views 7 g sopra la mediana dei quiz",
    "esito": null,
    "esito_il": "2026-12-17"
+  },
+  {
+   "video": "2026-12-11 07:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "durata (dentro 8-12 minuti)",
+   "base": "quiz da 10-11 minuti (29-30 domande)",
+   "prova": "quiz da ~9 minuti (23 domande + 3 schede)",
+   "ipotesi": "un quiz piu' corto viene guardato per una quota maggiore: durata media / durata totale sopra quella dei quiz da 10-11 minuti, views 7 g non sotto la mediana dei quiz",
+   "esito": null,
+   "esito_il": "2026-12-18"
   }
  ],
  "richieste_khadim": [
@@ -641,7 +667,49 @@
    "recuperato": null
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-11",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "guidare d'inverno: neve, ghiaccio, nebbia, sgombraneve (23 domande ministeriali + 3 schede 'la regola')",
+   "file": "video/2026-12-11_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-11_0700_lungo_A.jpg",
+    "video/2026-12-11_0700_lungo_B.jpg",
+    "video/2026-12-11_0700_lungo_C.jpg"
+   ],
+   "titolo": "Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande",
+   "titoli_scartati": [
+    "Guida con la neve e la nebbia: il quiz patente 2026 d'inverno",
+    "Guidare d'inverno: neve, ghiaccio e nebbia nel quiz patente 2026"
+   ],
+   "leva_titolo": "parola chiave all'inizio + argomento stagionale + numero vero di domande",
+   "miniatura": "A - strada ghiacciata dall'alto + 'GHIACCIO: IN FOLLE?' SI/NO (domanda dell'hook)",
+   "descrizione": "Quiz patente 2026 su neve, ghiaccio e nebbia: 23 domande vere dei quiz ministeriali della patente B, vero o falso, con le regole spiegate. Gomme invernali e catene, come si frena sulla neve, perché sul ghiaccio non si va in folle, quali luci accendere con la nebbia e quanta distanza tenere dallo sgombraneve. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del ghiaccio e la sfida\n00:19 Neve: gomme, catene e frenata\n03:52 Ghiaccio: il più pericoloso\n06:05 Nebbia: vedere ed essere visti\n08:51 Sgombraneve: la distanza\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Incidenti stradali e comportamenti: strade coperte di neve, tratti ghiacciati, nebbia fitta, infossamento; Pneumatici da neve; Aderenza; Luci; Distanza di sicurezza).\n\n#quizpatente #patenteb #guidainvernale #neve #nebbia #esamepatente #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "guida con la neve",
+    "guida sul ghiaccio",
+    "guida con la nebbia",
+    "catene da neve",
+    "gomme invernali",
+    "quiz patente b",
+    "esame patente",
+    "patente b",
+    "scuola guida"
+   ],
+   "durata_s_senza_voce": 570.6,
+   "voce": false,
+   "quiz_json": "sistema/quiz_2026-12-11_0700.json",
+   "generatore": "sistema/quiz_2026-12-11_0700_build.py + lungo_quiz_cartelli.py",
+   "esperimento": "durata: ~9 minuti (23 domande) contro i 10-11 dei quiz precedenti",
+   "ispirato_da": [
+    "ricerca_concorrenti.json idee_lunghi: \"Guidare d'inverno: ghiaccio, neve, catene e gomme invernali (quiz 2026)\""
+   ],
+   "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce."
+  }
+ ],
  "idee_prossime": [
   {
    "data": "2026-12-04",

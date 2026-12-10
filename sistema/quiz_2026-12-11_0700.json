@@ -1,0 +1,402 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "Neve, ghiaccio e nebbia: 23 domande",
+ "capitolo_intro": "La domanda del ghiaccio e la sfida",
+ "segnali_intro": [],
+ "etichetta_spiega": "LA REGOLA",
+ "intro": "Strada ghiacciata, in discesa. Metti la folle o una marcia bassa? Solo una delle due è giusta, e lo scopri in questo video. Ventitré domande dei quiz ministeriali su neve, ghiaccio e nebbia, con le regole spiegate. Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori.",
+ "outro": "Ricapitoliamo. Neve: invernali su tutte le ruote o catene sulle motrici, e frenate dolci. Ghiaccio: marce basse in discesa, mai in folle, attento all'ombra. Nebbia: fendinebbia o anabbaglianti, retronebbia sotto i cinquanta metri, e mai attaccato a chi ti precede. Quanti errori hai fatto? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "NEVE: GOMME O CATENE",
+   "spiega": "Su strade coperte di neve: pneumatici invernali su tutte le ruote, oppure catene sulle ruote motrici. Velocità bassa, distanza lunga, niente manovre brusche.",
+   "voce_q": "Partiamo dalla neve. Su una strada coperta di neve servono gli pneumatici invernali su tutte le ruote, oppure le catene sulle ruote motrici. E poi tre cose: velocità bassa, distanza lunga, e niente manovre brusche. Vediamo se le hai capite.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   },
+   "capitolo": "Neve: gomme, catene e frenata"
+  },
+  {
+   "segnale": null,
+   "testo": "Su strade coperte di neve occorre montare pneumatici invernali su tutte le ruote oppure catene sulle ruote motrici",
+   "voce_q": "Domanda uno. Vero o falso? Su strade coperte di neve servono pneumatici invernali su tutte le ruote, oppure catene sulle ruote motrici.",
+   "giusta": true,
+   "nome": "INVERNALI SU TUTTE O CATENE",
+   "spiega": "Le catene vanno sulle ruote motrici.",
+   "voce_r": "Vero. Pneumatici invernali su tutte e quattro le ruote, oppure catene sulle ruote motrici, quelle che spingono l'auto.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/strade-coperte-neve/0",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strade coperte di neve occorre aumentare la distanza di sicurezza",
+   "voce_q": "Domanda due. Vero o falso? Su strade coperte di neve occorre aumentare la distanza di sicurezza.",
+   "giusta": true,
+   "nome": "DISTANZA PIÙ LUNGA",
+   "spiega": "Sulla neve ti fermi in più metri.",
+   "voce_r": "Vero. Sulla neve l'aderenza è bassa e la frenata si allunga: la distanza da chi ti precede deve aumentare.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/strade-coperte-neve/2",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strade coperte di neve occorre frenare con maggiore energia",
+   "voce_q": "Domanda tre. Vero o falso? Su strade coperte di neve occorre frenare con maggiore energia.",
+   "giusta": false,
+   "nome": "FRENA DOLCE",
+   "spiega": "Una frenata forte blocca le ruote.",
+   "voce_r": "Falso. Sulla neve si frena con dolcezza e con anticipo, non con più forza. Una frenata forte fa perdere aderenza.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/strade-coperte-neve/5",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strade coperte di neve occorre alla partenza, accelerare al massimo",
+   "voce_q": "Domanda quattro. Vero o falso? Su strade coperte di neve, alla partenza bisogna accelerare al massimo.",
+   "giusta": false,
+   "nome": "PARTI PIANO",
+   "spiega": "Accelerando forte le ruote slittano.",
+   "voce_r": "Falso. Se acceleri al massimo le ruote girano a vuoto. Sulla neve si parte piano e si evitano le accelerazioni brusche.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/strade-coperte-neve/6",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strade coperte di neve occorre frenare a fondo in caso di sbandamento del veicolo",
+   "voce_q": "Domanda cinque. Vero o falso? Su strade coperte di neve occorre frenare a fondo in caso di sbandamento del veicolo.",
+   "giusta": false,
+   "nome": "SE SBANDI, NON FRENARE A FONDO",
+   "spiega": "Peggiori lo slittamento.",
+   "voce_r": "Falso. Se l'auto sbanda, frenare a fondo peggiora le cose. Sulla neve le manovre e le frenate brusche vanno evitate.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/strade-coperte-neve/8",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "I veicoli muniti di pneumatici invernali devono rispettare limiti di velocità massima inferiori a quelli ordinari",
+   "voce_q": "Domanda sei. Vero o falso? I veicoli muniti di pneumatici invernali devono rispettare limiti di velocità massima inferiori a quelli ordinari.",
+   "giusta": false,
+   "nome": "I LIMITI SONO GLI STESSI",
+   "spiega": "Nessun limite più basso per gli invernali.",
+   "voce_r": "Falso. Con gli pneumatici invernali non ci sono limiti di velocità più bassi. Valgono i limiti normali, e la velocità va sempre adeguata alla strada.",
+   "confronto": null,
+   "fonte": "elementi-veicolo-manutenzione-comportamenti/pneumatici-neve/6",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Chi fa uso di catene da neve non omologate è sanzionabile come se ne fosse sprovvisto",
+   "voce_q": "Domanda sette. Vero o falso? Chi fa uso di catene da neve non omologate è sanzionabile come se ne fosse sprovvisto.",
+   "giusta": true,
+   "nome": "CATENE NON OMOLOGATE = SENZA CATENE",
+   "spiega": "La multa è la stessa.",
+   "voce_r": "Vero. Se usi catene non omologate, per la legge è come se non le avessi.",
+   "confronto": null,
+   "fonte": "elementi-veicolo-manutenzione-comportamenti/pneumatici-neve/2",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Nei veicoli a doppia trazione (cosiddetti 4x4), le catene da neve devono essere montate sulle ruote posteriori",
+   "voce_q": "Domanda otto. Vero o falso? Sulle auto a quattro ruote motrici, le catene vanno montate sulle ruote posteriori.",
+   "giusta": false,
+   "nome": "NON PER FORZA DIETRO",
+   "spiega": "La regola non dice posteriori.",
+   "voce_r": "Falso. Non esiste l'obbligo di montarle sulle ruote posteriori nelle quattro per quattro. La regola generale è: catene sulle ruote motrici.",
+   "confronto": null,
+   "fonte": "elementi-veicolo-manutenzione-comportamenti/pneumatici-neve/4",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di infossamento su neve o sabbia, non riuscendo a partire con la prima marcia è opportuno innestare una marcia superiore",
+   "voce_q": "Domanda nove. Vero o falso? Se resti bloccato nella neve e con la prima non riesci a partire, conviene inserire una marcia superiore.",
+   "giusta": true,
+   "nome": "PROVA LA SECONDA",
+   "spiega": "Meno forza alle ruote, meno slittamento.",
+   "voce_r": "Vero. Se con la prima le ruote slittano, con una marcia superiore arriva meno forza alle ruote e slittano meno.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/infossamento/1",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "neve"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "GHIACCIO: PIANO E MARCE BASSE",
+   "spiega": "Velocità moderata e distanza lunga. In discesa marce basse. Niente frenate e accelerate brusche. Attenzione alle zone in ombra.",
+   "voce_q": "Ora il ghiaccio, il più pericoloso. Velocità moderata e distanza lunga. In discesa, marce basse. Niente frenate né accelerate brusche. E attenzione alle zone in ombra: lì il ghiaccio resta più a lungo.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   },
+   "capitolo": "Ghiaccio: il più pericoloso"
+  },
+  {
+   "segnale": null,
+   "testo": "In presenza di tratti di strada ghiacciati è opportuno, in discesa, procedere con marce basse",
+   "voce_q": "Domanda dieci. Vero o falso? Sul ghiaccio, in discesa, è opportuno procedere con marce basse.",
+   "giusta": true,
+   "nome": "IN DISCESA, MARCE BASSE",
+   "spiega": "Il motore ti aiuta a frenare.",
+   "voce_r": "Vero. In discesa sul ghiaccio usi le marce basse: il motore trattiene l'auto e freni di meno.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/tratti-strada-ghiacciati/3",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In presenza di tratti di strada ghiacciati è opportuno procedere con il cambio in folle",
+   "voce_q": "Domanda undici. Vero o falso? Sul ghiaccio è opportuno procedere con il cambio in folle.",
+   "giusta": false,
+   "nome": "MAI IN FOLLE",
+   "spiega": "Perdi il freno motore.",
+   "voce_r": "Falso. In folle perdi il freno motore e controlli peggio l'auto. Sul ghiaccio mai in folle.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/tratti-strada-ghiacciati/10",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In presenza di tratti di strada ghiacciati è opportuno usare maggiore attenzione nel transito su zone in ombra",
+   "voce_q": "Domanda dodici. Vero o falso? Sul ghiaccio bisogna fare più attenzione nelle zone in ombra.",
+   "giusta": true,
+   "nome": "ATTENTO ALL'OMBRA",
+   "spiega": "Lì il ghiaccio si scioglie più tardi.",
+   "voce_r": "Vero. Nelle zone in ombra il ghiaccio resta più a lungo. Anche se il resto della strada è asciutto, lì rallenti.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/tratti-strada-ghiacciati/5",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In presenza di tratti di strada ghiacciati è opportuno frenare energicamente ogni volta che si incrocia un altro veicolo",
+   "voce_q": "Domanda tredici. Vero o falso? Sul ghiaccio bisogna frenare con forza ogni volta che si incrocia un altro veicolo.",
+   "giusta": false,
+   "nome": "NIENTE FRENATE FORTI",
+   "spiega": "Sul ghiaccio fanno slittare.",
+   "voce_r": "Falso. Frenate forti sul ghiaccio fanno slittare. Quando incroci un veicolo, ti tieni lontano dalla sua traiettoria, senza frenare di colpo.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/tratti-strada-ghiacciati/9",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su una strada innevata l'aderenza del veicolo è minore che su una strada ghiacciata",
+   "voce_q": "Domanda quattordici. Vero o falso? Su una strada innevata l'auto ha meno aderenza che su una strada ghiacciata.",
+   "giusta": false,
+   "nome": "IL GHIACCIO È PEGGIO",
+   "spiega": "Sul ghiaccio l'aderenza è ancora più bassa.",
+   "voce_r": "Falso. È il contrario: sul ghiaccio l'aderenza è ancora più bassa che sulla neve.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/infossamento/2",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Se il coefficiente di aderenza diminuisce lo spazio di frenatura si riduce",
+   "voce_q": "Domanda quindici. Vero o falso? Se l'aderenza diminuisce, lo spazio di frenata si riduce.",
+   "giusta": false,
+   "nome": "MENO ADERENZA, PIÙ METRI",
+   "spiega": "La frenata si allunga.",
+   "voce_r": "Falso. Con meno aderenza lo spazio di frenata aumenta. Per questo su neve e ghiaccio la distanza deve crescere.",
+   "confronto": null,
+   "fonte": "elementi-veicolo-manutenzione-comportamenti/coefficiente-aderenza/3",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "ghiaccio"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "NEBBIA: TI DEVONO VEDERE",
+   "spiega": "Anabbaglianti o fendinebbia. Retronebbia se vedi a meno di 50 metri. Velocità adatta a quello che vedi. Mai attaccato a chi ti precede.",
+   "voce_q": "Ultimo nemico dell'inverno: la nebbia. Accendi gli anabbaglianti o i fendinebbia. Se vedi a meno di cinquanta metri, accendi anche la luce posteriore per nebbia. Vai a una velocità adatta a quello che vedi, e non attaccarti a chi ti precede.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   },
+   "capitolo": "Nebbia: vedere ed essere visti"
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di nebbia fitta è opportuno accodarsi al veicolo che precede quanto più vicino possibile",
+   "voce_q": "Domanda sedici. Vero o falso? Con la nebbia fitta è opportuno stare il più vicino possibile al veicolo che precede.",
+   "giusta": false,
+   "nome": "MAI ATTACCATO",
+   "spiega": "Se frena, non hai spazio.",
+   "voce_r": "Falso. Seguire da vicino le luci di chi ti precede sembra comodo, ma se frena non hai spazio per fermarti. Distanza lunga, sempre.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/nebbia-fitta/11",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di nebbia fitta è opportuno accendere i proiettori fendinebbia o, in mancanza, quelli anabbaglianti",
+   "voce_q": "Domanda diciassette. Vero o falso? Con la nebbia fitta è opportuno accendere i fendinebbia o, se non ci sono, gli anabbaglianti.",
+   "giusta": true,
+   "nome": "FENDINEBBIA O ANABBAGLIANTI",
+   "spiega": "Per vedere e farti vedere.",
+   "voce_r": "Vero. Con la nebbia fitta accendi i fendinebbia, oppure gli anabbaglianti.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/nebbia-fitta/5",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Durante la marcia, in caso di nebbia con visibilità inferiore a 50 metri, bisogna usare la luce posteriore per nebbia, se il veicolo ne è dotato",
+   "voce_q": "Domanda diciotto. Vero o falso? Con la nebbia, se vedi a meno di 50 metri, bisogna usare la luce posteriore per nebbia, se l'auto ce l'ha.",
+   "giusta": true,
+   "nome": "RETRONEBBIA SOTTO I 50 METRI",
+   "spiega": "Così chi arriva dietro ti vede.",
+   "voce_r": "Vero. Sotto i cinquanta metri di visibilità si accende la luce posteriore per nebbia, se l'auto ne è dotata.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/dispositivi-utilizzare-durante-marcia/2",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "L’uso dei proiettori a luce abbagliante è di norma consentito in città, in caso di nebbia fitta",
+   "voce_q": "Domanda diciannove. Vero o falso? Gli abbaglianti sono di norma consentiti in città, in caso di nebbia fitta.",
+   "giusta": false,
+   "nome": "ABBAGLIANTI NO",
+   "spiega": "Nella nebbia ti abbagliano.",
+   "voce_r": "Falso. Con la nebbia gli abbaglianti si riflettono nelle goccioline e vedi ancora peggio. E in città, di norma, non si usano.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/uso-abbaglianti/4",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di nebbia fitta è opportuno lasciarsi guidare dalla segnaletica orizzontale",
+   "voce_q": "Domanda venti. Vero o falso? Con la nebbia fitta è opportuno lasciarsi guidare dalla segnaletica orizzontale.",
+   "giusta": true,
+   "nome": "SEGUI LE STRISCE",
+   "spiega": "Le linee per terra ti tengono in corsia.",
+   "voce_r": "Vero. Con la nebbia le strisce sull'asfalto ti aiutano a restare nella tua corsia.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/nebbia-fitta/0",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di nebbia fitta è opportuno se costretti a fermarsi sulla carreggiata, usare la segnalazione luminosa di pericolo (quattro frecce lampeggianti simultaneamente)",
+   "voce_q": "Domanda ventuno. Vero o falso? Con la nebbia fitta, se sei costretto a fermarti sulla carreggiata, è opportuno accendere le quattro frecce.",
+   "giusta": true,
+   "nome": "FERMO? QUATTRO FRECCE",
+   "spiega": "Chi arriva dietro deve vederti.",
+   "voce_r": "Vero. Se con la nebbia devi fermarti sulla carreggiata, accendi le quattro frecce. Ma se puoi, fermati fuori dalla carreggiata.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/nebbia-fitta/3",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di nebbia fitta è opportuno suonare continuativamente il clacson",
+   "voce_q": "Domanda ventidue. Vero o falso? Con la nebbia fitta è opportuno suonare il clacson di continuo.",
+   "giusta": false,
+   "nome": "NIENTE CLACSON CONTINUO",
+   "spiega": "Servono le luci, non il clacson.",
+   "voce_r": "Falso. Il clacson continuo non serve. Per farti vedere usi le luci giuste.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/nebbia-fitta/12",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "nebbia"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "valore della distanza di sicurezza da mantenere da una macchina sgombraneve in azione è di 20 metri",
+   "voce_q": "Domanda ventitré. Vero o falso? La distanza di sicurezza da tenere da uno sgombraneve al lavoro è di 20 metri.",
+   "giusta": true,
+   "nome": "20 METRI DALLO SGOMBRANEVE",
+   "spiega": "Lo dice il quiz: venti metri.",
+   "voce_r": "Vero. Da una macchina sgombraneve al lavoro tieni una distanza di venti metri.",
+   "confronto": null,
+   "fonte": "distanza-di-sicurezza/condizioni-sicurezza/9",
+   "figura": {
+    "tipo": "meteo",
+    "variante": "sgombraneve"
+   },
+   "capitolo": "Sgombraneve: la distanza"
+  }
+ ]
+}

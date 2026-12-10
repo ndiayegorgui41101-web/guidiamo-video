@@ -2,7 +2,7 @@
 Uso: python3 lungo_quiz_cartelli.py out.mp4 [--quiz quiz.json] [--senza-voce]
 quiz.json: {"titolo": "QUIZ CARTELLI", "sottotitolo": "...", "intro": voce, "outro": voce, "domande": [
   {"segnale": tipo di segnali.ELENCO o null, "valore": 50 (solo limite), "testo": "...", "voce_q": "...", "giusta": true/false,
-   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria"|"sorpasso" (con "variante": sinistra|continua|frontale|rientro|autostrada|destra)|"immagine" (con "file", "centro", "zoom"), "kmh": 50, "etichetta": "..."} o assente}]}
+   "nome": "NOME SEGNALE", "spiega": "...", "voce_r": "...", "confronto": ["tipo", "NOME"] o null, "figura": {"tipo": "distanza"|"secondo"|"arresto"|"rotatoria"|"sorpasso" (con "variante": sinistra|continua|frontale|rientro|autostrada|destra)|"meteo" (variante neve|ghiaccio|nebbia|sgombraneve)|"immagine" (con "file", "centro", "zoom"), "kmh": 50, "etichetta": "..."} o assente}]}
 Versione "spiegata": un elemento con "tipo": "spiega" e' una scheda senza timer (segnale, "nome" come titolo, "spiega" come testo,
 "voce_q" come voce, "extra": [[tipo, valore, "ETICHETTA"], ...] cartelli piccoli in basso); "capitolo": "..." su un elemento apre un capitolo.
 --tempi tempi.json salva l'inizio di ogni capitolo (per i capitoli della descrizione)."""
@@ -191,6 +191,40 @@ def figura(fg):
         if lab:
             tw = d.textlength(lab, font=F_SM)
             d.rounded_rectangle([450 - tw / 2 - 24, 528, 450 + tw / 2 + 24, 598], 20, fill=GIALLO); d.text((450, 563), lab, font=F_SM, fill=SCURO, anchor='mm')
+    elif tipo == 'meteo':                    # strada d'inverno dall'alto: neve / ghiaccio / nebbia / sgombraneve (auto al centro della corsia)
+        var = fg.get('variante', 'neve'); rng = np.random.default_rng(7)
+        strada(150, 400)
+        if var in ('neve', 'sgombraneve'):
+            d.rounded_rectangle([10, 150, Wf - 10, 400], 26, fill=(222, 228, 236, 245))           # asfalto coperto di neve
+            for yt in (240, 310): d.rectangle([10, yt - 9, Wf - 10, yt + 9], fill=(150, 156, 166, 255))   # tracce delle ruote
+        if var == 'ghiaccio':
+            for cx, cy, rx, ry in ((260, 230, 170, 60), (600, 320, 220, 55), (760, 210, 110, 40)):
+                d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(170, 215, 245, 150))
+                d.line([cx - rx * 0.5, cy - ry * 0.3, cx - rx * 0.1, cy - ry * 0.5], fill=(255, 255, 255, 220), width=5)
+        if var == 'sgombraneve':
+            auto((240, 140, 20), 720, 275); auto(LP.ROSSO, 190, 275)
+            for xx in (690, 750): d.ellipse([xx - 14, 255, xx + 14, 283], fill=(255, 190, 40, 255))
+            freccia(318, 592, 470); d.text((455, 530), fg.get('etichetta', 'ALMENO 20 METRI'), font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+        elif var == 'nebbia':
+            auto((238, 238, 232), 720, 275)
+            d.ellipse([588, 262, 604, 288], fill=(255, 40, 40, 255))                                 # luce posteriore per nebbia di chi precede
+            auto(LP.ROSSO, 220, 275)
+            fasci = Image.new('RGBA', im.size, (0, 0, 0, 0)); gf = ImageDraw.Draw(fasci)
+            gf.polygon([(330, 245), (560, 200), (560, 350), (330, 305)], fill=(255, 240, 170, 110)); im.alpha_composite(fasci)
+            neb = np.zeros((Hf, Wf, 4), np.uint8); xs = np.linspace(0, 1, Wf)[None, :]
+            neb[..., :3] = 205; neb[..., 3] = (np.clip(xs * 1.25 - 0.1, 0, 1) * 200 * np.ones((Hf, 1))).astype(np.uint8)
+            mk = Image.new('L', (Wf, Hf), 0); ImageDraw.Draw(mk).rounded_rectangle([10, 150, Wf - 10, 400], 26, fill=255)
+            nb = Image.fromarray(neb, 'RGBA'); nb.putalpha(Image.fromarray(np.minimum(np.array(nb.split()[3]), np.array(mk)))); im.alpha_composite(nb)
+        else:
+            auto(LP.ROSSO, 450 if var == 'ghiaccio' else 330, 275)
+        if var == 'neve':
+            for _ in range(140):
+                x, y, r = rng.uniform(20, Wf - 20), rng.uniform(40, 600), rng.uniform(3, 8); d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 230))
+        d = ImageDraw.Draw(im)
+        lab = fg.get('etichetta') if var != 'sgombraneve' else None
+        if lab:
+            tw = d.textlength(lab, font=F_SM)
+            d.rounded_rectangle([450 - tw / 2 - 24, 450, 450 + tw / 2 + 24, 520], 20, fill=GIALLO); d.text((450, 485), lab, font=F_SM, fill=SCURO, anchor='mm')
     elif tipo == 'arresto':
         d.text((450, 60), fg.get('etichetta', 'SPAZIO DI ARRESTO'), font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
         x0, x1 = 40, 860; xm = x0 + (x1 - x0) * 0.34

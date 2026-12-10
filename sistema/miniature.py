@@ -492,7 +492,31 @@ def sorpasso_C():   # muro di cartelli + sfida d'esame
     testo_box(img, (TW / 2, 410), 'CE LA FAI?', 118, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo(img); return img
 
-GRUPPI = {'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- quiz inverno: neve, ghiaccio, nebbia (11/12) ----------
+def _meteo(img, var, cx, cy, scala=1.0, et=None):
+    fi = Q.figura({'tipo': 'meteo', 'variante': var, **({'etichetta': et} if et else {})})
+    fi = fi.resize((int(fi.width * scala), int(fi.height * scala)), Image.LANCZOS); img.alpha_composite(fi, (int(cx - fi.width / 2), int(cy - fi.height / 2)))
+
+def inverno_A():   # la domanda dell'hook: sul ghiaccio in discesa, in folle? SI / NO (esperimento: miniatura legata all'hook)
+    img = sfondo_blu(); _meteo(img, 'ghiaccio', 975, 470, 0.66)
+    testo_box(img, (60, 70), 'QUIZ PATENTE B', 70, fg=BIANCO, bg=ROSSO)
+    testo_box(img, (60, 215), 'GHIACCIO:', 96, fg=BIANCO, bg=None)
+    testo_box(img, (60, 345), 'IN FOLLE?', 110, fg=SCURO, bg=GIALLO)
+    testo_box(img, (90, 520), 'SI', 92, fg=BIANCO, bg=VERDE); testo_box(img, (330, 520), 'NO', 92, fg=BIANCO, bg=ROSSO)
+    logo_piccolo(img); return img
+
+def inverno_B():   # i tre nemici dell'inverno
+    img = sfondo_blu()
+    for j, v in enumerate(('neve', 'ghiaccio', 'nebbia')): _meteo(img, v, 230 + j * 410, 440, 0.47)
+    etichetta(img, 'NEVE · GHIACCIO · NEBBIA', 80, y=70); logo_piccolo(img); return img
+
+def inverno_C():   # sfida d'esame su strada innevata
+    img = sfondo_blu(); _meteo(img, 'neve', TW / 2, 470, 1.25)
+    testo_box(img, (TW / 2, 50), 'MAX 3 ERRORI', 110, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 210), 'CE LA FAI?', 96, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo_piccolo(img); return img
+
+GRUPPI = {'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):
