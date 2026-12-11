@@ -1,0 +1,14 @@
+{"formato": "quiz_cartello", "segnale": "catene",
+ "opzioni": ["Vietato circolare con le catene", "Solo con catene o gomme invernali", "Officina per montare le catene"], "giusta": 1,
+ "vf_testo": "Con catene da neve non omologate sei in regola",
+ "vf_giusta": false,
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Lo trovi d'inverno, sulle strade di montagna. Una ruota con le catene. Cosa significa?", "titolo": "COSA SIGNIFICA?", "sotto": "lo trovi d'inverno", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B. Da qui in poi puoi passare solo con le catene o con le gomme invernali. Senza, non entri.", "titolo": "B · CATENE O GOMME INVERNALI", "sotto": "senza, non puoi passare"},
+  {"voce": "Ora la trappola dell'esame. Le catene ce le hai, ma non sono omologate. Sei in regola. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. Con catene non omologate rischi la multa come se non le avessi. E sulla neve le catene vanno sulle ruote motrici. Tu le hai in macchina? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "non omologate = come non averle", "extra": 0.8}
+ ]}

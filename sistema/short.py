@@ -512,7 +512,8 @@ class ParcheggioSErrore:
         assert (xA + T.L / 2 - P.X_MID) * P.PPM < W / 2 - 10 and (P.X_MID - xB + T.L / 2) * P.PPM < W / 2 - 10, 'auto ferme fuori inquadratura'
         ok, msg = T.controlla({k: v for k, v in self.g.items()}, self.statici, 0.15, bordo_alto=P.Y_MEZZERIA - 0.15, bordo_basso=0.15)
         if not ok: raise SystemExit('PARCHEGGIO S: ' + msg)
-        self.err, self.punto = T.errore_s(self.g, self.statici)
+        self.tipo_err = cp.get('errore', 'indietro')          # 'indietro' (ruota sul marciapiede) o 'presto' (muso sull'auto davanti)
+        self.err, self.punto = (T.errore_s_presto if self.tipo_err == 'presto' else T.errore_s)(self.g, self.statici)
         print(f'parcheggio S ok; errore: ruota sul cordolo in x={self.punto[0]:.2f}')
         base = P.sfondo().convert('RGBA'); T.auto_ferme(base, self.statici); self.base = base; self.cache = {}
         self.fasi = {2: self.g[1], 3: self.g[2], 4: self.g[3], 5: self.g[4], 6: self.g[5]}
@@ -534,7 +535,7 @@ class ParcheggioSErrore:
             k = P.ease(((u - (dur - 0.6)) if i == 0 else u + 0.6) / 0.3)
             T.disegna_x(d, self.punto, min(1, k), tt)
             px, py = P.w2s(self.punto[0], -1.0)
-            d.text((px, py), 'MARCIAPIEDE!', font=font(52, 900), fill=(255, 80, 80), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+            d.text((px, py), 'AUTO DAVANTI!' if self.tipo_err == 'presto' else 'MARCIAPIEDE!', font=font(52, 900), fill=(255, 80, 80), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
         if not errore and i <= 6:
             P.volante(d, W - 130, 130, st / P.DELTA_MAX * math.pi * 1.5, 'TUTTO A SINISTRA' if st > 0.2 else 'TUTTO A DESTRA' if st < -0.2 else 'DRITTO')
             d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
@@ -785,7 +786,108 @@ class DilemmaSorpassoStrisce(DilemmaStrisce):
             sfx = int(u) != int(u - 1 / FPS) and u > 0.05
         return frm, sfx
 
-FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce, 'spina_pesce': SpinaPesce, 'dilemma_sorpasso_strisce': DilemmaSorpassoStrisce}
+# ------------------------------------------------------------------ FORMATO: dilemma SI/NO, divieto di sorpasso e moto davanti (extraurbana, vista dall'alto)
+class DilemmaSorpassoMoto:
+    """strada extraurbana a doppio senso (2 corsie da 3,5 m), guida a destra. La camera segue la nostra auto ROSSA, sempre al
+    centro della corsia di destra; 8 m davanti una moto, sempre nella corsia di destra. All'inizio passa il cartello di divieto
+    di sorpasso (fig. II.48, segnali.py) a destra della strada, poi resta in piccolo in alto a sinistra.
+    Al verdetto il sorpasso e' SOLO disegnato (tratteggio verde, l'auto non lo percorre mai: niente auto sulla mezzeria);
+    alla 'regola' la mezzeria diventa continua e il tratteggio diventa rosso con la X.
+    Fonte: quiz ministeriali divieto-sorpasso (consente a un'autovettura di sorpassare un motociclo VERO; consente il sorpasso
+    dei ciclomotori VERO; delle biciclette VERO; vieta di sorpassare autocarri VERO; auto che sorpassa autocarro FALSO;
+    vietato sorpassare veicoli a motore diversi da motocicli e ciclomotori VERO) + striscia continua mai superabile.
+    cp['fasi']: domanda, pausa, verdetto, regola, fine; cp['giusta'] = 'SI' o 'NO'."""
+    CORSIA, XC, V = 3.5, 1.75, 11.0                       # corsie da 3,5 m; centro corsia di destra; velocita' di scorrimento m/s
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM, P.X_MID, P.Y_TOP = W, SH, 68.0, 0.0, SH / 68.0 + 0.2
+        assert 0 < self.XC - P.LAR / 2 and self.XC + P.LAR / 2 < self.CORSIA, 'auto fuori dalla corsia di destra'
+        self.muso = 4.2                                  # muso della nostra auto (m); la moto e' 6 m piu' avanti
+        self.moto_y0 = self.muso + 6.0                   # coda della moto
+        self.xm = self.XC + 0.35                         # la moto sta nella sua corsia, un po' verso destra
+        assert self.xm + 0.45 < self.CORSIA and self.xm - 0.45 > 0, 'moto fuori dalla corsia'
+        self.sp = SG.con_ombra(SG.segnale('divieto_sorpasso', 150))[0]
+        self.sp_hud = SG.segnale('divieto_sorpasso', 130)
+        self.base = self.sfondo(); self.cache = {}
+
+    def sfondo(self):
+        rng = np.random.default_rng(13)
+        img = np.zeros((SH, W, 3), np.float32) + np.array([84, 128, 70], np.float32) + rng.normal(0, 7, (SH, W, 1))
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        X = lambda xm: P.w2s(xm, 0)[0]
+        d.rectangle([X(-self.CORSIA - 0.6), 0, X(self.CORSIA + 0.6), SH], fill=(62, 65, 70))       # asfalto + banchine
+        for xm in (-self.CORSIA - 0.2, self.CORSIA + 0.2): d.rectangle([X(xm) - 6, 0, X(xm) + 6, SH], fill=(232, 232, 226))  # linee di margine
+        return im
+
+    def frame(self, tt, i, u, tl):
+        f = self.cp['fasi']; frm = self.base.copy(); X = lambda xm: P.w2s(xm, 0)[0]
+        ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); do = ImageDraw.Draw(ov)
+        continua = i >= f['regola']
+        if continua: do.rectangle([X(0) - 6, 0, X(0) + 6, SH], fill=(240, 240, 234, 255))
+        else:                                                             # mezzeria tratteggiata (4,5 m pieno, 7,5 m vuoto) che scorre
+            off = (tt * self.V * P.PPM) % (12.0 * P.PPM)
+            y = -12.0 * P.PPM + off
+            while y < SH: do.rectangle([X(0) - 6, y, X(0) + 6, y + 4.5 * P.PPM], fill=(240, 240, 234, 255)); y += 12.0 * P.PPM
+        frm.alpha_composite(ov)
+        # cartello a destra della strada: scorre dall'alto e passa accanto all'auto nei primi ~2 s
+        ys = P.Y_TOP + 1.5 - tt * self.V * 0.9
+        if ys > -2:
+            sx, sy = P.w2s(self.CORSIA + 1.9, ys)
+            frm.alpha_composite(self.sp, (int(sx - self.sp.width / 2), int(sy - self.sp.height / 2)))
+        else:
+            frm.alpha_composite(self.sp_hud, (30, 30))
+        # moto (vista dall'alto) e nostra auto
+        self.moto(frm, tt)
+        if 'auto' not in self.cache: self.cache['auto'] = P.auto_sprite(ROSSO)
+        P.incolla_auto(frm, self.cache['auto'], self.XC, self.muso - P.LUN + P.SBALZO_P, math.pi / 2)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i in (f['domanda'], f['pausa']) and tt > 1.5:
+            qx, qy = P.w2s(-self.XC, self.moto_y0 + 1.0)
+            d.text((qx, qy), '?', font=font(90, 900), fill=GIALLO, anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        if i >= f['verdetto'] and not (i == f['verdetto'] and u < 0.8):      # sorpasso SOLO disegnato
+            k = 1.0 if i > f['verdetto'] else min(1.0, (u - 0.8) / 1.0)
+            col = (255, 70, 70, 235) if continua else (60, 220, 110, 235)
+            y0, y1 = self.muso, self.moto_y0 + 2.1 + 1.2
+            pts = []
+            for n in range(61):
+                s_ = n / 60 * k; yy = y0 + (y1 - y0) * s_
+                lat = min(1.0, s_ / 0.3) if s_ < 0.7 else max(0.0, (1 - s_) / 0.3)
+                pts.append(P.w2s(self.XC - 2 * self.XC * P.ease(lat), yy))
+            for a, b in list(zip(pts, pts[1:]))[::2]: d.line([a, b], fill=col, width=12)
+            if continua and k >= 1: T.disegna_x(d, (0.0, (y0 + y1) / 2), 1.0, tt)
+        giusta = self.cp.get('giusta', 'SI'); rivela = i >= f['verdetto']
+        if i <= f['verdetto']:
+            for j, lab in enumerate(('SI', 'NO')):
+                x0 = 40 + j * 710; on = rivela and lab == giusta
+                col = (VERDE if on else (90, 96, 108)) if rivela else (255, 255, 255)
+                d.rounded_rectangle([x0, SH - 210, x0 + 290, SH - 70], 30, fill=col + (235,))
+                d.text((x0 + 145, SH - 140), lab, font=font(84, 900), fill=BIANCO if rivela else SCURO, anchor='mm')
+        sfx = False
+        if i == f['pausa']:
+            dur = tl[i]['t1'] - tl[i]['t0']; resta = max(0.0, dur - u); n = int(math.ceil(resta - 1e-6))
+            cx, cy = 900, 130
+            d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=(255, 198, 41, 245))
+            d.arc([cx - 62, cy - 62, cx + 62, cy + 62], -90, -90 + 360 * (resta / dur), fill=ROSSO_UI, width=12)
+            d.text((cx, cy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
+            sfx = int(u) != int(u - 1 / FPS) and u > 0.05
+        return frm, sfx
+
+    def moto(self, frm, tt):
+        """moto vista dall'alto, lunga 2,1 m, larga ~0,8 m al manubrio, che va verso l'alto"""
+        ov = Image.new('RGBA', frm.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov); M = P.PPM
+        dy = math.sin(tt * 1.3) * 0.03                                  # leggero movimento
+        cx, yr = P.w2s(self.xm, self.moto_y0 + dy); yf = yr - 2.1 * M
+        d.ellipse([cx - 0.35 * M + 6, yf + 8, cx + 0.35 * M + 6, yr + 8], fill=(0, 0, 0, 70))      # ombra
+        d.rounded_rectangle([cx - 0.07 * M, yr - 0.62 * M, cx + 0.07 * M, yr], 6, fill=(25, 25, 28, 255))   # ruota dietro
+        d.rounded_rectangle([cx - 0.06 * M, yf, cx + 0.06 * M, yf + 0.6 * M], 6, fill=(25, 25, 28, 255))    # ruota davanti
+        d.rounded_rectangle([cx - 0.17 * M, yr - 1.6 * M, cx + 0.17 * M, yr - 0.45 * M], 10, fill=(240, 160, 30, 255))  # carena / serbatoio
+        d.rounded_rectangle([cx - 0.40 * M, yf + 0.52 * M, cx + 0.40 * M, yf + 0.60 * M], 4, fill=(60, 60, 64, 255))   # manubrio
+        d.ellipse([cx - 0.26 * M, yr - 1.25 * M, cx + 0.26 * M, yr - 0.75 * M], fill=(30, 50, 90, 255))       # spalle del motociclista
+        d.ellipse([cx - 0.14 * M, yr - 1.42 * M, cx + 0.14 * M, yr - 1.14 * M], fill=(235, 235, 240, 255))   # casco
+        d.rectangle([cx - 0.09 * M, yr - 0.08 * M, cx + 0.09 * M, yr - 0.02 * M], fill=(230, 40, 40, 255))   # fanale dietro
+        frm.alpha_composite(ov)
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce, 'spina_pesce': SpinaPesce, 'dilemma_sorpasso_strisce': DilemmaSorpassoStrisce, 'dilemma_sorpasso_moto': DilemmaSorpassoMoto}
 
 # ------------------------------------------------------------------ montaggio
 def main(cp_path, out, senza_voce=False, fotogrammi=None):
@@ -809,7 +911,7 @@ def main(cp_path, out, senza_voce=False, fotogrammi=None):
         u = tt - tl[i]['t0']
         img = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(img, 'RGBA')
         sc, suono = scena.frame(tt, i, u, tl)
-        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce', 'dilemma_sorpasso_strisce') else 'click'))
+        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce', 'dilemma_sorpasso_strisce', 'dilemma_sorpasso_moto') else 'click'))
         if i in rivelate and abs(u) < 0.5 / FPS: sfx.append((tt, 'ding'))
         img.alpha_composite(sc, (0, SY0)); d = ImageDraw.Draw(img, 'RGBA')
         d.rectangle([0, SY0 - 4, W, SY0], fill=GIALLO); d.rectangle([0, SY0 + SH, W, SY0 + SH + 4], fill=GIALLO)

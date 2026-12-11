@@ -1,0 +1,11 @@
+{"formato": "dilemma_sorpasso_moto", "giusta": "SI",
+ "fasi": {"domanda": 0, "pausa": 1, "verdetto": 2, "regola": 4, "fine": 5},
+ "ding": [2],
+ "battute": [
+  {"voce": "C'è il divieto di sorpasso. Davanti a te, una moto lenta. La puoi superare?", "titolo": "LA PUOI SUPERARE?", "sotto": "c'è il divieto di sorpasso", "min": 4.5},
+  {"voce": "", "pausa": 4, "titolo": "SCRIVI SI O NO", "sotto": "nei commenti"},
+  {"voce": "Sì. Questo cartello vieta di sorpassare i veicoli a motore. Ma non le moto e i ciclomotori a due ruote.", "titolo": "SÌ, LA MOTO SÌ", "sotto": "anche i ciclomotori a due ruote", "min": 6.0},
+  {"voce": "E puoi superare anche le biciclette. Auto, camion e autobus, invece, no.", "titolo": "BICI SÌ · AUTO E CAMION NO", "sotto": "con questo cartello", "min": 5.0},
+  {"voce": "Ma attenzione. Se la linea in mezzo è continua, non superi nessuno. Nemmeno la moto.", "titolo": "LINEA CONTINUA? MAI", "sotto": "nemmeno la moto", "min": 5.5},
+  {"voce": "Tu lo sapevi? Scrivilo nei commenti.", "titolo": "TU LO SAPEVI?", "extra": 1.4}
+ ]}

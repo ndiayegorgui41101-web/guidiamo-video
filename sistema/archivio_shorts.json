@@ -157,6 +157,39 @@
    "fonti": [
     "manovra simulata (T.manovra_spina, T.manovra_uscita_spina) con controllo 15 cm; precedenza a chi transita in uscita: quiz immissione nel flusso / retromarcia"
    ]
+  },
+  {
+   "data": "2026-12-11",
+   "per": "2026-12-12 08:00",
+   "formato": "quiz",
+   "argomento": "Cartello catene per neve obbligatorie (solo catene o gomme invernali) + trappola catene non omologate",
+   "ispirato_da": [
+    "ricerca_concorrenti idee_shorts 'Catene o gomme invernali: quando sono obbligatorie?' (https://www.tiktok.com/@macchinaspiegata/video/7712527904604769569, 4,5x-10,5x sui temi gomme/meteo)",
+    "nostro Short pioggia 9/12: YT 3.550 a ~2 g (argomento di stagione)"
+   ],
+   "fonti": "quiz ministeriali: segnali-obbligo/obbligo-catene 0-3 VERO; pneumatici-neve 2 VERO (catene non omologate = sprovvisto); strade-coperte-neve 0 VERO (catene sulle ruote motrici). Figura: banca dati quiz img_sign/107. Date 15/11-15/4 NON verificabili da qui (poliziadistato.it/mit bloccati): fuori dal video."
+  },
+  {
+   "data": "2026-12-11",
+   "per": "2026-12-12 12:00",
+   "formato": "argomento (dilemma SI/NO)",
+   "argomento": "Divieto di sorpasso con una moto davanti: la puoi superare? SI (non con la linea continua)",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288 (viapatente 16x, 921.600 views, 165 commenti)"
+   ],
+   "fonti": "quiz ministeriali divieto-sorpasso 0, 3, 4, 10, 12-14 VERO; 23, 28 FALSO; regole_apprese 9/12 (fig. II.48, striscia continua insuperabile)"
+  },
+  {
+   "data": "2026-12-11",
+   "per": "2026-12-12 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n°2: tutto a sinistra troppo presto (a ~30 gradi) -> muso sull'auto davanti, poi i 4 passi",
+   "ispirato_da": [
+    "formula ricerca 8/12 'errore preciso'",
+    "nostra correzione pettine 9/12: record Facebook 6.794 (11 s medi)",
+    "Khadim: il parcheggio a S spesso"
+   ],
+   "fonti": "simulazione con il modello a bicicletta e controllo 15 cm (T.errore_s_presto, T.manovra_s)"
   }
  ],
  "video_pubblicati": [
@@ -908,12 +941,12 @@
     },
     "facebook": {
      "1g": 242,
-     "3g": null,
+     "3g": 251,
      "7g": null
     },
     "tiktok": {
      "1g": 821,
-     "3g": null,
+     "3g": 855,
      "7g": null
     }
    },
@@ -933,6 +966,13 @@
      "nota": "Metricool; youtube_periodo = views YouTube dal 7/12 (metrica di periodo)",
      "facebook": 246,
      "tiktok": 840
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "facebook": 251,
+     "tiktok": 855,
+     "fb_tempo_medio_s": 6
     }
    ],
    "uuid_metricool": "6099620629206681910",
@@ -954,17 +994,17 @@
    "views": {
     "youtube": {
      "1g": null,
-     "3g": null,
+     "3g": 2591,
      "7g": null
     },
     "facebook": {
      "1g": 547,
-     "3g": null,
+     "3g": 610,
      "7g": null
     },
     "tiktok": {
      "1g": 81,
-     "3g": null,
+     "3g": 89,
      "7g": null
     }
    },
@@ -986,6 +1026,14 @@
      "youtube_periodo": 1797,
      "facebook": 575,
      "tiktok": 85
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 2591,
+     "facebook": 610,
+     "tiktok": 89,
+     "fb_tempo_medio_s": 11
     }
    ],
    "uuid_metricool": "9203919550366961388",
@@ -1001,23 +1049,23 @@
    "hook": "Esci da un parcheggio e arriva un'auto. Chi passa per primo?",
    "durata": 37.8,
    "ispirato_da": "https://www.youtube.com/shorts/Dgf6hEqvByM",
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/s7F38ZwIxhE",
    "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7716964760767450390",
-   "link_facebook": null,
+   "link_facebook": "https://facebook.com/reel/1939341803713454",
    "views": {
     "youtube": {
      "1g": null,
-     "3g": null,
+     "3g": 3452,
      "7g": null
     },
     "facebook": {
      "1g": 261,
-     "3g": null,
+     "3g": 1271,
      "7g": null
     },
     "tiktok": {
      "1g": 99,
-     "3g": null,
+     "3g": 139,
      "7g": null
     }
    },
@@ -1034,6 +1082,14 @@
      "youtube_periodo": 1622,
      "facebook": 1219,
      "tiktok": 135
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 3452,
+     "facebook": 1271,
+     "tiktok": 139,
+     "fb_tempo_medio_s": 10
     }
    ],
    "uuid_metricool": "-2710239851841304815",
@@ -1076,6 +1132,14 @@
      "facebook": 4545,
      "tiktok": 89,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 1349,
+     "facebook": 4768,
+     "tiktok": 91,
+     "fb_tempo_medio_s": 5
     }
    ],
    "uuid_metricool": "-1763868781366589786",
@@ -1117,6 +1181,14 @@
      "facebook": 1836,
      "tiktok": 82,
      "fb_tempo_medio_s": 8
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 3550,
+     "facebook": 5859,
+     "tiktok": 86,
+     "fb_tempo_medio_s": 8
     }
    ],
    "uuid_metricool": "-3445682729170942527",
@@ -1131,9 +1203,9 @@
    "hook": null,
    "durata": null,
    "ispirato_da": null,
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/X8VhXADA608",
    "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717336152461593878",
-   "link_facebook": null,
+   "link_facebook": "https://facebook.com/reel/2379726996126341",
    "views": {
     "youtube": {
      "1g": null,
@@ -1158,6 +1230,14 @@
      "facebook": 944,
      "tiktok": 80,
      "fb_tempo_medio_s": 12
+    },
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 1937,
+     "facebook": 6794,
+     "tiktok": 85,
+     "fb_tempo_medio_s": 11
     }
    ],
    "uuid_metricool": "-5968139214372321289",
@@ -1172,27 +1252,36 @@
    "hook": null,
    "durata": 41.6,
    "ispirato_da": null,
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/7GWfRE50sAg",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717567439554268419",
+   "link_facebook": "https://facebook.com/reel/1724653652345775",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1990,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 5556,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 449,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 1990,
+     "facebook": 5556,
+     "tiktok": 449,
+     "fb_tempo_medio_s": 10
+    }
+   ],
    "uuid_metricool": "912162940771451129",
    "uuid_metricool_tiktok": "-1556907298382395878",
    "vidiq_upload_id": "56311e96-6f62-44ac-8c14-c0ca19e900d7",
@@ -1207,9 +1296,97 @@
    "hook": null,
    "durata": 30.1,
    "ispirato_da": null,
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/qcJ_3Z3-CzI",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717629404561575190",
+   "link_facebook": "https://facebook.com/reel/1857729418870531",
+   "views": {
+    "youtube": {
+     "1g": 1948,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": 4792,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": 355,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 1948,
+     "facebook": 4792,
+     "tiktok": 355,
+     "fb_tempo_medio_s": 7
+    }
+   ],
+   "uuid_metricool": "-8063279942441679114",
+   "uuid_metricool_tiktok": "3916643042286715527",
+   "vidiq_upload_id": "bf7b02e7-8f51-42ec-95de-a87d138ca94f",
+   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S: errore troppo indietro (ruota sul cordolo) e metodo giusto",
+   "titolo": "Parcheggio a S: perché finisci sul marciapiede? 🚗❌",
+   "hook": null,
+   "durata": 43.3,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/UhFYpFZ_oc4",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7717707722455616790",
+   "link_facebook": "https://facebook.com/reel/2212819792649110",
+   "views": {
+    "youtube": {
+     "1g": 1440,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": 551,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": 355,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-11 17:00",
+     "nota": "yt = feed RSS; fb/tt = Metricool",
+     "youtube": 1440,
+     "facebook": 551,
+     "tiktok": 355,
+     "fb_tempo_medio_s": 10
+    }
+   ],
+   "uuid_metricool": "7023766363320174099",
+   "uuid_metricool_tiktok": "8598158263314304857",
+   "vidiq_upload_id": "f668b3c7-4950-4c9b-90da-4457a7f91a60",
+   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "14:00",
+   "slot_previsto": "08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di transito (cerchio vuoto) + trappola bici + confronto con senso vietato",
+   "titolo": "Cerchio bianco vuoto: puoi passare almeno in bici? 🚲🤔",
+   "durata": 39.6,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/LPYaFgfi9ag",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7718047837803646230",
+   "link_facebook": "https://facebook.com/reel/2407636083333112",
    "views": {
     "youtube": {
      "1g": null,
@@ -1227,20 +1404,61 @@
      "7g": null
     }
    },
-   "letture": [],
-   "uuid_metricool": "-8063279942441679114",
-   "uuid_metricool_tiktok": "3916643042286715527",
-   "vidiq_upload_id": "bf7b02e7-8f51-42ec-95de-a87d138ca94f",
-   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+   "letture": [
+    {
+     "data": "2026-12-11 17:00",
+     "youtube": 356
+    }
+   ],
+   "uuid_metricool": "8854909605958600637",
+   "nota": "08:00 e 12:00 usciti in ritardo (14:00 e 13:00) l'11/12: programmati alle 12:17 da un altro thread; post unico YouTube+Facebook+TikTok"
   },
   {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
+   "ora": "13:00",
+   "slot_previsto": "12:00",
+   "formato": "argomento",
+   "argomento": "Auto ferma prima delle strisce: superarla e vietato",
+   "titolo": "L'auto davanti si ferma prima delle strisce: la superi? 🚗🚶",
+   "durata": 28.9,
+   "ispirato_da": null,
+   "link_youtube": "https://www.youtube.com/shorts/RNK-vlkR7bw",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7718031291874053398",
+   "link_facebook": "https://facebook.com/reel/2090195175024090",
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [
+    {
+     "data": "2026-12-11 17:00",
+     "youtube": 679
+    }
+   ],
+   "uuid_metricool": "-2489905567150749871",
+   "nota": "08:00 e 12:00 usciti in ritardo (14:00 e 13:00) l'11/12: programmati alle 12:17 da un altro thread; post unico YouTube+Facebook+TikTok"
+  },
+  {
+   "data": "2026-12-11",
    "ora": "17:00",
+   "slot_previsto": "17:00",
    "formato": "manovra",
-   "argomento": "Parcheggio a S: errore troppo indietro (ruota sul cordolo) e metodo giusto",
-   "titolo": "Parcheggio a S: perché finisci sul marciapiede? 🚗❌",
-   "hook": null,
-   "durata": 43.3,
+   "argomento": "Spina di pesce: entrata in avanti e uscita in retromarcia con precedenza",
+   "titolo": "Spina di pesce: entri in un colpo solo (ed esci così) 🚗↘️",
+   "durata": 40.1,
    "ispirato_da": null,
    "link_youtube": null,
    "link_tiktok": null,
@@ -1263,10 +1481,8 @@
     }
    },
    "letture": [],
-   "uuid_metricool": "7023766363320174099",
-   "uuid_metricool_tiktok": "8598158263314304857",
-   "vidiq_upload_id": "f668b3c7-4950-4c9b-90da-4457a7f91a60",
-   "nota": "voce Chris generata la sera del 9/12 dal thread 'Rifare voce video in coda' (i giri automatici girano ancora sull'ambiente Built-in); YouTube Short + Reel Facebook in un post, TikTok a parte"
+   "uuid_metricool": "-177543609811319241",
+   "nota": "08:00 e 12:00 usciti in ritardo (14:00 e 13:00) l'11/12: programmati alle 12:17 da un altro thread; post unico YouTube+Facebook+TikTok"
   }
  ],
  "esperimenti": [
@@ -1353,10 +1569,31 @@
    "ipotesi": "tempo medio FB >= 10 s e views sopra la mediana manovre",
    "esito_il": "7 giorni dopo l'uscita",
    "esito": null
+  },
+  {
+   "video": "2026-12-12 08:00 quiz",
+   "variabile": "argomento di stagione nel quiz (cartello che si vede solo d'inverno, a dicembre)",
+   "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400) e sopra i quiz cartello su Facebook",
+   "esito_il": "2026-12-19",
+   "esito": null
+  },
+  {
+   "video": "2026-12-12 12:00 sorpasso moto",
+   "variabile": "risposta SI (sorprendente) invece del NO dei dilemmi del 10 e 11/12",
+   "ipotesi": "piu' commenti e views dei due dilemmi con risposta NO",
+   "esito_il": "2026-12-19",
+   "esito": null
+  },
+  {
+   "video": "2026-12-12 17:00 parcheggio S",
+   "variabile": "serie numerata ('errore n°2') nel titolo e nell'hook",
+   "ipotesi": "views 7g almeno pari all'errore n°1 del 10/12 (YT 1.440 a 1 g) e tempo medio FB >= 10 s",
+   "esito_il": "2026-12-19",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-08",
+  "aggiornato": "2026-12-11",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -1372,7 +1609,8 @@
    "Facebook tempo medio (Metricool 7/12): parcheggio a S 12 s, pettine 10 s, rotatoria freccia 9 s, rotatoria due corsie 8 s; quiz e consigli 5-7 s.",
    "Migliore: Rotatoria freccia YT 3.700 / FB 1.289. Peggiore: Rotatoria precedenza 126 / 14.",
    "Dal 30/11 al 7/12 nessuno Short nuovo: mancava LUMENON_API_KEY nel giro automatico. L'8/12 ripartiti (chiave data da Khadim in chat).",
-   "8/12: primo giorno su TikTok di Guidiamo: quiz cartello 468 views in ~9 h, frenata 80 in ~5 h. YouTube: frenata 935 views in ~5 h (partenza piu' veloce di tutti i nostri Shorts). Il quiz delle 08:00 NON e' uscito su YouTube: quota giornaliera di upload dell'API (progetto Metricool) superata."
+   "8/12: primo giorno su TikTok di Guidiamo: quiz cartello 468 views in ~9 h, frenata 80 in ~5 h. YouTube: frenata 935 views in ~5 h (partenza piu' veloce di tutti i nostri Shorts). Il quiz delle 08:00 NON e' uscito su YouTube: quota giornaliera di upload dell'API (progetto Metricool) superata.",
+   "11/12: Facebook esploso dal 9/12: 7 Reel su 9 tra 4.768 e 6.794 views in 1-2 g (prima 250-1.300). Record: correzione pettine 6.794 (11 s medi). YouTube 9-10/12: 1.349-3.550 in 1-2 g, pioggia 3.550 il migliore. TikTok 10/12: 355-449 (9/12 80-90). Lo Short delle 17:00 parte piano su FB a 1 g (S errore 551, uscita 8/12 261 poi 1.271): le 17:00 vanno giudicate a 3 g."
   ]
  },
  "fonti_ispirazione": {

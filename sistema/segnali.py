@@ -20,7 +20,10 @@ ELENCO = {
     'senso_unico': 'Senso unico parallelo', 'alternato_dare': 'Dare precedenza nel senso unico alternato',
     'alternato_diritto': 'Diritto di precedenza nel senso unico alternato',
     'divieto_sorpasso': 'Divieto di sorpasso', 'fine_divieto_sorpasso': 'Fine del divieto di sorpasso',
+    'catene': 'Catene per neve obbligatorie (circolazione solo con catene o pneumatici invernali)',
 }
+import os
+_DIR = os.path.dirname(os.path.abspath(__file__))
 
 def _font(size, peso=800):
     path = [p for p in sorted(glob.glob(FONT_DIR + 'Montserrat*.ttf')) if 'Italic' not in p][0]
@@ -159,6 +162,11 @@ def segnale(tipo, d=300, valore=None):
         ux, uy = math.cos(a), math.sin(a); nx, ny = -uy * bw / 2, ux * bw / 2; L = r * 1.2
         gb.polygon([(c - ux * L + nx, c - uy * L + ny), (c + ux * L + nx, c + uy * L + ny), (c + ux * L - nx, c + uy * L - ny), (c - ux * L - nx, c - uy * L - ny)], fill=NERO + (255,))
         band.putalpha(Image.fromarray(np.minimum(np.array(band.split()[3]), np.array(msk)))); im.alpha_composite(band); g = ImageDraw.Draw(im)
+    elif tipo == 'catene':                # figura ufficiale dei quiz ministeriali (banca dati, img_sign/107) dentro il bordo metallico
+        disco(r, METAL); rr = r * 0.965
+        fig = Image.open(os.path.join(_DIR, 'img_segnali', 'obbligo_catene_quiz107.png')).convert('RGBA').resize((int(2 * rr), int(2 * rr)), Image.LANCZOS)
+        msk = Image.new('L', fig.size, 0); ImageDraw.Draw(msk).ellipse([0, 0, fig.width - 1, fig.height - 1], fill=255)
+        fig.putalpha(msk); im.alpha_composite(fig, (int(c - rr), int(c - rr))); g = ImageDraw.Draw(im)
     im = _lucido(im)
     return im.resize((W // S, W // S), Image.LANCZOS)
 

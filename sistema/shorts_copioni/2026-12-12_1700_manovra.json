@@ -1,0 +1,51 @@
+{
+ "formato": "parcheggio_s_errore",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Parcheggio a S: ecco perché tocchi l'auto davanti.",
+   "titolo": "TOCCHI L'AUTO DAVANTI?",
+   "sotto": "parcheggio a S · errore n°2",
+   "min": 4.5
+  },
+  {
+   "voce": "Hai girato tutto a sinistra troppo presto, quando l'auto era ancora poco inclinata. Il muso va addosso all'auto davanti. Vediamo come si fa giusto.",
+   "titolo": "A SINISTRA TROPPO PRESTO",
+   "sotto": "auto ancora poco inclinata",
+   "min": 5.0
+  },
+  {
+   "voce": "Uno. Affiancati all'auto davanti, a circa un metro, e metti la freccia a destra.",
+   "titolo": "1 · AFFIANCATI A 1 METRO",
+   "sotto": "freccia a destra",
+   "min": 5.0
+  },
+  {
+   "voce": "Due. Retromarcia, controlla specchietti e angolo cieco, poi volante tutto a destra fino a circa quarantacinque gradi.",
+   "titolo": "2 · TUTTO A DESTRA",
+   "sotto": "fino a circa 45°",
+   "min": 6.0
+  },
+  {
+   "voce": "Tre. Ruote dritte, e indietro finché il tuo angolo anteriore destro supera l'auto davanti. Non prima.",
+   "titolo": "3 · RUOTE DRITTE",
+   "sotto": "finché superi l'auto davanti",
+   "min": 4.5
+  },
+  {
+   "voce": "Quattro. Ora tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.",
+   "titolo": "4 · TUTTO A SINISTRA",
+   "sotto": "proprio adesso, non dopo",
+   "min": 5.0
+  },
+  {
+   "voce": "Raddrizza e centrati nello spazio. Salva il video per il prossimo parcheggio.",
+   "titolo": "PARCHEGGIATO!",
+   "sotto": "salva il video",
+   "extra": 0.8
+  }
+ ],
+ "errore": "presto"
+}

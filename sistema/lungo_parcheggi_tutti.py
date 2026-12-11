@@ -222,6 +222,14 @@ def errore_s(gS, statS):
     segs = gS[2] + [f(st, -DM, 0, True), m(q3, 0.0, True), f(q3[-1], 0, DM, True), m(q4, DM, True)]
     return tronca(segs, statS, curb=0.0)
 
+def errore_s_presto(gS, statS, phi=30):
+    """parcheggio a S: volante tutto a sinistra troppo presto (a ~30 gradi invece di 45, senza il tratto dritto)
+    -> l'angolo anteriore destro va addosso al paraurti posteriore dell'auto davanti (si ferma al margine di 15 cm)"""
+    DM = P.DELTA_MAX; a = math.radians(phi); p1 = gS[2][0][0][-1]
+    q2 = P.integra(*p1[:3], -a * P.R, -1 / P.R, 120); q4 = P.integra(*q2[-1], -a * P.R, 1 / P.R, 120)
+    segs = [gS[2][0], f(p1, 0, -DM, True), m(q2, -DM, True), f(q2[-1], -DM, DM, True), m(q4, DM, True)]
+    return tronca(segs, statS)
+
 def errore_r90(statR):
     """pettine in retromarcia partendo troppo vicino alla fila: lo spigolo posteriore tocca l'auto accanto"""
     R, y0 = 4.0, 7.0; DM = math.atan(P.PASSO / R)
