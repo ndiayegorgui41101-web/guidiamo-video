@@ -432,6 +432,49 @@
    "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce; 9/12 sera: voce Chris rigenerata dal thread 'Rifare voce video in coda' (ambiente Default), 10:42, capitoli ricalcolati; programmato in Metricool per il 10/12 alle 07:00 (miniatura A)",
    "durata_s": 641.6,
    "uuid_metricool": "-2647406367704790306"
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "13:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "guidare d'inverno: neve, ghiaccio, nebbia, sgombraneve (23 domande ministeriali + 3 schede 'la regola')",
+   "file": "video/2026-12-11_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-11_0700_lungo_A.jpg",
+    "video/2026-12-11_0700_lungo_B.jpg",
+    "video/2026-12-11_0700_lungo_C.jpg"
+   ],
+   "titolo": "Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande",
+   "titoli_scartati": [
+    "Guida con la neve e la nebbia: il quiz patente 2026 d'inverno",
+    "Guidare d'inverno: neve, ghiaccio e nebbia nel quiz patente 2026"
+   ],
+   "leva_titolo": "parola chiave all'inizio + argomento stagionale + numero vero di domande",
+   "miniatura": "A - strada ghiacciata dall'alto + 'GHIACCIO: IN FOLLE?' SI/NO (domanda dell'hook)",
+   "descrizione": "Quiz patente 2026 su neve, ghiaccio e nebbia: 23 domande vere dei quiz ministeriali della patente B, vero o falso, con le regole spiegate. Gomme invernali e catene, come si frena sulla neve, perché sul ghiaccio non si va in folle, quali luci accendere con la nebbia e quanta distanza tenere dallo sgombraneve. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del ghiaccio e la sfida\n00:18 Neve: gomme, catene e frenata\n03:52 Ghiaccio: il più pericoloso\n06:08 Nebbia: vedere ed essere visti\n08:51 Sgombraneve: la distanza\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Incidenti stradali e comportamenti: strade coperte di neve, tratti ghiacciati, nebbia fitta, infossamento; Pneumatici da neve; Aderenza; Luci; Distanza di sicurezza).\n\n#quizpatente #patenteb #guidainvernale #neve #nebbia #esamepatente #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "guida con la neve",
+    "guida sul ghiaccio",
+    "guida con la nebbia",
+    "catene da neve",
+    "gomme invernali",
+    "quiz patente b",
+    "esame patente",
+    "patente b",
+    "scuola guida"
+   ],
+   "durata_s_senza_voce": 570.6,
+   "voce": true,
+   "quiz_json": "sistema/quiz_2026-12-11_0700.json",
+   "generatore": "sistema/quiz_2026-12-11_0700_build.py + lungo_quiz_cartelli.py",
+   "esperimento": "durata: ~9 minuti (23 domande) contro i 10-11 dei quiz precedenti",
+   "ispirato_da": [
+    "ricerca_concorrenti.json idee_lunghi: \"Guidare d'inverno: ghiaccio, neve, catene e gomme invernali (quiz 2026)\""
+   ],
+   "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce.; 11/12 06:30: NON pubblicato (senza voce), resta in coda per il primo slot 07:00 libero dopo la voce; 11/12 12:50: voce Chris rigenerata dal thread \"Aggiungere voce al lungo di oggi\", capitoli ricalcolati, programmato su Metricool solo YouTube 11/12 13:00 con miniatura A",
+   "durata_s": 572.6,
+   "uuid_metricool": "8565362474964700668"
   }
  ],
  "cosa_funziona": {
@@ -675,52 +718,10 @@
    "file": [
     "video/2026-12-11_0700_lungo.mp4"
    ],
-   "recuperato": null
+   "recuperato": "11/12 13:00 con voce"
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-11",
-   "ora": "07:00",
-   "formato": "Quiz / simulazione esame",
-   "argomento": "guidare d'inverno: neve, ghiaccio, nebbia, sgombraneve (23 domande ministeriali + 3 schede 'la regola')",
-   "file": "video/2026-12-11_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-11_0700_lungo_A.jpg",
-    "video/2026-12-11_0700_lungo_B.jpg",
-    "video/2026-12-11_0700_lungo_C.jpg"
-   ],
-   "titolo": "Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande",
-   "titoli_scartati": [
-    "Guida con la neve e la nebbia: il quiz patente 2026 d'inverno",
-    "Guidare d'inverno: neve, ghiaccio e nebbia nel quiz patente 2026"
-   ],
-   "leva_titolo": "parola chiave all'inizio + argomento stagionale + numero vero di domande",
-   "miniatura": "A - strada ghiacciata dall'alto + 'GHIACCIO: IN FOLLE?' SI/NO (domanda dell'hook)",
-   "descrizione": "Quiz patente 2026 su neve, ghiaccio e nebbia: 23 domande vere dei quiz ministeriali della patente B, vero o falso, con le regole spiegate. Gomme invernali e catene, come si frena sulla neve, perché sul ghiaccio non si va in folle, quali luci accendere con la nebbia e quanta distanza tenere dallo sgombraneve. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del ghiaccio e la sfida\n00:19 Neve: gomme, catene e frenata\n03:52 Ghiaccio: il più pericoloso\n06:05 Nebbia: vedere ed essere visti\n08:51 Sgombraneve: la distanza\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Incidenti stradali e comportamenti: strade coperte di neve, tratti ghiacciati, nebbia fitta, infossamento; Pneumatici da neve; Aderenza; Luci; Distanza di sicurezza).\n\n#quizpatente #patenteb #guidainvernale #neve #nebbia #esamepatente #scuolaguida #guidiamo",
-   "tags": [
-    "quiz patente 2026",
-    "guida con la neve",
-    "guida sul ghiaccio",
-    "guida con la nebbia",
-    "catene da neve",
-    "gomme invernali",
-    "quiz patente b",
-    "esame patente",
-    "patente b",
-    "scuola guida"
-   ],
-   "durata_s_senza_voce": 570.6,
-   "voce": false,
-   "quiz_json": "sistema/quiz_2026-12-11_0700.json",
-   "generatore": "sistema/quiz_2026-12-11_0700_build.py + lungo_quiz_cartelli.py",
-   "esperimento": "durata: ~9 minuti (23 domande) contro i 10-11 dei quiz precedenti",
-   "ispirato_da": [
-    "ricerca_concorrenti.json idee_lunghi: \"Guidare d'inverno: ghiaccio, neve, catene e gomme invernali (quiz 2026)\""
-   ],
-   "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce.; 11/12 06:30: NON pubblicato (senza voce), resta in coda per il primo slot 07:00 libero dopo la voce"
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",
