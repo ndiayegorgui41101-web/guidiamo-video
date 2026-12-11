@@ -665,6 +665,17 @@
     "video/2026-12-08_0700_lungo.mp4"
    ],
    "recuperato": null
+  },
+  {
+   "data": "2026-12-11",
+   "video": [
+    "07:00 quiz neve, ghiaccio, nebbia"
+   ],
+   "motivo": "manca la voce (ambiente Built-in senza LUMENON_API_KEY e senza lumenon.ai; nessun altro giro l'ha rifatto entro le 06:30): un video senza voce non si pubblica",
+   "file": [
+    "video/2026-12-11_0700_lungo.mp4"
+   ],
+   "recuperato": null
   }
  ],
  "preparati": [
@@ -707,7 +718,7 @@
    "ispirato_da": [
     "ricerca_concorrenti.json idee_lunghi: \"Guidare d'inverno: ghiaccio, neve, catene e gomme invernali (quiz 2026)\""
    ],
-   "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce."
+   "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce.; 11/12 06:30: NON pubblicato (senza voce), resta in coda per il primo slot 07:00 libero dopo la voce"
   }
  ],
  "idee_prossime": [
