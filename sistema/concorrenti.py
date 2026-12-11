@@ -46,6 +46,26 @@ def lista_flat(url, n=30):
     return ytdlp_json(['--flat-playlist', '-I', f'1:{n}', url])
 
 
+def date_approssimate(url, n=30):
+    """Con lang=it yt-dlp non sa leggere "3 giorni fa" e la data resta vuota (scoperto l'11/12):
+    seconda lettura in inglese solo per le date, id -> timestamp."""
+    try:
+        out = subprocess.run(['yt-dlp', '-j', '--no-warnings', '--flat-playlist', '--extractor-args',
+                              'youtubetab:approximate_date', '-I', f'1:{n}', url],
+                             capture_output=True, text=True, timeout=150).stdout
+    except subprocess.TimeoutExpired:
+        return {}
+    d = {}
+    for l in out.splitlines():
+        try:
+            r = json.loads(l)
+        except json.JSONDecodeError:
+            continue
+        if r.get('timestamp'):
+            d[r['id']] = r['timestamp']
+    return d
+
+
 def date_rss(channel_id):
     """Date di pubblicazione degli ultimi 15 upload (anche Shorts) dal feed RSS del canale."""
     import urllib.request, xml.etree.ElementTree as ET
@@ -56,11 +76,18 @@ def date_rss(channel_id):
     except Exception:
         return {}
     ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
+    ns['m'] = 'http://search.yahoo.com/mrss/'
     out = {}
     for e in ET.fromstring(x).findall('a:entry', ns):
         vid = e.find('yt:videoId', ns).text
         out[vid] = datetime.fromisoformat(e.find('a:published', ns).text).timestamp()
+        st = e.find('m:group/m:community/m:statistics', ns)
+        if st is not None and st.get('views'):
+            VIEWS_RSS[vid] = int(st.get('views'))
     return out
+
+
+VIEWS_RSS = {}   # dic 2026: la scheda Shorts di yt-dlp non dà più le views, il feed RSS sì (ultimi 15 upload)
 
 
 def canali_seguiti():
@@ -112,9 +139,19 @@ def analizza(c):
     rss = None
     for tipo, url in tabs:
         tutti = lista_flat(url)
+        if tipo == 'shorts' and tutti and all(v.get('view_count') is None for v in tutti):
+            if rss is None:
+                rss = date_rss(next((v.get('playlist_channel_id') or v.get('channel_id') for v in tutti
+                                     if v.get('playlist_channel_id') or v.get('channel_id')), None))
+            for v in tutti:
+                v['view_count'] = VIEWS_RSS.get(v.get('id'))
         vv = [v for v in tutti if v.get('view_count') is not None]
         if not vv:
             continue
+        if tipo == 'lunghi':
+            date = date_approssimate(url)
+            for v in vv:
+                v['timestamp'] = v.get('timestamp') or date.get(v.get('id'))
         if tipo == 'shorts':
             if rss is None:
                 rss = date_rss(next((v.get('playlist_channel_id') or v.get('channel_id') for v in tutti
