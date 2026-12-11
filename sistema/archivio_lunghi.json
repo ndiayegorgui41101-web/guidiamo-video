@@ -102,6 +102,13 @@
    "views": 921600,
    "volte_mediana": 16,
    "nota": "argomento da ricerca_concorrenti.json (idee_lunghi 9/12); risposta verificata sulle domande ministeriali divieto-sorpasso 0, 12, 13"
+  },
+  {
+   "data": "2026-12-11",
+   "per": "2026-12-12 07:00",
+   "idea": "Auto in panne o incidente: triangolo, giubbotto, quattro frecce (quiz 2026)",
+   "link": "https://www.tiktok.com/@maitreplot/video/7708853102824246560",
+   "nota": "maitreplot 4,1x, idea della ricerca concorrenti del 10/12"
   }
  ],
  "video_pubblicati": [
@@ -128,8 +135,8 @@
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
    "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 16
+    "data": "2026-12-11 15:30",
+    "views": 23
    },
    "durata_media_s": 41
   },
@@ -156,8 +163,8 @@
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
    "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 37
+    "data": "2026-12-11 15:30",
+    "views": 64
    },
    "durata_media_s": 245
   },
@@ -186,8 +193,8 @@
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
    "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 18
+    "data": "2026-12-11 15:30",
+    "views": 44
    },
    "durata_media_s": 259
   },
@@ -216,8 +223,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 14
+    "data": "2026-12-11 15:30",
+    "views": 26
    },
    "durata_media_s": 197
   },
@@ -243,8 +250,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 88
+    "data": "2026-12-11 15:30",
+    "views": 125
    },
    "durata_media_s": 86
   },
@@ -288,8 +295,8 @@
    "metricool_uuid": "8539767347384239779",
    "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 12
+    "data": "2026-12-11 15:30",
+    "views": 62
    },
    "views_1g": 12,
    "views_3g": 13,
@@ -335,8 +342,8 @@
    "metricool_uuid": "4353226226673273137",
    "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
    "views_ultima_lettura": {
-    "data": "2026-12-08 15:30",
-    "views": 19
+    "data": "2026-12-11 15:30",
+    "views": 104
    },
    "views_1g": 19,
    "views_note": " 8/12 ~1,4 g: 19 views",
@@ -382,12 +389,13 @@
    "nota": "pubblicato il 9/12 alle 07:00 con la voce (giro notturno del 9/12); capitoli ricalcolati dopo la voce (vedi Metricool)",
    "metricool_uuid": "4669137366949841245",
    "link": "https://www.youtube.com/watch?v=IkJh7qptLjo",
-   "views_1g": null,
+   "views_1g": 58,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
    "like": null,
-   "commenti": null
+   "commenti": null,
+   "views_note": "11/12 15:30 (~2,4 g): 58 views (views_1g letto in ritardo, a ~2,4 g)"
   },
   {
    "data": "2026-12-10",
@@ -431,7 +439,10 @@
    ],
    "nota": "giro del 9/12 su ambiente Built-in: niente LUMENON_API_KEY e niente lumenon.ai/youtube: video SENZA voce; capitoli da ricalcolare dopo la voce; 9/12 sera: voce Chris rigenerata dal thread 'Rifare voce video in coda' (ambiente Default), 10:42, capitoli ricalcolati; programmato in Metricool per il 10/12 alle 07:00 (miniatura A)",
    "durata_s": 641.6,
-   "uuid_metricool": "-2647406367704790306"
+   "uuid_metricool": "-2647406367704790306",
+   "link": "https://www.youtube.com/watch?v=T8ir6disWTA",
+   "views_1g": 34,
+   "views_note": "11/12 15:30 (~1,4 g): 34 views"
   },
   {
    "data": "2026-12-11",
@@ -474,11 +485,14 @@
    ],
    "nota": "formato quiz anche se ieri era quiz: l'argomento stagionale non si anima in modo affidabile come manovra (regola del giro). Senza voce (ambiente Built-in): capitoli da ricalcolare dopo la voce.; 11/12 06:30: NON pubblicato (senza voce), resta in coda per il primo slot 07:00 libero dopo la voce; 11/12 12:50: voce Chris rigenerata dal thread \"Aggiungere voce al lungo di oggi\", capitoli ricalcolati, programmato su Metricool solo YouTube 11/12 13:00 con miniatura A",
    "durata_s": 572.6,
-   "uuid_metricool": "8565362474964700668"
+   "uuid_metricool": "8565362474964700668",
+   "link": "https://www.youtube.com/watch?v=iNKVpyTBM5Y",
+   "views_note": "11/12 15:30 (~2,5 ore): 1 view",
+   "metricool_uuid": "8565362474964700668"
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-11",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -491,7 +505,8 @@
    "7/12: a 7 giorni quiz precedenza 28, limiti 11, Parcheggio a S 12 (8 g): mediana 7 g dei lunghi = 12. Tutti i parcheggi 79 a ~4 g (6,6x la mediana, ancora il migliore), Fermata e sosta 13 a ~4 g, Rotatoria 12 a ~1 g, Distanza 1 a 8 ore. Nessun formato ha 2 video a 7 g: pesi neutri. Like/commenti ancora bloccati (yt-dlp: 'Sign in to confirm you're not a bot'). Shorts 1.300-3.700.",
    "8/12: Tutti i parcheggi 88 views a ~5 g (2 like), quiz precedenza 37 (8 g), limiti 18, Parcheggio a S 16, Fermata e sosta 14 (~5 g), Rotatoria 12 (~2 g), Distanza 19 a ~1,4 g. Nessun formato con 2 video a 7 giorni: pesi neutri. Commenti/like ancora bloccati da YouTube ('not a bot'). Lungo uscita parcheggio stretto ancora senza voce (ottavo giro senza LUMENON_API_KEY): proposto per il 9/12 07:00.",
    "9/12: YouTube bloccato da questo ambiente (Built-in, nessun host permesso). Metricool (dati in ritardo di 1-2 giorni): Tutti i parcheggi 79, precedenza 27, Fermata e sosta 13, Parcheggio a S 12, limiti 11, Rotatoria 12; like: parcheggi 2, precedenza 2. NUOVO: durata media di visualizzazione per video (precedenza 203 s, limiti 109, Fermata e sosta 77, parcheggi 67, Parcheggio a S 41, Rotatoria 24). Nessun formato con 2 video a 7 g: pesi neutri.",
-   "10/12 (Metricool, ritardo 1-2 g): Tutti i parcheggi 97 (7 g), distanza 54 (~3 g, il quiz che parte meglio di tutti), precedenza 42, limiti 24, Parcheggio a S 20, fermata e sosta 16 (7 g), rotatoria 13. Durata media: limiti 259 s, precedenza 245, fermata e sosta 197, parcheggi 86, distanza 45, S 41, rotatoria 22. Pesi formati calcolati per la prima volta: quiz 1,38, manovre 2,0."
+   "10/12 (Metricool, ritardo 1-2 g): Tutti i parcheggi 97 (7 g), distanza 54 (~3 g, il quiz che parte meglio di tutti), precedenza 42, limiti 24, Parcheggio a S 20, fermata e sosta 16 (7 g), rotatoria 13. Durata media: limiti 259 s, precedenza 245, fermata e sosta 197, parcheggi 86, distanza 45, S 41, rotatoria 22. Pesi formati calcolati per la prima volta: quiz 1,38, manovre 2,0.",
+   "11/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 125 (~8 g), Distanza 104 (~4,4 g: il quiz che cresce di piu', titolo-domanda), Segnali di precedenza 64, Rotatoria 62 (~4,8 g: si e' ripresa, era 13 a 2 g), Uscita parcheggio stretto 58 (~2,4 g), Limiti 44, Sorpasso 34 (~1,4 g), Fermata e sosta 26, Parcheggio a S 23, quiz neve 1 (uscito oggi alle 13). Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati (nessun nuovo video a 7 g). Metricool fermo ai dati del 10/12. Commenti/like ancora bloccati ('not a bot')."
   ],
   "pesi_formati": {
    "Quiz / simulazione esame": 1.38,
@@ -604,6 +619,18 @@
    "ipotesi": "un quiz piu' corto viene guardato per una quota maggiore: durata media / durata totale sopra quella dei quiz da 10-11 minuti, views 7 g non sotto la mediana dei quiz",
    "esito": null,
    "esito_il": "2026-12-18"
+  },
+  {
+   "video": "2026-12-12 07:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "leva del titolo",
+   "base": "parola chiave + argomento ('Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande')",
+   "prova": "situazione in seconda persona: 'Auto in panne fuori città: cosa fai? Quiz patente 2026'",
+   "ipotesi": "una situazione che fa paura e chiede allo spettatore cosa farebbe porta piu' click di un titolo-argomento: views 7 g sopra la mediana dei quiz",
+   "esito": null,
+   "views_7g": null,
+   "esito_il": "2026-12-19",
+   "nota": "diverso dall'esperimento del 7/12 (curiosita' su un numero)"
   }
  ],
  "richieste_khadim": [
@@ -721,7 +748,48 @@
    "recuperato": "11/12 13:00 con voce"
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-12",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "auto in panne o incidente: quattro frecce, auto fuori strada, triangolo (50 m / 100 m / corsia), giubbotto, autostrada, dopo un incidente (29 domande ministeriali + 5 schede con scene dall'alto)",
+   "file": "video/2026-12-12_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-12_0700_lungo_A.jpg",
+    "video/2026-12-12_0700_lungo_B.jpg",
+    "video/2026-12-12_0700_lungo_C.jpg"
+   ],
+   "titolo": "Auto in panne fuori città: cosa fai? Quiz patente 2026",
+   "titoli_scartati": [
+    "Auto in panne: dove metti il triangolo? Quiz patente 2026",
+    "Triangolo, giubbotto e quattro frecce: quiz patente 2026"
+   ],
+   "leva_titolo": "situazione in seconda persona ('cosa fai?') + parola chiave all'inizio (esperimento)",
+   "miniatura": "A - strada dall'alto, auto ferma con le quattro frecce, triangolo dietro, freccia '?' + 'A QUANTI METRI?' (domanda dell'hook)",
+   "descrizione": "Auto in panne fuori città: cosa fai? Quiz patente 2026 con 29 domande vere dei quiz ministeriali della patente B, vero o falso, e le scene viste dall'alto. Quattro frecce, dove si mette il triangolo (almeno 50 metri dietro l'auto, visibile da 100 metri), quando serve il giubbotto ad alta visibilità, cosa non fare in autostrada e cosa fare dopo un incidente. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del triangolo e la sfida\n00:24 Quattro frecce e auto fuori strada\n03:03 Il triangolo: dove e quando\n06:42 Il giubbotto ad alta visibilità\n08:32 In autostrada\n09:51 Dopo un incidente\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Segnale mobile triangolare, Posizione del triangolo, Giubbotto ad alta visibilità, Ingombro per avaria, Caduta del carico, Automobilista fermo in autostrada, Pedoni in autostrada, Simbolo quattro frecce, Sosta di emergenza, Obblighi dopo un incidente).\n\n#quizpatente #patenteb #autoinpanne #triangolo #esamepatente #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "auto in panne",
+    "triangolo auto",
+    "segnale mobile di pericolo",
+    "giubbotto alta visibilità",
+    "quattro frecce",
+    "quiz patente b",
+    "esame patente",
+    "patente b",
+    "scuola guida"
+   ],
+   "voce": true,
+   "quiz_json": "sistema/quiz_2026-12-12_0700.json",
+   "generatore": "sistema/quiz_2026-12-12_0700_build.py + lungo_quiz_cartelli.py (figura 'panne')",
+   "esperimento": "leva del titolo: situazione in seconda persona",
+   "ispirato_da": [
+    "ricerca_concorrenti.json idee_lunghi: 'Auto in panne o incidente: triangolo, giubbotto, quattro frecce' (maitreplot 4,1x, https://www.tiktok.com/@maitreplot/video/7708853102824246560)"
+   ],
+   "nota": "il quiz neve (preparato per l'11/12) e' uscito l'11/12 alle 13:00 con la voce (altro thread): per il 12/12 serve un video nuovo. Formato: quiz anche se ieri era quiz, ma con 5 scene dall'alto nuove; l'argomento non si anima in modo affidabile come manovra."
+  }
+ ],
  "idee_prossime": [
   {
    "data": "2026-12-04",

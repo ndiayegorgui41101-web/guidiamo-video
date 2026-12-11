@@ -198,16 +198,17 @@ def auto_sprite(col, sterzo=0.0, retro=False, freno=False, freccia=False, scala=
         d.rounded_rectangle(sorted_box(X(-LUN / 2 + 0.02), Y(sgn * 0.52), X(-LUN / 2 + 0.14), Y(sgn * 0.82)), int(0.04 * s), fill=luce)
         if retro:
             d.rounded_rectangle(sorted_box(X(-LUN / 2 + 0.02), Y(sgn * 0.30), X(-LUN / 2 + 0.12), Y(sgn * 0.46)), int(0.03 * s), fill=(255, 255, 255))
-    lato = -1 if freccia == 'sx' else 1          # freccia=True o 'dx': destra; 'sx': sinistra
+    lati = (-1, 1) if freccia == 'entrambe' else ((-1,) if freccia == 'sx' else (1,))   # True o 'dx': destra; 'sx': sinistra; 'entrambe': quattro frecce
     if freccia:   # destra = +y in coordinate auto quando il muso e' a destra (lato basso dello schermo)
         for xm in (LUN / 2 - 0.1, -LUN / 2 + 0.1):
-            d.ellipse([X(xm) - 0.14 * s, Y(lato * 0.80) - 0.14 * s, X(xm) + 0.14 * s, Y(lato * 0.80) + 0.14 * s], fill=(255, 160, 20))
+            for lato in lati: d.ellipse([X(xm) - 0.14 * s, Y(lato * 0.80) - 0.14 * s, X(xm) + 0.14 * s, Y(lato * 0.80) + 0.14 * s], fill=(255, 160, 20))
     im = im.resize((w // scala, h // scala), Image.LANCZOS)
     if freccia or retro:   # alone luminoso
         glow = Image.new('RGBA', im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
         sc = PPM; mxx = 40; Xs = lambda m: mxx + (m + LUN / 2) * sc; Ys = lambda m: mxx + (m + LAR / 2) * sc
         if freccia:
-            for xm in (LUN / 2 - 0.1, -LUN / 2 + 0.1): g.ellipse([Xs(xm) - 24, Ys(lato * 0.8) - 24, Xs(xm) + 24, Ys(lato * 0.8) + 24], fill=(255, 150, 20, 150))
+            for xm in (LUN / 2 - 0.1, -LUN / 2 + 0.1):
+                for lato in lati: g.ellipse([Xs(xm) - 24, Ys(lato * 0.8) - 24, Xs(xm) + 24, Ys(lato * 0.8) + 24], fill=(255, 150, 20, 150))
         if retro:
             g.ellipse([Xs(-LUN / 2) - 40, Ys(0) - 70, Xs(-LUN / 2) + 30, Ys(0) + 70], fill=(255, 255, 235, 35))
         glow = glow.filter(ImageFilter.GaussianBlur(10)); im = Image.alpha_composite(glow, im)

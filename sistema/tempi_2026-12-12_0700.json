@@ -1,0 +1,29 @@
+{
+ "durata": 721.9,
+ "capitoli": [
+  {
+   "t": 0,
+   "titolo": "La domanda del triangolo e la sfida"
+  },
+  {
+   "t": 24.7,
+   "titolo": "Quattro frecce e auto fuori strada"
+  },
+  {
+   "t": 183.1,
+   "titolo": "Il triangolo: dove e quando"
+  },
+  {
+   "t": 402.7,
+   "titolo": "Il giubbotto ad alta visibilità"
+  },
+  {
+   "t": 512.7,
+   "titolo": "In autostrada"
+  },
+  {
+   "t": 591.9,
+   "titolo": "Dopo un incidente"
+  }
+ ]
+}

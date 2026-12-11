@@ -516,7 +516,50 @@ def inverno_C():   # sfida d'esame su strada innevata
     testo_box(img, (TW / 2, 210), 'CE LA FAI?', 96, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo_piccolo(img); return img
 
-GRUPPI = {'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- auto in panne: quattro frecce, triangolo, giubbotto (12/12) ----------
+def _auto_frecce(img, col, cx, cy, scala=1.0):
+    ppm, P.PPM = P.PPM, 70.0; sp = P.auto_sprite(col, freccia='entrambe'); P.PPM = ppm
+    sp = sp.resize((int(sp.width * scala), int(sp.height * scala)), Image.LANCZOS)
+    a = np.array(sp.split()[3]); om = Image.fromarray((a * 0.55).astype(np.uint8)).filter(ImageFilter.GaussianBlur(9))
+    nero = Image.new('RGBA', sp.size, (0, 0, 0, 255)); nero.putalpha(om)
+    img.alpha_composite(nero, (int(cx - sp.width / 2 + 10), int(cy - sp.height / 2 + 14))); img.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+
+def _triangolo(img, cx, cy, r):         # segnale mobile di pericolo: bordo rosso, centro vuoto
+    d = ImageDraw.Draw(img)
+    pts = lambda rr, dy=0: [(cx, cy - rr + dy), (cx + rr * 0.87, cy + rr * 0.5 + dy), (cx - rr * 0.87, cy + rr * 0.5 + dy)]
+    d.polygon(pts(r + 14, 10), fill=(0, 0, 0)); d.polygon(pts(r + 10), fill=BIANCO); d.polygon(pts(r), fill=ROSSO); d.polygon(pts(r * 0.5), fill=BIANCO)
+
+def _strada2(img, y0, y1):              # doppio senso: mezzeria tratteggiata, auto ferma nella corsia di destra (in basso)
+    _strada(img, y0, y1); d = ImageDraw.Draw(img); ym = (y0 + y1) / 2
+    for x in range(10, TW, 110): d.rectangle([x, ym - 5, x + 60, ym + 5], fill=(240, 240, 235))
+    return ym
+
+def panne_A():   # la domanda dell'hook: a quanti metri metti il triangolo? (triangolo dietro, auto ferma con le quattro frecce)
+    img = sfondo_blu(); ym = _strada2(img, 230, 680); yc = (ym + 680) / 2 + 4
+    _auto_frecce(img, P.ROSSO, 1030, yc, 1.1); _triangolo(img, 190, yc - 6, 72)
+    _freccia_h(img, 280, 820, yc - 4); testo_box(img, (550, yc - 50), '?', 80, anchor='mt')
+    etichetta(img, 'A QUANTI METRI?', 104, y=40); logo_piccolo(img); return img
+
+def panne_B():   # i tre oggetti: quattro frecce, triangolo, giubbotto
+    img = sfondo_blu(); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([110, 260, 430, 580], 56, fill=(30, 32, 36), outline=(110, 114, 120), width=8)
+    for rr, w in ((120, 22), (52, 18)):
+        cy = 440; pts = [(270, cy - rr), (270 + rr * 0.87, cy + rr * 0.5), (270 - rr * 0.87, cy + rr * 0.5)]
+        d.line(pts + [pts[0]], fill=(235, 40, 45), width=w, joint='curve')
+    _triangolo(img, 640, 440, 150)
+    d.rounded_rectangle([880, 270, 1170, 590], 40, fill=(214, 255, 40), outline=SCURO, width=6)
+    d.polygon([(970, 270), (1025, 340), (1080, 270)], fill=BLU_SC)
+    for yy in (430, 500): d.rectangle([880, yy, 1170, yy + 26], fill=(205, 205, 205))
+    etichetta(img, 'AUTO IN PANNE', 110, y=60); logo_piccolo(img); return img
+
+def panne_C():   # sfida d'esame sulla scena
+    img = sfondo_blu(); ym = _strada2(img, 380, 690); yc = (ym + 690) / 2 + 10
+    _auto_frecce(img, P.ROSSO, 900, yc, 0.92); _triangolo(img, 330, yc - 4, 52)
+    testo_box(img, (TW / 2, 50), 'MAX 3 ERRORI', 110, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 210), 'CE LA FAI?', 96, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo_piccolo(img); return img
+
+GRUPPI = {'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

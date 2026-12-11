@@ -1,0 +1,522 @@
+{
+ "titolo": "QUIZ PATENTE 2026",
+ "sottotitolo": "Auto in panne: 29 domande",
+ "capitolo_intro": "La domanda del triangolo e la sfida",
+ "segnali_intro": [],
+ "etichetta_spiega": "COSA FARE",
+ "intro": "Sei fuori città, di notte, e l'auto si ferma. Il triangolo: a quanti metri lo metti? Dieci, cinquanta o cento? Alla fine di questo video lo saprai, insieme a tutto quello che chiede il quiz: quattro frecce, triangolo, giubbotto, autostrada e incidente. Ventinove domande dei quiz ministeriali. Come all'esame, puoi sbagliarne al massimo tre. Conta i tuoi errori.",
+ "outro": "Ricapitoliamo. Quattro frecce, e auto fuori dalla carreggiata se puoi. Giubbotto addosso prima di scendere. Triangolo dietro l'auto, ad almeno cinquanta metri, sulla sua corsia, visibile da cento metri. In autostrada niente passaggi e niente retromarcia. Quanti errori hai fatto? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "SI FERMA L'AUTO: QUATTRO FRECCE",
+   "spiega": "Accendi le quattro frecce. Se puoi, porta l'auto fuori dalla carreggiata. Se non puoi, mettila sul margine destro.",
+   "voce_q": "Primo passo, appena l'auto si ferma: accendi le quattro frecce. Poi, se puoi, porti l'auto fuori dalla carreggiata. Se non ci riesci, la metti sul margine destro. Vediamo le domande.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "panne",
+    "variante": "fuori",
+    "etichetta": "FUORI DALLA CARREGGIATA"
+   },
+   "capitolo": "Quattro frecce e auto fuori strada"
+  },
+  {
+   "segnale": null,
+   "testo": "Il simbolo raffigurato indica il comando per azionare la segnalazione luminosa di pericolo",
+   "voce_q": "Domanda uno. Vero o falso? Il simbolo raffigurato indica il comando per azionare la segnalazione luminosa di pericolo.",
+   "giusta": true,
+   "nome": "QUATTRO FRECCE",
+   "spiega": "È il comando delle quattro frecce.",
+   "voce_r": "Vero. Due triangoli uno dentro l'altro: è il comando delle quattro frecce, la segnalazione luminosa di pericolo.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/simbolo-quattro-frecce/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "simbolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il simbolo raffigurato indica il comando che aziona il segnale mobile di pericolo",
+   "voce_q": "Domanda due. Vero o falso? Questo simbolo indica il comando che aziona il segnale mobile di pericolo.",
+   "giusta": false,
+   "nome": "NON È IL TRIANGOLO",
+   "spiega": "Il triangolo lo metti tu, a mano.",
+   "voce_r": "Falso. Il pulsante accende le quattro frecce. Il segnale mobile, cioè il triangolo, non si aziona da nessun comando: lo metti tu sulla strada.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/simbolo-quattro-frecce/4",
+   "figura": {
+    "tipo": "panne",
+    "variante": "simbolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il simbolo raffigurato indica un dispositivo che si accende automaticamente ad ogni incidente",
+   "voce_q": "Domanda tre. Vero o falso? Le quattro frecce si accendono da sole a ogni incidente.",
+   "giusta": false,
+   "nome": "NON SI ACCENDONO DA SOLE",
+   "spiega": "Le accendi tu.",
+   "voce_r": "Falso. Non si accendono da sole a ogni incidente. Il pulsante lo premi tu.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/simbolo-quattro-frecce/6",
+   "figura": {
+    "tipo": "panne",
+    "variante": "simbolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "La sosta di emergenza è l'interruzione della marcia nel caso in cui il veicolo è inutilizzabile per avaria",
+   "voce_q": "Domanda quattro. Vero o falso? La sosta di emergenza è l'interruzione della marcia quando il veicolo è inutilizzabile per un guasto.",
+   "giusta": true,
+   "nome": "SOSTA DI EMERGENZA",
+   "spiega": "Auto ferma per un guasto.",
+   "voce_r": "Vero. Quando l'auto non può ripartire per un guasto, è una sosta di emergenza.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/sosta-emergenza/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "fuori"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di ingombro della carreggiata per avaria del veicolo, il conducente deve spingere il veicolo stesso fuori della carreggiata o, se ciò non è possibile, collocarlo sul margine destro della carreggiata",
+   "voce_q": "Domanda cinque. Vero o falso? Se l'auto si guasta e ingombra la carreggiata, il conducente deve spingerla fuori dalla carreggiata o, se non è possibile, metterla sul margine destro.",
+   "giusta": true,
+   "nome": "FUORI, O SUL MARGINE DESTRO",
+   "spiega": "Così liberi la strada.",
+   "voce_r": "Vero. Prima fuori dalla carreggiata. Se proprio non si può, sul margine destro.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/ingombro-avaria/1",
+   "figura": {
+    "tipo": "panne",
+    "variante": "fuori"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "In caso di ingombro della carreggiata per avaria del veicolo, il conducente non è tenuto a spostarlo, in attesa dei soccorsi, se il traffico è scarso",
+   "voce_q": "Domanda sei. Vero o falso? Se l'auto si guasta e ingombra la carreggiata, non sei tenuto a spostarla se il traffico è scarso.",
+   "giusta": false,
+   "nome": "VA SPOSTATA SEMPRE",
+   "spiega": "Anche con poco traffico.",
+   "voce_r": "Falso. Anche se passano poche auto, devi liberare la strada appena possibile.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/ingombro-avaria/4",
+   "figura": {
+    "tipo": "panne",
+    "variante": "fuori"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strada extraurbana, nel caso di ingombro della carreggiata per caduta accidentale del carico, il conducente deve presegnalare l'ostacolo mediante il segnale di veicolo fermo (triangolo)",
+   "voce_q": "Domanda sette. Vero o falso? Su strada extraurbana, se ti cade il carico sulla carreggiata, devi presegnalarlo con il triangolo.",
+   "giusta": true,
+   "nome": "CARICO CADUTO: TRIANGOLO",
+   "spiega": "Anche un carico caduto va segnalato.",
+   "voce_r": "Vero. Fuori città, anche un carico caduto sulla strada si segnala con il triangolo. E se puoi, lo togli.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/ingombro-carreggiata-caduta-carico/1",
+   "figura": {
+    "tipo": "panne",
+    "variante": "carico"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "IL TRIANGOLO: DOVE E QUANDO",
+   "spiega": "Fuori dei centri abitati. Dietro l'auto, ad almeno 50 metri, sulla sua corsia. Visibile da almeno 100 metri.",
+   "voce_q": "Ora il triangolo. Serve fuori dei centri abitati. Va dietro l'auto, ad almeno cinquanta metri, sulla stessa corsia dell'auto ferma. E chi arriva deve vederlo da almeno cento metri.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   },
+   "capitolo": "Il triangolo: dove e quando"
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo fa parte dell'equipaggiamento obbligatorio degli autoveicoli",
+   "voce_q": "Domanda otto. Vero o falso? Il triangolo fa parte dell'equipaggiamento obbligatorio delle auto.",
+   "giusta": true,
+   "nome": "OBBLIGATORIO A BORDO",
+   "spiega": "Deve sempre esserci.",
+   "voce_r": "Vero. Il triangolo deve sempre essere in macchina: fa parte dell'equipaggiamento obbligatorio.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/4",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo deve essere posto dietro al veicolo o all'ostacolo da segnalare, ad almeno 50 metri",
+   "voce_q": "Domanda nove. Vero o falso? Il triangolo va messo dietro al veicolo da segnalare, ad almeno 50 metri.",
+   "giusta": true,
+   "nome": "ALMENO 50 METRI",
+   "spiega": "Dietro, non davanti.",
+   "voce_r": "Vero. Il triangolo va dietro l'auto ferma, ad almeno cinquanta metri.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/5",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo deve essere posto sulla carreggiata in modo che sia visibile ad una distanza di almeno 50 metri dai veicoli sopraggiungenti",
+   "voce_q": "Domanda dieci. Vero o falso? Il triangolo deve essere visibile ad almeno 50 metri dai veicoli che arrivano.",
+   "giusta": false,
+   "nome": "VISIBILE DA 100 METRI",
+   "spiega": "50 è la distanza dall'auto, 100 la visibilità.",
+   "voce_r": "Falso. Cinquanta metri è la distanza dall'auto. Chi arriva lo deve vedere da almeno cento metri. Non confondere i due numeri.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/14",
+   "figura": {
+    "tipo": "panne",
+    "variante": "visibile"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo deve essere posto sulla carreggiata in modo che sia visibile ad una distanza di almeno 100 metri dai veicoli sopraggiungenti",
+   "voce_q": "Domanda undici. Vero o falso? Il triangolo va messo sulla carreggiata in modo che sia visibile ad almeno 100 metri dai veicoli che arrivano.",
+   "giusta": true,
+   "nome": "100 METRI",
+   "spiega": "Chi arriva deve avere il tempo di rallentare.",
+   "voce_r": "Vero. Chi arriva deve vedere il triangolo da almeno cento metri, così ha il tempo di rallentare.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/7",
+   "figura": {
+    "tipo": "panne",
+    "variante": "visibile"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo deve essere posto sulla corsia occupata dal veicolo fermo o dal carico caduto",
+   "voce_q": "Domanda dodici. Vero o falso? Il triangolo va messo sulla corsia occupata dal veicolo fermo.",
+   "giusta": true,
+   "nome": "SULLA SUA CORSIA",
+   "spiega": "Proprio dove c'è l'ostacolo.",
+   "voce_r": "Vero. Il triangolo va sulla corsia dove c'è l'auto ferma, o il carico caduto.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/posizione-triangolo/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Nel caso di carreggiata a più corsie, il segnale mobile triangolare di pericolo deve essere posto sulla corsia immediatamente a sinistra del veicolo fermo o del carico caduto",
+   "voce_q": "Domanda tredici. Vero o falso? Se la carreggiata ha più corsie, il triangolo va messo sulla corsia a sinistra del veicolo fermo.",
+   "giusta": false,
+   "nome": "NON SULLA CORSIA ACCANTO",
+   "spiega": "Va sulla corsia dell'auto ferma.",
+   "voce_r": "Falso. Anche con più corsie, il triangolo va sulla corsia dell'auto ferma, non su quella accanto.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/posizione-triangolo/2",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il segnale mobile triangolare di pericolo deve essere posto sulla carreggiata ad almeno un metro dal bordo esterno di essa",
+   "voce_q": "Domanda quattordici. Vero o falso? Il triangolo va messo sulla carreggiata ad almeno un metro dal bordo esterno.",
+   "giusta": true,
+   "nome": "UN METRO DAL BORDO",
+   "spiega": "Così si vede e resta sulla strada.",
+   "voce_r": "Vero. Va messo sulla carreggiata, ad almeno un metro dal bordo esterno.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/posizione-triangolo/1",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Fuori dei centri abitati, è obbligatorio anche di giorno presegnalare un veicolo fermo sulla carreggiata mediante il segnale triangolare di pericolo quando non può essere visto nettamente a 100 metri di distanza",
+   "voce_q": "Domanda quindici. Vero o falso? Fuori dei centri abitati, anche di giorno, il triangolo è obbligatorio se l'auto ferma non si vede bene a 100 metri.",
+   "giusta": true,
+   "nome": "ANCHE DI GIORNO",
+   "spiega": "Conta se si vede, non l'ora.",
+   "voce_r": "Vero. Anche di giorno: se l'auto ferma non si vede bene a cento metri, per esempio dopo una curva, il triangolo è obbligatorio.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/2",
+   "figura": {
+    "tipo": "panne",
+    "variante": "visibile"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Fuori dei centri abitati, di notte, quando mancano o sono insufficienti le luci posteriori di posizione o di emergenza, è consigliabile presegnalare il veicolo fermo sulla carreggiata, con il segnale triangolare mobile di pericolo",
+   "voce_q": "Domanda sedici. Vero o falso? Fuori dei centri abitati, di notte, senza le luci posteriori, è solo consigliabile presegnalare l'auto ferma con il triangolo.",
+   "giusta": false,
+   "nome": "OBBLIGATORIO, NON CONSIGLIATO",
+   "spiega": "Di notte, senza luci dietro, è un obbligo.",
+   "voce_r": "Falso. Non è un consiglio: di notte, fuori città, se mancano le luci posteriori il triangolo è obbligatorio.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/8",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Di notte, quando mancano o sono insufficienti le luci posteriori di posizione o di emergenza, è obbligatorio presegnalare il veicolo fermo con il segnale triangolare mobile di pericolo anche nei centri abitati",
+   "voce_q": "Domanda diciassette. Vero o falso? Di notte, senza le luci posteriori, il triangolo è obbligatorio anche nei centri abitati.",
+   "giusta": false,
+   "nome": "IN CITTÀ NO",
+   "spiega": "L'obbligo è fuori dei centri abitati.",
+   "voce_r": "Falso. Questo obbligo vale fuori dei centri abitati, non in città.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/segnale-mobile-triangolare/11",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "GIUBBOTTO PRIMA DI SCENDERE",
+   "spiega": "Per mettere il triangolo scendi con il giubbotto o le bretelle ad alta visibilità, di tipo approvato. Anche in corsia di emergenza e in piazzola.",
+   "voce_q": "Ma prima di scendere a mettere il triangolo, c'è una cosa da fare. Indossi il giubbotto, o le bretelle, ad alta visibilità, di tipo approvato. Anche se sei in corsia di emergenza o in una piazzola.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "panne",
+    "variante": "giubbotto"
+   },
+   "capitolo": "Il giubbotto ad alta visibilità"
+  },
+  {
+   "segnale": null,
+   "testo": "Durante le operazioni di presegnalazione con il segnale mobile di pericolo il conducente deve rendersi visibile indossando il giubbotto o le bretelle retroriflettenti ad alta visibilità",
+   "voce_q": "Domanda diciotto. Vero o falso? Mentre metti il triangolo, devi indossare il giubbotto o le bretelle ad alta visibilità.",
+   "giusta": true,
+   "nome": "GIUBBOTTO ADDOSSO",
+   "spiega": "Ti devono vedere.",
+   "voce_r": "Vero. Mentre metti il triangolo devi farti vedere: giubbotto o bretelle ad alta visibilità.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/giubbotto-alta-visibilita/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "giubbotto"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Durante le operazioni di presegnalazione con il segnale mobile di pericolo il conducente non deve indossare il giubbotto ad alta visibilità se si trova sulle corsie di emergenza o sulle piazzole di sosta",
+   "voce_q": "Domanda diciannove. Vero o falso? Se sei in corsia di emergenza o in una piazzola, mentre metti il triangolo non devi indossare il giubbotto.",
+   "giusta": false,
+   "nome": "ANCHE IN CORSIA DI EMERGENZA",
+   "spiega": "Il giubbotto serve anche lì.",
+   "voce_r": "Falso. Lo indossi anche in corsia di emergenza e nelle piazzole di sosta.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/giubbotto-alta-visibilita/5",
+   "figura": {
+    "tipo": "panne",
+    "variante": "emergenza"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Durante le operazioni di presegnalazione con il segnale mobile di pericolo è facoltativo l'uso del giubbotto o delle bretelle retroriflettenti ad alta visibilità",
+   "voce_q": "Domanda venti. Vero o falso? Mentre metti il triangolo, il giubbotto è facoltativo.",
+   "giusta": false,
+   "nome": "NON È FACOLTATIVO",
+   "spiega": "È obbligatorio.",
+   "voce_r": "Falso. Non è facoltativo: è vietato scendere a mettere il triangolo senza il giubbotto.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/giubbotto-alta-visibilita/4",
+   "figura": {
+    "tipo": "panne",
+    "variante": "giubbotto"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il giubbotto o le bretelle retroriflettenti ad alta visibilità possono sostituire, in ogni caso, il triangolo mobile di pericolo",
+   "voce_q": "Domanda ventuno. Vero o falso? Il giubbotto ad alta visibilità può sostituire in ogni caso il triangolo.",
+   "giusta": false,
+   "nome": "NON SOSTITUISCE IL TRIANGOLO",
+   "spiega": "Servono tutti e due.",
+   "voce_r": "Falso. Il giubbotto non sostituisce il triangolo. Il giubbotto fa vedere te, il triangolo fa vedere l'auto ferma.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/giubbotto-retroriflettente/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "giubbotto"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il giubbotto o le bretelle retroriflettenti ad alta visibilità possono essere solo di colore giallo",
+   "voce_q": "Domanda ventidue. Vero o falso? Il giubbotto ad alta visibilità può essere solo di colore giallo.",
+   "giusta": false,
+   "nome": "NON SOLO GIALLO",
+   "spiega": "Conta che sia di tipo approvato.",
+   "voce_r": "Falso. Non deve essere per forza giallo. Deve essere di tipo approvato.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/giubbotto-retroriflettente/1",
+   "figura": {
+    "tipo": "panne",
+    "variante": "giubbotto"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "IN AUTOSTRADA",
+   "spiega": "A piedi solo per raggiungere le colonnine di soccorso. Niente passaggi a chi è in panne. Il traino lo fanno solo i mezzi di soccorso autorizzati.",
+   "voce_q": "E in autostrada? Lungo la corsia di emergenza, a piedi, puoi camminare solo per raggiungere i punti di richiesta di soccorso. Non si danno passaggi a chi è fermo in panne. E il traino lo fanno solo i mezzi di soccorso autorizzati.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "panne",
+    "variante": "emergenza"
+   },
+   "capitolo": "In autostrada"
+  },
+  {
+   "segnale": null,
+   "testo": "In autostrada è vietato dare un passaggio ad un automobilista fermo per avaria del veicolo sulla corsia di emergenza",
+   "voce_q": "Domanda ventitré. Vero o falso? In autostrada è vietato dare un passaggio a un automobilista fermo per un guasto sulla corsia di emergenza.",
+   "giusta": true,
+   "nome": "NIENTE PASSAGGI",
+   "spiega": "Fermarsi lì è pericoloso.",
+   "voce_r": "Vero. In autostrada non dai un passaggio a chi è fermo in corsia di emergenza.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/automobilista-fermo-autostrada/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "autostrada"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Qualora il conducente veda un automobilista fermo per avaria del veicolo in autostrada, se lo ha superato può retrocedere con prudenza per soccorrerlo",
+   "voce_q": "Domanda ventiquattro. Vero o falso? In autostrada, se hai superato un automobilista fermo per un guasto, puoi fare retromarcia con prudenza per soccorrerlo.",
+   "giusta": false,
+   "nome": "MAI RETROMARCIA",
+   "spiega": "In autostrada è vietata.",
+   "voce_r": "Falso. In autostrada la retromarcia non si fa, nemmeno per aiutare qualcuno.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/automobilista-fermo-autostrada/3",
+   "figura": {
+    "tipo": "panne",
+    "variante": "autostrada"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Lungo le corsie di emergenza delle autostrade i pedoni possono transitare solo per raggiungere i punti per le richieste di soccorso",
+   "voce_q": "Domanda venticinque. Vero o falso? Lungo le corsie di emergenza delle autostrade i pedoni possono camminare solo per raggiungere i punti di richiesta di soccorso.",
+   "giusta": true,
+   "nome": "A PIEDI SOLO PER IL SOCCORSO",
+   "spiega": "Per chiedere aiuto, e basta.",
+   "voce_r": "Vero. A piedi in corsia di emergenza solo per raggiungere i punti di richiesta di soccorso.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/traino-veicoli-avaria/2",
+   "figura": {
+    "tipo": "panne",
+    "variante": "emergenza"
+   }
+  },
+  {
+   "tipo": "spiega",
+   "segnale": null,
+   "nome": "DOPO UN INCIDENTE",
+   "spiega": "Fermati e aiuta i feriti. Dai le tue generalità, la patente, la targa e l'assicurazione. Non cambiare le tracce se servono a ricostruire l'incidente.",
+   "voce_q": "Ultima situazione: un incidente. Ti fermi e aiuti i feriti. Dai le tue generalità, la patente, la targa e l'assicurazione a chi ha avuto danni. E non cambi le tracce, se servono a ricostruire cosa è successo.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "figura": {
+    "tipo": "panne",
+    "variante": "incidente"
+   },
+   "capitolo": "Dopo un incidente"
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente coinvolto in un incidente stradale ha l'obbligo di fermarsi e di prestare assistenza agli eventuali feriti",
+   "voce_q": "Domanda ventisei. Vero o falso? Il conducente coinvolto in un incidente ha l'obbligo di fermarsi e di prestare assistenza agli eventuali feriti.",
+   "giusta": true,
+   "nome": "FERMATI E AIUTA",
+   "spiega": "È un obbligo.",
+   "voce_r": "Vero. Se sei coinvolto in un incidente, devi fermarti e aiutare chi è ferito.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/obblighi-dopo-incidente-stradale/0",
+   "figura": {
+    "tipo": "panne",
+    "variante": "incidente"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Il conducente coinvolto in un incidente stradale deve evitare che vengano modificate le tracce, se occorre ricostruire la dinamica dell'incidente",
+   "voce_q": "Domanda ventisette. Vero o falso? Il conducente coinvolto in un incidente stradale deve evitare che vengano modificate le tracce, se occorre ricostruire la dinamica dell'incidente.",
+   "giusta": true,
+   "nome": "NON TOCCARE LE TRACCE",
+   "spiega": "Servono per capire cosa è successo.",
+   "voce_r": "Vero. Le tracce servono a ricostruire l'incidente: non vanno cambiate.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/obblighi-dopo-incidente-stradale/2",
+   "figura": {
+    "tipo": "panne",
+    "variante": "incidente"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Dopo un incidente stradale è obbligatorio apporre il segnale mobile di pericolo sul lunotto posteriore del veicolo, prima di andar via",
+   "voce_q": "Domanda ventotto. Vero o falso? Dopo un incidente è obbligatorio mettere il triangolo sul lunotto posteriore prima di andare via.",
+   "giusta": false,
+   "nome": "NON SUL LUNOTTO",
+   "spiega": "Il triangolo va sulla strada.",
+   "voce_r": "Falso. Il triangolo non va sul lunotto. Si mette sulla strada, dietro l'auto, ad almeno cinquanta metri.",
+   "confronto": null,
+   "fonte": "incidenti-stradali-comportamenti/obblighi-dopo-incidente-stradale/4",
+   "figura": {
+    "tipo": "panne",
+    "variante": "triangolo"
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "Su strada extraurbana, se dopo un incidente le auto danneggiate non si possono spostare, il conducente o i passeggeri devono presegnalare la zona con il triangolo.",
+   "voce_q": "Domanda ventinove. Vero o falso? Su strada extraurbana, se dopo un incidente le auto danneggiate non si possono spostare, il conducente o i passeggeri devono presegnalare la zona con il triangolo.",
+   "giusta": true,
+   "nome": "TRIANGOLO ANCHE QUI",
+   "spiega": "Chi arriva deve sapere.",
+   "voce_r": "Vero. Fuori città, se le auto dell'incidente restano sulla strada, la zona si presegnala con il triangolo. Lo può fare il conducente o un passeggero.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/ingombro-avaria/3",
+   "figura": {
+    "tipo": "panne",
+    "variante": "incidente"
+   }
+  }
+ ]
+}

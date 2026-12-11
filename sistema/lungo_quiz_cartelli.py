@@ -225,6 +225,65 @@ def figura(fg):
         if lab:
             tw = d.textlength(lab, font=F_SM)
             d.rounded_rectangle([450 - tw / 2 - 24, 450, 450 + tw / 2 + 24, 520], 20, fill=GIALLO); d.text((450, 485), lab, font=F_SM, fill=SCURO, anchor='mm')
+    elif tipo == 'panne':                    # auto in panne dall'alto: quattro frecce, triangolo, giubbotto (guida a destra: la nostra corsia e' quella in basso, verso destra)
+        var = fg.get('variante', 'triangolo')
+        def auto_p(col, cx, cy, frecce=False, gira=False):
+            ppm, LP.PPM = LP.PPM, 70.0; sp = LP.auto_sprite(col, freccia='entrambe' if frecce else False); LP.PPM = ppm
+            sp = sp.resize((int(sp.width * 0.70), int(sp.height * 0.70)), Image.LANCZOS)
+            if gira: sp = sp.rotate(180)
+            im.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+        def triangolo(cx, cy, r=34):            # segnale mobile di pericolo: bordo rosso, centro vuoto (icona, non in scala)
+            pts = lambda rr: [(cx, cy - rr), (cx + rr * 0.87, cy + rr * 0.5), (cx - rr * 0.87, cy + rr * 0.5)]
+            d.polygon(pts(r + 6), fill=(255, 255, 255, 255)); d.polygon(pts(r), fill=(220, 30, 40, 255)); d.polygon(pts(r * 0.45), fill=(255, 255, 255, 255))
+        def persona(cx, cy):                     # persona vista dall'alto con il giubbotto giallo ad alta visibilita'
+            d.rounded_rectangle([cx - 36, cy - 24, cx + 36, cy + 24], 16, fill=(214, 255, 40, 255), outline=(40, 40, 40, 255), width=3)
+            for xx in (cx - 18, cx + 11): d.rectangle([xx, cy - 24, xx + 7, cy + 24], fill=(205, 205, 205, 255))
+            d.ellipse([cx - 15, cy - 15, cx + 15, cy + 15], fill=(120, 80, 50, 255))
+        def quota(x0, x1, y, testo):
+            freccia(x0, x1, y + 22, BIANCO)
+            d.text(((x0 + x1) / 2, y - 22), testo, font=F_SM, fill=BIANCO, anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
+        if var == 'simbolo':                     # comando delle quattro frecce: due triangoli rossi uno dentro l'altro (figura del quiz)
+            d.rounded_rectangle([270, 90, 630, 450], 60, fill=(30, 32, 36, 255), outline=(90, 94, 100, 255), width=6)
+            for rr, w in ((140, 20), (62, 16)):
+                cy = 290; pts = [(450, cy - rr), (450 + rr * 0.87, cy + rr * 0.5), (450 - rr * 0.87, cy + rr * 0.5)]
+                d.line(pts + [pts[0]], fill=(235, 40, 45, 255), width=w, joint='curve')
+        elif var in ('emergenza', 'autostrada'):  # autostrada a senso unico: 2 corsie + corsia di emergenza in basso
+            y0, y1 = 110, 470; ye = 400
+            d.rounded_rectangle([10, y0, Wf - 10, y1], 26, fill=(62, 65, 70, 245))
+            d.rectangle([10, y0 + 10, Wf - 10, y0 + 16], fill=(235, 235, 230)); d.rectangle([10, ye - 4, Wf - 10, ye + 4], fill=(235, 235, 230))
+            for x in range(30, Wf - 30, 90): d.rectangle([x, (y0 + ye) / 2 - 4, x + 50, (y0 + ye) / 2 + 4], fill=(240, 240, 235))
+            d.text((Wf / 2, y0 - 46), '→ AUTOSTRADA →', font=F_XS, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+            d.text((Wf - 30, y1 + 30), 'CORSIA DI EMERGENZA ↑', font=F_XS, fill=BIANCO, anchor='rm', stroke_width=4, stroke_fill=(0, 0, 0))
+            auto_p(LP.ROSSO, 420, (ye + y1) / 2, frecce=True)
+            if var == 'emergenza': triangolo(90, (ye + y1) / 2 - 2, 26); persona(220, (ye + y1) / 2)
+            else: auto_p((238, 238, 232), 720, ((y0 + ye) / 2 + ye) / 2)            # chi passa non si ferma: tira dritto nella sua corsia
+        else:                                    # strada extraurbana a doppio senso
+            y0, y1 = (50, 400) if var == 'fuori' else (110, 490); ym = (y0 + y1) / 2; ys, yg = (y0 + ym) / 2, (ym + y1) / 2
+            d.rounded_rectangle([10, y0, Wf - 10, y1], 26, fill=(62, 65, 70, 245))
+            for yb in (y0 + 10, y1 - 16): d.rectangle([10, yb, Wf - 10, yb + 6], fill=(235, 235, 230))
+            for x in range(30, Wf - 30, 90): d.rectangle([x, ym - 4, x + 50, ym + 4], fill=(240, 240, 235))
+            ya = yg + 22                         # auto ferma sul margine destro della sua corsia (dentro la carreggiata)
+            if var == 'fuori':                   # auto portata fuori dalla carreggiata, sull'erba a destra
+                d.rectangle([10, y1 - 4, Wf - 10, y1 + 80], fill=(96, 140, 70, 255)); d.rectangle([10, y1 - 16, Wf - 10, y1 - 10], fill=(235, 235, 230))
+                auto_p(LP.ROSSO, 640, y1 + 46, frecce=True)
+            elif var == 'carico':                # carico caduto sulla corsia, triangolo dietro
+                d.rounded_rectangle([600, yg - 36, 690, yg + 36], 8, fill=(150, 100, 50, 255), outline=(90, 60, 30, 255), width=5)
+                d.line([600, yg - 36, 690, yg + 36], fill=(90, 60, 30, 255), width=4); d.line([600, yg + 36, 690, yg - 36], fill=(90, 60, 30, 255), width=4)
+                triangolo(230, yg); quota(268, 590, 60, 'ALMENO 50 m')
+            elif var == 'incidente':             # tamponamento: due auto ferme con le quattro frecce
+                auto_p((238, 238, 232), 700, ya, frecce=True); auto_p(LP.ROSSO, 455, ya, frecce=True)
+                badge(578, ys, '!', ROSSO_UI, BIANCO); triangolo(140, yg)
+            else:                                # 'triangolo' / 'visibile' / 'giubbotto': triangolo dietro l'auto, nella sua corsia
+                auto_p(LP.ROSSO, 700, ya, frecce=True)
+                if var == 'visibile':
+                    triangolo(450, yg); auto_p((238, 238, 232), 120, yg); quota(250, 440, 60, '100 m')
+                else:
+                    triangolo(230, yg); quota(240, 575, 60, 'ALMENO 50 m')
+                    if var == 'giubbotto': persona(330, ya + 8)
+        lab = fg.get('etichetta')
+        if lab:
+            tw = d.textlength(lab, font=F_SM); yl = 563
+            d.rounded_rectangle([450 - tw / 2 - 24, yl - 35, 450 + tw / 2 + 24, yl + 35], 20, fill=GIALLO); d.text((450, yl), lab, font=F_SM, fill=SCURO, anchor='mm')
     elif tipo == 'arresto':
         d.text((450, 60), fg.get('etichetta', 'SPAZIO DI ARRESTO'), font=F_SM, fill=BIANCO, anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
         x0, x1 = 40, 860; xm = x0 + (x1 - x0) * 0.34
