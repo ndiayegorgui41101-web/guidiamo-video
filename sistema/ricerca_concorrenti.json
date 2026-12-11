@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-11",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -1443,6 +1443,39 @@
    "da_verificare": "quiz ministeriali su ingombro dei veicoli lunghi in curva e angolo cieco dei mezzi pesanti; nessun numero inventato sugli ingombri",
    "stato": "nuova",
    "trovata": "2026-12-10 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Incroci del quiz: 20 figure, in che ordine passano? (numerati 1-2-3, dall'alto)",
+   "formato": "Quiz animato dall'alto",
+   "ispirato_da": [
+    "https://www.tiktok.com/@cyberciro/video/7706545647494712608"
+   ],
+   "perche_funziona": "cyberciro 38x con gli incroci del quiz numerati: l'argomento che si sbaglia di piu' all'esame, perfetto per la nostra vista dall'alto.",
+   "da_verificare": "solo figure e risposte ufficiali della banca dati quiz ministeriali (precedenza negli incroci); CdS art. 145",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Revisione dell'auto 2026: quando scade, cosa controllano, cosa rischi se salti",
+   "formato": "Codice della strada / multe",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZaRnvbhK4Kk"
+   ],
+   "perche_funziona": "pagaremenotasse 2,7x (34.000) con la revisione: tema dei patentati, non solo degli allievi; noi non l'abbiamo mai toccato.",
+   "da_verificare": "CdS art. 80 e pagine MIT/Portale dell'Automobilista; importi delle sanzioni solo dal testo vigente",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Patente, libretto, assicurazione: cosa devi avere a bordo nel 2026 (e cosa no)",
+   "formato": "Codice della strada / spiegato",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=iK5IsEn9wQs"
+   ],
+   "perche_funziona": "pagaremenotasse 2,8x (35.000) sui documenti digitali: dubbio pratico molto cercato.",
+   "da_verificare": "CdS art. 180 e fonti MIT/IT-Wallet sulla patente digitale; niente 'novita'' non in Gazzetta Ufficiale",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
   }
  ],
  "idee_shorts": [
@@ -1615,6 +1648,62 @@
    "da_verificare": "CdS art. 79 e quiz ministeriali: battistrada minimo 1,6 mm per le autovetture",
    "stato": "nuova",
    "trovata": "2026-12-10 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Revisione scaduta: puoi ancora circolare?",
+   "formato": "quiz SI/NO (25 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZaRnvbhK4Kk"
+   ],
+   "perche_funziona": "pagaremenotasse 2,7x",
+   "da_verificare": "CdS art. 80",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Patente dimenticata a casa: cosa rischi?",
+   "formato": "argomento (25-30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=iK5IsEn9wQs"
+   ],
+   "perche_funziona": "pagaremenotasse 2,8x sui documenti",
+   "da_verificare": "CdS art. 180 (documenti di circolazione e di guida)",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Allo STOP rallenti ma non ti fermi: all'esame sei bocciato?",
+   "formato": "bocciato_errore_preciso (scritta BOCCIATO dal primo secondo)",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/rYBopc2v0aA"
+   ],
+   "perche_funziona": "DrivingSchoolTV 8,7x (161.000) 'questo ti boccia subito'; formula 'errore preciso' gia' in ipotesi",
+   "da_verificare": "CdS art. 145 c. 5 e segnale STOP (obbligo di fermarsi); quiz ministeriali 'fermarsi e dare precedenza'; errori d'esame solo da fonti MIT",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "Le 4 frecce: quando si possono accendere (e quando no)",
+   "formato": "quiz vero/falso",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7713975651270757671"
+   ],
+   "perche_funziona": "le luci vanno forte (macchinaspiegata 9,6x, sottoilcofano 266.600)",
+   "da_verificare": "quiz ministeriali sulla segnalazione luminosa di pericolo; CdS art. 153",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
+  },
+  {
+   "titolo_lavoro": "I segnali di precedenza in una filastrocca da 30 secondi",
+   "formato": "canzone/filastrocca da salvare",
+   "ispirato_da": [
+    "https://www.tiktok.com/@cyberciro/video/7706545647494712608",
+    "https://www.tiktok.com/@cyberciro/video/7710623960022437153"
+   ],
+   "perche_funziona": "cyberciro 17x e 3,7x con le regole 'in una canzone': si salva e si riascolta",
+   "da_verificare": "solo i segnali di precedenza e i significati dei quiz ministeriali",
+   "stato": "nuova",
+   "trovata": "2026-12-11 (dati 8/12)"
   }
  ],
  "esclusi": [
@@ -1635,6 +1724,11 @@
    "data": "2026-12-10",
    "esito": "parziale",
    "nota": "Secondo giorno con YouTube e TikTok bloccati dalla rete (proxy 403); vidIQ 2 crediti fino al 22/12. Niente outlier nuovi; idee dagli outlier dell'8/12 non ancora sfruttati."
+  },
+  {
+   "data": "2026-12-11",
+   "esito": "parziale",
+   "nota": "Terzo giorno con YouTube e TikTok bloccati (proxy 403, ambiente Built-in). Idee dagli outlier dell'8/12 non ancora sfruttati (pagaremenotasse, cyberciro, DrivingSchoolTV)."
   }
  ]
 }

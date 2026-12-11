@@ -147,3 +147,4 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - 28/11/2026: prima versione (generatori parcheggio a S e quiz, libreria 21 segnali, miniature, ricerca idee con pesi, controllo titoli).
 - [9/12] Ricerca concorrenti NON aggiornata: da questo ambiente YouTube e TikTok sono bloccati dalla rete (proxy 403) e vidIQ ha 2 crediti. Gli outlier in ricerca_concorrenti.json restano quelli dell'8/12 (ancora validi negli ultimi 30 giorni); le idee del 9/12 vengono da quei dati.
 - [10/12] Secondo giorno senza ricerca nuova: YouTube e TikTok ancora bloccati dalla rete dell'ambiente. Idee del 10/12 dagli outlier dell'8/12.
+- [11/12] Terzo giorno senza ricerca nuova (YouTube/TikTok bloccati). Idee del 11/12 dagli outlier dell'8/12.
