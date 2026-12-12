@@ -106,6 +106,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [4/12] Gli esperimenti del "4/12" sono usciti il 3/12 alle 20:00 e 21:00: esito il 10/12.
 (un esperimento per video: una sola variabile cambiata rispetto alla scelta "di base"; esito a 7 giorni rispetto alla mediana dei nostri video dello stesso formato)
 
+- 12/12 (lunghi): le manovre partono meglio dei quiz anche a 3 g: Uscita parcheggio stretto 103 a 3 g contro Distanza 54 e Fermata e sosta 12 (quiz). Con Tutti i parcheggi (97 a 7 g) sono 2 manovre su 2 recenti sopra tutti i quiz: [ipotesi - 12/12] nei lunghi le manovre animate dall'alto rendono 2x i quiz; con un terzo caso diventa confermata (prossima manovra). Il prossimo lungo NUOVO (14/12) dovrebbe essere una manovra o un formato animato.
+- [regola di processo - 12/12] Se un lungo pronto non esce (programmazione bloccata o voce mancante), il giro del giorno dopo lo usa per lo slot successivo invece di prepararne un altro: niente video sprecati e ~13.000 crediti risparmiati.
+
 ## SHORTS (3 al giorno: 08:00, 12:00, 17:00) - dati e regole
 - 11/12 17:00 (Metricool + feed RSS): FACEBOOK ESPLOSO dal 9/12: 7 Reel su 9 tra 4.768 e 6.794 views a 1-2 g (prima 250-1.300). Record: correzione pettine 9/12 6.794 (11 s medi), pioggia 5.859, quiz divieto di sosta 10/12 5.556 (10 s). YouTube 1-3 g: uscita parcheggio 8/12 3.452, pioggia 3.550, frenata 2.591, 10/12 1.440-1.990. TikTok 10/12 355-449 (9/12 80-90). Gli Shorts 08:00 e 12:00 dell'11/12 sono usciti alle 14:00 e 13:00 (programmati tardi da un altro thread).
 - [ipotesi - 11/12] Lo Short delle 17:00 parte piano su Facebook a 1 g (S errore 551; uscita 8/12 261 -> 1.271 a 3 g): giudicare le 17:00 solo a 3 e 7 g, non a 1 g.
