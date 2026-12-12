@@ -1483,6 +1483,105 @@
    "letture": [],
    "uuid_metricool": "-177543609811319241",
    "nota": "08:00 e 12:00 usciti in ritardo (14:00 e 13:00) l'11/12: programmati alle 12:17 da un altro thread; post unico YouTube+Facebook+TikTok"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Cartello catene per neve obbligatorie + trappola catene non omologate",
+   "titolo": "Ruota con le catene: cosa ti obbliga a fare questo cartello? ❄️🤔",
+   "durata": 40.7,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "04dd4a17-96db-45ff-8bf5-c57ac7de4234",
+   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Divieto di sorpasso con una moto davanti: SI (non con la linea continua)",
+   "titolo": "Divieto di sorpasso e una moto davanti: la puoi superare? 🏍️🤔",
+   "durata": 32.2,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "efd9cab5-be36-4a56-94e5-c5f48afb4dbf",
+   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n°2: tutto a sinistra troppo presto -> muso sull'auto davanti, poi i 4 passi",
+   "titolo": "Parcheggio a S: perché tocchi l'auto davanti? (errore n°2) 🚗❌",
+   "durata": 45.9,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-6483526462357090801",
+   "vidiq_upload_id": "5ae53c11-2e2b-409f-953a-973a6f9af370",
+   "nota": "programmato in Metricool il 12/12 07:16 (YouTube+Facebook+TikTok in un post)"
   }
  ],
  "esperimenti": [
