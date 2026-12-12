@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11",
+ "aggiornato": "2026-12-12",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -112,9 +112,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 37000.0,
-    "shorts": 1901
+    "shorts": 1902
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -130,7 +130,7 @@
    "mediana_views": {
     "lunghi": 16500.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -146,7 +146,7 @@
    "mediana_views": {
     "lunghi": 94500.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -160,10 +160,10 @@
    "stile": "avvocato, notizie CdS/multe (molti temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 13000.0,
-    "shorts": 19694
+    "lunghi": 14000.0,
+    "shorts": 17225
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -177,10 +177,10 @@
    "stile": "reale, consigli esame",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 1450.0,
-    "shorts": 21916.5
+    "lunghi": 1500.0,
+    "shorts": 22067.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -194,10 +194,10 @@
    "stile": "reale, autoscuola",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 708.0,
-    "shorts": 9294.5
+    "lunghi": 709.0,
+    "shorts": 9317.5
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -211,26 +211,9 @@
    "stile": "quiz a schede",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 1550.0
+    "lunghi": 1600.0
    },
-   "mediana_aggiornata": "2026-12-11",
-   "nota": ""
-  },
-  {
-   "piattaforma": "youtube",
-   "link": "https://www.youtube.com/@PortalePatente",
-   "handle": "@PortalePatente",
-   "lingua": "it",
-   "indicato_da_khadim": false,
-   "priorita": "normale",
-   "tipo": "lunghi+shorts",
-   "stile": "consigli teoria, parlato",
-   "iscritti": null,
-   "mediana_views": {
-    "lunghi": 708.0,
-    "shorts": 1433
-   },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -246,7 +229,7 @@
    "mediana_views": {
     "lunghi": 29500.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -262,7 +245,7 @@
    "mediana_views": {
     "lunghi": 72000
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -277,9 +260,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 76000.0,
-    "shorts": 17020
+    "shorts": 17038
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -293,9 +276,9 @@
    "stile": "reale, istruttore",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 46000.0
+    "lunghi": 46500.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -310,9 +293,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 68500.0,
-    "shorts": 3273
+    "shorts": 3274
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -329,7 +312,7 @@
     "lunghi": 7800.0,
     "shorts": 1384
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -345,7 +328,7 @@
    "mediana_views": {
     "lunghi": 7150.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -360,9 +343,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 22000.0,
-    "shorts": 4104.0
+    "shorts": 4111.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -379,7 +362,7 @@
     "lunghi": 15000.0,
     "shorts": 13114
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -395,7 +378,7 @@
    "mediana_views": {
     "lunghi": 3300.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -410,9 +393,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 13500.0,
-    "shorts": 2486.0
+    "shorts": 2500.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -426,10 +409,10 @@
    "stile": "reale, istruttore UK",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 35500.0,
-    "shorts": 1535015.5
+    "lunghi": 36000.0,
+    "shorts": 1537973.5
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -443,10 +426,10 @@
    "stile": "reale, Canada",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 3850.0,
-    "shorts": 1926.5
+    "lunghi": 3900.0,
+    "shorts": 1934.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": ""
   },
   {
@@ -461,27 +444,10 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 2900.0,
-    "shorts": 199
+    "shorts": 200
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: compare in 64 risultati di ricerca IT (quiz patente): e' il concorrente diretto piu' visibile in ricerca sui quiz a 30 domande"
-  },
-  {
-   "piattaforma": "youtube",
-   "link": "https://www.youtube.com/@pitstoppatentebquiz",
-   "handle": "@pitstoppatentebquiz",
-   "lingua": "it",
-   "indicato_da_khadim": false,
-   "priorita": "normale",
-   "tipo": "lunghi+shorts",
-   "stile": "quiz patente quotidiano numerato (n.404), focus per argomento",
-   "iscritti": null,
-   "mediana_views": {
-    "lunghi": 174.0,
-    "shorts": 45.5
-   },
-   "mediana_aggiornata": "2026-12-11",
-   "nota": "trovato 8/12: quiz quotidiano numerato con \"focus\" per argomento (precedenze e incroci), stessa idea dei nostri quiz"
   },
   {
    "piattaforma": "youtube",
@@ -495,9 +461,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 2150.0,
-    "shorts": 3149.0
+    "shorts": 3149.5
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: video lunghi sulle rotatorie (destra/sinistra) in italiano"
   },
   {
@@ -511,10 +477,10 @@
    "stile": "serie \"PATENTE FACILE\" a slide (spie, sorpasso); canale misto",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 274.0,
-    "shorts": 1014.0
+    "lunghi": 283.0,
+    "shorts": 999.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: \"SPIE E SIMBOLI - PATENTE FACILE\" 16.000 views = 67x la mediana del canale (17 min)"
   },
   {
@@ -528,9 +494,9 @@
    "stile": "notizie CdS/multe con titoli MAIUSCOLI allarmistici (anche temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 13000.0
+    "lunghi": 15000.0
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: notizie CdS/multe, \"nuovo Codice e Telepass\" 86.000 = 6,9x"
   },
   {
@@ -545,9 +511,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 30500.0,
-    "shorts": 15191
+    "shorts": 15326
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: mediana 30.000 sui lunghi, \"12 regole sul parcheggio che infrangi senza saperlo\""
   },
   {
@@ -562,9 +528,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 24000.0,
-    "shorts": 14979
+    "shorts": 14460.5
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: Short \"This would fail your driving test instantly\" 161.000 = 8,7x"
   },
   {
@@ -579,9 +545,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 59500.0,
-    "shorts": 65266
+    "shorts": 70219
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: Shorts POV con mediana 69.500"
   },
   {
@@ -595,10 +561,10 @@
    "stile": "animazione/infografica, app di quiz",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 8100.0,
-    "shorts": 2528.5
+    "lunghi": 8150.0,
+    "shorts": 2462
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 8/12: quiz/infografiche animate"
   },
   {
@@ -612,26 +578,11 @@
    "stile": "reale, istruttore in auto (Perth, Australia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 2950.0
+    "lunghi": 2950.0,
+    "shorts": 5102
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 11/12: \"7 abitudini di guida difensiva\" 199.000 = 67x. Regole australiane: prendere solo la formula."
-  },
-  {
-   "piattaforma": "youtube",
-   "link": "https://www.youtube.com/@quiz.patentee",
-   "handle": "@quiz.patentee",
-   "lingua": "it",
-   "indicato_da_khadim": false,
-   "priorita": "normale",
-   "tipo": "lunghi",
-   "stile": "quiz patente B animati, schede vero/falso",
-   "iscritti": null,
-   "mediana_views": {
-    "lunghi": 452.5
-   },
-   "mediana_aggiornata": "2026-12-11",
-   "nota": "trovato 11/12: concorrente diretto piccolo (incroci quiz spiegati, schede 30 domande). Da tenere d'occhio per i titoli."
   },
   {
    "piattaforma": "youtube",
@@ -644,13 +595,108 @@
    "stile": "istruttore che parla in camera, esame pratico",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 840.5
+    "lunghi": 840.5,
+    "shorts": 1470.5
    },
-   "mediana_aggiornata": "2026-12-11",
+   "mediana_aggiornata": "2026-12-12",
    "nota": "trovato 11/12: temi esame pratico (perche' si boccia, regolazioni all'esame): domande vere degli allievi."
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@DrivingTheoryTest2026UKgb",
+   "handle": "@DrivingTheoryTest2026UKgb",
+   "lingua": "en",
+   "tipo": "lunghi",
+   "stile": "maxi-quiz di teoria a schermo (domanda + 4 risposte + spiegazione), voce sintetica, 30-60 min",
+   "nota": "Trovato 12/12 (11 risultati su 'driving quiz'/'driving theory test 2026', max 485.000). Tutti i titoli con lo stesso schema: 'Il test di teoria più difficile 2026 | domande più frequenti | promosso al primo colpo'. Formula da cui prendere per i quiz lunghi.",
+   "mediana_views": {
+    "lunghi": 11500.0
+   },
+   "mediana_aggiornata": "2026-12-12",
+   "iscritti": null,
+   "trovato": "2026-12-12"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@DriversEdDirect",
+   "handle": "@DriversEdDirect",
+   "lingua": "en",
+   "tipo": "lunghi+shorts",
+   "stile": "istruttrice in auto reale (Shorts 'Al volante con Liz'), lunghi di ripasso domande 'prima di dormire'",
+   "nota": "Trovato 12/12. Short 'perché non ho svoltato a destra con il rosso' 10.500 = 6,8x. Lunghi 'Le domande più difficili prima di dormire / ripasso serale' (formula nuova).",
+   "mediana_views": {
+    "lunghi": 1900.0,
+    "shorts": 1553
+   },
+   "mediana_aggiornata": "2026-12-12",
+   "iscritti": null,
+   "trovato": "2026-12-12"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@patenteitaliana",
+   "handle": "@patenteitaliana",
+   "lingua": "it",
+   "tipo": "lunghi",
+   "stile": "lezioni per capitolo del manuale patente B (capitolo 1-25), lavagna/slide",
+   "nota": "Trovato 12/12: mediana 4.450 sui lunghi, serie 'CAPITOLO N' che segue il programma ministeriale. Concorrente diretto sui lunghi di teoria.",
+   "mediana_views": {
+    "lunghi": 4450.0
+   },
+   "mediana_aggiornata": "2026-12-12",
+   "iscritti": null,
+   "trovato": "2026-12-12"
   }
  ],
  "outlier": [
+  {
+   "data_trovato": "2026-12-12",
+   "data_pubblicato": "2026-12-07",
+   "piattaforma": "youtube",
+   "canale": "DrivingSchoolTV",
+   "titolo": "Can A Drift Champion Pass A Driving Test With ZERO Lessons?",
+   "link": "https://www.youtube.com/watch?v=nK43bGvuWD8",
+   "views": 62000,
+   "mediana": 24000.0,
+   "punteggio": 2.58,
+   "durata": 1616,
+   "commenti": null,
+   "formato": "sfida_esame",
+   "formula": "Sfida con personaggio insolito ('un campione di drift supera l'esame senza lezioni?'), 27 min di simulazione con verdetto finale. Non replicabile da noi (serve persona reale), ma conferma che il verdetto dell'esame tiene fino alla fine.",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-12",
+   "data_pubblicato": "2026-12-07",
+   "piattaforma": "youtube",
+   "canale": "pagaremenotasse",
+   "titolo": "REVISIONE AUTO, AL VIA LE NUOVE REGOLE EUROPEE: SUPERARE I TEST SARÀ SEMPRE PIÙ DIFFICILE E COSTOSO",
+   "link": "https://www.youtube.com/watch?v=4UUv6q6ih2o",
+   "views": 46000,
+   "mediana": 15000.0,
+   "punteggio": 3.07,
+   "durata": 472,
+   "commenti": null,
+   "formato": "soldi_novita",
+   "formula": "'REVISIONE AUTO, AL VIA LE NUOVE REGOLE EUROPEE': novità + 'sarà più difficile e costoso', 8 min. Quarto outlier del canale in 30 giorni sullo stesso schema (bollo, tasse, telepass, revisione).",
+   "usato_da_noi": false
+  },
+  {
+   "data_trovato": "2026-12-12",
+   "data_pubblicato": "2026-12-04",
+   "piattaforma": "youtube",
+   "canale": "pagaremenotasse",
+   "titolo": "FINO A 400€ L'ANNO? GUIDARE POTREBBE DIVENTARE UN LUSSO: L'EUROPA DICHIARA GUERRA ALLE AUTO TERMICHE",
+   "link": "https://www.youtube.com/watch?v=25YmCBDbks0",
+   "views": 56000,
+   "mediana": 15000.0,
+   "punteggio": 3.73,
+   "durata": 402,
+   "commenti": null,
+   "formato": "soldi_novita",
+   "formula": "Titolo tutto maiuscolo con cifra in euro + minaccia ('FINO A 400€ L'ANNO? GUIDARE POTREBBE DIVENTARE UN LUSSO'), 6-7 min, una persona che spiega una notizia UE. Paura per il portafoglio = click anche da chi ha la patente da anni.",
+   "usato_da_noi": false
+  },
   {
    "data_trovato": "2026-12-11",
    "data_pubblicato": "2026-11-12 (circa)",
@@ -1587,10 +1633,44 @@
   },
   {
    "nome": "Soldi e novita' auto (bollo, revisione, tasse)",
-   "descrizione": "Cifra in euro nel titolo + paura di pagare: pagaremenotasse fa 3-10x con 6 video in 30 giorni. Per noi solo cose gia' in vigore e con fonte (Gazzetta, MIT, ACI/Regioni), mai proposte.",
+   "descrizione": "Cifra in euro nel titolo + paura di pagare: pagaremenotasse fa 3-10x con 6 video in 30 giorni. Per noi solo cose gia' in vigore e con fonte (Gazzetta, MIT, ACI/Regioni), mai proposte. | 12/12: pagaremenotasse ha 4 outlier in 30 giorni con questo schema (bollo 7,5x, tasse auto 8,8x, 400 euro 3,7x, revisione 3,1x): tema in crescita.",
    "esempi": [
     "https://www.youtube.com/watch?v=Yl-c0p7rzlk",
-    "https://www.youtube.com/watch?v=cbz48_1Dju8"
+    "https://www.youtube.com/watch?v=cbz48_1Dju8",
+    "https://www.youtube.com/watch?v=25YmCBDbks0",
+    "https://www.youtube.com/watch?v=4UUv6q6ih2o"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Le domande più difficili/frequenti del 2026",
+   "descrizione": "Lungo di quiz con titolo 'le domande più difficili / più sbagliate / più frequenti 2026 | promosso al primo colpo'. Schermo: domanda, risposte, pausa, risposta giusta con spiegazione breve. Stesso schema in 4 canali diversi.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=-gp01Vhd4PY",
+    "https://www.youtube.com/@DrivingTheoryTest2026UKgb",
+    "https://www.youtube.com/@DriversEdDirect",
+    "https://www.youtube.com/@DriveMasteryAcademy"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Serie numerata di quiz (Scheda/Test/Episodio N)",
+   "descrizione": "Stesso formato ogni volta con il numero nel titolo ('Test 7', 'Episodio 13', 'EP11', 'scheda 21'): chi finisce il n°1 cerca il n°2, playlist che si guarda da sola.",
+   "esempi": [
+    "https://www.youtube.com/@TheQuizOcean",
+    "https://www.youtube.com/@AMABPatente",
+    "https://www.youtube.com/watch?v=ogluufR8Hto"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null
+  },
+  {
+   "nome": "Ripasso prima di dormire",
+   "descrizione": "Lungo con voce calma e ritmo lento, 'le domande difficili prima di dormire / ripasso serale': si guarda a letto, tempo di visione alto. Visto in 1 canale (2 video recenti): da tenere d'occhio.",
+   "esempi": [
+    "https://www.youtube.com/@DriversEdDirect"
    ],
    "stato": "da provare",
    "risultato_nostro": null
@@ -1687,7 +1767,7 @@
    ],
    "perche_funziona": "maitreplot 4,1x con 3 domande sul triangolo: situazione che spaventa e che nessuno ha mai provato; noi non l'abbiamo mai fatta.",
    "da_verificare": "CdS art. 162 (triangolo, distanze) e obbligo del giubbotto retroriflettente; quiz ministeriali 'pannello/triangolo'",
-   "stato": "nuova",
+   "stato": "usata 2026-12-12 (lungo 'Auto in panne fuori città: cosa fai? Quiz patente 2026')",
    "trovata": "2026-12-10 (dati 8/12)"
   },
   {
@@ -1779,6 +1859,43 @@
    "da_verificare": "prove richieste all'esame pratico italiano (manovre, guida nel traffico) da fonte MIT; niente promesse di promozione",
    "stato": "nuova",
    "trovata": "2026-12-11"
+  },
+  {
+   "titolo_lavoro": "30 domande trabocchetto del quiz patente B 2026 (Vero o Falso?)",
+   "formato": "quiz / domande più difficili",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=-gp01Vhd4PY",
+    "https://www.youtube.com/@DrivingTheoryTest2026UKgb"
+   ],
+   "perche_funziona": "TheoryTest2026UKRevision 8.300 = 8,9x; DrivingTheoryTest2026UKgb fa mediana 11.500 con SOLO questo titolo. In Italia nessuno dei canali seguiti lo fa con domande miste: noi i quiz li abbiamo solo per argomento.",
+   "da_verificare": "solo domande vere del listato ministeriale MIT patente B; non dire 'le più sbagliate' senza una statistica ufficiale (usare 'trabocchetto')",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "Scheda d'esame n°1: 30 domande miste come all'esame vero (ce la fai con massimo 3 errori?)",
+   "formato": "quiz / serie numerata",
+   "ispirato_da": [
+    "https://www.youtube.com/@TheQuizOcean",
+    "https://www.youtube.com/@AMABPatente",
+    "https://www.youtube.com/watch?v=ogluufR8Hto"
+   ],
+   "perche_funziona": "Serie numerata in 3 canali (TheQuizOcean 'Test 7', AMABPatente 'Episodio 13' e 'scheda 21', sgpatente 'EP11' 2,4x): il n°1 porta al n°2. Diventa un appuntamento fisso (es. ogni sabato) senza nuovi disegni.",
+   "da_verificare": "formato dell'esame di teoria B (30 domande Vero/Falso, 20 minuti, massimo 3 errori) sul Portale dell'Automobilista/MIT; domande dal listato ufficiale",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "Ripasso serale: tutti i segnali di pericolo del quiz, con calma (12 minuti)",
+   "formato": "ripasso lento / segnali",
+   "ispirato_da": [
+    "https://www.youtube.com/@DriversEdDirect",
+    "https://www.youtube.com/watch?v=wAE4oAu0yqg"
+   ],
+   "perche_funziona": "'Tutti i 200 segnali' di trafficsignsfordrivingtest 9.600 = 10x; DriversEdDirect pubblica 'domande difficili prima di dormire' due volte di fila. Noi non abbiamo ancora un video solo sui triangoli di pericolo.",
+   "da_verificare": "Regolamento CdS art. 84-94 (segnali di pericolo, figure II.1 e seguenti) e figure ufficiali dei quiz; niente segnali stranieri",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
   }
  ],
  "idee_shorts": [
@@ -2062,6 +2179,64 @@
    "da_verificare": "CdS art. 162 (triangolo, giubbotto); limiti neopatentati art. 117; niente prodotti o marche",
    "stato": "nuova",
    "trovata": "2026-12-11"
+  },
+  {
+   "titolo_lavoro": "Rosso al semaforo e devi girare a destra: puoi passare? SI/NO",
+   "formato": "argomento / dilemma SI/NO",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/fEP7ujtHrz4"
+   ],
+   "perche_funziona": "DriversEdDirect 10.500 = 6,8x su 'perché non ho svoltato a destra con il rosso'. In Italia la risposta è netta e molti la sbagliano (film americani).",
+   "da_verificare": "CdS art. 41 (luce rossa = arresto) e Regolamento art. 159-161 (lanterne con frecce)",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "Hai sbagliato uscita in autostrada: puoi fare retromarcia? SI/NO",
+   "formato": "argomento / POV con divieto in maiuscolo",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/7apQWVbkcyY",
+    "https://www.youtube.com/shorts/dCdHM5FT6Hw"
+   ],
+   "perche_funziona": "ClearviewDriving 'DO NOT SWITCH LANES!' 348.000 = 5x (errore dell'ultimo secondo); admdrivingschool retromarcia 6.200 = 4,8x. Situazione che capita a tutti.",
+   "da_verificare": "CdS art. 176 comma 1 (divieto di retromarcia e inversione in autostrada) e sanzioni dello stesso articolo",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "Semaforo giallo fisso: acceleri o ti fermi?",
+   "formato": "quiz",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288"
+   ],
+   "perche_funziona": "Dilemma breve SI/NO (viapatente 16x, già provato da noi sul sorpasso): domanda che tutti credono di sapere.",
+   "da_verificare": "CdS art. 41 comma 10 (giallo: fermarsi, salvo se così vicini da non poterlo fare in sicurezza)",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "3 auto all'incrocio senza cartelli: in che ordine passano?",
+   "formato": "quiz / ordine di passaggio",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/-8ouKzfxOLQ",
+    "https://www.youtube.com/@AMABPatente"
+   ],
+   "perche_funziona": "ConquerDriving 'Mancata precedenza' 51.500 = 3x; AMABPatente ha una serie intera 'Esempi di precedenza (ordine agli incroci)'. Formula 'Ordine di passaggio' ancora da provare.",
+   "da_verificare": "CdS art. 145 (precedenza a destra) e figure ufficiali dei quiz sugli incroci",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
+  },
+  {
+   "titolo_lavoro": "Assicurazione scaduta ieri: puoi ancora guidare? (i 15 giorni)",
+   "formato": "argomento / soldi",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=4UUv6q6ih2o",
+    "https://www.youtube.com/watch?v=cbz48_1Dju8"
+   ],
+   "perche_funziona": "pagaremenotasse: 4 outlier in 30 giorni sui soldi dell'auto (fino a 8,8x). Noi non abbiamo ancora nessuno Short sui documenti/soldi.",
+   "da_verificare": "D.Lgs. 209/2005 art. 170-bis (tolleranza 15 giorni, niente tacito rinnovo) e CdS art. 193 (circolazione senza assicurazione); controllare se la tolleranza vale anche per le polizze non annuali",
+   "stato": "nuova",
+   "trovata": "2026-12-12"
   }
  ],
  "esclusi": [
@@ -2073,7 +2248,10 @@
   "@ilmessaggero",
   "@ilredellepatenti",
   "@portalepatente",
-  "@samuelpemati"
+  "@samuelpemati",
+  "@pitstoppatentebquiz",
+  "@PortalePatente",
+  "@quiz.patentee"
  ],
  "nota_iscritti": "iscritti non leggibili: YouTube blocca i metadati completi a yt-dlp (\"not a bot\"). Dal 11/12 le views degli Shorts YouTube vengono dal feed RSS (ultimi 15 upload) e le date dei lunghi da una seconda lettura in inglese; date \"2026-11-12\" = \"circa 1 mese fa\" (approssimate). TikTok ancora bloccato dalla rete.",
  "giri": [
@@ -2096,6 +2274,11 @@
    "data": "2026-12-11",
    "esito": "completo (YouTube); TikTok ancora bloccato",
    "nota": "Secondo giro dell'11/12: YouTube di nuovo raggiungibile. concorrenti.py sistemato (date dei lunghi vuote con lang=it; views Shorts dal feed RSS). 19 outlier, 12 nuovi. Commenti e trascrizioni non leggibili (YouTube chiede login a yt-dlp). vidIQ non usato (2 crediti)."
+  },
+  {
+   "data": "2026-12-12",
+   "esito": "completo (YouTube); TikTok ancora bloccato (403)",
+   "nota": "19 outlier nel mese, 3 nuovi (2 pagaremenotasse sui soldi, 1 DrivingSchoolTV sfida). concorrenti.py ora salva anche shorts_top (Shorts YouTube sopra 1,5x). Canali: dentro DrivingTheoryTest2026UKgb, DriversEdDirect, patenteitaliana; fuori pitstoppatentebquiz, quiz.patentee, PortalePatente (mediane basse). 3 formule nuove. vidIQ non usato (crediti finiti fino al 22/12)."
   }
  ]
 }

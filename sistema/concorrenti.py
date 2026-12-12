@@ -244,8 +244,17 @@ def main():
                 lunghi_top.append(dict(v, canale=an['canale'].get('handle'), piattaforma='youtube',
                                        data=datetime.fromtimestamp(v['timestamp'], timezone.utc).strftime('%Y-%m-%d')))
     lunghi_top.sort(key=lambda v: -v['punteggio'])
+    # stesso discorso per gli Shorts YouTube (views dal feed RSS, solo ultimi 15 upload): i migliori sopra 1,5x
+    shorts_top = []
+    for an in analisi:
+        for v in an['video']:
+            if v['tipo'] == 'shorts' and (v.get('timestamp') or 0) >= limite and v['punteggio'] >= 1.5 \
+                    and v['views'] >= 5000 and TEMA.search(v['titolo'] + ' ' + v.get('descrizione', '')):
+                shorts_top.append(dict(v, canale=an['canale'].get('handle'), piattaforma='youtube',
+                                       data=datetime.fromtimestamp(v['timestamp'], timezone.utc).strftime('%Y-%m-%d')))
+    shorts_top.sort(key=lambda v: -v['punteggio'])
     json.dump({'data': time.strftime('%Y-%m-%d'), 'canali': riass, 'outlier': outlier,
-               'lunghi_top': lunghi_top[:20]}, open(a.out, 'w'),
+               'lunghi_top': lunghi_top[:20], 'shorts_top': shorts_top[:20]}, open(a.out, 'w'),
               indent=1, ensure_ascii=False)
     print(f'{len(outlier)} outlier negli ultimi {a.giorni} giorni (candidati {len(cand)})')
 
