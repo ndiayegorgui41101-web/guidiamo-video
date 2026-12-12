@@ -887,7 +887,229 @@ class DilemmaSorpassoMoto:
         d.rectangle([cx - 0.09 * M, yr - 0.08 * M, cx + 0.09 * M, yr - 0.02 * M], fill=(230, 40, 40, 255))   # fanale dietro
         frm.alpha_composite(ov)
 
-FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce, 'spina_pesce': SpinaPesce, 'dilemma_sorpasso_strisce': DilemmaSorpassoStrisce, 'dilemma_sorpasso_moto': DilemmaSorpassoMoto}
+# ------------------------------------------------------------------ FORMATO: pettine in AVANTI, prima l'errore (posto accanto occupato) poi i 3 passi giusti
+class PettineAvantiErrore:
+    """riusa T.manovra_pettine_avanti (modello a bicicletta, raggio 4,6 m, posto a destra di quello scelto LIBERO) e
+    T.errore_f90 (stessa traiettoria con il posto accanto occupato: si ferma al margine di 15 cm, l'angolo anteriore sull'auto vicina).
+    Regola di Khadim (29/11): in avanti l'auto taglia la curva, serve un posto libero accanto o partire molto larghi.
+    battute: 0 errore (hook), 1 errore fermo + motivo, 2 passo 1 (larghi + freccia), 3 passo 2 (volante a destra), 4 passo 3 (dritto in fondo), 5 fine."""
+    def __init__(self, cp):
+        self.cp = cp
+        T.W, T.H = W, SH
+        P.W, P.H, P.PPM, P.X_MID, P.Y_TOP = W, SH, 64.0, 0.6, 13.6
+        self.g, self.statici = T.manovra_pettine_avanti()
+        ok, msg = T.controlla(self.g, self.statici, 0.15, bordo_alto=11.4, bordo_basso=0.1)
+        if not ok: raise SystemExit('PETTINE AVANTI: ' + msg)
+        self.err, self.stat_err = T.errore_f90(self.g, self.statici)
+        self.err, self.punto = self.err
+        p0, k0, r0 = self.err[0]; self.err[0] = ([q for q in p0 if q[0] > -8.5], k0, r0)   # l'errore entra subito in scena
+        print(f'pettine avanti ok; errore: contatto in x={self.punto[0]:.2f} y={self.punto[1]:.2f}')
+        a1 = [q for q in self.g[1][0][0] if q[0] > -8.5]; sp = int(len(a1) * 0.7)          # l'arrivo parte gia' in scena
+        self.fasi = {2: [(a1[:sp], 'm', False)], 3: [(a1[sp - 1:], 'm', False)] + self.g[2], 4: self.g[3]}
+        self.fine = self.g[3][-1][0][-1]
+        b1 = T.sfondo_parcheggio(90); T.auto_ferme(b1, self.statici); self.base = b1
+        b2 = T.sfondo_parcheggio(90); T.auto_ferme(b2, self.stat_err); self.base_err = b2
+        self.cache = {}
+
+    def frame(self, tt, i, u, tl):
+        dur = tl[min(i, len(tl) - 1)]['t1'] - tl[min(i, len(tl) - 1)]['t0']
+        errore = i <= 1
+        if i == 0: x, y, th, st, retro = posa_segs(self.err, u - 0.3, dur - 0.5)
+        elif i == 1: x, y, th, st, retro = posa_segs(self.err, 999, 1)
+        elif i in self.fasi: x, y, th, st, retro = posa_segs(self.fasi[i], u - (0.0 if i == 2 else 0.2), dur - (0.0 if i == 2 else 0.5))
+        else: x, y, th, st, retro = (*self.fine[:3], 0.0, False)
+        frm = (self.base_err if errore else self.base).copy()
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if not errore and i <= 4:                                   # il posto accanto e' LIBERO
+            px, py = P.w2s(T.POSTO, 2.6)
+            d.text((px, py), 'LIBERO', font=font(40, 900), fill=(120, 230, 140), anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0))
+        blink = i in (2, 3) and (tt * 1.4) % 1 < 0.5 or errore and (tt * 1.4) % 1 < 0.5
+        key = (round(math.degrees(st)), retro, blink)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, st, retro, freccia=True if blink else False)
+        P.incolla_auto(frm, self.cache[key], x, y, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        if i == 0 and u > dur - 0.6 or i == 1:
+            k = P.ease(((u - (dur - 0.6)) if i == 0 else u + 0.6) / 0.3)
+            T.disegna_x(d, self.punto, min(1, k), tt)
+            px, py = P.w2s(self.punto[0] + 0.4, 6.6)
+            d.text((px, py), 'AUTO ACCANTO!', font=font(52, 900), fill=(255, 80, 80), anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        if not errore and i <= 4:
+            k = st / P.DELTA_MAX
+            lab = ('TUTTO A SINISTRA' if k > 0.9 else 'A SINISTRA') if k > 0.1 else ('TUTTO A DESTRA' if k < -0.9 else 'A DESTRA') if k < -0.1 else 'DRITTO'
+            P.volante(d, W - 130, 130, k * math.pi * 1.5, lab)
+            d.rounded_rectangle([W - 330, 70, W - 250, 150], 18, fill=(18, 22, 30, 210))
+            d.text((W - 290, 110), 'R' if retro else '1ª', font=font(46, 800), fill=(255, 90, 90) if retro else (120, 230, 140), anchor='mm')
+        if errore:
+            d.rounded_rectangle([40, 40, 330, 120], 22, fill=(214, 64, 69, 235))
+            d.text((185, 80), 'SBAGLIATO', font=font(44, 900), fill=BIANCO, anchor='mm')
+        elif i <= 4:
+            d.rounded_rectangle([40, 40, 290, 120], 22, fill=VERDE + (235,))
+            d.text((165, 80), 'GIUSTO', font=font(46, 900), fill=BIANCO, anchor='mm')
+        return frm, False
+
+# ------------------------------------------------------------------ FORMATO: dilemma SI/NO, hai superato l'uscita in autostrada: retromarcia? (vista dall'alto)
+class DilemmaUscitaAutostrada:
+    """autostrada a 2 corsie + corsia d'emergenza (come Pioggia), guida a destra, camera che segue la nostra auto ROSSA.
+    Uscita 1: la nostra auto resta al centro della corsia di destra e la rampa se ne va a destra (l'uscita persa).
+    La retromarcia sulla corsia d'emergenza e l'inversione sono SOLO disegnate (auto fantasma / freccia rossa con la X):
+    la nostra auto non le fa mai. Uscita 2: freccia, entra nella corsia di decelerazione DAL SUO INIZIO, rallenta, rampa.
+    Fonte: quiz ministeriali retromarcia-inversione-marcia (retromarcia vietata su carreggiate, rampe, svincoli VERO; anche
+    sulle corsie di emergenza VERO; inversione vietata anche in emergenza VERO; contromano per brevi tratti FALSO) e
+    ingorgo-uscita-immissione (impegnare per tempo la corsia di destra ed entrare nella decelerazione dal suo inizio VERO).
+    cp['fasi']: domanda, pausa, verdetto, inversione, giusto (fine = ultima battuta)."""
+    XC, XD, XE, V = 1.875, 5.625, 5.0, 16.0          # centro corsia destra, centro decelerazione, centro emergenza, m/s
+    LD, A_R = 52.0, 0.006                             # lunghezza corsia di decelerazione; curvatura della rampa (x = a d^2)
+    def __init__(self, cp):
+        self.cp = cp
+        P.W, P.H, P.PPM = W, SH, 42.0
+        self.SY = SH * 0.72                           # posizione dell'auto sullo schermo (asse posteriore)
+        assert 0 < self.XC - P.LAR / 2 and self.XC + P.LAR / 2 < 3.75, 'auto fuori dalla corsia di destra'
+        assert 3.75 < self.XE - P.LAR / 2 and self.XE + P.LAR / 2 < 6.25, 'fantasma fuori dalla corsia di emergenza'
+        self.E1 = 16.0; self.traj = None; self.cache = {}
+        rng = np.random.default_rng(5)
+        img = np.zeros((SH, W, 3), np.float32) + np.array([84, 128, 70], np.float32) + rng.normal(0, 7, (SH, W, 1))
+        self.verde = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
+
+    def prepara(self, tl):
+        f = self.cp['fasi']; self.E2 = self.V * tl[f['giusto']]['t0'] + 24.0
+        fine = tl[-1]['t1'] + 1.0; ys, y, v = [], 0.0, self.V
+        for n in range(int(fine * FPS) + 2):
+            ys.append(y)
+            if y > self.E2 + 6: v = max(8.0, v - 3.0 / FPS)    # rallenta nella corsia di decelerazione
+            y += v / FPS
+        self.traj = ys
+        for yy in np.arange(self.E2 - 5, self.E2 + self.LD + 40, 0.25):   # la nostra auto resta sempre dentro la corsia/rampa
+            x = self.x_auto(yy); xl, xr = self.bordi(yy)
+            assert xl + 0.15 <= x - P.LAR / 2 and x + P.LAR / 2 <= xr - 0.15 or self.E2 <= yy <= self.E2 + 26, f'auto fuori corsia a y={yy:.1f}'
+
+    def x_auto(self, y):
+        E = self.E2
+        if y < E: return self.XC
+        if y < E + 26: return self.XC + (self.XD - self.XC) * P.ease((y - E) / 26)
+        if y < E + self.LD: return self.XD
+        return self.XD + self.A_R * (y - E - self.LD) ** 2
+
+    def bordi(self, y):
+        """corsia occupata dalla nostra auto (dopo il cambio): decelerazione 3,75..7,5, poi rampa larga 3,75"""
+        E = self.E2
+        if y < E + self.LD: return (3.75, 7.5) if y >= E + 26 else (0.0, 3.75)
+        c = self.XD + self.A_R * (y - E - self.LD) ** 2; return (c - 1.875, c + 1.875)
+
+    def strada(self, frm, ycam):
+        """disegna carreggiata, uscite e segnaletica orizzontale per la finestra visibile (coordinate del mondo)"""
+        d = ImageDraw.Draw(frm, 'RGBA'); S = P.w2s; M = P.PPM
+        y0, y1 = ycam - (SH - self.SY) / M - 2, ycam + self.SY / M + 2
+        ASF, BI = (62, 65, 70), (238, 238, 232)
+        d.rectangle([S(-5.2, 0)[0], 0, S(-4.6, 0)[0], SH], fill=(170, 172, 176))
+        d.rectangle([S(-4.6, 0)[0], 0, S(6.6, 0)[0], SH], fill=ASF)
+        uscite = [self.E1] + ([self.E2] if hasattr(self, 'E2') else [])
+        ys = np.arange(y0, y1, 0.5)
+        for E in uscite:
+            a, b = E - 22, E + self.LD
+            if a > y1 + 40: continue
+            # corsia di decelerazione (con raccordo) e rampa
+            rd = [(7.85 if y >= E else 6.6 + 1.25 * max(0, (y - a) / 22)) for y in ys]
+            pol = [S(3.7, y) for y in ys if a <= y <= b + 0.6] + [S(r, y) for r, y in reversed(list(zip(rd, ys))) if a <= y <= b + 0.6]
+            if len(pol) > 2: d.polygon(pol, fill=ASF)
+            yr = [y for y in ys if y >= b]
+            if yr:
+                c = [self.XD + self.A_R * (y - b) ** 2 for y in yr]
+                pol = [S(cc - 1.875 - 0.35, y) for cc, y in zip(c, yr)] + [S(cc + 1.875 + 0.35, y) for cc, y in reversed(list(zip(c, yr)))]
+                if len(pol) > 2: d.polygon(pol, fill=ASF)
+                # aiuola tra carreggiata e rampa (dove la rampa e' gia' lontana) e zebratura prima
+                g = [(cc - 1.875 - 0.35, y) for cc, y in zip(c, yr) if cc - 1.875 - 0.35 > 6.6]
+                if len(g) > 3: d.polygon([S(6.6, g[0][1])] + [S(x, y) for x, y in g] + [S(6.6, g[-1][1])], fill=(84, 128, 70))
+                for y in np.arange(b + 2.0, b + 40, 2.5):
+                    cl = self.XD + self.A_R * (y - b) ** 2 - 1.875
+                    if 3.75 + 0.6 < cl < 6.6 + 0.2 and y0 < y < y1: d.line([S(3.95, y - 0.6), S(cl - 0.2, y + 0.6)], fill=BI, width=6)
+                for sgn in (-1, 1):
+                    pts = [S(cc + sgn * 1.875, y) for cc, y in zip(c, yr)]
+                    if len(pts) > 1: d.line(pts, fill=BI, width=5)
+            # bordo esterno della decelerazione
+            pts = [S(r - 0.35, y) for r, y in zip(rd, ys) if a <= y <= b]
+            if len(pts) > 1: d.line(pts, fill=BI, width=5)
+        def in_uscita(y): return any(E <= y <= E + self.LD for E in uscite)
+        def in_zona(y): return any(E - 22 <= y for E in uscite if y <= E + self.LD + 30)
+        # margine sinistro continuo, tratteggio tra le corsie (4,5 m pieno, 7,5 m vuoto)
+        d.line([S(-3.75, y0), S(-3.75, y1)], fill=BI, width=5)
+        for k in range(int(y0 // 12) - 1, int(y1 // 12) + 2):
+            d.line([S(0, k * 12.0), S(0, k * 12.0 + 4.5)], fill=BI, width=5)
+        # linea a 3,75: continua (corsia d'emergenza), tratteggiata lungo la decelerazione
+        for y in ys[:-1]:
+            if in_uscita(y):
+                if (y % 6.0) < 3.0: d.line([S(3.75, y), S(3.75, y + 0.5)], fill=BI, width=8)
+            else: d.line([S(3.75, y), S(3.75, y + 0.5)], fill=BI, width=5)
+            if not in_zona(y): d.line([S(6.25, y), S(6.25, y + 0.5)], fill=BI, width=5)
+        # dopo la rampa l'emergenza riprende: margine esterno a 6,25 quando la rampa e' lontana
+        for E in uscite:
+            b = E + self.LD
+            for y in ys[:-1]:
+                if b <= y <= b + 30 and self.XD + self.A_R * (y - b) ** 2 - 1.875 > 6.8: d.line([S(6.25, y), S(6.25, y + 0.5)], fill=BI, width=5)
+
+    def frame(self, tt, i, u, tl):
+        if self.traj is None: self.prepara(tl)
+        f = self.cp['fasi']; fr = min(int(tt * FPS), len(self.traj) - 2)
+        yc = self.traj[fr] + (self.traj[fr + 1] - self.traj[fr]) * (tt * FPS - int(tt * FPS))
+        xc = self.x_auto(yc); dx = (self.x_auto(yc + 0.3) - self.x_auto(yc - 0.3)) / 0.6
+        th = math.atan2(1.0, dx)
+        P.X_MID = 1.2 + max(0.0, xc - self.XC) * 0.9
+        P.Y_TOP = yc + self.SY / P.PPM
+        frm = self.verde.copy(); self.strada(frm, yc)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        # etichetta dell'uscita persa (solo mentre e' visibile)
+        if i == f['domanda'] and self.E1 + self.LD + 4 > yc - 6:
+            ye = self.E1 + self.LD + 10; px, py = P.w2s(self.XD + self.A_R * 100 + 2.3, ye)
+            d.text((px, py), "LA TUA\nUSCITA", font=font(46, 900), fill=GIALLO, anchor='lm', stroke_width=7, stroke_fill=(0, 0, 0), align='left')
+        # auto fantasma in retromarcia sulla corsia d'emergenza: SOLO disegnata
+        fantasma = (i == f['domanda'] and yc > self.E1 + self.LD + 34) or f['pausa'] <= i <= f['verdetto']
+        if fantasma:
+            if 'fant' not in self.cache:
+                sp = P.auto_sprite((200, 200, 205), 0.0, True); a = sp.split()[3].point(lambda v: int(v * 0.55)); sp.putalpha(a); self.cache['fant'] = sp
+            yf = yc - 1.0
+            P.incolla_auto(frm, self.cache['fant'], self.XE, yf - P.C_OFF + P.LUN / 2, math.pi / 2)
+            d = ImageDraw.Draw(frm, 'RGBA')
+            col = (255, 70, 70, 240) if i >= f['verdetto'] else (255, 255, 255, 230)
+            ax, ay = P.w2s(self.XE, yf - 2.5); bx, by = P.w2s(self.XE, yf - 4.6)
+            d.line([ax, ay, bx, by], fill=col, width=12); d.polygon([(bx - 26, by - 30), (bx + 26, by - 30), (bx, by + 8)], fill=col)
+            if i >= f['verdetto']: T.disegna_x(d, (self.XE, yf + 0.3), min(1.0, P.ease(u / 0.35)) if i == f['verdetto'] else 1.0, tt)
+            elif tt % 1.0 < 0.7:
+                qx, qy = P.w2s(self.XE + 2.6, yf + 1.2)
+                d.text((qx, qy), '?', font=font(96, 900), fill=GIALLO, anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+        # inversione e contromano: SOLO disegnati, in rosso con la X
+        if i == f['inversione']:
+            k = min(1.0, P.ease(u / 0.8)); pts = []
+            for n in range(41):
+                s_ = n / 40 * k; ang = math.pi * s_
+                pts.append(P.w2s(self.XC - 2.9 * (1 - math.cos(ang)), yc + 3.6 + 3.2 * math.sin(ang)))
+            for a_, b_ in list(zip(pts, pts[1:]))[::2]: d.line([a_, b_], fill=(255, 70, 70, 235), width=12)
+            if k >= 1: T.disegna_x(d, (-1.0, yc + 6.6), 1.0, tt)
+        # nostra auto (freccia a destra durante il cambio di corsia verso la decelerazione)
+        blink = i >= f['giusto'] and self.E2 - 8 <= yc <= self.E2 + 26 and (tt * 1.4) % 1 < 0.5
+        key = (blink,)
+        if key not in self.cache: self.cache[key] = P.auto_sprite(ROSSO, 0.0, False, freccia=True if blink else False)
+        P.incolla_auto(frm, self.cache[key], xc, yc, th)
+        d = ImageDraw.Draw(frm, 'RGBA')
+        giusta = self.cp.get('giusta', 'NO'); rivela = i >= f['verdetto']
+        if i <= f['verdetto']:
+            for j, lab in enumerate(('SI', 'NO')):
+                x0 = 40 + j * 710; on = rivela and lab == giusta
+                col = ((VERDE if lab == 'SI' else ROSSO_UI) if on else (90, 96, 108)) if rivela else (255, 255, 255)
+                d.rounded_rectangle([x0, SH - 210, x0 + 290, SH - 70], 30, fill=col + (235,))
+                d.text((x0 + 145, SH - 140), lab, font=font(84, 900), fill=BIANCO if rivela else SCURO, anchor='mm')
+        if i >= f['giusto']:
+            d.rounded_rectangle([40, 40, 290, 120], 22, fill=VERDE + (235,))
+            d.text((165, 80), 'GIUSTO', font=font(46, 900), fill=BIANCO, anchor='mm')
+        sfx = False
+        if i == f['pausa']:
+            dur = tl[i]['t1'] - tl[i]['t0']; resta = max(0.0, dur - u); n = int(math.ceil(resta - 1e-6))
+            cx, cy = 900, 130
+            d.ellipse([cx - 62, cy - 62, cx + 62, cy + 62], fill=(255, 198, 41, 245))
+            d.arc([cx - 62, cy - 62, cx + 62, cy + 62], -90, -90 + 360 * (resta / dur), fill=ROSSO_UI, width=12)
+            d.text((cx, cy), str(max(n, 1)), font=font(72, 900), fill=SCURO, anchor='mm')
+            sfx = int(u) != int(u - 1 / FPS) and u > 0.05
+        return frm, sfx
+
+FORMATI = {'manovra_uscita_s': UscitaS, 'quiz_cartello': QuizCartello, 'frenata': Frenata, 'correzione_pettine': CorrezionePettine, 'pioggia': Pioggia, 'parcheggio_s_errore': ParcheggioSErrore, 'dilemma_strisce': DilemmaStrisce, 'spina_pesce': SpinaPesce, 'dilemma_sorpasso_strisce': DilemmaSorpassoStrisce, 'dilemma_sorpasso_moto': DilemmaSorpassoMoto, 'pettine_avanti_errore': PettineAvantiErrore, 'dilemma_uscita_autostrada': DilemmaUscitaAutostrada}
 
 # ------------------------------------------------------------------ montaggio
 def main(cp_path, out, senza_voce=False, fotogrammi=None):
@@ -911,7 +1133,7 @@ def main(cp_path, out, senza_voce=False, fotogrammi=None):
         u = tt - tl[i]['t0']
         img = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(img, 'RGBA')
         sc, suono = scena.frame(tt, i, u, tl)
-        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce', 'dilemma_sorpasso_strisce', 'dilemma_sorpasso_moto') else 'click'))
+        if suono: sfx.append((tt, 'tick' if cp['formato'] in ('quiz_cartello', 'dilemma_strisce', 'dilemma_sorpasso_strisce', 'dilemma_sorpasso_moto', 'dilemma_uscita_autostrada') else 'click'))
         if i in rivelate and abs(u) < 0.5 / FPS: sfx.append((tt, 'ding'))
         img.alpha_composite(sc, (0, SY0)); d = ImageDraw.Draw(img, 'RGBA')
         d.rectangle([0, SY0 - 4, W, SY0], fill=GIALLO); d.rectangle([0, SY0 + SH, W, SY0 + SH + 4], fill=GIALLO)

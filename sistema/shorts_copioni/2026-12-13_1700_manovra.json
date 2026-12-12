@@ -1,0 +1,10 @@
+{"formato": "pettine_avanti_errore",
+ "ding": [2],
+ "battute": [
+  {"voce": "Parcheggio a pettine in avanti: ecco perché tocchi l'auto accanto.", "titolo": "TOCCHI L'AUTO ACCANTO?", "sotto": "pettine in avanti", "min": 4.8},
+  {"voce": "In avanti l'auto taglia la curva: il muso passa sopra il posto vicino. Se è occupato, lo tocchi. Vediamo come si fa giusto.", "titolo": "L'AUTO TAGLIA LA CURVA", "sotto": "il muso passa sul posto accanto", "min": 5.0},
+  {"voce": "Uno. Spostati verso il lato opposto della corsia, lontano dai posti. Rallenta e metti la freccia a destra.", "titolo": "1 · PARTI LARGO", "sotto": "lontano dai posti · freccia", "min": 5.0},
+  {"voce": "Due. Quando lo specchietto arriva poco prima della linea del posto, gira il volante a destra ed entra piano.", "titolo": "2 · VOLANTE A DESTRA", "sotto": "specchietto poco prima della linea", "min": 6.0},
+  {"voce": "Tre. Quando l'auto è dritta nel posto, raddrizza le ruote e avanza fino in fondo, senza toccare il cordolo.", "titolo": "3 · RUOTE DRITTE", "sotto": "avanti fino in fondo", "min": 5.0},
+  {"voce": "E se il posto accanto è occupato? Non forzare: entra in retromarcia. Salva il video per il prossimo parcheggio.", "titolo": "POSTO ACCANTO OCCUPATO?", "sotto": "entra in retromarcia", "extra": 0.8}
+ ]}

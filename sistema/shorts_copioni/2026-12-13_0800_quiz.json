@@ -1,0 +1,15 @@
+{"formato": "quiz_cartello", "segnale": "alternato_dare",
+ "opzioni": ["Passi prima tu", "Passa chi arriva di fronte", "Passa chi arriva per primo"], "giusta": 1,
+ "vf_testo": "Con questo segnale e il semaforo verde devi comunque dare la precedenza",
+ "vf_giusta": false,
+ "confronto": {"segnali": ["alternato_dare", "alternato_diritto"], "nomi": ["DARE PRECEDENZA", "DIRITTO DI PRECEDENZA"], "note": ["aspetti chi arriva di fronte", "passi tu, ma con cautela"], "evidenzia": 0},
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Strada stretta, passa una sola auto. Ne arriva una di fronte. Con questo cartello, chi passa prima?", "titolo": "CHI PASSA PRIMA?", "sotto": "strada stretta, una sola fila", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B. È il senso unico alternato: devi dare la precedenza a chi arriva dal senso opposto. Lo aspetti, poi passi.", "titolo": "B · PASSA CHI ARRIVA DI FRONTE", "sotto": "tu aspetti"},
+  {"voce": "Ora la trappola dell'esame. C'è questo cartello e anche un semaforo verde. Devi comunque dare la precedenza. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. Con il verde passi tu. E non confonderlo con quello blu: lì la precedenza ce l'hai tu, ma passi solo quando sei sicuro che ti lascino passare. Tu lo sapevi? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "con il verde passi tu", "extra": 0.8}
+ ]}

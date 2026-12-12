@@ -1,0 +1,11 @@
+{"formato": "dilemma_uscita_autostrada", "giusta": "NO",
+ "fasi": {"domanda": 0, "pausa": 1, "verdetto": 2, "inversione": 3, "giusto": 4},
+ "ding": [2],
+ "battute": [
+  {"voce": "Hai appena superato la tua uscita in autostrada. Torni indietro in retromarcia sulla corsia di emergenza?", "titolo": "USCITA SBAGLIATA", "sotto": "torni indietro in retromarcia?", "min": 6.2},
+  {"voce": "", "pausa": 4, "titolo": "SÌ O NO?"},
+  {"voce": "No. In autostrada la retromarcia è vietata. Anche sulla corsia di emergenza, sulle rampe e sugli svincoli.", "titolo": "NO · RETROMARCIA VIETATA", "sotto": "anche sulla corsia di emergenza"},
+  {"voce": "E non puoi nemmeno fare inversione o andare contromano, neanche per pochi metri.", "titolo": "NIENTE INVERSIONE", "sotto": "neanche per pochi metri", "min": 4.5},
+  {"voce": "Allora cosa fai? Prosegui fino all'uscita successiva. Metti la freccia per tempo ed entra nella corsia di decelerazione dal suo inizio.", "titolo": "PROSEGUI", "sotto": "fino all'uscita successiva", "min": 7.5},
+  {"voce": "Hai perso qualche minuto, non la patente. Ti è mai successo? Scrivilo nei commenti.", "titolo": "ALL'USCITA DOPO", "sotto": "scrivilo nei commenti", "extra": 1.0}
+ ]}
