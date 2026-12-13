@@ -109,6 +109,18 @@
    "idea": "Auto in panne o incidente: triangolo, giubbotto, quattro frecce (quiz 2026)",
    "link": "https://www.tiktok.com/@maitreplot/video/7708853102824246560",
    "nota": "maitreplot 4,1x, idea della ricerca concorrenti del 10/12"
+  },
+  {
+   "data": "2026-12-13",
+   "idea": "Inversione di marcia in tre manovre + quiz (formato vincente animazione + quiz finale)",
+   "ispirato_da": [
+    "risultati nostri: rotatoria 84 a 7 g (3,8x), Tutti i parcheggi 97, Uscita stretto 103 a 3 g",
+    "https://www.tiktok.com/@professorpatenteb/video/7706177623189261600 (errore preciso, 104x) per l'hook"
+   ],
+   "fonti": [
+    "banca dati quiz ministeriali patente B (Ed0ardo/QuizPatenteB)",
+    "https://aci.gov.it/codice-della-strada/art-154/"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -300,7 +312,8 @@
    },
    "views_1g": 12,
    "views_3g": 13,
-   "durata_media_s": 22
+   "durata_media_s": 22,
+   "views_7g": 84
   },
   {
    "data": "2026-12-07",
@@ -442,7 +455,8 @@
    "uuid_metricool": "-2647406367704790306",
    "link": "https://www.youtube.com/watch?v=T8ir6disWTA",
    "views_1g": 34,
-   "views_note": "11/12 15:30 (~1,4 g): 34 views"
+   "views_note": "11/12 15:30 (~1,4 g): 34 views",
+   "views_3g": 119
   },
   {
    "data": "2026-12-11",
@@ -505,7 +519,7 @@
    "miniatura": "A - strada dall'alto, auto ferma con le quattro frecce, triangolo dietro, freccia '?' + 'A QUANTI METRI?' (domanda dell'hook)",
    "esperimento": "leva del titolo: situazione in seconda persona (vedi esperimenti)",
    "uuid_metricool": "7601550875111737550",
-   "link": null,
+   "link": "https://www.youtube.com/watch?v=k7P50UNBlXM",
    "views_1g": null,
    "views_3g": null,
    "views_7g": null,
@@ -533,7 +547,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -548,11 +562,13 @@
    "9/12: YouTube bloccato da questo ambiente (Built-in, nessun host permesso). Metricool (dati in ritardo di 1-2 giorni): Tutti i parcheggi 79, precedenza 27, Fermata e sosta 13, Parcheggio a S 12, limiti 11, Rotatoria 12; like: parcheggi 2, precedenza 2. NUOVO: durata media di visualizzazione per video (precedenza 203 s, limiti 109, Fermata e sosta 77, parcheggi 67, Parcheggio a S 41, Rotatoria 24). Nessun formato con 2 video a 7 g: pesi neutri.",
    "10/12 (Metricool, ritardo 1-2 g): Tutti i parcheggi 97 (7 g), distanza 54 (~3 g, il quiz che parte meglio di tutti), precedenza 42, limiti 24, Parcheggio a S 20, fermata e sosta 16 (7 g), rotatoria 13. Durata media: limiti 259 s, precedenza 245, fermata e sosta 197, parcheggi 86, distanza 45, S 41, rotatoria 22. Pesi formati calcolati per la prima volta: quiz 1,38, manovre 2,0.",
    "11/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 125 (~8 g), Distanza 104 (~4,4 g: il quiz che cresce di piu', titolo-domanda), Segnali di precedenza 64, Rotatoria 62 (~4,8 g: si e' ripresa, era 13 a 2 g), Uscita parcheggio stretto 58 (~2,4 g), Limiti 44, Sorpasso 34 (~1,4 g), Fermata e sosta 26, Parcheggio a S 23, quiz neve 1 (uscito oggi alle 13). Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati (nessun nuovo video a 7 g). Metricool fermo ai dati del 10/12. Commenti/like ancora bloccati ('not a bot').",
-   "12/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 139 (~9 g), Distanza 107 (~5,3 g), Uscita parcheggio stretto 103 a 3 g (il lungo partito meglio: 58 a 1 g, 103 a 3 g; Distanza era 54 a 3 g), Rotatoria 78, Segnali di precedenza 78, Sorpasso 71 (~2,3 g, era 34 a 1,4 g), Limiti 59, Fermata e sosta 30, quiz neve 26 a ~1,1 g, Parcheggio a S 25. Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati. Like/commenti ancora bloccati ('not a bot'). Il lungo 'auto in panne' non e' uscito il 12/12: esce il 13/12 alle 07:00."
+   "12/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 139 (~9 g), Distanza 107 (~5,3 g), Uscita parcheggio stretto 103 a 3 g (il lungo partito meglio: 58 a 1 g, 103 a 3 g; Distanza era 54 a 3 g), Rotatoria 78, Segnali di precedenza 78, Sorpasso 71 (~2,3 g, era 34 a 1,4 g), Limiti 59, Fermata e sosta 30, quiz neve 26 a ~1,1 g, Parcheggio a S 25. Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati. Like/commenti ancora bloccati ('not a bot'). Il lungo 'auto in panne' non e' uscito il 12/12: esce il 13/12 alle 07:00.",
+   "13/12 15:25 (yt-dlp lista canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g -> 119 a 3 g, hook dilemma moto), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g (esperimento animazione + quiz finale: VINCE, 3,8x la mediana), Limiti 70, quiz neve 45 a ~2,1 g, Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito oggi alle 07). Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0. Gli animati dall'alto (parcheggi, uscita, rotatoria) sono i 3 lunghi migliori per views/giorno insieme al quiz sorpasso."
   ],
   "pesi_formati": {
-   "Quiz / simulazione esame": 1.38,
-   "Manovre / parcheggio": 2.0
+   "Quiz / simulazione esame": 1.0,
+   "Manovre / parcheggio": 2.0,
+   "Rotatorie e incroci": 2.0
   },
   "durata_media_s": {
    "nota": "Metricool YTVV08, letto il 10/12",
@@ -564,7 +580,7 @@
    "Rotatoria": 22,
    "Distanza (quiz)": 45
   },
-  "pesi_nota": "10/12: views a 7 g (Metricool): quiz precedenza 28, fermata e sosta 16 -> mediana 22; manovre Parcheggio a S 12, Tutti i parcheggi 97 -> mediana 54,5; mediana di tutti (28,11,16,12,97) = 16. Pesi: quiz 22/16 = 1,38; manovre 54,5/16 = 3,4 -> 2,0 (tetto)."
+  "pesi_nota": "13/12: views 7 g: quiz precedenza 28, fermata e sosta 16 (mediana 22); manovre S 12, Tutti i parcheggi 97 (mediana 54,5); rotatoria 84; limiti 11; mediana di tutti (28,16,12,97,84,11) = 22. Pesi: quiz 22/22 = 1,0; manovre 54,5/22 = 2,48 -> 2,0; rotatorie 84/22 = 3,8 -> 2,0 (1 solo video, peso indicativo)."
  },
  "esperimenti": [
   {
@@ -627,8 +643,8 @@
    "base": "solo animazione dall'alto (come Tutti i parcheggi)",
    "prova": "animazione dall'alto (5 min) + quiz finale di 12 domande ministeriali (4 min) nello stesso video",
    "ipotesi": "il quiz finale tiene le persone fino alla fine e porta commenti con il punteggio",
-   "esito": null,
-   "views_7g": null,
+   "esito": "vince (13/12): 84 views a ~6,8 g contro mediana 7 g di tutti i nostri lunghi 22 (3,8x); unico video del formato 'Rotatorie e incroci'. Partenza lenta (13 a 3 g) poi crescita: l'animazione dall'alto + quiz finale regge nel tempo. Durata media pero' bassa (22 s, Metricool 10/12): l'hook iniziale va rafforzato.",
+   "views_7g": 84,
    "nota": "rimandato dal 5/12 (manca la voce); spostato al 6/12 07:00 (1 lungo al giorno)"
   },
   {
@@ -673,6 +689,16 @@
    "views_7g": null,
    "esito_il": "2026-12-20",
    "nota": "diverso dall'esperimento del 7/12 (curiosita' su un numero)"
+  },
+  {
+   "video": "2026-12-14 07:00",
+   "formato": "Manovre / parcheggio",
+   "variabile": "tipo di hook",
+   "base": "hook a parole con la manovra giusta che scorre dietro al titolo (rotatoria 6/12, uscita 9/12)",
+   "prova": "errore preciso nei primi 3 s: inversione in una volta sola, il muso arriva sul marciapiede, etichetta 'SBAGLIATO' e X, poi il titolo",
+   "ipotesi": "l'errore visto subito tiene di piu' nei primi 30 s degli animati (rotatoria: 22 s di durata media) e porta le views 7 g sopra la mediana delle manovre (54,5)",
+   "esito": null,
+   "esito_il": "2026-12-21"
   }
  ],
  "richieste_khadim": [
@@ -790,7 +816,43 @@
    "recuperato": "11/12 13:00 con voce"
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-14",
+   "ora": "07:00",
+   "formato": "Manovre / parcheggio",
+   "sottoformato": "manovra animata dall'alto + quiz finale (vincente il 13/12)",
+   "durata": "9:52",
+   "titolo": "Inversione di marcia senza toccare il marciapiede (+ quiz 2026)",
+   "titoli_scartati": [
+    "Inversione di marcia: come girare l'auto su una strada stretta",
+    "Inversione di marcia: dove è vietata? Quiz patente 2026"
+   ],
+   "leva_titolo": "parola chiave all'inizio + risultato (senza toccare), come 'Uscire da un parcheggio stretto' (lungo partito meglio)",
+   "miniatura": "A - strada dall'alto, percorso delle 3 manovre con freccia gialla, etichetta 'IN 3 MANOVRE'; B 'SBAGLIATO?' (errore con X); C 'INVERSIONE A U'",
+   "esperimento": "tipo di hook: errore preciso nei primi 3 s (vedi esperimenti)",
+   "file": "video/2026-12-14_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-14_0700_lungo_A.jpg",
+    "video/2026-12-14_0700_lungo_B.jpg",
+    "video/2026-12-14_0700_lungo_C.jpg"
+   ],
+   "descrizione": "Inversione di marcia senza toccare il marciapiede: la vedi dall'alto, mossa per mossa. In tre manovre su una strada normale, e avanti e indietro quando la strada è stretta, con la freccia a sinistra e la precedenza a tutti. Poi il quiz patente 2026 con 15 domande vere dei quiz ministeriali: dove l'inversione di marcia è vietata (incroci, curve, dossi, striscia continua, autostrada) e le regole della retromarcia.\n\nCapitoli\n00:00 L'errore da non fare\n00:18 Inversione in tre manovre\n01:46 Se la strada è stretta\n02:47 Ripasso\n03:09 Il quiz\n03:21 Quiz: prima di iniziare\n05:29 Quiz: dove è vietata\n08:18 Quiz: la retromarcia\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Inversione di marcia, Manovre consentite, Obbligo di precedenza, Striscia continua e discontinua, Senso unico, Manovra di retromarcia, Retromarcia e inversione in autostrada); Codice della Strada art. 154 comma 6.\n\n#inversionedimarcia #quizpatente #patenteb #esamepatente #scuolaguida #retromarcia #guidiamo",
+   "tags": [
+    "inversione di marcia",
+    "inversione a u",
+    "quiz patente 2026",
+    "retromarcia",
+    "esame patente",
+    "patente b",
+    "esame pratico patente",
+    "scuola guida",
+    "manovre auto",
+    "codice della strada"
+   ],
+   "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)"
+  }
+ ],
  "idee_prossime": [
   {
    "data": "2026-12-04",

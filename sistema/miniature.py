@@ -559,7 +559,36 @@ def panne_C():   # sfida d'esame sulla scena
     testo_box(img, (TW / 2, 210), 'CE LA FAI?', 96, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo_piccolo(img); return img
 
-GRUPPI = {'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- inversione di marcia (14/12) ----------
+def _scena_inversione(err=False, zoom=1.45, cx=1000, cy=560):
+    import manovre_inversione as MI, lungo_inversione as LI, lungo_parcheggi_tutti as T
+    P.X_MID, P.Y_TOP = LI.CAM['I3']; base = LI.sfondo_strada(7.5)
+    centro = lambda q: P.w2s(q[0] + P.C_OFF * math.cos(q[2]), q[1] + P.C_OFF * math.sin(q[2]))
+    if err:
+        pts, pt = MI.errore_u(7.5)
+        _freccia_percorso(base, [centro(q) for q in pts[::3]][:-4])
+        x, y, th = pts[-1]; P.incolla_auto(base, P.auto_sprite(P.ROSSO, MI.DM, freccia='sx'), x, y, th)
+        d = ImageDraw.Draw(base, 'RGBA'); T.disegna_x(d, pt, 1.0, 0.0)
+        return _ritaglia(base, zoom, cx, cy)
+    mv = MI.inversione(7.5); d = ImageDraw.Draw(base, 'RGBA')
+    for t, pts in mv[:2]:
+        for q in pts[::6]:
+            px, py = centro(q); d.ellipse([px - 7, py - 7, px + 7, py + 7], fill=(255, 198, 41, 200))
+    fin = [centro(q) for t, pts in mv[2:] for q in pts[::3]]
+    _freccia_percorso(base, fin[:-38])
+    x, y, th = mv[2][1][0]; P.incolla_auto(base, P.auto_sprite(P.ROSSO, MI.DM, freccia='sx'), x, y, th)
+    return _ritaglia(base, zoom, cx, cy)
+
+def inversione_A():   # dall'alto, percorso delle 3 manovre, promessa con il numero vero di manovre
+    img = _scena_inversione(); etichetta(img, 'IN 3 MANOVRE', 104, y=34); logo_piccolo(img); return img
+
+def inversione_B():   # l'errore dell'hook: girare in una volta sola, il muso sul marciapiede (X)
+    img = _scena_inversione(err=True, cy=380); etichetta(img, 'SBAGLIATO?', 104, y=34); logo_piccolo(img); return img
+
+def inversione_C():   # parola chiave di ricerca
+    img = _scena_inversione(); etichetta(img, 'INVERSIONE A U', 104, y=34); logo_piccolo(img); return img
+
+GRUPPI = {'inversione': (inversione_A, inversione_B, inversione_C), 'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

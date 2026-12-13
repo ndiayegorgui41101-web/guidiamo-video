@@ -19,7 +19,7 @@ import argparse, difflib, json, re, sys
 
 PAROLE_CHIAVE = r'quiz|patente|esame|parcheggio|rotatori|rotond|incroc|precedenz|codice della strada|segnal|cartell|multe|multa|' \
                 r'neopatentat|autostrad|retromarcia|manovr|guida|sorpass|semafor|spie|cruscott|limiti di velocit|velocit|autovelox|' \
-                r'distanza di sicurezza|frenata|spazio di arresto|fermata|sosta'
+                r'distanza di sicurezza|frenata|spazio di arresto|fermata|sosta|inversione di marcia|inversione a u|inversione'
 DATI_OK = ['40%', '8%', '919.868', '30 domande', '20 minuti', '3 errori']
 
 def controlla(t, miniatura='', usati=()):
