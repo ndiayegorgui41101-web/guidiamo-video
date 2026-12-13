@@ -1,0 +1,15 @@
+{"formato": "quiz_cartello", "segnale": "incrocio_destra",
+ "opzioni": ["Passi prima tu", "Chi arriva da destra", "Chi arriva più veloce"], "giusta": 1,
+ "vf_testo": "Questo cartello viene sempre prima di un segnale DARE PRECEDENZA",
+ "vf_giusta": false,
+ "confronto": {"segnali": ["incrocio_destra", "intersezione_diritto"], "nomi": ["PRECEDENZA A DESTRA", "DIRITTO DI PRECEDENZA"], "note": ["passa chi arriva da destra", "passi tu, ma rallenta"], "evidenzia": 0},
+ "fasi": {"domanda": 0, "pausa1": 1, "risposta": 2, "vf": 3, "pausa2": 4, "vf_risposta": 5},
+ "ding": [2, 5],
+ "battute": [
+  {"voce": "Arrivi a un incrocio senza stop e senza semaforo, c'è solo questo cartello. Chi passa per primo?", "titolo": "CHI PASSA PER PRIMO?", "sotto": "incrocio con questo cartello", "extra": 0.3},
+  {"voce": "", "pausa": 4, "titolo": "RISPONDI ADESSO"},
+  {"voce": "Risposta B. La croce nera annuncia un incrocio dove vale la regola generale: dai la precedenza a chi arriva da destra. E vai piano.", "titolo": "B · CHI ARRIVA DA DESTRA", "sotto": "e vai piano"},
+  {"voce": "Ora la trappola dell'esame. Questo cartello viene sempre prima di un dare precedenza. Vero o falso?", "titolo": "VERO O FALSO?"},
+  {"voce": "", "pausa": 4, "titolo": "VERO O FALSO?"},
+  {"voce": "Falso. Dopo non c'è né lo stop né il dare precedenza: vale la destra. E non confonderlo con la croce a forma di più. Lì la precedenza ce l'hai tu, ma rallenti e controlli che te la diano. Tu lo sapevi? Scrivilo nei commenti.", "titolo": "FALSO", "sotto": "vale la regola della destra", "extra": 0.8}
+ ]}

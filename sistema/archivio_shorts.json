@@ -231,6 +231,42 @@
    "fonti": [
     "simulazione T.manovra_pettine_avanti / T.errore_f90 con controllo 15 cm; nessuna regola del Codice nel video oltre a freccia e manovra"
    ]
+  },
+  {
+   "data": "2026-12-13",
+   "per": "2026-12-14 08:00",
+   "formato": "quiz",
+   "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il DARE PRECEDENZA' (F) + confronto con intersezione con diritto di precedenza",
+   "ispirato_da": [
+    "nostro quiz divieto di sosta 10/12 (FB 29.135 a 3 g): formula 2 cartelli che si confondono",
+    "https://www.youtube.com/shorts/-8ouKzfxOLQ (ConquerDriving mancata precedenza 3x)"
+   ],
+   "fonti": [
+    "quiz ministeriali segnali-precedenza: incrocio-precedenza-destra (img 44), incrocio-con-precedenza (img 47)"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "per": "2026-12-14 12:00",
+   "formato": "argomento (dilemma SI/NO)",
+   "argomento": "Semaforo giallo fisso: acceleri? NO, ti fermi se puoi farlo senza pericolo; troppo vicino = passi e liberi l'incrocio",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288 (dilemma giallo 16x)",
+    "https://www.youtube.com/watch?v=st_5PERKOmA (masterroadsigns semafori 21x)"
+   ],
+   "fonti": [
+    "quiz ministeriali semafori-vigili: semaforo-giallo, regole-semaforo"
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "per": "2026-12-14 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m -> le stesse mosse portano la ruota sul marciapiede",
+   "ispirato_da": [
+    "nostro S errore n°1 10/12: TikTok 15.875 a 3 g (record)",
+    "S errore n°2 12/12: TikTok 1.232 a 1 g (3,5x il n°1 a 1 g)"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -1347,17 +1383,17 @@
    "views": {
     "youtube": {
      "1g": 1990,
-     "3g": null,
+     "3g": 2175,
      "7g": null
     },
     "facebook": {
      "1g": 5556,
-     "3g": null,
+     "3g": 29135,
      "7g": null
     },
     "tiktok": {
      "1g": 449,
-     "3g": null,
+     "3g": 567,
      "7g": null
     }
    },
@@ -1377,6 +1413,13 @@
      "facebook": 24313,
      "tiktok": 539,
      "fb_tempo_medio_s": 13
+    },
+    {
+     "quando": "2026-12-13 16:50",
+     "fonte": "yt-dlp RSS + Metricool",
+     "youtube": 2175,
+     "facebook": 29135,
+     "tiktok": 567
     }
    ],
    "uuid_metricool": "912162940771451129",
@@ -1399,17 +1442,17 @@
    "views": {
     "youtube": {
      "1g": 1948,
-     "3g": null,
+     "3g": 2371,
      "7g": null
     },
     "facebook": {
      "1g": 4792,
-     "3g": null,
+     "3g": 4944,
      "7g": null
     },
     "tiktok": {
      "1g": 355,
-     "3g": null,
+     "3g": 561,
      "7g": null
     }
    },
@@ -1429,6 +1472,13 @@
      "facebook": 4915,
      "tiktok": 533,
      "fb_tempo_medio_s": 7
+    },
+    {
+     "quando": "2026-12-13 16:50",
+     "fonte": "yt-dlp RSS + Metricool",
+     "youtube": 2371,
+     "facebook": 4944,
+     "tiktok": 561
     }
    ],
    "uuid_metricool": "-8063279942441679114",
@@ -1451,17 +1501,17 @@
    "views": {
     "youtube": {
      "1g": 1440,
-     "3g": null,
+     "3g": 1731,
      "7g": null
     },
     "facebook": {
      "1g": 551,
-     "3g": null,
+     "3g": 4827,
      "7g": null
     },
     "tiktok": {
      "1g": 355,
-     "3g": null,
+     "3g": 15875,
      "7g": null
     }
    },
@@ -1481,6 +1531,13 @@
      "facebook": 4652,
      "tiktok": 13175,
      "fb_tempo_medio_s": 11
+    },
+    {
+     "quando": "2026-12-13 16:50",
+     "fonte": "yt-dlp RSS + Metricool",
+     "youtube": 1731,
+     "facebook": 4827,
+     "tiktok": 15875
     }
    ],
    "uuid_metricool": "7023766363320174099",
@@ -1696,27 +1753,35 @@
    "titolo": "Parcheggio a S: perché tocchi l'auto davanti? (errore n°2) 🚗❌",
    "durata": 45.9,
    "ispirato_da": null,
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/D_6F2I6YSng",
    "link_tiktok": null,
    "link_facebook": null,
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2326,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 638,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 1232,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-13 16:50",
+     "fonte": "yt-dlp RSS + Metricool",
+     "youtube": 2326,
+     "facebook": 638,
+     "tiktok": 1232
+    }
+   ],
    "uuid_metricool": "-6483526462357090801",
    "vidiq_upload_id": "5ae53c11-2e2b-409f-953a-973a6f9af370",
    "nota": "programmato in Metricool il 12/12 07:16 (YouTube+Facebook+TikTok in un post)"
@@ -1753,7 +1818,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "ab8cb7a2-eed1-4199-bd2e-38a235b93441",
-   "nota": "preparato il 12/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
   },
   {
    "data": "2026-12-13",
@@ -1787,7 +1852,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "68c09b7e-18ec-47fa-8077-c5680910fd20",
-   "nota": "preparato il 12/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
   },
   {
    "data": "2026-12-13",
@@ -1821,7 +1886,109 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "01edf33e-a479-4392-9981-e1de3206e201",
-   "nota": "preparato il 12/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il dare precedenza' + confronto con diritto di precedenza",
+   "titolo": "Triangolo con la croce nera: all'incrocio chi passa prima? ⚠️🤔",
+   "hook": null,
+   "durata": 46.3,
+   "ispirato_da": "https://www.youtube.com/shorts/-8ouKzfxOLQ",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "738478e9-2496-4ad0-a9ca-8994f8cf3e81",
+   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Semaforo giallo fisso: fermarsi se si può senza pericolo; troppo vicino = passi e liberi l'incrocio",
+   "titolo": "Semaforo giallo: acceleri per passare o ti fermi? 🚦🤔",
+   "hook": null,
+   "durata": 37.2,
+   "ispirato_da": "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044",
+   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
+  },
+  {
+   "data": "2026-12-14",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m, ruota sul marciapiede, poi i 4 passi",
+   "titolo": "Parcheggio a S: perché sali sul marciapiede? (errore n°3) 🚗❌",
+   "hook": null,
+   "durata": 48.3,
+   "ispirato_da": null,
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638",
+   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
   }
  ],
  "esperimenti": [
@@ -1950,10 +2117,31 @@
    "ipotesi": "TikTok e Facebook a 3 g almeno la meta' del S errore n°1 (TT 13.175, FB 4.652)",
    "esito_il": "2026-12-20",
    "esito": null
+  },
+  {
+   "video": "2026-12-14 08:00 quiz",
+   "variabile": "terza replica della formula '2 cartelli che si confondono' con hook a situazione quotidiana (arrivi a un incrocio)",
+   "ipotesi": "Facebook a 3 g sopra 5.000: con il 10/12 e il 13/12 farebbe 3 casi (regola confermata)",
+   "esito_il": "2026-12-21",
+   "esito": null
+  },
+  {
+   "video": "2026-12-14 12:00 semaforo giallo",
+   "variabile": "tema SEMAFORI (mai fatto da noi; masterroadsigns 21x) nel formato dilemma SI/NO",
+   "ipotesi": "views YT 7 g sopra la mediana argomenti (1.600) e piu' commenti dei dilemmi pedoni",
+   "esito_il": "2026-12-21",
+   "esito": null
+  },
+  {
+   "video": "2026-12-14 17:00 parcheggio S",
+   "variabile": "serie numerata 'errore n°3' (terzo episodio di fila della formula errore preciso sul parcheggio a S)",
+   "ipotesi": "TikTok a 1 g almeno 1.232 (pari al n°2) e FB a 3 g sopra 4.000",
+   "esito_il": "2026-12-21",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -1971,7 +2159,8 @@
    "Dal 30/11 al 7/12 nessuno Short nuovo: mancava LUMENON_API_KEY nel giro automatico. L'8/12 ripartiti (chiave data da Khadim in chat).",
    "8/12: primo giorno su TikTok di Guidiamo: quiz cartello 468 views in ~9 h, frenata 80 in ~5 h. YouTube: frenata 935 views in ~5 h (partenza piu' veloce di tutti i nostri Shorts). Il quiz delle 08:00 NON e' uscito su YouTube: quota giornaliera di upload dell'API (progetto Metricool) superata.",
    "11/12: Facebook esploso dal 9/12: 7 Reel su 9 tra 4.768 e 6.794 views in 1-2 g (prima 250-1.300). Record: correzione pettine 6.794 (11 s medi). YouTube 9-10/12: 1.349-3.550 in 1-2 g, pioggia 3.550 il migliore. TikTok 10/12: 355-449 (9/12 80-90). Lo Short delle 17:00 parte piano su FB a 1 g (S errore 551, uscita 8/12 261 poi 1.271): le 17:00 vanno giudicate a 3 g.",
-   "12/12 17:00: Facebook quiz divieto di sosta 10/12 a 24.313 views (record assoluto, 13 s medi): hook a situazione quotidiana + 2 cartelli che si confondono. TikTok parcheggio a S errore 10/12 a 13.175 (primo TikTok sopra 1.000). Dilemmi pedoni su FB ~4.900-5.000 (10/12 e 11/12). 11/12 a 1 g: FB sorpasso strisce 4.965, quiz transito 1.511, spina 441; YT 1.232-1.679."
+   "12/12 17:00: Facebook quiz divieto di sosta 10/12 a 24.313 views (record assoluto, 13 s medi): hook a situazione quotidiana + 2 cartelli che si confondono. TikTok parcheggio a S errore 10/12 a 13.175 (primo TikTok sopra 1.000). Dilemmi pedoni su FB ~4.900-5.000 (10/12 e 11/12). 11/12 a 1 g: FB sorpasso strisce 4.965, quiz transito 1.511, spina 441; YT 1.232-1.679.",
+   "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa."
   ]
  },
  "fonti_ispirazione": {

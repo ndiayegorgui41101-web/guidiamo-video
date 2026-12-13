@@ -1,0 +1,11 @@
+{"formato": "dilemma_giallo", "giusta": "NO",
+ "fasi": {"domanda": 0, "pausa": 1, "verdetto": 2, "vicino": 3, "trappola": 4},
+ "ding": [2],
+ "battute": [
+  {"voce": "Il semaforo diventa giallo. Acceleri per passare?", "titolo": "ACCELERI PER PASSARE?", "sotto": "è appena scattato il giallo", "min": 4.0},
+  {"voce": "", "pausa": 4, "titolo": "SCRIVI SI O NO", "sotto": "nei commenti"},
+  {"voce": "No. Con il giallo fisso devi fermarti prima della linea di arresto, se puoi farlo senza creare pericolo.", "titolo": "NO: TI FERMI", "sotto": "prima della linea di arresto", "min": 6.0},
+  {"voce": "Ma se quando scatta il giallo sei così vicino che non puoi più fermarti in sicurezza, allora passi. E liberi l'incrocio il prima possibile.", "titolo": "TROPPO VICINO? PASSI", "sotto": "e liberi l'incrocio", "min": 6.5},
+  {"voce": "All'esame è falso dire che col giallo si passa sempre. Ed è falso anche che ti devi fermare in ogni caso.", "titolo": "NÉ SEMPRE, NÉ MAI", "sotto": "la trappola dell'esame", "min": 5.0},
+  {"voce": "Il giallo non è un verde più lungo. Tu ti fermi o acceleri? Scrivilo nei commenti.", "titolo": "IL GIALLO NON È UN VERDE", "sotto": "scrivilo nei commenti", "extra": 1.2}
+ ]}

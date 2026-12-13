@@ -1,0 +1,62 @@
+{
+ "08:00": {
+  "copione": "2026-12-14_0800_quiz.json",
+  "formato": "quiz",
+  "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il dare precedenza' + confronto con diritto di precedenza",
+  "titolo": "Triangolo con la croce nera: all'incrocio chi passa prima? ⚠️🤔",
+  "descrizione": "La croce nera annuncia un incrocio dove vale la regola generale: precedenza a chi arriva da destra, e velocità moderata. Non viene prima di uno stop o di un dare precedenza. Con la croce a forma di più, invece, la precedenza ce l'hai tu. Tu lo sapevi? #patente #quizpatente #segnalistradali #precedenza #scuolaguida #shorts",
+  "tag": [
+   "quiz patente",
+   "patente B",
+   "precedenza a destra",
+   "segnali stradali",
+   "incrocio",
+   "quiz patente 2026",
+   "scuola guida",
+   "segnali di precedenza"
+  ],
+  "durata": 46.3,
+  "ispirato_da": "https://www.youtube.com/shorts/-8ouKzfxOLQ",
+  "vidiq_upload_id": "738478e9-2496-4ad0-a9ca-8994f8cf3e81"
+ },
+ "12:00": {
+  "copione": "2026-12-14_1200_giallo.json",
+  "formato": "argomento",
+  "argomento": "Semaforo giallo fisso: fermarsi se si può senza pericolo; troppo vicino = passi e liberi l'incrocio",
+  "titolo": "Semaforo giallo: acceleri per passare o ti fermi? 🚦🤔",
+  "descrizione": "Con il giallo fisso devi fermarti prima della linea di arresto, se puoi farlo senza creare pericolo. Se sei così vicino da non poterti fermare in sicurezza, passi e liberi l'incrocio. All'esame: col giallo non si passa sempre e non ci si ferma in ogni caso. Tu cosa fai? #patente #semaforo #quizpatente #codicedellastrada #scuolaguida #shorts",
+  "tag": [
+   "semaforo giallo",
+   "semaforo",
+   "patente B",
+   "quiz patente",
+   "codice della strada",
+   "esame patente",
+   "scuola guida",
+   "incrocio"
+  ],
+  "durata": 37.2,
+  "ispirato_da": "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+  "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044"
+ },
+ "17:00": {
+  "copione": "2026-12-14_1700_manovra.json",
+  "formato": "manovra",
+  "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m, ruota sul marciapiede, poi i 4 passi",
+  "titolo": "Parcheggio a S: perché sali sul marciapiede? (errore n°3) 🚗❌",
+  "descrizione": "Errore n°3 del parcheggio a S: ti affianchi a mezzo metro invece che a circa un metro e, con le stesse mosse, la ruota sale sul marciapiede. 1️⃣ affiancati a 1 metro 2️⃣ tutto a destra fino a 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioas #manovre #scuolaguida #shorts",
+  "tag": [
+   "parcheggio a S",
+   "parcheggio",
+   "patente B",
+   "manovre",
+   "esame di guida",
+   "scuola guida",
+   "come parcheggiare",
+   "parcheggio in parallelo"
+  ],
+  "durata": 48.3,
+  "ispirato_da": null,
+  "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638"
+ }
+}
