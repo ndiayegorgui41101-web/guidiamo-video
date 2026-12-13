@@ -490,6 +490,46 @@
    "views_note": "11/12 15:30 (~2,5 ore): 1 view",
    "metricool_uuid": "8565362474964700668",
    "views_1g": 26
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "durata": "12:02",
+   "titolo": "Auto in panne fuori città: cosa fai? Quiz patente 2026",
+   "titoli_scartati": [
+    "Auto in panne: dove metti il triangolo? Quiz patente 2026",
+    "Triangolo, giubbotto e quattro frecce: quiz patente 2026"
+   ],
+   "leva_titolo": "situazione in seconda persona ('cosa fai?') + parola chiave all'inizio (esperimento)",
+   "miniatura": "A - strada dall'alto, auto ferma con le quattro frecce, triangolo dietro, freccia '?' + 'A QUANTI METRI?' (domanda dell'hook)",
+   "esperimento": "leva del titolo: situazione in seconda persona (vedi esperimenti)",
+   "uuid_metricool": "7601550875111737550",
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "file": "video/2026-12-12_0700_lungo.mp4",
+   "descrizione": "Auto in panne fuori città: cosa fai? Quiz patente 2026 con 29 domande vere dei quiz ministeriali della patente B, vero o falso, e le scene viste dall'alto. Quattro frecce, dove si mette il triangolo (almeno 50 metri dietro l'auto, visibile da 100 metri), quando serve il giubbotto ad alta visibilità, cosa non fare in autostrada e cosa fare dopo un incidente. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del triangolo e la sfida\n00:24 Quattro frecce e auto fuori strada\n03:03 Il triangolo: dove e quando\n06:42 Il giubbotto ad alta visibilità\n08:32 In autostrada\n09:51 Dopo un incidente\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Segnale mobile triangolare, Posizione del triangolo, Giubbotto ad alta visibilità, Ingombro per avaria, Caduta del carico, Automobilista fermo in autostrada, Pedoni in autostrada, Simbolo quattro frecce, Sosta di emergenza, Obblighi dopo un incidente).\n\n#quizpatente #patenteb #autoinpanne #triangolo #esamepatente #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "auto in panne",
+    "triangolo auto",
+    "segnale mobile di pericolo",
+    "giubbotto alta visibilità",
+    "quattro frecce",
+    "quiz patente b",
+    "esame patente",
+    "patente b",
+    "scuola guida"
+   ],
+   "ispirato_da": [
+    "ricerca_concorrenti.json idee_lunghi: 'Auto in panne o incidente: triangolo, giubbotto, quattro frecce' (maitreplot 4,1x, https://www.tiktok.com/@maitreplot/video/7708853102824246560)"
+   ],
+   "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)"
   }
  ],
  "cosa_funziona": {
@@ -750,48 +790,7 @@
    "recuperato": "11/12 13:00 con voce"
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-13",
-   "ora": "07:00",
-   "formato": "Quiz / simulazione esame",
-   "argomento": "auto in panne o incidente: quattro frecce, auto fuori strada, triangolo (50 m / 100 m / corsia), giubbotto, autostrada, dopo un incidente (29 domande ministeriali + 5 schede con scene dall'alto)",
-   "file": "video/2026-12-12_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-12_0700_lungo_A.jpg",
-    "video/2026-12-12_0700_lungo_B.jpg",
-    "video/2026-12-12_0700_lungo_C.jpg"
-   ],
-   "titolo": "Auto in panne fuori città: cosa fai? Quiz patente 2026",
-   "titoli_scartati": [
-    "Auto in panne: dove metti il triangolo? Quiz patente 2026",
-    "Triangolo, giubbotto e quattro frecce: quiz patente 2026"
-   ],
-   "leva_titolo": "situazione in seconda persona ('cosa fai?') + parola chiave all'inizio (esperimento)",
-   "miniatura": "A - strada dall'alto, auto ferma con le quattro frecce, triangolo dietro, freccia '?' + 'A QUANTI METRI?' (domanda dell'hook)",
-   "descrizione": "Auto in panne fuori città: cosa fai? Quiz patente 2026 con 29 domande vere dei quiz ministeriali della patente B, vero o falso, e le scene viste dall'alto. Quattro frecce, dove si mette il triangolo (almeno 50 metri dietro l'auto, visibile da 100 metri), quando serve il giubbotto ad alta visibilità, cosa non fare in autostrada e cosa fare dopo un incidente. Come all'esame, puoi sbagliarne al massimo 3.\n\nCapitoli\n00:00 La domanda del triangolo e la sfida\n00:24 Quattro frecce e auto fuori strada\n03:03 Il triangolo: dove e quando\n06:42 Il giubbotto ad alta visibilità\n08:32 In autostrada\n09:51 Dopo un incidente\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Segnale mobile triangolare, Posizione del triangolo, Giubbotto ad alta visibilità, Ingombro per avaria, Caduta del carico, Automobilista fermo in autostrada, Pedoni in autostrada, Simbolo quattro frecce, Sosta di emergenza, Obblighi dopo un incidente).\n\n#quizpatente #patenteb #autoinpanne #triangolo #esamepatente #scuolaguida #guidiamo",
-   "tags": [
-    "quiz patente 2026",
-    "auto in panne",
-    "triangolo auto",
-    "segnale mobile di pericolo",
-    "giubbotto alta visibilità",
-    "quattro frecce",
-    "quiz patente b",
-    "esame patente",
-    "patente b",
-    "scuola guida"
-   ],
-   "voce": true,
-   "quiz_json": "sistema/quiz_2026-12-12_0700.json",
-   "generatore": "sistema/quiz_2026-12-12_0700_build.py + lungo_quiz_cartelli.py (figura 'panne')",
-   "esperimento": "leva del titolo: situazione in seconda persona",
-   "ispirato_da": [
-    "ricerca_concorrenti.json idee_lunghi: 'Auto in panne o incidente: triangolo, giubbotto, quattro frecce' (maitreplot 4,1x, https://www.tiktok.com/@maitreplot/video/7708853102824246560)"
-   ],
-   "nota": "il quiz neve (preparato per l'11/12) e' uscito l'11/12 alle 13:00 con la voce (altro thread): per il 12/12 serve un video nuovo. Formato: quiz anche se ieri era quiz, ma con 5 scene dall'alto nuove; l'argomento non si anima in modo affidabile come manovra. | 12/12: NON uscito il 12/12 (la programmazione delle 06:30 e' stata bloccata dal controllo di sicurezza, Khadim non ha ancora risposto alla scheda): spostato a domenica 13/12 alle 07:00, niente video nuovo (risparmio ~13.000 crediti). Il file resta video/2026-12-12_0700_lungo.mp4."
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",
