@@ -362,7 +362,8 @@
    "views_note": " 8/12 ~1,4 g: 19 views",
    "views_3g": 54,
    "like": 1,
-   "durata_media_s": 45
+   "durata_media_s": 45,
+   "views_7g": 121
   },
   {
    "data": "2026-12-09",
@@ -503,7 +504,8 @@
    "link": "https://www.youtube.com/watch?v=iNKVpyTBM5Y",
    "views_note": "11/12 15:30 (~2,5 ore): 1 view",
    "metricool_uuid": "8565362474964700668",
-   "views_1g": 26
+   "views_1g": 26,
+   "views_3g": 54
   },
   {
    "data": "2026-12-13",
@@ -520,7 +522,7 @@
    "esperimento": "leva del titolo: situazione in seconda persona (vedi esperimenti)",
    "uuid_metricool": "7601550875111737550",
    "link": "https://www.youtube.com/watch?v=k7P50UNBlXM",
-   "views_1g": null,
+   "views_1g": 14,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
@@ -547,7 +549,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -563,11 +565,12 @@
    "10/12 (Metricool, ritardo 1-2 g): Tutti i parcheggi 97 (7 g), distanza 54 (~3 g, il quiz che parte meglio di tutti), precedenza 42, limiti 24, Parcheggio a S 20, fermata e sosta 16 (7 g), rotatoria 13. Durata media: limiti 259 s, precedenza 245, fermata e sosta 197, parcheggi 86, distanza 45, S 41, rotatoria 22. Pesi formati calcolati per la prima volta: quiz 1,38, manovre 2,0.",
    "11/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 125 (~8 g), Distanza 104 (~4,4 g: il quiz che cresce di piu', titolo-domanda), Segnali di precedenza 64, Rotatoria 62 (~4,8 g: si e' ripresa, era 13 a 2 g), Uscita parcheggio stretto 58 (~2,4 g), Limiti 44, Sorpasso 34 (~1,4 g), Fermata e sosta 26, Parcheggio a S 23, quiz neve 1 (uscito oggi alle 13). Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati (nessun nuovo video a 7 g). Metricool fermo ai dati del 10/12. Commenti/like ancora bloccati ('not a bot').",
    "12/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 139 (~9 g), Distanza 107 (~5,3 g), Uscita parcheggio stretto 103 a 3 g (il lungo partito meglio: 58 a 1 g, 103 a 3 g; Distanza era 54 a 3 g), Rotatoria 78, Segnali di precedenza 78, Sorpasso 71 (~2,3 g, era 34 a 1,4 g), Limiti 59, Fermata e sosta 30, quiz neve 26 a ~1,1 g, Parcheggio a S 25. Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati. Like/commenti ancora bloccati ('not a bot'). Il lungo 'auto in panne' non e' uscito il 12/12: esce il 13/12 alle 07:00.",
-   "13/12 15:25 (yt-dlp lista canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g -> 119 a 3 g, hook dilemma moto), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g (esperimento animazione + quiz finale: VINCE, 3,8x la mediana), Limiti 70, quiz neve 45 a ~2,1 g, Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito oggi alle 07). Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0. Gli animati dall'alto (parcheggi, uscita, rotatoria) sono i 3 lunghi migliori per views/giorno insieme al quiz sorpasso."
+   "13/12 15:25 (yt-dlp lista canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g -> 119 a 3 g, hook dilemma moto), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g (esperimento animazione + quiz finale: VINCE, 3,8x la mediana), Limiti 70, quiz neve 45 a ~2,1 g, Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito oggi alle 07). Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0. Gli animati dall'alto (parcheggi, uscita, rotatoria) sono i 3 lunghi migliori per views/giorno insieme al quiz sorpasso.",
+   "14/12 15:30: Distanza 121 a 7 g (esperimento titolo-domanda su un numero: vince 4,3x la mediana quiz), Neve 54 a 3 g, Auto in panne 14 a 1 g. Mediana 7 g di tutti i lunghi 28 (quiz 28, manovre 54,5). Pesi: quiz 1,0, manovre 1,95, rotatorie 2,0 (1 solo video). L'inversione di marcia del 14/12 non e' uscita (nessun si' di Khadim): spostata al 15/12 07:00. Crediti Lumenon validi 4.382: nessun lungo nuovo possibile."
   ],
   "pesi_formati": {
    "Quiz / simulazione esame": 1.0,
-   "Manovre / parcheggio": 2.0,
+   "Manovre / parcheggio": 1.95,
    "Rotatorie e incroci": 2.0
   },
   "durata_media_s": {
@@ -632,8 +635,8 @@
    "base": "schema 'tutto il quiz ... in N minuti' (Distanza di sicurezza: tutto il quiz patente 2026 in 11 minuti)",
    "prova": "curiosita' su un numero vero del quiz, in forma di domanda (Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026)",
    "ipotesi": "una domanda concreta a cui lo spettatore vuole rispondere porta piu' click della promessa 'tutto in N minuti'",
-   "esito": null,
-   "views_7g": null,
+   "esito": "vince (121 views a 7 g contro mediana 28 dei quiz a 7 g: 4,3x; mediana di tutti i lunghi a 7 g 28). La domanda su un numero vero batte 'tutto il quiz in N minuti'. Deciso il 14/12.",
+   "views_7g": 121,
    "nota": "rimandato dal 5/12 (manca la voce); spostato al 7/12 07:00 (1 lungo al giorno)"
   },
   {
@@ -814,11 +817,22 @@
     "video/2026-12-11_0700_lungo.mp4"
    ],
    "recuperato": "11/12 13:00 con voce"
+  },
+  {
+   "data": "2026-12-14",
+   "video": [
+    "07:00 Inversione di marcia senza toccare il marciapiede (+ quiz 2026)"
+   ],
+   "motivo": "Khadim non ha risposto e il controllo delle 06:30 non puo' programmare senza il suo si'",
+   "file": [
+    "video/2026-12-14_0700_lungo.mp4"
+   ],
+   "recuperato": "spostato al 15/12 07:00"
   }
  ],
  "preparati": [
   {
-   "data": "2026-12-14",
+   "data": "2026-12-15",
    "ora": "07:00",
    "formato": "Manovre / parcheggio",
    "sottoformato": "manovra animata dall'alto + quiz finale (vincente il 13/12)",
@@ -850,7 +864,8 @@
     "manovre auto",
     "codice della strada"
    ],
-   "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)"
+   "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)",
+   "nota": "pronto per il 14/12 07:00, non uscito (programmazione bloccata senza il si' di Khadim); spostato al 15/12 07:00 dal giro del 14/12"
   }
  ],
  "idee_prossime": [

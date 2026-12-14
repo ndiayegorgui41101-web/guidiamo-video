@@ -14,6 +14,12 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
+## Dati dei nostri video (aggiornato 14/12, resoconto settimanale)
+- 14/12 15:30 (yt-dlp, lista del canale): Tutti i parcheggi 157, Uscita parcheggio stretto 134 (~5 g), Sorpasso 128 (~4 g), Distanza 121 a 7 g, Segnali di precedenza 93, Rotatoria 89, Limiti 76, Neve 54 a 3 g, Fermata e sosta 36, Parcheggio a S 31, Auto in panne 14 a 1 g (quiz partito piu' piano: 34 il sorpasso, 26 la neve). Like e commenti ancora non leggibili (yt-dlp: proxy/bot).
+- ESPERIMENTO DECISO (7/12, leva del titolo): VINCE. 'Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026' fa 121 a 7 g contro mediana 28 dei quiz (4,3x). [ipotesi - 14/12] Nei quiz il titolo con una DOMANDA SU UN NUMERO VERO batte 'tutto il quiz in N minuti' (1 video a favore; serve conferma).
+- Pesi formati: quiz 1,0 (mediana 7 g 28), manovre 1,95 (54,5), rotatorie 2,0 (1 video). Mediana di tutti i lunghi a 7 g: 28 (era 16 il 7/12: il canale cresce).
+- Settimana 7-14/12: usciti 5 lunghi (distanza, uscita stretto, sorpasso, neve, auto in panne); 2 non usciti per mancanza del si' di Khadim (12/12 recuperato il 13/12, 14/12 spostato al 15/12). Cosa funziona: animati dall'alto e quiz con domanda concreta nel titolo. Cosa no: quiz puri con titolo-argomento partono piano (auto in panne 14 a 1 g). Da questa settimana: niente lunghi nuovi finche' Khadim non ricarica Lumenon (4.382 crediti validi, ~9.500 per un lungo); prima si usano i video gia' pronti.
+
 ## Dati dei nostri video (aggiornato 13/12)
 - 13/12 15:25 (yt-dlp, lista del canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g, Limiti 70, Neve 45 (~2,1 g), Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito alle 07).
 - ESPERIMENTO DECISO (6/12, rotatoria, formato 'animazione dall'alto + quiz finale'): VINCE. 84 views a 7 g contro mediana 22 di tutti i lunghi (3,8x). Partita lenta (13 a 3 g) ma cresce. Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0.
@@ -97,6 +103,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [30/11] "Tutti i parcheggi spiegati in 10 minuti" (titolo esatto), slot 18:00 del primo giorno libero, 9:30-10:30 minuti. Dettagli in archivio_lunghi.json -> richieste_khadim. Quando e' pubblicato, segna la richiesta come fatta.
 
 ## Esperimenti in corso
+- [14/12] L'inversione di marcia non e' uscita il 14/12: esce il 15/12 07:00 (esito esperimento hook il 22/12).
 - [13/12] 14/12 07:00 (inversione di marcia, animazione + quiz finale): TIPO DI HOOK = l'errore preciso nei primi 3 secondi (inversione in una volta sola, il muso arriva sul marciapiede, 'SBAGLIATO' + X), poi la soluzione; base = hook a parole con la manovra giusta che scorre (rotatoria, uscita). Ipotesi: alza la durata media dei primi 30 s degli animati (rotatoria 22 s) e le views 7 g sopra la mediana delle manovre. Esito 21/12.
 - [11/12] 12/12 07:00 (quiz auto in panne): LEVA DEL TITOLO 'situazione in seconda persona' ('Auto in panne fuori citta': cosa fai?') contro titolo-argomento. Misura: views 7 g contro la mediana dei quiz. Esito 19/12.
 - [10/12] 11/12 07:00 (quiz neve, ghiaccio, nebbia): DURATA ~9 min (23 domande) contro 10-11 min dei quiz. Misura: durata media / durata e views 7 g. Esito 18/12.
