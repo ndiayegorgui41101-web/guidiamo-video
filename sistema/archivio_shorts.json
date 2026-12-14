@@ -1191,6 +1191,13 @@
      "facebook": 1310,
      "tiktok": 168,
      "fb_tempo_medio_s": 10
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 3838,
+     "facebook": 1332,
+     "tiktok": 193
     }
    ],
    "uuid_metricool": "-2710239851841304815",
@@ -1249,6 +1256,13 @@
      "facebook": 4845,
      "tiktok": 128,
      "fb_tempo_medio_s": 5
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1541,
+     "facebook": 4919,
+     "tiktok": 154
     }
    ],
    "uuid_metricool": "-1763868781366589786",
@@ -1306,6 +1320,13 @@
      "facebook": 6241,
      "tiktok": 132,
      "fb_tempo_medio_s": 8
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 3781,
+     "facebook": 6506,
+     "tiktok": 168
     }
    ],
    "uuid_metricool": "-3445682729170942527",
@@ -1363,6 +1384,13 @@
      "facebook": 7028,
      "tiktok": 152,
      "fb_tempo_medio_s": 11
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2247,
+     "facebook": 7159,
+     "tiktok": 291
     }
    ],
    "uuid_metricool": "-5968139214372321289",
@@ -1420,6 +1448,13 @@
      "youtube": 2175,
      "facebook": 29135,
      "tiktok": 567
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2282,
+     "facebook": 31553,
+     "tiktok": 584
     }
    ],
    "uuid_metricool": "912162940771451129",
@@ -1479,6 +1514,13 @@
      "youtube": 2371,
      "facebook": 4944,
      "tiktok": 561
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2436,
+     "facebook": 4970,
+     "tiktok": 583
     }
    ],
    "uuid_metricool": "-8063279942441679114",
@@ -1538,6 +1580,13 @@
      "youtube": 1731,
      "facebook": 4827,
      "tiktok": 15875
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1884,
+     "facebook": 4893,
+     "tiktok": 16922
     }
    ],
    "uuid_metricool": "7023766363320174099",
@@ -1560,17 +1609,17 @@
    "views": {
     "youtube": {
      "1g": 1679,
-     "3g": null,
+     "3g": 2246,
      "7g": null
     },
     "facebook": {
      "1g": 1511,
-     "3g": null,
+     "3g": 5529,
      "7g": null
     },
     "tiktok": {
      "1g": 413,
-     "3g": null,
+     "3g": 1496,
      "7g": null
     }
    },
@@ -1586,6 +1635,13 @@
      "facebook": 1511,
      "tiktok": 413,
      "fb_tempo_medio_s": 8
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2246,
+     "facebook": 5529,
+     "tiktok": 1496
     }
    ],
    "uuid_metricool": "8854909605958600637",
@@ -1606,17 +1662,17 @@
    "views": {
     "youtube": {
      "1g": 1232,
-     "3g": null,
+     "3g": 1718,
      "7g": null
     },
     "facebook": {
      "1g": 4965,
-     "3g": null,
+     "3g": 5261,
      "7g": null
     },
     "tiktok": {
      "1g": 513,
-     "3g": null,
+     "3g": 587,
      "7g": null
     }
    },
@@ -1632,6 +1688,13 @@
      "facebook": 4965,
      "tiktok": 513,
      "fb_tempo_medio_s": 8
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1718,
+     "facebook": 5261,
+     "tiktok": 587
     }
    ],
    "uuid_metricool": "-2489905567150749871",
@@ -1652,17 +1715,17 @@
    "views": {
     "youtube": {
      "1g": 1233,
-     "3g": null,
+     "3g": 1533,
      "7g": null
     },
     "facebook": {
      "1g": 441,
-     "3g": null,
+     "3g": 2257,
      "7g": null
     },
     "tiktok": {
      "1g": 433,
-     "3g": null,
+     "3g": 935,
      "7g": null
     }
    },
@@ -1674,6 +1737,13 @@
      "facebook": 441,
      "tiktok": 433,
      "fb_tempo_medio_s": 9
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1533,
+     "facebook": 2257,
+     "tiktok": 935
     }
    ],
    "uuid_metricool": "-177543609811319241",
@@ -1780,6 +1850,13 @@
      "youtube": 2326,
      "facebook": 638,
      "tiktok": 1232
+    },
+    {
+     "quando": "2026-12-14 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 5440,
+     "facebook": 4339,
+     "tiktok": 3193
     }
    ],
    "uuid_metricool": "-6483526462357090801",
@@ -1889,7 +1966,7 @@
    "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
   },
   {
-   "data": "2026-12-14",
+   "data": "2026-12-15",
    "ora": "08:00",
    "formato": "quiz",
    "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il dare precedenza' + confronto con diritto di precedenza",
@@ -1920,10 +1997,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "738478e9-2496-4ad0-a9ca-8994f8cf3e81",
-   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-14",
+   "data": "2026-12-15",
    "ora": "12:00",
    "formato": "argomento",
    "argomento": "Semaforo giallo fisso: fermarsi se si può senza pericolo; troppo vicino = passi e liberi l'incrocio",
@@ -1954,10 +2032,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044",
-   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-14",
+   "data": "2026-12-15",
    "ora": "17:00",
    "formato": "manovra",
    "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m, ruota sul marciapiede, poi i 4 passi",
@@ -1988,7 +2067,8 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638",
-   "nota": "preparato il 13/12 sera, in attesa del sì di Khadim / controllo 07:15"
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "preparato_il": "2026-12-13"
   }
  ],
  "esperimenti": [
@@ -2119,29 +2199,29 @@
    "esito": null
   },
   {
-   "video": "2026-12-14 08:00 quiz",
+   "video": "2026-12-15 08:00 quiz",
    "variabile": "terza replica della formula '2 cartelli che si confondono' con hook a situazione quotidiana (arrivi a un incrocio)",
    "ipotesi": "Facebook a 3 g sopra 5.000: con il 10/12 e il 13/12 farebbe 3 casi (regola confermata)",
-   "esito_il": "2026-12-21",
+   "esito_il": "2026-12-22",
    "esito": null
   },
   {
-   "video": "2026-12-14 12:00 semaforo giallo",
+   "video": "2026-12-15 12:00 semaforo giallo",
    "variabile": "tema SEMAFORI (mai fatto da noi; masterroadsigns 21x) nel formato dilemma SI/NO",
    "ipotesi": "views YT 7 g sopra la mediana argomenti (1.600) e piu' commenti dei dilemmi pedoni",
-   "esito_il": "2026-12-21",
+   "esito_il": "2026-12-22",
    "esito": null
   },
   {
-   "video": "2026-12-14 17:00 parcheggio S",
+   "video": "2026-12-15 17:00 parcheggio S",
    "variabile": "serie numerata 'errore n°3' (terzo episodio di fila della formula errore preciso sul parcheggio a S)",
    "ipotesi": "TikTok a 1 g almeno 1.232 (pari al n°2) e FB a 3 g sopra 4.000",
-   "esito_il": "2026-12-21",
+   "esito_il": "2026-12-22",
    "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -2160,7 +2240,8 @@
    "8/12: primo giorno su TikTok di Guidiamo: quiz cartello 468 views in ~9 h, frenata 80 in ~5 h. YouTube: frenata 935 views in ~5 h (partenza piu' veloce di tutti i nostri Shorts). Il quiz delle 08:00 NON e' uscito su YouTube: quota giornaliera di upload dell'API (progetto Metricool) superata.",
    "11/12: Facebook esploso dal 9/12: 7 Reel su 9 tra 4.768 e 6.794 views in 1-2 g (prima 250-1.300). Record: correzione pettine 6.794 (11 s medi). YouTube 9-10/12: 1.349-3.550 in 1-2 g, pioggia 3.550 il migliore. TikTok 10/12: 355-449 (9/12 80-90). Lo Short delle 17:00 parte piano su FB a 1 g (S errore 551, uscita 8/12 261 poi 1.271): le 17:00 vanno giudicate a 3 g.",
    "12/12 17:00: Facebook quiz divieto di sosta 10/12 a 24.313 views (record assoluto, 13 s medi): hook a situazione quotidiana + 2 cartelli che si confondono. TikTok parcheggio a S errore 10/12 a 13.175 (primo TikTok sopra 1.000). Dilemmi pedoni su FB ~4.900-5.000 (10/12 e 11/12). 11/12 a 1 g: FB sorpasso strisce 4.965, quiz transito 1.511, spina 441; YT 1.232-1.679.",
-   "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa."
+   "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa.",
+   "14/12 16:55 (feed RSS + Metricool): parcheggio a S errore n°2 (12/12) a 2 g = YT 5.440 (RECORD YouTube, 3,6x mediana manovre), FB 4.339, TT 3.193: la serie 'errore n°N' del parcheggio a S e' la formula piu' forte su tutte e 3 le reti. 3 g degli 11/12: FB quiz divieto di transito 5.529, sorpasso strisce 5.261, spina 2.257; TT quiz transito 1.496. FB quiz divieto di sosta 10/12 a 31.553, TT S errore n°1 a 16.922. Nessuno Short uscito dal 13/12: 8 pronti in attesa del si' di Khadim."
   ]
  },
  "fonti_ispirazione": {
