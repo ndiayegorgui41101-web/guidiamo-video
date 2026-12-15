@@ -218,7 +218,7 @@
    "testo_ufficiale": "Il suono prolungato del fischietto da parte dell'agente preposto al traffico significa che tutti i veicoli si devono arrestare, in condizioni di sicurezza"
   },
   {
-   "segnale": "limite",
+   "segnale": null,
    "testo": "Sulle strade extraurbane secondarie il limite per le auto è di 100 km/h",
    "voce_q": "Domanda sedici. Vero o falso? Sulle strade extraurbane secondarie il limite per le auto è di cento chilometri orari.",
    "giusta": false,
@@ -228,7 +228,6 @@
    "confronto": null,
    "fonte": "limiti-di-velocita/strade-extraurbane-secondarie/9",
    "testo_ufficiale": "Il limite massimo di velocità su strade extraurbane secondarie è di 100 km/h per le autovetture",
-   "valore": 90,
    "capitolo": "Velocità e distanza"
   },
   {

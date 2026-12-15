@@ -82,7 +82,7 @@ Q = [
   "Il fischio prolungato dell'agente del traffico vuol dire che tutti i veicoli si devono fermare, in sicurezza.",
   'FISCHIO LUNGO: TUTTI FERMI', "Chi è già nell'incrocio lo libera.",
   "Vero. Il fischio prolungato vuol dire: tutti fermi, in sicurezza. Chi è già dentro l'incrocio lo libera e poi si ferma.", None, None, None),
- ('limiti-di-velocita/strade-extraurbane-secondarie/9', 'limite', 90,
+ ('limiti-di-velocita/strade-extraurbane-secondarie/9', None, None,
   "Sulle strade extraurbane secondarie il limite per le auto è di 100 km/h",
   "Sulle strade extraurbane secondarie il limite per le auto è di cento chilometri orari.",
   'EXTRAURBANE SECONDARIE: 90', "Il limite è 90 km/h.",
