@@ -588,7 +588,43 @@ def inversione_B():   # l'errore dell'hook: girare in una volta sola, il muso su
 def inversione_C():   # parola chiave di ricerca
     img = _scena_inversione(); etichetta(img, 'INVERSIONE A U', 104, y=34); logo_piccolo(img); return img
 
-GRUPPI = {'inversione': (inversione_A, inversione_B, inversione_C), 'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- scheda d'esame (30 domande miste) ----------
+def scheda_A():   # titolo-serie grande + 3 cartelli di capitoli diversi + promosso?
+    img = sfondo_blu()
+    testo_box(img, (60, 120), 'SCHEDA N°1', 110)
+    d = ImageDraw.Draw(img)
+    d.text((64, 300), '30 DOMANDE', font=f(76, 900), fill=BIANCO)
+    d.text((64, 390), 'MISTE', font=f(76, 900), fill=BIANCO)
+    testo_box(img, (60, 520), 'PROMOSSO?', 70, fg=BIANCO, bg=ROSSO)
+    incolla_segnale(img, 'stop', 1030, 210, 250, 6)
+    incolla_segnale(img, 'divieto_sorpasso', 830, 470, 230, -6)
+    incolla_segnale(img, 'fermata', 1110, 520, 220, 8)
+    logo(img); return img
+
+def scheda_B():   # punteggio: 3 X rosse = limite
+    img = sfondo_blu(); d = ImageDraw.Draw(img)
+    testo_box(img, (TW / 2, 70), 'QUANTE NE SBAGLI?', 78, anchor='mt')
+    for i in range(3):
+        cx = 300 + i * 340
+        d.rounded_rectangle([cx - 130, 250, cx + 130, 510], 30, fill=BIANCO)
+        d.line([cx - 80, 300, cx + 80, 460], fill=ROSSO, width=40); d.line([cx + 80, 300, cx - 80, 460], fill=ROSSO, width=40)
+    testo_box(img, (TW / 2, 560), 'MASSIMO 3', 74, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo(img); return img
+
+def scheda_C():   # muro di cartelli misti + sfida
+    img = sfondo_blu()
+    tipi = ['stop', 'divieto_sorpasso', 'fermata', 'rotatoria', 'pericolo', 'senso', 'diritto_precedenza', 'limite']
+    rng = np.random.default_rng(5)
+    for i in range(16):
+        r, c = divmod(i, 8)
+        t = tipi[(i * 3) % 8]
+        incolla_segnale(img, t, 90 + c * 157, 170 + r * 330 + (c % 2) * 50, 175, int(rng.integers(-8, 8)), 90 if t == 'limite' else None)
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 70)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 250), "SAI TUTTO?", 120, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 420), 'ESAME 2026', 110, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+GRUPPI = {'scheda': (scheda_A, scheda_B, scheda_C), 'inversione': (inversione_A, inversione_B, inversione_C), 'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

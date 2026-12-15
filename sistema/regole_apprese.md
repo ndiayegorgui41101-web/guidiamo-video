@@ -14,6 +14,12 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
+## Dati dei nostri video (aggiornato 15/12)
+- 15/12 15:30 (yt-dlp, lista del canale): Tutti i parcheggi 169, Uscita parcheggio stretto 146 (~6,3 g), Sorpasso 133 (~5 g), Distanza 122, Rotatoria 102, Segnali di precedenza 100, Limiti 79, Neve 64 (~4 g), Fermata e sosta 39, Parcheggio a S 34, Auto in panne 27 (~2,3 g), Inversione 5 (uscita stamattina alle 07). Like e commenti ancora non leggibili (yt-dlp: bot).
+- ESPERIMENTO DECISO (8/12, miniatura delle manovre): VINCE. 'COME ESCO?' (domanda del problema dello spettatore) fa 146 a ~6,3 g contro mediana 7 g delle manovre 54,5 (2,7x). [ipotesi - 15/12] Nelle manovre la miniatura con la domanda dello spettatore batte la promessa/parola chiave (1 video; nei quiz invece 'PUOI FERMARTI QUI?' aveva perso il 3/12: la regola vale solo per le manovre).
+- Pesi invariati (nessun video nuovo a 7 g): quiz 1,0, manovre 1,95, rotatorie 2,0.
+- Crediti Lumenon validi 4.382 (scadono 2/1/2027): il lungo del 16/12 (scheda d'esame n°1, 30 domande miste) e' preparato senza voce; serve la ricarica (~10.000 crediti per ~10 min).
+
 ## Dati dei nostri video (aggiornato 14/12, resoconto settimanale)
 - 14/12 15:30 (yt-dlp, lista del canale): Tutti i parcheggi 157, Uscita parcheggio stretto 134 (~5 g), Sorpasso 128 (~4 g), Distanza 121 a 7 g, Segnali di precedenza 93, Rotatoria 89, Limiti 76, Neve 54 a 3 g, Fermata e sosta 36, Parcheggio a S 31, Auto in panne 14 a 1 g (quiz partito piu' piano: 34 il sorpasso, 26 la neve). Like e commenti ancora non leggibili (yt-dlp: proxy/bot).
 - ESPERIMENTO DECISO (7/12, leva del titolo): VINCE. 'Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026' fa 121 a 7 g contro mediana 28 dei quiz (4,3x). [ipotesi - 14/12] Nei quiz il titolo con una DOMANDA SU UN NUMERO VERO batte 'tutto il quiz in N minuti' (1 video a favore; serve conferma).
@@ -103,6 +109,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [30/11] "Tutti i parcheggi spiegati in 10 minuti" (titolo esatto), slot 18:00 del primo giorno libero, 9:30-10:30 minuti. Dettagli in archivio_lunghi.json -> richieste_khadim. Quando e' pubblicato, segna la richiesta come fatta.
 
 ## Esperimenti in corso
+- [15/12] 16/12 07:00 (in attesa di voce): FORMATO = scheda d'esame mista numerata (n°1 di una serie, 30 domande di 22 argomenti, quiz_2026-12-16_0700.json) contro quiz a tema. Misura: views 7 g contro la mediana dei quiz. Titolo-sfida con i numeri veri dell'esame (max 3 errori su 30).
 - [14/12] L'inversione di marcia non e' uscita il 14/12: esce il 15/12 07:00 (esito esperimento hook il 22/12).
 - [13/12] 14/12 07:00 (inversione di marcia, animazione + quiz finale): TIPO DI HOOK = l'errore preciso nei primi 3 secondi (inversione in una volta sola, il muso arriva sul marciapiede, 'SBAGLIATO' + X), poi la soluzione; base = hook a parole con la manovra giusta che scorre (rotatoria, uscita). Ipotesi: alza la durata media dei primi 30 s degli animati (rotatoria 22 s) e le views 7 g sopra la mediana delle manovre. Esito 21/12.
 - [11/12] 12/12 07:00 (quiz auto in panne): LEVA DEL TITOLO 'situazione in seconda persona' ('Auto in panne fuori citta': cosa fai?') contro titolo-argomento. Misura: views 7 g contro la mediana dei quiz. Esito 19/12.
@@ -199,3 +206,4 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [9/12] Ricerca concorrenti NON aggiornata: da questo ambiente YouTube e TikTok sono bloccati dalla rete (proxy 403) e vidIQ ha 2 crediti. Gli outlier in ricerca_concorrenti.json restano quelli dell'8/12 (ancora validi negli ultimi 30 giorni); le idee del 9/12 vengono da quei dati.
 - [10/12] Secondo giorno senza ricerca nuova: YouTube e TikTok ancora bloccati dalla rete dell'ambiente. Idee del 10/12 dagli outlier dell'8/12.
 - [11/12] Terzo giorno senza ricerca nuova (YouTube/TikTok bloccati). Idee del 11/12 dagli outlier dell'8/12.
+- 15/12: miniature.py, nuovo gruppo 'scheda' (scheda_A/B/C) per la serie 'Scheda d'esame n°N': sfondo blu, cartelli di capitoli diversi, 'SCHEDA N°1 / PROMOSSO?', 'QUANTE NE SBAGLI? MASSIMO 3', muro misto 'SAI TUTTO? ESAME 2026'. Per i prossimi numeri basta cambiare il numero e i cartelli.

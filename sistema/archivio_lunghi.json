@@ -147,8 +147,8 @@
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
    "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 23
+    "data": "2026-12-15 15:30",
+    "views": 34
    },
    "durata_media_s": 41
   },
@@ -175,8 +175,8 @@
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
    "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 64
+    "data": "2026-12-15 15:30",
+    "views": 100
    },
    "durata_media_s": 245
   },
@@ -205,8 +205,8 @@
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
    "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 44
+    "data": "2026-12-15 15:30",
+    "views": 79
    },
    "durata_media_s": 259
   },
@@ -235,8 +235,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 26
+    "data": "2026-12-15 15:30",
+    "views": 39
    },
    "durata_media_s": 197
   },
@@ -262,8 +262,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 125
+    "data": "2026-12-15 15:30",
+    "views": 169
    },
    "durata_media_s": 86
   },
@@ -307,8 +307,8 @@
    "metricool_uuid": "8539767347384239779",
    "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 62
+    "data": "2026-12-15 15:30",
+    "views": 102
    },
    "views_1g": 12,
    "views_3g": 13,
@@ -355,8 +355,8 @@
    "metricool_uuid": "4353226226673273137",
    "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
    "views_ultima_lettura": {
-    "data": "2026-12-11 15:30",
-    "views": 104
+    "data": "2026-12-15 15:30",
+    "views": 122
    },
    "views_1g": 19,
    "views_note": " 8/12 ~1,4 g: 19 views",
@@ -409,7 +409,11 @@
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "views_note": "11/12 15:30 (~2,4 g): 58 views (views_1g letto in ritardo, a ~2,4 g)"
+   "views_note": "11/12 15:30 (~2,4 g): 58 views (views_1g letto in ritardo, a ~2,4 g)",
+   "views_ultima_lettura": {
+    "data": "2026-12-15 15:30",
+    "views": 146
+   }
   },
   {
    "data": "2026-12-10",
@@ -457,7 +461,11 @@
    "link": "https://www.youtube.com/watch?v=T8ir6disWTA",
    "views_1g": 34,
    "views_note": "11/12 15:30 (~1,4 g): 34 views",
-   "views_3g": 119
+   "views_3g": 119,
+   "views_ultima_lettura": {
+    "data": "2026-12-15 15:30",
+    "views": 133
+   }
   },
   {
    "data": "2026-12-11",
@@ -505,7 +513,11 @@
    "views_note": "11/12 15:30 (~2,5 ore): 1 view",
    "metricool_uuid": "8565362474964700668",
    "views_1g": 26,
-   "views_3g": 54
+   "views_3g": 54,
+   "views_ultima_lettura": {
+    "data": "2026-12-15 15:30",
+    "views": 64
+   }
   },
   {
    "data": "2026-12-13",
@@ -545,7 +557,11 @@
    "ispirato_da": [
     "ricerca_concorrenti.json idee_lunghi: 'Auto in panne o incidente: triangolo, giubbotto, quattro frecce' (maitreplot 4,1x, https://www.tiktok.com/@maitreplot/video/7708853102824246560)"
    ],
-   "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)"
+   "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)",
+   "views_ultima_lettura": {
+    "data": "2026-12-15 15:30",
+    "views": 27
+   }
   },
   {
    "data": "2026-12-15",
@@ -583,17 +599,21 @@
    "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)",
    "nota": "pronta per il 14/12, non uscita; programmata il 15/12 alle 06:30 dal controllo del mattino (istruzione fissa di Khadim, nessuna risposta)",
    "uuid_metricool": "8145751194154124781",
-   "link": null,
+   "link": "https://www.youtube.com/watch?v=0kT1ZuKm-64",
    "views_1g": null,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
    "like": null,
-   "commenti": null
+   "commenti": null,
+   "views_ultima_lettura": {
+    "data": "2026-12-15 15:30",
+    "views": 5
+   }
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-15",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -610,7 +630,8 @@
    "11/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 125 (~8 g), Distanza 104 (~4,4 g: il quiz che cresce di piu', titolo-domanda), Segnali di precedenza 64, Rotatoria 62 (~4,8 g: si e' ripresa, era 13 a 2 g), Uscita parcheggio stretto 58 (~2,4 g), Limiti 44, Sorpasso 34 (~1,4 g), Fermata e sosta 26, Parcheggio a S 23, quiz neve 1 (uscito oggi alle 13). Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati (nessun nuovo video a 7 g). Metricool fermo ai dati del 10/12. Commenti/like ancora bloccati ('not a bot').",
    "12/12 15:30 (yt-dlp lista canale): Tutti i parcheggi 139 (~9 g), Distanza 107 (~5,3 g), Uscita parcheggio stretto 103 a 3 g (il lungo partito meglio: 58 a 1 g, 103 a 3 g; Distanza era 54 a 3 g), Rotatoria 78, Segnali di precedenza 78, Sorpasso 71 (~2,3 g, era 34 a 1,4 g), Limiti 59, Fermata e sosta 30, quiz neve 26 a ~1,1 g, Parcheggio a S 25. Nessun esperimento a 7 g oggi (rotatoria 13/12, distanza 14/12). Pesi invariati. Like/commenti ancora bloccati ('not a bot'). Il lungo 'auto in panne' non e' uscito il 12/12: esce il 13/12 alle 07:00.",
    "13/12 15:25 (yt-dlp lista canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g -> 119 a 3 g, hook dilemma moto), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g (esperimento animazione + quiz finale: VINCE, 3,8x la mediana), Limiti 70, quiz neve 45 a ~2,1 g, Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito oggi alle 07). Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0. Gli animati dall'alto (parcheggi, uscita, rotatoria) sono i 3 lunghi migliori per views/giorno insieme al quiz sorpasso.",
-   "14/12 15:30: Distanza 121 a 7 g (esperimento titolo-domanda su un numero: vince 4,3x la mediana quiz), Neve 54 a 3 g, Auto in panne 14 a 1 g. Mediana 7 g di tutti i lunghi 28 (quiz 28, manovre 54,5). Pesi: quiz 1,0, manovre 1,95, rotatorie 2,0 (1 solo video). L'inversione di marcia del 14/12 non e' uscita (nessun si' di Khadim): spostata al 15/12 07:00. Crediti Lumenon validi 4.382: nessun lungo nuovo possibile."
+   "14/12 15:30: Distanza 121 a 7 g (esperimento titolo-domanda su un numero: vince 4,3x la mediana quiz), Neve 54 a 3 g, Auto in panne 14 a 1 g. Mediana 7 g di tutti i lunghi 28 (quiz 28, manovre 54,5). Pesi: quiz 1,0, manovre 1,95, rotatorie 2,0 (1 solo video). L'inversione di marcia del 14/12 non e' uscita (nessun si' di Khadim): spostata al 15/12 07:00. Crediti Lumenon validi 4.382: nessun lungo nuovo possibile.",
+   "15/12 15:30: Tutti i parcheggi 169, Uscita stretto 146 (~6,3 g), Sorpasso 133 (~5 g), Distanza 122, Rotatoria 102, Segnali precedenza 100, Limiti 79, Neve 64 (~4 g), Fermata e sosta 39, Parcheggio a S 34, Auto in panne 27 (~2,3 g), Inversione 5 (uscita stamattina). Nessun video nuovo a 7 g oggi: pesi invariati. Esperimento miniatura 'COME ESCO?' (uscita stretto): vince. Like/commenti ancora bloccati (yt-dlp: bot). Crediti Lumenon validi 4.382: il lungo del 16/12 (scheda d'esame n°1) e' pronto senza voce, serve la ricarica."
   ],
   "pesi_formati": {
    "Quiz / simulazione esame": 1.0,
@@ -701,8 +722,8 @@
    "base": "etichetta con la parola chiave/promessa (TUTTI I PARCHEGGI, IN 3 MOSSE = variante B)",
    "prova": "domanda dello spettatore in prima persona: 'COME ESCO?' sull'auto chiusa tra due auto (variante A)",
    "ipotesi": "nelle manovre una domanda che descrive il problema dello spettatore porta piu' click di una promessa/parola chiave",
-   "esito": null,
-   "views_7g": null,
+   "esito": "vince (15/12, ~6,3 g): 146 views contro mediana 7 g delle manovre 54,5 (2,7x) e di tutti i lunghi 28; a 7 g puo' solo salire. Una domanda del problema dello spettatore in miniatura funziona nelle manovre (1 video; CTR non leggibile).",
+   "views_7g": "146 a ~6,3 g",
    "nota": "diverso dall'esperimento miniatura del 3/12 (quello era sui quiz). B pronta per 'Prova e confronta' in YouTube Studio."
   },
   {
@@ -746,6 +767,16 @@
    "ipotesi": "l'errore visto subito tiene di piu' nei primi 30 s degli animati (rotatoria: 22 s di durata media) e porta le views 7 g sopra la mediana delle manovre (54,5)",
    "esito": null,
    "esito_il": "2026-12-22"
+  },
+  {
+   "video": "2026-12-16 07:00 (in attesa di crediti Lumenon)",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "formato",
+   "base": "quiz a tema (un argomento, es. sorpasso, neve)",
+   "prova": "scheda d'esame mista numerata (n°1 di una serie): 30 domande di 22 argomenti diversi, come all'esame vero",
+   "ipotesi": "una serie numerata di simulazioni d'esame miste porta piu' views 7 g dei quiz a tema (concorrenti: TheQuizOcean, AMABPatente, sgpatente 2,4x) e fa tornare gli spettatori (n°2, n°3)",
+   "esito": null,
+   "views_7g": null
   }
  ],
  "richieste_khadim": [
@@ -874,7 +905,31 @@
    "recuperato": "spostato al 15/12 07:00"
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-16",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "argomento": "scheda d'esame n°1: 30 domande miste dai quiz ministeriali (22 argomenti)",
+   "quiz_json": "sistema/quiz_2026-12-16_0700.json",
+   "build": "sistema/quiz_2026-12-16_0700_build.py",
+   "titolo_scelto": "Quiz patente 2026: riesci a fare massimo 3 errori su 30?",
+   "titoli_scartati": [
+    "Quiz patente B 2026: scheda d'esame n°1, 30 domande miste",
+    "Esame teoria patente 2026: 30 domande vere, quante ne sbagli?"
+   ],
+   "leva_titolo": "sfida con i numeri veri dell'esame (30 domande, max 3 errori), in forma di domanda",
+   "miniature": "miniature.py gruppo 'scheda' (A: SCHEDA N°1 + PROMOSSO?; B: QUANTE NE SBAGLI? 3 X; C: muro di cartelli SAI TUTTO? ESAME 2026)",
+   "durata_senza_voce": "10:46",
+   "voce": false,
+   "stato": "in attesa: crediti Lumenon 4.382, ne servono ~10.000 per ~10 min. Appena Khadim ricarica: voce_pregen.py, render, ffprobe, -14 LUFS, capitoli, Metricool.",
+   "ispirato_da": [
+    "https://www.youtube.com/@TheQuizOcean",
+    "https://www.youtube.com/@AMABPatente",
+    "https://www.youtube.com/watch?v=ogluufR8Hto"
+   ]
+  }
+ ],
  "idee_prossime": [
   {
    "data": "2026-12-04",

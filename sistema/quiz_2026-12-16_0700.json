@@ -1,0 +1,410 @@
+{
+ "titolo": "SCHEDA D'ESAME N°1",
+ "sottotitolo": "30 domande miste, massimo 3 errori",
+ "capitolo_intro": "Come funziona la scheda",
+ "segnali_intro": [
+  [
+   "divieto_sorpasso",
+   null
+  ],
+  [
+   "fermata",
+   null
+  ],
+  [
+   "stop",
+   null
+  ]
+ ],
+ "intro": "Trenta domande miste, come all'esame di teoria della patente B. Segnali, precedenze, velocità, sorpasso, sosta, primo soccorso. Sono tutte domande vere dei quiz ministeriali. Puoi sbagliarne al massimo tre. Conta i tuoi errori e alla fine scopri se saresti promosso.",
+ "outro": "Fine della scheda numero uno. Quanti errori hai fatto? Se sono tre o meno, all'esame saresti promosso. Scrivi il tuo risultato nei commenti. E se vuoi la scheda numero due, dimmelo.",
+ "domande": [
+  {
+   "segnale": null,
+   "testo": "Con traffico intenso bisogna lasciare libere le immissioni: incroci, confluenze, ingressi dei parcheggi",
+   "voce_q": "Domanda uno. Vero o falso? Con traffico intenso bisogna lasciare libere le immissioni: incroci, confluenze, ingressi dei parcheggi.",
+   "giusta": true,
+   "nome": "LASCIA LIBERI GLI INCROCI",
+   "spiega": "Anche in coda, non ti fermi davanti a un incrocio o a un ingresso.",
+   "voce_r": "Vero. Anche in coda, non ti fermi davanti a un incrocio, a una confluenza o all'ingresso di un parcheggio. Le immissioni restano libere.",
+   "confronto": null,
+   "fonte": "definizioni-generali-doveri-strada/traffico-intenso/3",
+   "testo_ufficiale": "Bisogna lasciare libere le immissioni stradali (incroci, confluenze, ingressi dei parcheggi, ecc.) anche in caso di traffico intenso",
+   "capitolo": "Regole generali"
+  },
+  {
+   "segnale": null,
+   "testo": "In corrispondenza del passo carrabile è consentita la sosta",
+   "voce_q": "Domanda due. Vero o falso? Davanti a un passo carrabile è consentita la sosta.",
+   "giusta": false,
+   "nome": "PASSO CARRABILE: SOSTA NO",
+   "spiega": "La fermata sì, la sosta no.",
+   "voce_r": "Falso. Davanti a un passo carrabile la sosta è vietata. La fermata invece è consentita.",
+   "confronto": null,
+   "fonte": "definizioni-generali-doveri-strada/passo-carrabile/10",
+   "testo_ufficiale": "In corrispondenza del passo carrabile è consentita la sosta"
+  },
+  {
+   "segnale": "pericolo",
+   "testo": "Questo segnale preannuncia che bisogna proseguire diritto",
+   "voce_q": "Domanda tre. Vero o falso? Questo segnale preannuncia che bisogna proseguire diritto.",
+   "giusta": false,
+   "nome": "ALTRI PERICOLI",
+   "spiega": "Avvisa di un pericolo che non ha un segnale suo.",
+   "voce_r": "Falso. È il segnale altri pericoli: avvisa di un pericolo diverso da quelli che hanno un segnale specifico. Non ti dice dove andare.",
+   "confronto": [
+    "dritto",
+    "DIREZIONE DIRITTO"
+   ],
+   "fonte": "segnali-pericolo/pericolo-generico/7",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia che bisogna proseguire diritto",
+   "capitolo": "I segnali"
+  },
+  {
+   "segnale": "divieto_sorpasso",
+   "testo": "Questo segnale consente a un'auto di sorpassare un motociclo",
+   "voce_q": "Domanda quattro. Vero o falso? Con questo segnale, un'auto può sorpassare un motociclo.",
+   "giusta": true,
+   "nome": "DIVIETO DI SORPASSO",
+   "spiega": "La moto la puoi superare.",
+   "voce_r": "Vero. Il divieto di sorpasso vale per i veicoli a motore, ma non per superare motocicli e ciclomotori. La moto la puoi superare, se lo fai in sicurezza.",
+   "confronto": null,
+   "fonte": "segnali-divieto/divieto-sorpasso/0",
+   "testo_ufficiale": "Il segnale raffigurato consente ad un'autovettura di sorpassare un motociclo"
+  },
+  {
+   "segnale": "fermata",
+   "testo": "Questo segnale vieta la sosta, ma consente la fermata",
+   "voce_q": "Domanda cinque. Vero o falso? Questo segnale vieta la sosta, ma consente la fermata.",
+   "giusta": false,
+   "nome": "DIVIETO DI FERMATA",
+   "spiega": "Vieta anche la fermata, non solo la sosta.",
+   "voce_r": "Falso. La croce rossa è il divieto di fermata: non puoi né fermarti né sostare.",
+   "confronto": [
+    "sosta",
+    "DIVIETO DI SOSTA"
+   ],
+   "fonte": "segnali-divieto/divieto-fermata/10",
+   "testo_ufficiale": "Il segnale raffigurato vieta la sosta, ma consente la fermata"
+  },
+  {
+   "segnale": "sosta",
+   "testo": "Questo segnale consente la fermata",
+   "voce_q": "Domanda sei. Vero o falso? E questo? Consente la fermata?",
+   "giusta": true,
+   "nome": "DIVIETO DI SOSTA",
+   "spiega": "Una sola barra: la sosta no, la fermata sì.",
+   "voce_r": "Vero. Una sola barra è il divieto di sosta. Non puoi lasciare l'auto, ma fermarti un attimo, per esempio per far scendere qualcuno, sì.",
+   "confronto": [
+    "fermata",
+    "DIVIETO DI FERMATA"
+   ],
+   "fonte": "segnali-divieto/divieto-sosta/4",
+   "testo_ufficiale": "Il segnale raffigurato consente la fermata"
+  },
+  {
+   "segnale": "senso",
+   "testo": "Questo segnale consente l'accesso ai motocicli",
+   "voce_q": "Domanda sette. Vero o falso? Questo segnale consente l'accesso ai motocicli.",
+   "giusta": false,
+   "nome": "SENSO VIETATO",
+   "spiega": "Non entra nessun veicolo, moto comprese.",
+   "voce_r": "Falso. Con il senso vietato non entra nessun veicolo da quella parte. Nemmeno le moto.",
+   "confronto": null,
+   "fonte": "segnali-divieto/senso-vietato/7",
+   "testo_ufficiale": "Il segnale raffigurato consente l'accesso ai motocicli"
+  },
+  {
+   "segnale": "rotatoria",
+   "testo": "Questo segnale è un segnale di divieto",
+   "voce_q": "Domanda otto. Vero o falso? Questo è un segnale di divieto.",
+   "giusta": false,
+   "nome": "ROTATORIA",
+   "spiega": "Rotondo e blu: è un segnale di obbligo.",
+   "voce_r": "Falso. È rotondo e blu, quindi è un segnale di obbligo: ti obbliga a girare nel verso delle frecce.",
+   "confronto": null,
+   "fonte": "segnali-obbligo/rotatoria/9",
+   "testo_ufficiale": "Il segnale raffigurato è un segnale di divieto"
+  },
+  {
+   "segnale": "passaggio_destra",
+   "testo": "Questo segnale indica che non è consentito superare l'ostacolo a sinistra",
+   "voce_q": "Domanda nove. Vero o falso? Con questo segnale non puoi superare l'ostacolo a sinistra.",
+   "giusta": true,
+   "nome": "PASSAGGIO OBBLIGATORIO A DESTRA",
+   "spiega": "L'ostacolo lo lasci alla tua sinistra.",
+   "voce_r": "Vero. È il passaggio obbligatorio a destra: passi a destra dell'ostacolo, quindi a sinistra non puoi.",
+   "confronto": null,
+   "fonte": "segnali-obbligo/passaggio-destra/6",
+   "testo_ufficiale": "Il segnale raffigurato indica che non è consentito superare l'ostacolo a sinistra"
+  },
+  {
+   "segnale": "stop",
+   "testo": "Lo STOP impone di fermarsi anche se il semaforo è giallo lampeggiante",
+   "voce_q": "Domanda dieci. Vero o falso? Lo stop impone di fermarsi anche se il semaforo è a luce gialla lampeggiante.",
+   "giusta": true,
+   "nome": "STOP",
+   "spiega": "Col giallo lampeggiante valgono i cartelli.",
+   "voce_r": "Vero. Con il giallo lampeggiante il semaforo non regola l'incrocio: valgono i cartelli. E con lo stop ti fermi sempre.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/segnale-stop/3",
+   "testo_ufficiale": "Il segnale raffigurato impone di fermarsi all'incrocio anche in presenza di semaforo a luce lampeggiante gialla",
+   "capitolo": "Precedenze"
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Con questo segnale non occorre fermarsi se, rallentando, vedi che non arriva nessuno",
+   "voce_q": "Domanda undici. Vero o falso? Con questo segnale non devi per forza fermarti, se rallentando vedi che non arriva nessuno, né da destra né da sinistra.",
+   "giusta": true,
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Rallenti; ti fermi solo se arriva qualcuno.",
+   "voce_r": "Vero. Con il dare precedenza rallenti e guardi. Se non arriva nessuno, puoi passare senza fermarti. Fermarsi sempre è la regola dello stop.",
+   "confronto": [
+    "stop",
+    "STOP"
+   ],
+   "fonte": "segnali-precedenza/dare-precedenza/7",
+   "testo_ufficiale": "In presenza del segnale raffigurato non occorre fermarsi all'incrocio se, rallentando, si ha modo di vedere che non vi sono veicoli in arrivo, sia da destra che da sinistra"
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Questo segnale precede il segnale DARE PRECEDENZA",
+   "voce_q": "Domanda dodici. Vero o falso? Questo segnale precede il segnale dare precedenza.",
+   "giusta": false,
+   "nome": "INCROCIO CON PRECEDENZA A DESTRA",
+   "spiega": "Dopo non c'è nessun cartello: vale la destra.",
+   "voce_r": "Falso. La croce annuncia un incrocio dove vale la regola generale: precedenza a chi arriva da destra. Non annuncia un dare precedenza.",
+   "confronto": [
+    "precedenza",
+    "DARE PRECEDENZA"
+   ],
+   "fonte": "segnali-precedenza/incrocio-precedenza-destra/6",
+   "testo_ufficiale": "Il segnale raffigurato precede il segnale DARE PRECEDENZA"
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "Con questo segnale devi comunque dare la precedenza ai veicoli con lampeggiante blu e sirena",
+   "voce_q": "Domanda tredici. Vero o falso? Anche su questa strada devi dare la precedenza ai veicoli con il lampeggiante blu e la sirena.",
+   "giusta": true,
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Ambulanze e polizia in emergenza passano sempre.",
+   "voce_r": "Vero. Anche se la tua strada ha il diritto di precedenza, ai veicoli in emergenza, con lampeggiante blu e sirena accesi, lasci sempre passare.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/strada-diritto-precedenza/2",
+   "testo_ufficiale": "In presenza del segnale raffigurato bisogna comunque dare la precedenza ai veicoli che hanno in funzione il lampeggiante blu e sirena"
+  },
+  {
+   "segnale": "senso_unico",
+   "testo": "Questo segnale indica che è vietato proseguire diritto",
+   "voce_q": "Domanda quattordici. Vero o falso? Questo segnale indica che è vietato proseguire diritto.",
+   "giusta": false,
+   "nome": "SENSO UNICO",
+   "spiega": "Ti dice solo che quella strada è a senso unico.",
+   "voce_r": "Falso. È un segnale di indicazione: ti dice che la strada nel verso della freccia è a senso unico. Non vieta di andare dritto.",
+   "confronto": null,
+   "fonte": "segnali-indicazione/senso-unico/6",
+   "testo_ufficiale": "Il segnale raffigurato indica che è vietato proseguire diritto"
+  },
+  {
+   "segnale": null,
+   "testo": "Il fischio prolungato dell'agente del traffico significa che tutti i veicoli si devono arrestare, in sicurezza",
+   "voce_q": "Domanda quindici. Vero o falso? Il fischio prolungato dell'agente del traffico vuol dire che tutti i veicoli si devono fermare, in sicurezza.",
+   "giusta": true,
+   "nome": "FISCHIO LUNGO: TUTTI FERMI",
+   "spiega": "Chi è già nell'incrocio lo libera.",
+   "voce_r": "Vero. Il fischio prolungato vuol dire: tutti fermi, in sicurezza. Chi è già dentro l'incrocio lo libera e poi si ferma.",
+   "confronto": null,
+   "fonte": "semafori-vigili/fischeitto/0",
+   "testo_ufficiale": "Il suono prolungato del fischietto da parte dell'agente preposto al traffico significa che tutti i veicoli si devono arrestare, in condizioni di sicurezza"
+  },
+  {
+   "segnale": "limite",
+   "testo": "Sulle strade extraurbane secondarie il limite per le auto è di 100 km/h",
+   "voce_q": "Domanda sedici. Vero o falso? Sulle strade extraurbane secondarie il limite per le auto è di cento chilometri orari.",
+   "giusta": false,
+   "nome": "EXTRAURBANE SECONDARIE: 90",
+   "spiega": "Il limite è 90 km/h.",
+   "voce_r": "Falso. Sulle extraurbane secondarie le auto vanno al massimo a novanta all'ora. Cento è il limite delle extraurbane principali.",
+   "confronto": null,
+   "fonte": "limiti-di-velocita/strade-extraurbane-secondarie/9",
+   "testo_ufficiale": "Il limite massimo di velocità su strade extraurbane secondarie è di 100 km/h per le autovetture",
+   "valore": 90,
+   "capitolo": "Velocità e distanza"
+  },
+  {
+   "segnale": null,
+   "testo": "In un secondo, a 100 km/h, si percorrono circa 28 metri",
+   "voce_q": "Domanda diciassette. Vero o falso? In un secondo, a cento all'ora, percorri circa ventotto metri.",
+   "giusta": true,
+   "nome": "IN 1 SECONDO: 28 METRI",
+   "spiega": "Dividi i km/h per 3,6.",
+   "voce_r": "Vero. Cento diviso tre virgola sei fa circa ventotto. In un solo secondo di distrazione fai ventotto metri.",
+   "confronto": null,
+   "fonte": "distanza-di-sicurezza/spazio-secondo/1",
+   "testo_ufficiale": "In un secondo, si percorrono circa m 28 se si viaggia a 100 km/h",
+   "figura": {
+    "tipo": "secondo",
+    "kmh": 100
+   }
+  },
+  {
+   "segnale": null,
+   "testo": "È obbligatorio dare la precedenza a tutti i veicoli quando si fa la retromarcia",
+   "voce_q": "Domanda diciotto. Vero o falso? Quando fai la retromarcia devi dare la precedenza a tutti i veicoli.",
+   "giusta": true,
+   "nome": "RETROMARCIA: PRECEDENZA A TUTTI",
+   "spiega": "Chi va indietro passa per ultimo.",
+   "voce_r": "Vero. In retromarcia dai la precedenza a tutti.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/obbligo-precedenza/3",
+   "testo_ufficiale": "E' obbligatorio dare la precedenza a tutti i veicoli quando si effettua la retromarcia",
+   "capitolo": "Circolazione e sorpasso"
+  },
+  {
+   "segnale": null,
+   "testo": "In presenza del segnale ROTATORIA è obbligatorio dare la precedenza a destra e a sinistra",
+   "voce_q": "Domanda diciannove. Vero o falso? Con il segnale rotatoria devi dare la precedenza a destra e a sinistra.",
+   "giusta": false,
+   "nome": "IL SEGNALE ROTATORIA",
+   "spiega": "Ti dice il verso, non la precedenza.",
+   "voce_r": "Falso. Il segnale rotatoria ti obbliga solo a girare nel verso delle frecce. Chi deve dare la precedenza lo dicono altri segnali, come il dare precedenza.",
+   "confronto": null,
+   "fonte": "norme-di-circolazione/obbligo-precedenza/7",
+   "testo_ufficiale": "E' obbligatorio dare la precedenza a destra e a sinistra in presenza del segnale ROTATORIA"
+  },
+  {
+   "segnale": null,
+   "testo": "Prima di sorpassare basta accertarsi che nessun veicolo arrivi dalla direzione opposta",
+   "voce_q": "Domanda venti. Vero o falso? Prima di sorpassare basta controllare che nessuno arrivi dal senso opposto.",
+   "giusta": false,
+   "nome": "NON BASTA",
+   "spiega": "Visibilità, spazio, chi ti segue, chi ti precede.",
+   "voce_r": "Falso. Non basta. Devi controllare anche la visibilità, lo spazio che serve, chi ti sta dietro e la velocità di chi superi.",
+   "confronto": null,
+   "fonte": "sorpasso/conducente-intende-sorpassare/10",
+   "testo_ufficiale": "Il conducente che intende sorpassare deve accertarsi semplicemente che nessun veicolo provenga dalla direzione opposta"
+  },
+  {
+   "segnale": null,
+   "testo": "Se il tram è fermo per far salire e scendere i passeggeri, lo puoi sorpassare a destra se c'è il salvagente",
+   "voce_q": "Domanda ventuno. Vero o falso? Il tram è fermo per far salire e scendere i passeggeri. Lo puoi sorpassare a destra, se c'è il salvagente.",
+   "giusta": true,
+   "nome": "TRAM FERMO: A DESTRA COL SALVAGENTE",
+   "spiega": "Il salvagente protegge i passeggeri.",
+   "voce_r": "Vero. Con il salvagente i passeggeri sono protetti e il tram fermo lo puoi superare a destra. Senza salvagente, no.",
+   "confronto": null,
+   "fonte": "sorpasso/tram-sorpassi/4",
+   "testo_ufficiale": "Se il tram o il filobus sono fermi la manovra di sorpasso può effettuarsi a destra se esiste il salvagente"
+  },
+  {
+   "segnale": null,
+   "testo": "La fermata per esigenze del conducente può durare al massimo dieci minuti",
+   "voce_q": "Domanda ventidue. Vero o falso? La fermata può durare al massimo dieci minuti.",
+   "giusta": false,
+   "nome": "FERMATA: BREVISSIMA",
+   "spiega": "Nessun limite in minuti: tu resti pronto a ripartire.",
+   "voce_r": "Falso. Non ci sono dieci minuti. La fermata è una sosta brevissima: il conducente resta pronto a ripartire.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/fermata-veicolo/6",
+   "testo_ufficiale": "La fermata per esigenze del conducente può avere la durata massima di dieci minuti",
+   "capitolo": "Fermata, sosta e autostrada"
+  },
+  {
+   "segnale": null,
+   "testo": "Fuori dei centri abitati, per sostare devi mettere l'auto fuori della carreggiata, ma non sulle piste ciclabili",
+   "voce_q": "Domanda ventitré. Vero o falso? Fuori città, se devi sostare, metti l'auto fuori dalla carreggiata. Ma non sulle piste ciclabili.",
+   "giusta": true,
+   "nome": "FUORI CITTÀ: FUORI CARREGGIATA",
+   "spiega": "Ma mai sulla pista ciclabile.",
+   "voce_r": "Vero. Fuori dei centri abitati l'auto in sosta va fuori dalla carreggiata, ma non sulle piste ciclabili.",
+   "confronto": null,
+   "fonte": "fermata-sosta-arresto/sosta-fuori-centri-abitati/3",
+   "testo_ufficiale": "Fuori dei centri abitati, il conducente che deve sostare ha l'obbligo di collocare il veicolo fuori della carreggiata, ma non sulle piste ciclabili"
+  },
+  {
+   "segnale": null,
+   "testo": "In autostrada, se il traffico non è intenso, non serve la freccia per cambiare corsia",
+   "voce_q": "Domanda ventiquattro. Vero o falso? In autostrada, se il traffico non è intenso, non serve la freccia per cambiare corsia.",
+   "giusta": false,
+   "nome": "FRECCIA SEMPRE",
+   "spiega": "Anche con l'autostrada vuota.",
+   "voce_r": "Falso. Il cambio di corsia si segnala sempre, per tempo, con la freccia. Anche se c'è poco traffico.",
+   "confronto": null,
+   "fonte": "norme-varie-autostrade-pannelli/ingorgo-uscita-immissione/6",
+   "testo_ufficiale": "Sulle autostrade e sulle strade extraurbane principali se il traffico non è intenso il conducente non ha l'obbligo di servirsi degli indicatori di direzione per segnalare il cambiamento di corsia"
+  },
+  {
+   "segnale": null,
+   "testo": "In autostrada e fuori città gli anabbaglianti vanno accesi anche di giorno, o in alternativa le luci diurne",
+   "voce_q": "Domanda venticinque. Vero o falso? In autostrada e sulle strade extraurbane gli anabbaglianti vanno accesi anche di giorno, oppure le luci di marcia diurna.",
+   "giusta": true,
+   "nome": "ANABBAGLIANTI ANCHE DI GIORNO",
+   "spiega": "Oppure le luci di marcia diurna.",
+   "voce_r": "Vero. Fuori città e in autostrada guidi con gli anabbaglianti accesi anche di giorno. Vanno bene anche le luci di marcia diurna.",
+   "confronto": null,
+   "fonte": "luci-dispositivi-acustici/luci-anabbaglianti/0",
+   "testo_ufficiale": "Nelle autostrade e strade extraurbane, è obbligatorio accendere i fari anabbaglianti anche di giorno o, in alternativa, le luci di marcia diurna",
+   "capitolo": "Sicurezza, patente e veicolo"
+  },
+  {
+   "segnale": null,
+   "testo": "Chi guida con il foglio rosa non è obbligato a mettere la cintura",
+   "voce_q": "Domanda ventisei. Vero o falso? Chi guida con il foglio rosa non è obbligato a mettere la cintura.",
+   "giusta": false,
+   "nome": "FOGLIO ROSA: CINTURA SÌ",
+   "spiega": "L'obbligo vale anche per chi impara.",
+   "voce_r": "Falso. Anche chi si esercita con il foglio rosa deve allacciare la cintura.",
+   "confronto": null,
+   "fonte": "cinture-casco-sicurezza/situazioni-particolari-sicurezza/5",
+   "testo_ufficiale": "Chi guida un’autovettura munito di autorizzazione ad esercitarsi alla guida (foglio rosa), non è obbligato ad utilizzare la cintura di sicurezza"
+  },
+  {
+   "segnale": null,
+   "testo": "Ogni patente parte con 30 punti",
+   "voce_q": "Domanda ventisette. Vero o falso? Ogni patente parte con trenta punti.",
+   "giusta": false,
+   "nome": "SI PARTE DA 20 PUNTI",
+   "spiega": "Non 30.",
+   "voce_r": "Falso. La patente parte con venti punti, non trenta.",
+   "confronto": null,
+   "fonte": "patente-punti-documenti/violazioni-decurtazione-punti-patente/7",
+   "testo_ufficiale": "Ogni patente di guida ha un’attribuzione iniziale di 30 punti"
+  },
+  {
+   "segnale": null,
+   "testo": "Se un ferito ha una frattura con l'osso fuori, bisogna cercare di rimetterlo dentro",
+   "voce_q": "Domanda ventotto. Vero o falso? Se un ferito ha una frattura con l'osso che esce, devi provare a rimetterlo a posto.",
+   "giusta": false,
+   "nome": "NON TOCCARE L'OSSO",
+   "spiega": "Copri la ferita e non muovere l'arto.",
+   "voce_r": "Falso. Non provi mai a rimettere a posto l'osso. Non muovi l'arto fratturato e copri la ferita con materiale pulito.",
+   "confronto": null,
+   "fonte": "alcool-droga-primo-soccorso/infortunato-fratture-agli-arti/6",
+   "testo_ufficiale": "Se un infortunato della strada ha riportato fratture agli arti, con fuoriuscita di un osso, bisogna cercare di riposizionarlo nei tessuti"
+  },
+  {
+   "segnale": null,
+   "testo": "Per la responsabilità penale risponde il proprietario del veicolo",
+   "voce_q": "Domanda ventinove. Vero o falso? In un incidente, della responsabilità penale risponde il proprietario del veicolo.",
+   "giusta": false,
+   "nome": "PENALE: IL CONDUCENTE",
+   "spiega": "Il proprietario risponde solo sul civile.",
+   "voce_r": "Falso. La responsabilità penale è di chi guida. Il proprietario può rispondere solo sul piano civile, cioè per i danni.",
+   "confronto": null,
+   "fonte": "responsabilita-civile-penale-e-assicurazione/responsabilita-danni/3",
+   "testo_ufficiale": "La responsabilità per danni connessi alla circolazione dei veicoli è a carico del proprietario del veicolo, se si tratta di responsabilità penale"
+  },
+  {
+   "segnale": null,
+   "testo": "Se in un pneumatico tubeless c'è un chiodo, bisogna estrarlo subito perché può esplodere",
+   "voce_q": "Domanda trenta. Vero o falso? Se in una gomma tubeless c'è un chiodo, lo devi togliere subito, se no esplode.",
+   "giusta": false,
+   "nome": "TUBELESS: NON ESPLODE",
+   "spiega": "Forato, si sgonfia lentamente.",
+   "voce_r": "Falso. Una gomma tubeless forata si sgonfia lentamente: non esplode per il chiodo.",
+   "confronto": null,
+   "fonte": "elementi-veicolo-manutenzione-comportamenti/pneumatici-tubeless/7",
+   "testo_ufficiale": "Se in uno pneumatico del tipo \"tubeless\" si è conficcato un chiodo, bisogna estrarlo subito, per evitare che il pneumatico possa esplodere"
+  }
+ ]
+}
