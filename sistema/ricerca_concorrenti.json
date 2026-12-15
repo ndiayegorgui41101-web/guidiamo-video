@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14",
+ "aggiornato": "2026-12-15",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -74,20 +74,6 @@
   },
   {
    "piattaforma": "tiktok",
-   "link": "https://www.tiktok.com/@autospiega",
-   "handle": "autospiega",
-   "lingua": "it",
-   "indicato_da_khadim": false,
-   "priorita": "normale",
-   "nota": "Trovato 8/12. Mediana ~9.000. Miti e multe ('chi tampona ha sempre torto?' 21x), 30-38 s, titoli gialli 'IL MITO'.",
-   "tipo": "shorts",
-   "stile": "animazione 2D, miti e multe, titolo giallo",
-   "iscritti": null,
-   "mediana_views": 2645.5,
-   "mediana_aggiornata": "2026-12-08"
-  },
-  {
-   "piattaforma": "tiktok",
    "link": "https://www.tiktok.com/@professorpatenteb",
    "handle": "professorpatenteb",
    "lingua": "it",
@@ -112,9 +98,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 37000.0,
-    "shorts": 1904
+    "shorts": 1908
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -128,9 +114,9 @@
    "stile": "quiz a schede con voce, istruttore",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 16500.0
+    "lunghi": 17000.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -146,7 +132,7 @@
    "mediana_views": {
     "lunghi": 94500.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -160,10 +146,10 @@
    "stile": "avvocato, notizie CdS/multe (molti temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 15500.0,
-    "shorts": 20841
+    "lunghi": 17000.0,
+    "shorts": 27609
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -178,9 +164,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 1500.0,
-    "shorts": 22502.0
+    "shorts": 22791.5
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -195,9 +181,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 710.0,
-    "shorts": 9354.5
+    "shorts": 9376.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -211,9 +197,9 @@
    "stile": "reale in auto",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 29500.0
+    "lunghi": 30000.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -229,7 +215,7 @@
    "mediana_views": {
     "lunghi": 72000
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -244,9 +230,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 77000.0,
-    "shorts": 17063
+    "shorts": 17073
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -262,7 +248,7 @@
    "mediana_views": {
     "lunghi": 46500.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -279,7 +265,7 @@
     "lunghi": 68500.0,
     "shorts": 3274
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -294,9 +280,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 7800.0,
-    "shorts": 1389
+    "shorts": 1392
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -310,9 +296,9 @@
    "stile": "quiz cartelli",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 7200.0
+    "lunghi": 7250.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -327,9 +313,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 22000.0,
-    "shorts": 4134.5
+    "shorts": 4145.5
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -344,9 +330,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 15000.0,
-    "shorts": 13118
+    "shorts": 13120
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -360,10 +346,10 @@
    "stile": "reale",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 13500.0,
-    "shorts": 2507
+    "lunghi": 13000.0,
+    "shorts": 2514
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -378,26 +364,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 36000.0,
-    "shorts": 1544183.0
+    "shorts": 1546775.5
    },
-   "mediana_aggiornata": "2026-12-14",
-   "nota": ""
-  },
-  {
-   "piattaforma": "youtube",
-   "link": "https://www.youtube.com/@TorontoDrivers",
-   "handle": "@TorontoDrivers",
-   "lingua": "en",
-   "indicato_da_khadim": false,
-   "priorita": "normale",
-   "tipo": "lunghi+shorts",
-   "stile": "reale, Canada",
-   "iscritti": null,
-   "mediana_views": {
-    "lunghi": 4000.0,
-    "shorts": 1957.0
-   },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": ""
   },
   {
@@ -411,9 +380,9 @@
    "stile": "notizie CdS/multe con titoli MAIUSCOLI allarmistici (anche temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 15500.0
+    "lunghi": 14000.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 8/12: notizie CdS/multe, \"nuovo Codice e Telepass\" 86.000 = 6,9x"
   },
   {
@@ -428,9 +397,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 27500.0,
-    "shorts": 13713
+    "shorts": 13737
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 8/12: mediana 30.000 sui lunghi, \"12 regole sul parcheggio che infrangi senza saperlo\""
   },
   {
@@ -444,10 +413,10 @@
    "stile": "reale, prove d'esame UK",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 24000.0,
-    "shorts": 15267
+    "lunghi": 25500.0,
+    "shorts": 14644.5
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 8/12: Short \"This would fail your driving test instantly\" 161.000 = 8,7x"
   },
   {
@@ -461,10 +430,10 @@
    "stile": "POV reale Londra, testo a schermo",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 60000.0,
-    "shorts": 72267
+    "lunghi": 54500.0,
+    "shorts": 58630
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 8/12: Shorts POV con mediana 69.500"
   },
   {
@@ -479,9 +448,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 8200.0,
-    "shorts": 2005
+    "shorts": 2036
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 8/12: quiz/infografiche animate"
   },
   {
@@ -495,10 +464,10 @@
    "stile": "reale, istruttore in auto (Perth, Australia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 2950.0,
-    "shorts": 5161
+    "lunghi": 3050.0,
+    "shorts": 5187
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "nota": "trovato 11/12: \"7 abitudini di guida difensiva\" 199.000 = 67x. Regole australiane: prendere solo la formula."
   },
   {
@@ -512,7 +481,7 @@
    "mediana_views": {
     "lunghi": 11500.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-12"
   },
@@ -526,9 +495,9 @@
    "nota": "Trovato 12/12. Short 'perché non ho svoltato a destra con il rosso' 10.500 = 6,8x. Lunghi 'Le domande più difficili prima di dormire / ripasso serale' (formula nuova).",
    "mediana_views": {
     "lunghi": 1900.0,
-    "shorts": 1597
+    "shorts": 1617
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-12"
   },
@@ -543,7 +512,7 @@
    "mediana_views": {
     "lunghi": 4500.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-12"
   },
@@ -556,9 +525,9 @@
    "stile": "slide con i cartelli uno per uno, voce fuori campo, 15-33 min; quiz Vero/Falso",
    "nota": "Trovato 13/12: mediana 5.200, 8 outlier nel mese (fino a 22,5x: 'segnaletica UK spiegata 2026' 117.000, 'semafori spiegati' 111.000, 'Vero o Falso: riesci a fare 30/30?' 6,2x). Guide complete ai segnali per paese.",
    "mediana_views": {
-    "lunghi": 5950.0
+    "lunghi": 6650.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -572,9 +541,9 @@
    "nota": "Trovato 13/12: mediana lunghi 7.800, Shorts 2.206. Shorts sopra media: 'smetti di esitare agli incroci' 3,3x, 'corsia sbagliata? non forzare la svolta' 2,6x. Lunghi: '6 cose che ti rendono invisibile agli esaminatori'.",
    "mediana_views": {
     "lunghi": 7800.0,
-    "shorts": 2207
+    "shorts": 2210
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -589,7 +558,7 @@
    "mediana_views": {
     "lunghi": 19000.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -603,9 +572,9 @@
    "nota": "Trovato 14/12 (query driving test tips, roundabout rules; un video a 1,55 mln). Simulazione d'esame con 6 errori gravi 2,9x; 'Rotatorie facili: come scegliere sempre la corsia giusta'.",
    "mediana_views": {
     "lunghi": 12500.0,
-    "shorts": 1700
+    "shorts": 1732
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-14"
   },
@@ -620,7 +589,7 @@
    "mediana_views": {
     "lunghi": 2200.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-14"
   },
@@ -635,9 +604,40 @@
    "mediana_views": {
     "lunghi": 4050.0
    },
-   "mediana_aggiornata": "2026-12-14",
+   "mediana_aggiornata": "2026-12-15",
    "iscritti": null,
    "trovato": "2026-12-14"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@Canadiandrivers",
+   "handle": "@Canadiandrivers",
+   "lingua": "en",
+   "tipo": "lunghi",
+   "stile": "reale, esami simulati e manovre d'esame",
+   "nota": "Trovato 15/12. Titoli 'errore che ti boccia all'esame' (parcheggio a spina, retromarcia). Mediana lunghi 12.500, un video a 449.000.",
+   "mediana_views": {
+    "lunghi": 12500.0
+   },
+   "mediana_aggiornata": "2026-12-15",
+   "iscritti": null,
+   "trovato": "2026-12-15"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@drivingtestaustralia",
+   "handle": "@drivingtestaustralia",
+   "lingua": "en",
+   "tipo": "lunghi+shorts",
+   "stile": "reale, simulazioni d'esame",
+   "nota": "Trovato 15/12. Serie 'errori da bocciatura IMMEDIATA' (simulazione d'esame). Mediana lunghi 12.500, shorts 3.049.",
+   "mediana_views": {
+    "lunghi": 12500.0,
+    "shorts": 3049.0
+   },
+   "mediana_aggiornata": "2026-12-15",
+   "iscritti": null,
+   "trovato": "2026-12-15"
   }
  ],
  "outlier": [
@@ -648,14 +648,15 @@
    "canale": "DrivingSchoolTV",
    "titolo": "Can A Drift Champion Pass A Driving Test With ZERO Lessons?",
    "link": "https://www.youtube.com/watch?v=nK43bGvuWD8",
-   "views": 62000,
+   "views": 76000,
    "mediana": 24000.0,
-   "punteggio": 2.58,
+   "punteggio": 2.98,
    "durata": 1616,
    "commenti": null,
    "formato": "sfida_esame",
    "formula": "Sfida con personaggio insolito ('un campione di drift supera l'esame senza lezioni?'), 27 min di simulazione con verdetto finale. Non replicabile da noi (serve persona reale), ma conferma che il verdetto dell'esame tiene fino alla fine.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-12",
@@ -664,14 +665,15 @@
    "canale": "pagaremenotasse",
    "titolo": "REVISIONE AUTO, AL VIA LE NUOVE REGOLE EUROPEE: SUPERARE I TEST SARÀ SEMPRE PIÙ DIFFICILE E COSTOSO",
    "link": "https://www.youtube.com/watch?v=4UUv6q6ih2o",
-   "views": 46000,
+   "views": 48000,
    "mediana": 15000.0,
-   "punteggio": 3.07,
+   "punteggio": 3.43,
    "durata": 472,
    "commenti": null,
    "formato": "soldi_novita",
    "formula": "'REVISIONE AUTO, AL VIA LE NUOVE REGOLE EUROPEE': novità + 'sarà più difficile e costoso', 8 min. Quarto outlier del canale in 30 giorni sullo stesso schema (bollo, tasse, telepass, revisione).",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-12",
@@ -680,14 +682,15 @@
    "canale": "pagaremenotasse",
    "titolo": "FINO A 400€ L'ANNO? GUIDARE POTREBBE DIVENTARE UN LUSSO: L'EUROPA DICHIARA GUERRA ALLE AUTO TERMICHE",
    "link": "https://www.youtube.com/watch?v=25YmCBDbks0",
-   "views": 56000,
+   "views": 57000,
    "mediana": 15000.0,
-   "punteggio": 3.73,
+   "punteggio": 4.07,
    "durata": 402,
    "commenti": null,
    "formato": "soldi_novita",
    "formula": "Titolo tutto maiuscolo con cifra in euro + minaccia ('FINO A 400€ L'ANNO? GUIDARE POTREBBE DIVENTARE UN LUSSO'), 6-7 min, una persona che spiega una notizia UE. Paura per il portafoglio = click anche da chi ha la patente da anni.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -712,14 +715,15 @@
    "canale": "ZedDrivingSchool",
    "titolo": "How to Start on a Hill in a Manual Car 🚗 | No Rolling Back! USA",
    "link": "https://www.youtube.com/watch?v=08T9YdkCrew",
-   "views": 288000,
+   "views": 292000,
    "mediana": 46000.0,
-   "punteggio": 6.26,
+   "punteggio": 6.28,
    "durata": 92,
    "commenti": null,
    "formato": "tutorial_manovra",
    "formula": "Partenza in salita senza tornare indietro: 92 s, un solo problema, soluzione passo passo con inquadratura dei pedali. Titolo con la paura (\"No rolling back!\").",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -728,14 +732,15 @@
    "canale": "DrivingSchoolTV",
    "titolo": "10 Things EVERY New Driver Needs In Their First Car",
    "link": "https://www.youtube.com/watch?v=mLplswYUXKw",
-   "views": 129000,
+   "views": 132000,
    "mediana": 24000.0,
-   "punteggio": 5.38,
+   "punteggio": 5.18,
    "durata": 1108,
    "commenti": null,
    "formato": "lista_numerata",
    "formula": "\"10 cose che ogni neopatentato deve avere nella prima auto\": lista pratica 18 min. Pubblico: neopatentati, non solo chi studia.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -762,12 +767,13 @@
    "link": "https://www.youtube.com/watch?v=UZwY0dxRpnk",
    "views": 14000,
    "mediana": 2950.0,
-   "punteggio": 4.75,
+   "punteggio": 4.59,
    "durata": 2067,
    "commenti": null,
    "formato": "caso_incrocio",
    "formula": "Svolta in un incrocio a T trafficato: come giudicare lo spazio giusto. Un solo incrocio, tanti esempi dal vivo. 4,75x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -778,12 +784,13 @@
    "link": "https://www.youtube.com/watch?v=Yl-c0p7rzlk",
    "views": 132000,
    "mediana": 13000.0,
-   "punteggio": 10.15,
+   "punteggio": 9.43,
    "durata": 542,
    "commenti": null,
    "formato": "soldi_novita",
    "formula": "Paura + cifra nel titolo tutto maiuscolo (\"TASSARLE FINO A 8.000 €\"), 9 min. 10x. Per noi solo su fatti gia' in Gazzetta Ufficiale.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -792,14 +799,15 @@
    "canale": "pagaremenotasse",
    "titolo": "🚗 BOLLO AUTO, ALTRO CHE 80 KW: ANCHE LE AUTO PIÙ POTENTI POSSONO PAGARE IL 50% IN MENO O ZERO!",
    "link": "https://www.youtube.com/watch?v=cbz48_1Dju8",
-   "views": 112000,
+   "views": 116000,
    "mediana": 13000.0,
-   "punteggio": 8.62,
+   "punteggio": 8.29,
    "durata": 536,
    "commenti": null,
    "formato": "soldi_novita",
    "formula": "Bollo auto: chi puo' pagare il 50%. Risparmio concreto + cifra nel titolo. 8,6x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -808,14 +816,15 @@
    "canale": "AutoscuolaPastena",
    "titolo": "\"😎🚘Ultima Guida prima dell'esame per la patente🚘😎\"",
    "link": "https://www.youtube.com/watch?v=dA0IY2EuHHU",
-   "views": 16000,
+   "views": 17000,
    "mediana": 538.0,
-   "punteggio": 29.74,
+   "punteggio": 31.19,
    "durata": 1786,
    "commenti": null,
    "formato": "simulazione_esame",
    "formula": "\"Ultima guida prima dell'esame\": 30 min reali, allievo vero. 30x su un canale piccolo: la tensione pre-esame tiene.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -824,14 +833,15 @@
    "canale": "TorontoDrivers",
    "titolo": "Come parcheggiare in parallelo con la telecamera di retromarcia | Guida passo dopo passo per prin...",
    "link": "https://www.youtube.com/watch?v=dZJJR0XtgVg",
-   "views": 13000,
+   "views": 15000,
    "mediana": 3850.0,
-   "punteggio": 3.38,
+   "punteggio": 3.66,
    "durata": 283,
    "commenti": null,
    "formato": "tutorial_manovra",
    "formula": "Parcheggio in parallelo usando la telecamera di retromarcia: manovra vecchia + strumento nuovo. 3,4x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -840,14 +850,15 @@
    "canale": "ConquerDriving",
    "titolo": "Mancata precedenza. #imparareaguidare",
    "link": "https://www.youtube.com/shorts/-8ouKzfxOLQ",
-   "views": 51469,
+   "views": 51842,
    "mediana": 17020,
-   "punteggio": 3.02,
+   "punteggio": 3.04,
    "durata": null,
    "commenti": null,
    "formato": "errore_esame",
    "formula": "Short \"Mancata precedenza\" (testo in italiano su canale UK): l'errore in un clip, titolo di 2 parole. 3x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -856,14 +867,15 @@
    "canale": "DrivingSchoolTV",
    "titolo": "8 Signs You’re Actually Ready For Your Driving Test",
    "link": "https://www.youtube.com/watch?v=xqyFOT0Fatw",
-   "views": 64000,
+   "views": 66000,
    "mediana": 24000.0,
-   "punteggio": 2.67,
+   "punteggio": 2.59,
    "durata": 987,
    "commenti": null,
    "formato": "lista_numerata",
    "formula": "\"8 segnali che sei davvero pronto per l'esame di guida\": lista + autovalutazione, 16 min. 2,7x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-11",
@@ -872,14 +884,15 @@
    "canale": "lorenzo.balboni-driving.school",
    "titolo": "SIMULAZIONE d'ESAME - TEST SOTTO STRESS 😤",
    "link": "https://www.youtube.com/watch?v=HlYS7Z73owg",
-   "views": 76000,
+   "views": 79000,
    "mediana": 29500.0,
-   "punteggio": 2.58,
+   "punteggio": 2.63,
    "durata": 4470,
    "commenti": null,
    "formato": "simulazione_esame",
    "formula": "Simulazione d'esame \"sotto stress\", 74 min: tutto in uno. 2,6x.",
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-08",
@@ -1192,14 +1205,15 @@
    "canale": "@pagaremenotasse",
    "titolo": "IL NUOVO CODICE DELLA STRADA CAMBIA LE REGOLE... CHI NON HA IL TELEPASS POTREBBE PAGARE DI MENO!",
    "link": "https://www.youtube.com/watch?v=TlSTwdNvp08",
-   "views": 86000,
+   "views": 87000,
    "mediana": 12500.0,
-   "punteggio": 6.88,
+   "punteggio": 6.21,
    "durata": 375,
    "commenti": 63,
    "formato": "lunghi",
    "formula": null,
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-08",
@@ -1512,14 +1526,15 @@
    "canale": "@DrivingTV",
    "titolo": "She Failed Her Mock Driving Test With 6 Serious Faults | Full UK Mock Test",
    "link": "https://www.youtube.com/watch?v=zH97fVFIhmU",
-   "views": 29000,
+   "views": 37000,
    "mediana": 11500.0,
-   "punteggio": 2.52,
+   "punteggio": 2.96,
    "durata": 2574,
    "commenti": 56,
    "formato": "lunghi",
    "formula": null,
-   "usato_da_noi": false
+   "usato_da_noi": false,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1528,15 +1543,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Segnaletica stradale nel Regno Unito spiegata 2026 | Ogni guidatore deve conoscerla!",
    "link": "https://www.youtube.com/watch?v=JQe2rXv3FN4",
-   "views": 117000,
+   "views": 120000,
    "mediana": 5200.0,
-   "punteggio": 22.5,
+   "punteggio": 18.05,
    "durata": 918,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Guida completa 'tutta la segnaletica spiegata 2026' (15 min): titolo 'X spiegata + anno | ogni guidatore deve conoscerla', cartelli uno per uno con spiegazione breve. Tutto-in-uno.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1545,15 +1561,16 @@
    "canale": "@masterroadsigns",
    "titolo": "SEGNALI SEMAFORICI NEL REGNO UNITO SPIEGATI 2026 | Come i conducenti devono reagire a ogni segnale",
    "link": "https://www.youtube.com/watch?v=st_5PERKOmA",
-   "views": 111000,
+   "views": 114000,
    "mediana": 5200.0,
-   "punteggio": 21.35,
+   "punteggio": 17.14,
    "durata": 1296,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Guida completa ai semafori (22 min): ogni luce, freccia e lampeggiante con 'come reagire'. Titolo in maiuscolo 'SEMAFORI SPIEGATI 2026'.",
    "usato_da_noi": "tema semafori nello Short 14/12 12:00 (semaforo giallo)",
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1562,15 +1579,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Esame di teoria per la patente nel Regno Unito 2026 | 30 domande d'esame cruciali e spiegazioni!",
    "link": "https://www.youtube.com/watch?v=ZRlzf4F1F2E",
-   "views": 51000,
+   "views": 54000,
    "mediana": 5200.0,
-   "punteggio": 9.81,
+   "punteggio": 8.12,
    "durata": 1803,
    "commenti": null,
    "formato": "lunghi",
    "formula": "30 domande d'esame 'cruciali' con spiegazione dopo ogni risposta (30 min). Numero + anno + 'spiegazioni' nel titolo.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1579,15 +1597,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Esame teorico di guida UK 2026 | 30 domande insidiose e spiegazioni!",
    "link": "https://www.youtube.com/watch?v=7-91YcDpKu0",
-   "views": 50000,
+   "views": 51000,
    "mediana": 5200.0,
-   "punteggio": 9.62,
+   "punteggio": 7.67,
    "durata": 1648,
    "commenti": null,
    "formato": "lunghi",
    "formula": "30 domande 'insidiose' con spiegazione: trabocchetto nel titolo, come DriversEdDirect e TheoryTest2026UKRevision.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1596,15 +1615,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Quiz sui segnali stradali del Regno Unito: Vero o Falso | Riesci a fare 30/30?",
    "link": "https://www.youtube.com/watch?v=AfmyeVfgELo",
-   "views": 32000,
+   "views": 35000,
    "mediana": 5200.0,
-   "punteggio": 6.15,
+   "punteggio": 5.26,
    "durata": 434,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Quiz Vero/Falso sui segnali con sfida nel titolo 'riesci a fare 30/30?': lo spettatore tiene il punteggio, 7 min.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1613,15 +1633,16 @@
    "canale": "@masterroadsigns",
    "titolo": "100 segnali stradali del Regno Unito e il loro significato | Esame di guida britannico",
    "link": "https://www.youtube.com/watch?v=zlZSd7l_Tos",
-   "views": 26000,
+   "views": 29000,
    "mediana": 5200.0,
-   "punteggio": 5.0,
+   "punteggio": 4.36,
    "durata": 1991,
    "commenti": null,
    "formato": "lunghi",
    "formula": "100 segnali e il loro significato (33 min): lista enorme, tutto-in-uno.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1630,15 +1651,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Regole dei semafori negli USA 2026 spiegate | Cosa ogni guidatore deve sapere sui segnali stradali",
    "link": "https://www.youtube.com/watch?v=hMW9fT6-n1E",
-   "views": 22000,
+   "views": 23000,
    "mediana": 5200.0,
-   "punteggio": 4.23,
+   "punteggio": 3.46,
    "durata": 912,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Semafori spiegati (altro paese): conferma che il tema semafori tira.",
    "usato_da_noi": "tema semafori nello Short 14/12 12:00 (semaforo giallo)",
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1664,15 +1686,16 @@
    "canale": "@pagaremenotasse",
    "titolo": "AUTO FERMA IN GARAGE SENZA ASSICURAZIONE: ECCO CHI RISCHIA DI PIÙ! AL VIA AI CONTROLLI TELEMATICI!",
    "link": "https://www.youtube.com/watch?v=RQ_nwageqqs",
-   "views": 38000,
+   "views": 49000,
    "mediana": 15000.0,
-   "punteggio": 2.53,
+   "punteggio": 3.5,
    "durata": 374,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Soldi/controlli: 'auto ferma in garage senza assicurazione, chi rischia' (6 min), titolo in maiuscolo con paura della multa.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1681,15 +1704,16 @@
    "canale": "@DriversEdDirect",
    "titolo": "Al volante con Liz: perché non ho svoltato a destra con il rosso",
    "link": "https://www.youtube.com/shorts/fEP7ujtHrz4",
-   "views": 10551,
+   "views": 10556,
    "mediana": 1575,
-   "punteggio": 6.7,
+   "punteggio": 6.53,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "Short POV istruttrice: 'perche' non ho svoltato a destra col rosso' - spiega una scelta che sembra sbagliata.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1698,7 +1722,7 @@
    "canale": "@JoshRamwell",
    "titolo": "Smetti di esitare agli incroci: sappi quando è il tuo turno #shorts",
    "link": "https://www.youtube.com/shorts/6s7YlZ1RVvk",
-   "views": 7209,
+   "views": 7225,
    "mediana": 2206,
    "punteggio": 3.27,
    "durata": null,
@@ -1706,7 +1730,8 @@
    "formato": "shorts",
    "formula": "Short: 'smetti di esitare agli incroci: sappi quando e' il tuo turno' - un errore comune + regola pratica.",
    "usato_da_noi": false,
-   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula"
+   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1715,7 +1740,7 @@
    "canale": "@JoshRamwell",
    "titolo": "Sei nella corsia SBAGLIATA? Non forzare la svolta! #shorts",
    "link": "https://www.youtube.com/shorts/D60wwPZ-358",
-   "views": 5781,
+   "views": 5783,
    "mediana": 2206,
    "punteggio": 2.62,
    "durata": null,
@@ -1723,7 +1748,8 @@
    "formato": "shorts",
    "formula": "Short: 'sei nella corsia SBAGLIATA? non forzare la svolta' - errore all'incrocio + cosa fare invece (proseguire e girare dopo).",
    "usato_da_noi": false,
-   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula"
+   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1732,15 +1758,16 @@
    "canale": "@DGNDriving",
    "titolo": "RIESCI A INDIVIDUARE L'ERRORE? #esamediguida #guida",
    "link": "https://www.youtube.com/shorts/Zp-lWZr__O4",
-   "views": 23351,
+   "views": 25636,
    "mediana": 13673,
-   "punteggio": 1.71,
+   "punteggio": 1.87,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "Short 'riesci a individuare l'errore?': clip di guida, lo spettatore cerca lo sbaglio prima della risposta.",
    "usato_da_noi": false,
-   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula"
+   "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-14",
@@ -1749,15 +1776,16 @@
    "canale": "@ClearviewDriving",
    "titolo": "SERIAMENTE? 😅😭 #guida #auto #pov #omg #divertente #londra #insegnante",
    "link": "https://www.youtube.com/shorts/dI2VtBg3EA8",
-   "views": 245818,
+   "views": 304075,
    "mediana": 72267,
-   "punteggio": 3.4,
+   "punteggio": 5.19,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "POV dal posto dell'istruttore: l'allievo fa un errore, il titolo e' solo la reazione ('SERIAMENTE?' + emoji), niente spiegazione nel titolo: si guarda per capire cosa e' successo.",
    "usato_da_noi": false,
-   "nota": "2 giorni di vita: il miglior Short nuovo della settimana nella nicchia"
+   "nota": "2 giorni di vita: il miglior Short nuovo della settimana nella nicchia",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-14",
@@ -1766,15 +1794,16 @@
    "canale": "@ClearviewDriving",
    "titolo": "5 Exit Spiral Roundabout",
    "link": "https://www.youtube.com/shorts/w62LB5VcFbI",
-   "views": 121871,
+   "views": 123956,
    "mediana": 72267,
-   "punteggio": 1.69,
+   "punteggio": 2.11,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "Rotatoria 'difficile' (5 uscite, a spirale, doppia): titolo = il tipo di rotatoria, si segue una sola uscita. Rotatoria a spirale e' UK: per noi solo rotatorie a piu' corsie/uscite italiane.",
    "usato_da_noi": false,
-   "nota": "sotto soglia (Short 1,5-2,5x), tenuto per la formula: stesso canale ha anche 'DOUBLE Roundabout' e 'Does this look like a ROUNDABOUT?'"
+   "nota": "sotto soglia (Short 1,5-2,5x), tenuto per la formula: stesso canale ha anche 'DOUBLE Roundabout' e 'Does this look like a ROUNDABOUT?'",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-14",
@@ -1783,15 +1812,16 @@
    "canale": "@ClearviewDriving",
    "titolo": "Come parcheggiare a marcia indietro (How to REVERSE BAY PARK)",
    "link": "https://www.youtube.com/shorts/hWMqKihKOdg",
-   "views": 115208,
+   "views": 117573,
    "mediana": 72267,
-   "punteggio": 1.59,
+   "punteggio": 2.01,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "Parcheggio a pettine in retromarcia in POV con i riferimenti negli specchietti.",
    "usato_da_noi": false,
-   "nota": "sotto soglia, tenuto per la formula (i parcheggi restano tra i nostri migliori)"
+   "nota": "sotto soglia, tenuto per la formula (i parcheggi restano tra i nostri migliori)",
+   "aggiornato": "2026-12-15"
   },
   {
    "data_trovato": "2026-12-14",
@@ -1809,6 +1839,102 @@
    "formula": "TUTTI i segnali in un video lungo (57 min), a manche, 'riesci a superarlo?'. Il canale ne fa decine (40/50/60 segnali): il video 'tutti i 200' fa 10x gli altri.",
    "usato_da_noi": false,
    "nota": "views appena sotto la soglia lunghi (10.000), tenuto: 10x e' il punteggio piu' alto dopo carbonangel"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@ClearviewDriving",
+   "titolo": "Fendinebbia accesi! (POV)",
+   "link": "https://www.youtube.com/shorts/44kv3vRoyF0",
+   "views": 120336,
+   "mediana": 58630,
+   "punteggio": 2.05,
+   "durata": null,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "POV dal posto guida, titolo = l'errore dell'altro ('Fendinebbia accesi!'), testo in sovrimpressione con la regola. Stessa famiglia del POV reazione e degli abbaglianti.",
+   "usato_da_noi": false,
+   "nota": "sotto la soglia 2,5x, tenuto: 120.000 views e tema che abbiamo gia' in coda (fendinebbia)"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@AngeloGreco",
+   "titolo": "SBAGLIA CORSIA AL SEMAFORO",
+   "link": "https://www.youtube.com/shorts/LM3I9p418yk",
+   "views": 44435,
+   "mediana": 27609,
+   "punteggio": 1.61,
+   "durata": null,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Errore all'incrocio in 3 parole maiuscole (corsia sbagliata al semaforo). Sesto canale diverso con la formula 'errore all'incrocio + cosa fare'.",
+   "usato_da_noi": false,
+   "nota": "sotto soglia, prova in piu' per la formula del 13/12"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@autoscuolazonta",
+   "titolo": "Filmato completo prima fase esame guida patente B",
+   "link": "https://www.youtube.com/watch?v=U7gfJqNXdsU",
+   "views": 766102,
+   "mediana": 1700,
+   "punteggio": 450.6,
+   "durata": 4427,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "'Prima fase dell'esame di guida': tutte le domande che l'esaminatore fa sui comandi, i liquidi, le spie e le luci, con la risposta. Video lungo, evergreen.",
+   "usato_da_noi": false,
+   "nota": "NON degli ultimi 30 giorni (evergreen, trovato con ytsearch): tenuto come prova della formula"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@autoscuolagremese9853",
+   "titolo": "Autoscuola Gremese - Video prima fase esame guida",
+   "link": "https://www.youtube.com/watch?v=KgfYuvAHEZo",
+   "views": 486568,
+   "mediana": 868,
+   "punteggio": 560.6,
+   "durata": 1093,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "'Prima fase dell'esame di guida': tutte le domande che l'esaminatore fa sui comandi, i liquidi, le spie e le luci, con la risposta. Video lungo, evergreen.",
+   "usato_da_noi": false,
+   "nota": "NON degli ultimi 30 giorni (evergreen, trovato con ytsearch): tenuto come prova della formula"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@GuidareOggi-AndreaBrusadin",
+   "titolo": "Esame di guida: tutto quello che possono chiederti nella prima fase",
+   "link": "https://www.youtube.com/watch?v=OC-kKxW2r70",
+   "views": 629065,
+   "mediana": 16500,
+   "punteggio": 38.1,
+   "durata": 446,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "'Prima fase dell'esame di guida': tutte le domande che l'esaminatore fa sui comandi, i liquidi, le spie e le luci, con la risposta. Video lungo, evergreen.",
+   "usato_da_noi": false,
+   "nota": "NON degli ultimi 30 giorni (evergreen, trovato con ytsearch): tenuto come prova della formula"
+  },
+  {
+   "data_trovato": "2026-12-15",
+   "piattaforma": "youtube",
+   "canale": "@lorenzo.balboni-driving.school",
+   "titolo": "Esame di guida: TUTTE LE DOMANDE DELLA FASE 1 PATENTE B SU MOTORE, LIQUIDI, SPIE, DISPOSITIVI",
+   "link": "https://www.youtube.com/watch?v=-aKilHGmx2I",
+   "views": 208440,
+   "mediana": 29500,
+   "punteggio": 7.1,
+   "durata": 2704,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "'Prima fase dell'esame di guida': tutte le domande che l'esaminatore fa sui comandi, i liquidi, le spie e le luci, con la risposta. Video lungo, evergreen.",
+   "usato_da_noi": false,
+   "nota": "NON degli ultimi 30 giorni (evergreen, trovato con ytsearch): tenuto come prova della formula"
   }
  ],
  "formule": [
@@ -1980,7 +2106,7 @@
   },
   {
    "nome": "Errore all'incrocio + cosa fare invece (Short)",
-   "descrizione": "Short di 20-40 s su un errore preciso all'incrocio (corsia sbagliata, esitazione, cambio corsia all'ultimo, mancata precedenza) e la mossa giusta. In 5 canali diversi tra i migliori Shorts del mese.",
+   "descrizione": "Short di 20-40 s su un errore preciso all'incrocio (corsia sbagliata, esitazione, cambio corsia all'ultimo, mancata precedenza) e la mossa giusta. In 5 canali diversi tra i migliori Shorts del mese. 15/12: sesto canale, AngeloGreco 'SBAGLIA CORSIA AL SEMAFORO' 44.000.",
    "esempi": [
     "https://www.youtube.com/shorts/7apQWVbkcyY",
     "https://www.youtube.com/shorts/D60wwPZ-358",
@@ -2025,6 +2151,20 @@
    "stato": "da provare",
    "risultato_nostro": null,
    "trovata": "2026-12-14"
+  },
+  {
+   "nome": "Prima fase dell'esame di guida: tutte le domande con la risposta",
+   "descrizione": "Il lungo piu' visto della nicchia IT: chi sta per fare l'esame pratico cerca le domande della prima fase (comandi, liquidi, spie, luci, pneumatici). 6 canali diversi tra 99.000 e 1,68 mln di views, fino a 560x la mediana del canale. Evergreen: continua a prendere views da ricerca.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=U7gfJqNXdsU",
+    "https://www.youtube.com/watch?v=KgfYuvAHEZo",
+    "https://www.youtube.com/watch?v=OC-kKxW2r70",
+    "https://www.youtube.com/watch?v=-aKilHGmx2I",
+    "https://www.youtube.com/watch?v=tRtfmNWAN_I"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-15"
   }
  ],
  "idee_lunghi": [
@@ -2318,6 +2458,44 @@
    "da_verificare": "prove dell'esame pratico B (D.Lgs. 59/2011, allegato II direttiva 2006/126: partenza in salita tra le manovre); niente consigli tecnici non verificabili, solo la sequenza standard",
    "stato": "nuova",
    "trovata": "2026-12-14"
+  },
+  {
+   "titolo_lavoro": "Prima fase dell'esame di guida 2026: tutte le domande dell'esaminatore, con la risposta (animata)",
+   "formato": "spiegazione animata (auto vista di lato e cruscotto, domanda a schermo poi risposta)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=U7gfJqNXdsU",
+    "https://www.youtube.com/watch?v=KgfYuvAHEZo",
+    "https://www.youtube.com/watch?v=OC-kKxW2r70",
+    "https://www.youtube.com/watch?v=-aKilHGmx2I"
+   ],
+   "perche_funziona": "E' il lungo piu' cercato della nicchia italiana: Zonta 766.000 (450x), Gremese 486.000 (560x), GuidareOggi 629.000, Balboni 208.000, Autoscuola Viola 1,68 mln. Tutti girati dal vero in un'auto; nessuno animato. Evergreen: views da ricerca per mesi.",
+   "da_verificare": "Elenco ufficiale delle verifiche della prima fase (D.M./circolari MIT sull'esame pratico B, allegato II direttiva 2006/126/CE recepita col D.Lgs. 59/2011): solo le domande previste, niente marche di auto. Spie: simboli ISO del quiz MIT.",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Tutte le patenti in 10 minuti: AM, A1, A2, A, B1, B, BE e B96, eta' e veicoli (quiz 2026)",
+   "formato": "quiz + schema animato (una scheda per patente, veicolo disegnato, eta' grande)",
+   "ispirato_da": [
+    "https://www.youtube.com/@LaPatentediGuida",
+    "https://www.youtube.com/@MarioRacconta"
+   ],
+   "perche_funziona": "MarioRacconta (mediana 37.000) ci dedica 3 lezioni di fila e LaPatentediGuida ne fa un video con i quiz ministeriali: argomento d'esame che confonde (eta', cilindrate, rimorchi). Formula 'tutto in un video' che da noi funziona (Tutti i parcheggi 6,6x).",
+   "da_verificare": "CdS art. 115-116 (eta' e categorie), D.Lgs. 59/2011, B96 e BE; domande del capitolo 'patenti' della banca dati MIT",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Neopatentato 2026: le regole dei primi 3 anni (alcol zero, velocita', potenza, punti) in un video",
+   "formato": "spiegazione animata dall'alto + domande del quiz",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=mLplswYUXKw",
+    "https://www.youtube.com/@AutoscuolaJolanda"
+   ],
+   "perche_funziona": "DrivingSchoolTV '10 cose per la prima auto' 132.000 = 5,2x; i titoli per neopatentati tornano in Jolanda ('limiti da neopatentato') e ClearviewDriving. Pubblico che ha appena passato l'esame e cerca cosa cambia: noi non l'abbiamo mai fatto.",
+   "da_verificare": "CdS art. 117 (limiti di velocita' e potenza neopatentati, come modificato dalla L. 177/2024), art. 186-bis (alcol zero), art. 126-bis (punti doppi). Controllare le regole in vigore a dicembre 2026 sul sito MIT/Polizia di Stato.",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
   }
  ],
  "idee_shorts": [
@@ -2773,6 +2951,61 @@
    "da_verificare": "CdS art. 145 (precedenza, 'prudenza' agli incroci) e art. 141 (velocita' in curva e vicino agli incroci); quiz MIT 'intersezioni'",
    "stato": "nuova",
    "trovata": "2026-12-14"
+  },
+  {
+   "titolo_lavoro": "Corsia di accelerazione e traffico in autostrada: ti fermi in fondo? SI/NO",
+   "formato": "dilemma SI/NO dall'alto",
+   "ispirato_da": [
+    "https://www.youtube.com/@ConquerDriving"
+   ],
+   "perche_funziona": "ConquerDriving (mediana 77.000) 'come immettersi a 110 km/h con e senza corsia di accelerazione'; dilemma che fa paura e ha risposta da quiz.",
+   "da_verificare": "CdS art. 176 e quiz MIT 'autostrade' sull'immissione e la corsia di accelerazione",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Di notte ti abbaglia chi arriva: dove guardi?",
+   "formato": "quiz a 3 risposte, scena notturna dall'alto",
+   "ispirato_da": [
+    "https://www.youtube.com/@DrivingSchoolTV"
+   ],
+   "perche_funziona": "DrivingSchoolTV 'perche' guidare di notte e' piu' difficile' tra i video recenti; lo stile notturno e' quello di sottoilcofano (mediana 134.000).",
+   "da_verificare": "Domande MIT su abbagliamento (guardare il margine destro della carreggiata, ridurre la velocita'); CdS art. 153",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Auto in panne: la puoi trainare con una corda? Cosa dice il Codice",
+   "formato": "SI/NO con verdetto e articolo a schermo",
+   "ispirato_da": [
+    "https://www.youtube.com/@pagaremenotasse"
+   ],
+   "perche_funziona": "pagaremenotasse 'auto in avaria: barra fissa o corda? cosa dice il CdS' (canale con 5 outlier nel mese, mediana 14.000): domanda pratica con risposta precisa.",
+   "da_verificare": "CdS art. 165 e art. 175 (traino di veicoli in avaria, distanza, segnalazione); regolamento di esecuzione art. 323",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Rinnovo patente: ogni quanti anni? (10, 5, 3 o 2)",
+   "formato": "quiz a scelta con timer",
+   "ispirato_da": [
+    "https://www.youtube.com/@LaPatentediGuida"
+   ],
+   "perche_funziona": "LaPatentediGuida 'Rinnovo patente: ogni quanti anni?' tra i suoi video piu' visti; domanda che si fanno tutti, non solo chi studia.",
+   "da_verificare": "CdS art. 126 (validita' per eta': 10/5/3/2 anni per la patente B)",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
+  },
+  {
+   "titolo_lavoro": "Neopatentato: puoi bere UN solo bicchiere? SI/NO",
+   "formato": "dilemma SI/NO, scritta grande col numero 0,0",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=mLplswYUXKw"
+   ],
+   "perche_funziona": "Tema neopatentati (DrivingSchoolTV 5,2x) in una domanda secca che divide i commenti.",
+   "da_verificare": "CdS art. 186-bis (tasso zero per i primi 3 anni e under 21) e sanzioni in vigore 2026",
+   "stato": "nuova",
+   "trovata": "2026-12-15"
   }
  ],
  "esclusi": [
@@ -2781,6 +3014,7 @@
   "@MrLULlepaghediale",
   "@PortalePatente",
   "@TolfidoGiosi",
+  "@TorontoDrivers",
   "@TrubicarsCanadaUSA",
   "@alessandrosegalinicoach",
   "@autoscuolaviola-consigli-esami",
@@ -2831,6 +3065,11 @@
    "data": "2026-12-14",
    "esito": "completo (YouTube); TikTok e Google ancora bloccati (403)",
    "nota": "25 outlier nel mese, 4 nuovi (3 Shorts ClearviewDriving: POV 'SERIAMENTE?' 245.818 = 3,4x, rotatoria 5 uscite 121.871, pettine in retro 115.208; trafficsignsfordrivingtest 'tutti i 200 segnali' 10x). Canali: dentro DrivingTV, DrivingWithAlex, TheQuizOcean; fuori carbonangel, smartdrivetest, autoscuolaviola. 3 formule nuove (tutti i N segnali, POV reazione, rotatorie difficili); 'Dilemma SI/NO' e 'errore preciso' segnate come provate. vidIQ non usato (crediti fino al 22/12). Commenti e trascrizioni non leggibili (YouTube 'not a bot')."
+  },
+  {
+   "data": "2026-12-15",
+   "esito": "completo (YouTube); TikTok e Google ancora bloccati (403)",
+   "nota": "24 outlier nel mese (0 nuovi sopra 2,5x) + 2 Shorts sopra media tenuti per la formula (Clearview fendinebbia 120.000, AngeloGreco corsia al semaforo). Scoperta: 'prima fase dell'esame di guida' = lungo piu' visto della nicchia IT (6 canali, 99.000-1,68 mln, fino a 560x), registrato come formula e in regole_apprese. Canali: dentro Canadiandrivers, drivingtestaustralia; fuori autospiega, TorontoDrivers. vidIQ non usato (crediti fino al 22/12). Commenti e trascrizioni non leggibili."
   }
  ]
 }
