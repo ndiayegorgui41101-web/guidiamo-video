@@ -1019,12 +1019,12 @@
     "facebook": {
      "1g": 242,
      "3g": 251,
-     "7g": null
+     "7g": 281
     },
     "tiktok": {
      "1g": 821,
      "3g": 855,
-     "7g": null
+     "7g": 908
     }
    },
    "letture": [
@@ -1085,12 +1085,12 @@
     "facebook": {
      "1g": 547,
      "3g": 610,
-     "7g": null
+     "7g": 661
     },
     "tiktok": {
      "1g": 81,
      "3g": 89,
-     "7g": null
+     "7g": 138
     }
    },
    "letture": [
@@ -1154,12 +1154,12 @@
     "facebook": {
      "1g": 261,
      "3g": 1271,
-     "7g": null
+     "7g": 1337
     },
     "tiktok": {
      "1g": 99,
      "3g": 139,
-     "7g": null
+     "7g": 202
     }
    },
    "letture": [
@@ -1829,17 +1829,17 @@
    "views": {
     "youtube": {
      "1g": 2326,
-     "3g": null,
+     "3g": 6612,
      "7g": null
     },
     "facebook": {
      "1g": 638,
-     "3g": null,
+     "3g": 5024,
      "7g": null
     },
     "tiktok": {
      "1g": 1232,
-     "3g": null,
+     "3g": 4080,
      "7g": null
     }
    },
@@ -1864,7 +1864,7 @@
    "nota": "programmato in Metricool il 12/12 07:16 (YouTube+Facebook+TikTok in un post)"
   },
   {
-   "data": "2026-12-13",
+   "data": "2026-12-16",
    "ora": "08:00",
    "formato": "quiz",
    "argomento": "Senso unico alternato: dare precedenza a chi arriva di fronte + trappola semaforo verde + confronto con il diritto di precedenza",
@@ -1895,10 +1895,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "ab8cb7a2-eed1-4199-bd2e-38a235b93441",
-   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-13",
+   "data": "2026-12-16",
    "ora": "12:00",
    "formato": "argomento",
    "argomento": "Uscita persa in autostrada: retromarcia vietata (anche corsia d'emergenza), niente inversione, prosegui all'uscita dopo",
@@ -1929,10 +1930,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "68c09b7e-18ec-47fa-8077-c5680910fd20",
-   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-13",
+   "data": "2026-12-16",
    "ora": "17:00",
    "formato": "manovra",
    "argomento": "Pettine in avanti: errore con il posto accanto occupato (muso sull'auto vicina), poi i 3 passi con il posto accanto libero",
@@ -1963,7 +1965,8 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "01edf33e-a479-4392-9981-e1de3206e201",
-   "nota": "NON uscito: il 13/12 nessun post Shorts in Metricool (manca il si' di Khadim al controllo delle 07:15). Pronto, riusabile."
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "preparato_il": "2026-12-12"
   },
   {
    "data": "2026-12-15",
@@ -2178,24 +2181,24 @@
    "esito": null
   },
   {
-   "video": "2026-12-13 08:00 quiz",
+   "video": "2026-12-16 08:00 quiz",
    "variabile": "replica dell'hook a situazione quotidiana ('strada stretta, arriva un'auto di fronte') del quiz record del 10/12, con 2 cartelli che si confondono",
    "ipotesi": "Facebook a 3 g sopra 5.000 e tempo medio >= 10 s (2° caso della regola)",
-   "esito_il": "2026-12-20",
+   "esito_il": "2026-12-23",
    "esito": null
   },
   {
-   "video": "2026-12-13 12:00 uscita autostrada",
+   "video": "2026-12-16 12:00 uscita autostrada",
    "variabile": "errore del guidatore in seconda persona ('hai superato la tua uscita') + domanda 'ti e' mai successo?' nel finale",
    "ipotesi": "piu' commenti dei dilemmi del 10-12/12 e views YT 7g sopra la mediana argomenti",
-   "esito_il": "2026-12-20",
+   "esito_il": "2026-12-23",
    "esito": null
   },
   {
-   "video": "2026-12-13 17:00 pettine avanti",
+   "video": "2026-12-16 17:00 pettine avanti",
    "variabile": "formula 'errore preciso' (che ha fatto il record TikTok col parcheggio a S) su una manovra diversa dal parcheggio a S",
    "ipotesi": "TikTok e Facebook a 3 g almeno la meta' del S errore n°1 (TT 13.175, FB 4.652)",
-   "esito_il": "2026-12-20",
+   "esito_il": "2026-12-23",
    "esito": null
   },
   {

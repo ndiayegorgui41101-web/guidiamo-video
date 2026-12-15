@@ -14,6 +14,9 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [ipotesi - ricerca 28/11] Codice della Strada e multe sono il tema più caldo per i patentati (464K in un mese per "multe in rotatoria").
 - [ipotesi - ricerca 28/11] Titoli con parola chiave all'inizio e anno 2026 per quiz/esame/codice.
 
+- 15/12 16:50 (feed RSS + Metricool): parcheggio a S ERRORE n°2 (12/12) a 3 g: YouTube 6.612, Facebook 5.024, TikTok 4.080 (TT 3,3x il suo 1 g). Shorts dell'8/12 a 7 g: FB 281/661/1.337, TT 908/138/202 (YT 7 g non leggibile: il feed RSS tiene solo gli ultimi 15 video). Esperimento 8/12 17:00 'chi passa prima?' (uscita dal parcheggio): FB 1.337 e TT 202 a 7 g, sotto le manovre 'errore preciso': [ipotesi - 15/12] nelle manovre l'errore preciso batte la domanda di precedenza.
+- [15/12] Nessuno Short uscito dal 12/12 (i 3 del 15/12 aspettano ancora il si' sulla scheda del giro del 14/12). Crediti Lumenon 4.382: il giro del 15/12 non fa Shorts nuovi e ripropone per il 16/12 i 3 del 13/12 (senso unico alternato, uscita persa in autostrada, pettine in avanti), diversi da quelli legati alla scheda ancora aperta, per non programmarli due volte.
+
 ## Dati dei nostri video (aggiornato 15/12)
 - 15/12 15:30 (yt-dlp, lista del canale): Tutti i parcheggi 169, Uscita parcheggio stretto 146 (~6,3 g), Sorpasso 133 (~5 g), Distanza 122, Rotatoria 102, Segnali di precedenza 100, Limiti 79, Neve 64 (~4 g), Fermata e sosta 39, Parcheggio a S 34, Auto in panne 27 (~2,3 g), Inversione 5 (uscita stamattina alle 07). Like e commenti ancora non leggibili (yt-dlp: bot).
 - ESPERIMENTO DECISO (8/12, miniatura delle manovre): VINCE. 'COME ESCO?' (domanda del problema dello spettatore) fa 146 a ~6,3 g contro mediana 7 g delle manovre 54,5 (2,7x). [ipotesi - 15/12] Nelle manovre la miniatura con la domanda dello spettatore batte la promessa/parola chiave (1 video; nei quiz invece 'PUOI FERMARTI QUI?' aveva perso il 3/12: la regola vale solo per le manovre).
