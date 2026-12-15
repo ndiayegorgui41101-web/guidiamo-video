@@ -546,6 +546,50 @@
     "ricerca_concorrenti.json idee_lunghi: 'Auto in panne o incidente: triangolo, giubbotto, quattro frecce' (maitreplot 4,1x, https://www.tiktok.com/@maitreplot/video/7708853102824246560)"
    ],
    "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)"
+  },
+  {
+   "data": "2026-12-15",
+   "ora": "07:00",
+   "formato": "Manovre / parcheggio",
+   "sottoformato": "manovra animata dall'alto + quiz finale (vincente il 13/12)",
+   "durata": "9:52",
+   "titolo": "Inversione di marcia senza toccare il marciapiede (+ quiz 2026)",
+   "titoli_scartati": [
+    "Inversione di marcia: come girare l'auto su una strada stretta",
+    "Inversione di marcia: dove è vietata? Quiz patente 2026"
+   ],
+   "leva_titolo": "parola chiave all'inizio + risultato (senza toccare), come 'Uscire da un parcheggio stretto' (lungo partito meglio)",
+   "miniatura": "A - strada dall'alto, percorso delle 3 manovre con freccia gialla, etichetta 'IN 3 MANOVRE'; B 'SBAGLIATO?' (errore con X); C 'INVERSIONE A U'",
+   "esperimento": "tipo di hook: errore preciso nei primi 3 s (vedi esperimenti)",
+   "file": "video/2026-12-14_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-14_0700_lungo_A.jpg",
+    "video/2026-12-14_0700_lungo_B.jpg",
+    "video/2026-12-14_0700_lungo_C.jpg"
+   ],
+   "descrizione": "Inversione di marcia senza toccare il marciapiede: la vedi dall'alto, mossa per mossa. In tre manovre su una strada normale, e avanti e indietro quando la strada è stretta, con la freccia a sinistra e la precedenza a tutti. Poi il quiz patente 2026 con 15 domande vere dei quiz ministeriali: dove l'inversione di marcia è vietata (incroci, curve, dossi, striscia continua, autostrada) e le regole della retromarcia.\n\nCapitoli\n00:00 L'errore da non fare\n00:18 Inversione in tre manovre\n01:46 Se la strada è stretta\n02:47 Ripasso\n03:09 Il quiz\n03:21 Quiz: prima di iniziare\n05:29 Quiz: dove è vietata\n08:18 Quiz: la retromarcia\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Inversione di marcia, Manovre consentite, Obbligo di precedenza, Striscia continua e discontinua, Senso unico, Manovra di retromarcia, Retromarcia e inversione in autostrada); Codice della Strada art. 154 comma 6.\n\n#inversionedimarcia #quizpatente #patenteb #esamepatente #scuolaguida #retromarcia #guidiamo",
+   "tags": [
+    "inversione di marcia",
+    "inversione a u",
+    "quiz patente 2026",
+    "retromarcia",
+    "esame patente",
+    "patente b",
+    "esame pratico patente",
+    "scuola guida",
+    "manovre auto",
+    "codice della strada"
+   ],
+   "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)",
+   "nota": "pronta per il 14/12, non uscita; programmata il 15/12 alle 06:30 dal controllo del mattino (istruzione fissa di Khadim, nessuna risposta)",
+   "uuid_metricool": "8145751194154124781",
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null
   }
  ],
  "cosa_funziona": {
@@ -694,14 +738,14 @@
    "nota": "diverso dall'esperimento del 7/12 (curiosita' su un numero)"
   },
   {
-   "video": "2026-12-14 07:00",
+   "video": "2026-12-15 07:00 (pronto per il 14/12)",
    "formato": "Manovre / parcheggio",
    "variabile": "tipo di hook",
    "base": "hook a parole con la manovra giusta che scorre dietro al titolo (rotatoria 6/12, uscita 9/12)",
    "prova": "errore preciso nei primi 3 s: inversione in una volta sola, il muso arriva sul marciapiede, etichetta 'SBAGLIATO' e X, poi il titolo",
    "ipotesi": "l'errore visto subito tiene di piu' nei primi 30 s degli animati (rotatoria: 22 s di durata media) e porta le views 7 g sopra la mediana delle manovre (54,5)",
    "esito": null,
-   "esito_il": "2026-12-21"
+   "esito_il": "2026-12-22"
   }
  ],
  "richieste_khadim": [
@@ -830,44 +874,7 @@
    "recuperato": "spostato al 15/12 07:00"
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-15",
-   "ora": "07:00",
-   "formato": "Manovre / parcheggio",
-   "sottoformato": "manovra animata dall'alto + quiz finale (vincente il 13/12)",
-   "durata": "9:52",
-   "titolo": "Inversione di marcia senza toccare il marciapiede (+ quiz 2026)",
-   "titoli_scartati": [
-    "Inversione di marcia: come girare l'auto su una strada stretta",
-    "Inversione di marcia: dove è vietata? Quiz patente 2026"
-   ],
-   "leva_titolo": "parola chiave all'inizio + risultato (senza toccare), come 'Uscire da un parcheggio stretto' (lungo partito meglio)",
-   "miniatura": "A - strada dall'alto, percorso delle 3 manovre con freccia gialla, etichetta 'IN 3 MANOVRE'; B 'SBAGLIATO?' (errore con X); C 'INVERSIONE A U'",
-   "esperimento": "tipo di hook: errore preciso nei primi 3 s (vedi esperimenti)",
-   "file": "video/2026-12-14_0700_lungo.mp4",
-   "miniature": [
-    "video/2026-12-14_0700_lungo_A.jpg",
-    "video/2026-12-14_0700_lungo_B.jpg",
-    "video/2026-12-14_0700_lungo_C.jpg"
-   ],
-   "descrizione": "Inversione di marcia senza toccare il marciapiede: la vedi dall'alto, mossa per mossa. In tre manovre su una strada normale, e avanti e indietro quando la strada è stretta, con la freccia a sinistra e la precedenza a tutti. Poi il quiz patente 2026 con 15 domande vere dei quiz ministeriali: dove l'inversione di marcia è vietata (incroci, curve, dossi, striscia continua, autostrada) e le regole della retromarcia.\n\nCapitoli\n00:00 L'errore da non fare\n00:18 Inversione in tre manovre\n01:46 Se la strada è stretta\n02:47 Ripasso\n03:09 Il quiz\n03:21 Quiz: prima di iniziare\n05:29 Quiz: dove è vietata\n08:18 Quiz: la retromarcia\n\nFonti: domande della banca dati dei quiz ministeriali patente B (Inversione di marcia, Manovre consentite, Obbligo di precedenza, Striscia continua e discontinua, Senso unico, Manovra di retromarcia, Retromarcia e inversione in autostrada); Codice della Strada art. 154 comma 6.\n\n#inversionedimarcia #quizpatente #patenteb #esamepatente #scuolaguida #retromarcia #guidiamo",
-   "tags": [
-    "inversione di marcia",
-    "inversione a u",
-    "quiz patente 2026",
-    "retromarcia",
-    "esame patente",
-    "patente b",
-    "esame pratico patente",
-    "scuola guida",
-    "manovre auto",
-    "codice della strada"
-   ],
-   "stato": "pronto, da programmare il 14/12 alle 07:00 (controllo 06:30)",
-   "nota": "pronto per il 14/12 07:00, non uscito (programmazione bloccata senza il si' di Khadim); spostato al 15/12 07:00 dal giro del 14/12"
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",
