@@ -1220,17 +1220,17 @@
     "youtube": {
      "1g": null,
      "3g": 1514,
-     "7g": null
+     "7g": 1545
     },
     "facebook": {
      "1g": 4545,
      "3g": 4845,
-     "7g": null
+     "7g": 4960
     },
     "tiktok": {
      "1g": 89,
      "3g": 128,
-     "7g": null
+     "7g": 171
     }
    },
    "letture": [
@@ -1284,17 +1284,17 @@
     "youtube": {
      "1g": null,
      "3g": 3698,
-     "7g": null
+     "7g": 3794
     },
     "facebook": {
      "1g": 1836,
      "3g": 6241,
-     "7g": null
+     "7g": 6972
     },
     "tiktok": {
      "1g": 82,
      "3g": 132,
-     "7g": null
+     "7g": 186
     }
    },
    "letture": [
@@ -1348,17 +1348,17 @@
     "youtube": {
      "1g": null,
      "3g": 2169,
-     "7g": null
+     "7g": 2267
     },
     "facebook": {
      "1g": 944,
      "3g": 7028,
-     "7g": null
+     "7g": 7191
     },
     "tiktok": {
      "1g": 80,
      "3g": 152,
-     "7g": null
+     "7g": 339
     }
    },
    "letture": [
@@ -1969,7 +1969,7 @@
    "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "08:00",
    "formato": "quiz",
    "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il dare precedenza' + confronto con diritto di precedenza",
@@ -2000,11 +2000,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "738478e9-2496-4ad0-a9ca-8994f8cf3e81",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "12:00",
    "formato": "argomento",
    "argomento": "Semaforo giallo fisso: fermarsi se si può senza pericolo; troppo vicino = passi e liberi l'incrocio",
@@ -2035,11 +2035,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "17:00",
    "formato": "manovra",
    "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m, ruota sul marciapiede, poi i 4 passi",
@@ -2070,7 +2070,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   }
  ],
@@ -2080,42 +2080,42 @@
    "variabile": "formato a due colpi: cartello a 3 opzioni + trappola vero/falso",
    "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "non valutabile su YouTube (non uscito per quota API); FB 7g 281, TT 7g 908 (miglior TikTok dell'8/12)"
   },
   {
    "video": "2026-12-08 12:00 frenata",
    "variabile": "hook con numero controintuitivo (doppio? no, quattro volte)",
    "ipotesi": "batte la mediana argomento YouTube (1.600)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "CONFERMATA: YT gia' 2.591 a 3 g (> mediana argomenti 1.600); FB 7g 661, TT 138"
   },
   {
    "video": "2026-12-08 17:00 manovra",
    "variabile": "hook a dilemma 'chi passa per primo?' invece del 'come si fa'",
    "ipotesi": "batte la mediana manovre YouTube (1.500)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "CONFERMATA: YT 3.452 a 3 g (> mediana manovre 1.500); FB 7g 1.337"
   },
   {
    "video": "2026-12-09 08:00 quiz",
    "variabile": "finale con i due cartelli che si confondono affiancati (confronto) invece del solo vero/falso",
    "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "CONFERMATA di poco: YT 7g 1.545 (> 1.400); FB 7g 4.960; TT 171"
   },
   {
    "video": "2026-12-09 12:00 pioggia",
    "variabile": "argomento stagionale (pioggia d'inverno) con legge poco nota nell'hook",
    "ipotesi": "batte la mediana argomento YouTube (1.600)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "CONFERMATA: YT 7g 3.794 (2,4x mediana argomenti); FB 7g 6.972; TT 186"
   },
   {
    "video": "2026-12-09 17:00 manovra",
    "variabile": "'errore + correzione' invece della manovra spiegata da zero",
    "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "CONFERMATA: YT 7g 2.267 (1,5x mediana manovre), FB 7g 7.191 con 11 s medi (>= 10 s); TT 339"
   },
   {
    "video": "2026-12-10 08:00 quiz",
@@ -2224,7 +2224,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-16",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -2244,7 +2244,8 @@
    "11/12: Facebook esploso dal 9/12: 7 Reel su 9 tra 4.768 e 6.794 views in 1-2 g (prima 250-1.300). Record: correzione pettine 6.794 (11 s medi). YouTube 9-10/12: 1.349-3.550 in 1-2 g, pioggia 3.550 il migliore. TikTok 10/12: 355-449 (9/12 80-90). Lo Short delle 17:00 parte piano su FB a 1 g (S errore 551, uscita 8/12 261 poi 1.271): le 17:00 vanno giudicate a 3 g.",
    "12/12 17:00: Facebook quiz divieto di sosta 10/12 a 24.313 views (record assoluto, 13 s medi): hook a situazione quotidiana + 2 cartelli che si confondono. TikTok parcheggio a S errore 10/12 a 13.175 (primo TikTok sopra 1.000). Dilemmi pedoni su FB ~4.900-5.000 (10/12 e 11/12). 11/12 a 1 g: FB sorpasso strisce 4.965, quiz transito 1.511, spina 441; YT 1.232-1.679.",
    "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa.",
-   "14/12 16:55 (feed RSS + Metricool): parcheggio a S errore n°2 (12/12) a 2 g = YT 5.440 (RECORD YouTube, 3,6x mediana manovre), FB 4.339, TT 3.193: la serie 'errore n°N' del parcheggio a S e' la formula piu' forte su tutte e 3 le reti. 3 g degli 11/12: FB quiz divieto di transito 5.529, sorpasso strisce 5.261, spina 2.257; TT quiz transito 1.496. FB quiz divieto di sosta 10/12 a 31.553, TT S errore n°1 a 16.922. Nessuno Short uscito dal 13/12: 8 pronti in attesa del si' di Khadim."
+   "14/12 16:55 (feed RSS + Metricool): parcheggio a S errore n°2 (12/12) a 2 g = YT 5.440 (RECORD YouTube, 3,6x mediana manovre), FB 4.339, TT 3.193: la serie 'errore n°N' del parcheggio a S e' la formula piu' forte su tutte e 3 le reti. 3 g degli 11/12: FB quiz divieto di transito 5.529, sorpasso strisce 5.261, spina 2.257; TT quiz transito 1.496. FB quiz divieto di sosta 10/12 a 31.553, TT S errore n°1 a 16.922. Nessuno Short uscito dal 13/12: 8 pronti in attesa del si' di Khadim.",
+   "16/12 16:55 (feed RSS + Metricool): 7 g dei 9/12: YT quiz senso unico 1.545, pioggia 3.794, correzione pettine 2.267; FB 4.960 / 6.972 / 7.191; TT 171 / 186 / 339. Tutti e 6 gli esperimenti dell'8-9/12 valutabili battono la mediana YouTube del loro formato. A 6 g: FB quiz divieto di sosta 10/12 33.522 (record), TT S errore n°1 18.257, S errore n°2 a 4 g YT 7.003 / FB 5.366 / TT 6.024. Nessuno Short uscito dal 12/12 (4 giorni di fila)."
   ]
  },
  "fonti_ispirazione": {
