@@ -147,8 +147,8 @@
    "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
    "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 41
+    "data": "2026-12-17 15:30",
+    "views": 47
    },
    "durata_media_s": 41
   },
@@ -175,8 +175,8 @@
    "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
    "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 112
+    "data": "2026-12-17 15:30",
+    "views": 130
    },
    "durata_media_s": 245
   },
@@ -205,8 +205,8 @@
    "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
    "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 89
+    "data": "2026-12-17 15:30",
+    "views": 97
    },
    "durata_media_s": 259
   },
@@ -235,8 +235,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 40
+    "data": "2026-12-17 15:30",
+    "views": 51
    },
    "durata_media_s": 197
   },
@@ -262,8 +262,8 @@
    "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
    "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 192
+    "data": "2026-12-17 15:30",
+    "views": 201
    },
    "durata_media_s": 86
   },
@@ -307,8 +307,8 @@
    "metricool_uuid": "8539767347384239779",
    "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 129
+    "data": "2026-12-17 15:30",
+    "views": 139
    },
    "views_1g": 12,
    "views_3g": 13,
@@ -355,8 +355,8 @@
    "metricool_uuid": "4353226226673273137",
    "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 135
+    "data": "2026-12-17 15:30",
+    "views": 137
    },
    "views_1g": 19,
    "views_note": " 8/12 ~1,4 g: 19 views",
@@ -411,8 +411,8 @@
    "commenti": null,
    "views_note": "11/12 15:30 (~2,4 g): 58 views (views_1g letto in ritardo, a ~2,4 g); 7g letto a ~7,35 g (16/12 15:30): 155",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 155
+    "data": "2026-12-17 15:30",
+    "views": 163
    }
   },
   {
@@ -460,12 +460,13 @@
    "uuid_metricool": "-2647406367704790306",
    "link": "https://www.youtube.com/watch?v=T8ir6disWTA",
    "views_1g": 34,
-   "views_note": "11/12 15:30 (~1,4 g): 34 views",
+   "views_note": "11/12 15:30 (~1,4 g): 34 views; 7g letto a ~7,35 g (17/12 15:30): 146",
    "views_3g": 119,
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 139
-   }
+    "data": "2026-12-17 15:30",
+    "views": 146
+   },
+   "views_7g": 146
   },
   {
    "data": "2026-12-11",
@@ -515,8 +516,8 @@
    "views_1g": 26,
    "views_3g": 54,
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 74
+    "data": "2026-12-17 15:30",
+    "views": 88
    }
   },
   {
@@ -559,8 +560,8 @@
    ],
    "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)",
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 45
+    "data": "2026-12-17 15:30",
+    "views": 63
    },
    "views_note": "3g letto a ~3,35 g (16/12 15:30): 45"
   },
@@ -602,20 +603,20 @@
    "uuid_metricool": "8145751194154124781",
    "link": "https://www.youtube.com/watch?v=0kT1ZuKm-64",
    "views_1g": 78,
-   "views_3g": null,
+   "views_3g": 135,
    "views_7g": null,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "views_ultima_lettura": {
-    "data": "2026-12-16 15:30",
-    "views": 78
+    "data": "2026-12-17 15:30",
+    "views": 135
    },
-   "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo"
+   "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo; 3g letto a ~2,35 g (17/12 15:30): 135"
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-17",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -634,12 +635,12 @@
    "13/12 15:25 (yt-dlp lista canale): Tutti i parcheggi 145 (~10 g), Uscita parcheggio stretto 123 (~4,3 g), Sorpasso 119 a 3 g (il quiz partito meglio: 34 a 1 g -> 119 a 3 g, hook dilemma moto), Distanza 113 (~6,3 g), Segnali di precedenza 89, Rotatoria 84 a ~7 g (esperimento animazione + quiz finale: VINCE, 3,8x la mediana), Limiti 70, quiz neve 45 a ~2,1 g, Fermata e sosta 34, Parcheggio a S 30, Auto in panne 2 (uscito oggi alle 07). Pesi: quiz 1,0, manovre 2,0, rotatorie 2,0. Gli animati dall'alto (parcheggi, uscita, rotatoria) sono i 3 lunghi migliori per views/giorno insieme al quiz sorpasso.",
    "14/12 15:30: Distanza 121 a 7 g (esperimento titolo-domanda su un numero: vince 4,3x la mediana quiz), Neve 54 a 3 g, Auto in panne 14 a 1 g. Mediana 7 g di tutti i lunghi 28 (quiz 28, manovre 54,5). Pesi: quiz 1,0, manovre 1,95, rotatorie 2,0 (1 solo video). L'inversione di marcia del 14/12 non e' uscita (nessun si' di Khadim): spostata al 15/12 07:00. Crediti Lumenon validi 4.382: nessun lungo nuovo possibile.",
    "15/12 15:30: Tutti i parcheggi 169, Uscita stretto 146 (~6,3 g), Sorpasso 133 (~5 g), Distanza 122, Rotatoria 102, Segnali precedenza 100, Limiti 79, Neve 64 (~4 g), Fermata e sosta 39, Parcheggio a S 34, Auto in panne 27 (~2,3 g), Inversione 5 (uscita stamattina). Nessun video nuovo a 7 g oggi: pesi invariati. Esperimento miniatura 'COME ESCO?' (uscita stretto): vince. Like/commenti ancora bloccati (yt-dlp: bot). Crediti Lumenon validi 4.382: il lungo del 16/12 (scheda d'esame n°1) e' pronto senza voce, serve la ricarica.",
-   "16/12 15:30: Uscita parcheggio stretto 155 a 7 g (2,8x la mediana di tutti i lunghi); Inversione di marcia 78 a ~1,35 g, il miglior inizio di sempre (prima: Uscita 58 a 2,4 g); Sorpasso 139 a ~6,3 g; Auto in panne 45 a 3 g; Neve 74 a ~5 g. Commenti/like non leggibili (yt-dlp: www.google.com bloccato dal proxy). Crediti Lumenon validi ancora 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta."
+   "16/12 15:30: Uscita parcheggio stretto 155 a 7 g (2,8x la mediana di tutti i lunghi); Inversione di marcia 78 a ~1,35 g, il miglior inizio di sempre (prima: Uscita 58 a 2,4 g); Sorpasso 139 a ~6,3 g; Auto in panne 45 a 3 g; Neve 74 a ~5 g. Commenti/like non leggibili (yt-dlp: www.google.com bloccato dal proxy). Crediti Lumenon validi ancora 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
+   "17/12 15:30: Tutti i parcheggi 201, Uscita stretto 163, Sorpasso 146 a 7 g, Rotatoria 139, Distanza 137, Inversione 135 a ~2,35 g (il miglior inizio: 78 a 1,35 g), Segnali precedenza 130, Limiti 97, Neve 88 (~6 g), Auto in panne 63 (~4,3 g), Fermata e sosta 51, Parcheggio a S 47. Esperimento hook a dilemma (Sorpasso): vince, 146 a 7 g = 5,2x la mediana dei quiz precedenti. Pesi ricalcolati (solo formati con 2+ video a 7 g, mediana generale 84): {'Manovre / parcheggio': 1.15, 'Quiz / simulazione esame': 0.89}. Rotatorie esce dai pesi (1 solo video a 7 g). Like/commenti ancora bloccati (www.google.com 403). Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta."
   ],
   "pesi_formati": {
-   "Quiz / simulazione esame": 0.5,
-   "Manovre / parcheggio": 1.73,
-   "Rotatorie e incroci": 2.0
+   "Manovre / parcheggio": 1.15,
+   "Quiz / simulazione esame": 0.89
   },
   "durata_media_s": {
    "nota": "Metricool YTVV08, letto il 10/12",
@@ -736,8 +737,10 @@
    "base": "hook 'sfida d'esame' (vincente il 7/12)",
    "prova": "dilemma nei primi 5 s ('c'e' il divieto di sorpasso e davanti una moto: la superi?') con la risposta promessa dentro il video, poi la sfida d'esame",
    "ipotesi": "un dubbio concreto tiene di piu' nei primi 30 s: durata media di visualizzazione (Metricool) sopra quella dei quiz (precedenza 203 s, fermata e sosta 77 s) e views 7 g sopra la mediana dei quiz",
-   "esito": null,
-   "esito_il": "2026-12-17"
+   "esito": "vince",
+   "esito_il": "2026-12-17",
+   "views_7g": 146,
+   "esito_dettaglio": "17/12: 146 views a 7 g contro mediana 7 g dei quiz precedenti 28 (Segnali 28, Fermata 16, Distanza 121): 5,2x; sopra anche la mediana di tutti i lunghi (84). Durata media non leggibile (Metricool non da' la retention). Hook a dilemma: vince."
   },
   {
    "video": "2026-12-11 07:00",
