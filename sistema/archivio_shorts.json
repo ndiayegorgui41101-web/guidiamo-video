@@ -1412,17 +1412,17 @@
     "youtube": {
      "1g": 1990,
      "3g": 2175,
-     "7g": null
+     "7g": 2318
     },
     "facebook": {
      "1g": 5556,
      "3g": 29135,
-     "7g": null
+     "7g": 34091
     },
     "tiktok": {
      "1g": 449,
      "3g": 567,
-     "7g": null
+     "7g": 605
     }
    },
    "letture": [
@@ -1455,6 +1455,13 @@
      "youtube": 2282,
      "facebook": 31553,
      "tiktok": 584
+    },
+    {
+     "quando": "2026-12-17 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2318,
+     "facebook": 34091,
+     "tiktok": 605
     }
    ],
    "uuid_metricool": "912162940771451129",
@@ -1478,17 +1485,17 @@
     "youtube": {
      "1g": 1948,
      "3g": 2371,
-     "7g": null
+     "7g": 2538
     },
     "facebook": {
      "1g": 4792,
      "3g": 4944,
-     "7g": null
+     "7g": 5018
     },
     "tiktok": {
      "1g": 355,
      "3g": 561,
-     "7g": null
+     "7g": 621
     }
    },
    "letture": [
@@ -1521,6 +1528,13 @@
      "youtube": 2436,
      "facebook": 4970,
      "tiktok": 583
+    },
+    {
+     "quando": "2026-12-17 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2538,
+     "facebook": 5018,
+     "tiktok": 621
     }
    ],
    "uuid_metricool": "-8063279942441679114",
@@ -1544,17 +1558,17 @@
     "youtube": {
      "1g": 1440,
      "3g": 1731,
-     "7g": null
+     "7g": 1981
     },
     "facebook": {
      "1g": 551,
      "3g": 4827,
-     "7g": null
+     "7g": 4968
     },
     "tiktok": {
      "1g": 355,
      "3g": 15875,
-     "7g": null
+     "7g": 19334
     }
    },
    "letture": [
@@ -1587,6 +1601,13 @@
      "youtube": 1884,
      "facebook": 4893,
      "tiktok": 16922
+    },
+    {
+     "quando": "2026-12-17 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1981,
+     "facebook": 4968,
+     "tiktok": 19334
     }
    ],
    "uuid_metricool": "7023766363320174099",
@@ -1969,7 +1990,7 @@
    "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "ora": "08:00",
    "formato": "quiz",
    "argomento": "Intersezione con precedenza a destra (croce nera) + trappola 'precede il dare precedenza' + confronto con diritto di precedenza",
@@ -2000,11 +2021,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "738478e9-2496-4ad0-a9ca-8994f8cf3e81",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "ora": "12:00",
    "formato": "argomento",
    "argomento": "Semaforo giallo fisso: fermarsi se si può senza pericolo; troppo vicino = passi e liberi l'incrocio",
@@ -2035,11 +2056,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   },
   {
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "ora": "17:00",
    "formato": "manovra",
    "argomento": "Parcheggio a S errore n°3: affiancato a 50 cm invece di 1 m, ruota sul marciapiede, poi i 4 passi",
@@ -2070,7 +2091,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo)",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
   }
  ],
