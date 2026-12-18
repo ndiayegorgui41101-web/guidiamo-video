@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-18",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -564,21 +564,6 @@
   },
   {
    "piattaforma": "youtube",
-   "link": "https://www.youtube.com/@DrivingWithAlex",
-   "handle": "@DrivingWithAlex",
-   "lingua": "it",
-   "tipo": "lunghi",
-   "stile": "reale, percorso d'esame patente B con spiegazioni",
-   "nota": "Trovato 14/12 (query incrocio precedenza, parcheggio a S, rotatoria). Unico canale italiano trovato sui percorsi d'esame B: 'Percorso ESAME DI GUIDA strada extraurbana/autostrada' 10.000 = 4,5x; 'errori di precedenza nei centri abitati' 2.900. Piccolo ma stessa nicchia e stesso pubblico.",
-   "mediana_views": {
-    "lunghi": 2200.0
-   },
-   "mediana_aggiornata": "2026-12-16",
-   "iscritti": null,
-   "trovato": "2026-12-14"
-  },
-  {
-   "piattaforma": "youtube",
    "link": "https://www.youtube.com/@Canadiandrivers",
    "handle": "@Canadiandrivers",
    "lingua": "en",
@@ -639,6 +624,18 @@
    "mediana_aggiornata": "2026-12-17",
    "iscritti": null,
    "trovato": "2026-12-17"
+  },
+  {
+   "piattaforma": "youtube",
+   "link": "https://www.youtube.com/@AutoscuolaZara",
+   "handle": "AutoscuolaZara",
+   "lingua": "it",
+   "tipo": "lunghi",
+   "stile": "reale, domande d'esame lette in auto",
+   "iscritti": null,
+   "mediana_views": 7900.0,
+   "mediana_aggiornata": "2026-12-18",
+   "nota": "Aggiunto 18/12: 'Patente B domande d'esame Prima fase' 70.000 con 4 soli video (prima fase = formula evergreen)."
   }
  ],
  "outlier": [
@@ -2192,6 +2189,212 @@
    "data_trovato": "2026-12-17",
    "commenti": null,
    "usato_da_noi": false
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": 2.5,
+   "mediana": 7600,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@masterroadsigns",
+   "titolo": "100 USA Road Signs Every Driver Must Know",
+   "link": "https://www.youtube.com/watch?v=K0seB75s0v8",
+   "views": 19000,
+   "durata": 2684,
+   "formato": "lunghi",
+   "formula": "'Tutti i 100 segnali' (quarto video del genere sopra media nello stesso canale)."
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": 2.27,
+   "mediana": 62600,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@ClearviewDriving",
+   "titolo": "Roundabouts in Spain",
+   "link": "https://www.youtube.com/shorts/JztDhWwGJao",
+   "views": 142218,
+   "durata": null,
+   "formato": "shorts",
+   "formula": "POV in rotatoria con la regola di un paese: rotatoria = tema che tiene anche negli Shorts."
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@ParkingTutorial",
+   "titolo": "Impara a parcheggiare in parallelo. La lezione di guida piu' semplice",
+   "link": "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+   "views": 16212615,
+   "durata": 169,
+   "formato": "lunghi",
+   "formula": "Parcheggio a S ANIMATO in meno di 3 minuti, 'il piu' semplice': 3 riferimenti, nessuna chiacchiera.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@ConduiteFacile",
+   "titolo": "Come fare: parcheggio parallelo facile",
+   "link": "https://www.youtube.com/watch?v=pB_iFY2jIdI",
+   "views": 7586114,
+   "durata": 77,
+   "formato": "lunghi",
+   "formula": "Parcheggio a S animato in 77 s, passo per passo.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@AndreaMattiaDriveAcademy",
+   "titolo": "Lezione di Guida AUTO #2 - Come fare il PARCHEGGIO a \"S\"",
+   "link": "https://www.youtube.com/watch?v=fBiiw9YeEuo",
+   "views": 1518321,
+   "durata": 393,
+   "formato": "lunghi",
+   "formula": "Lezione numerata dal vero, 6 min.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@MrLULlepaghediale",
+   "titolo": "ATTENZIONE ROTONDE: L'ERRORE CHE TI COSTA 665 EURO!",
+   "link": "https://www.youtube.com/watch?v=I6f-RMHxqlg",
+   "views": 503541,
+   "durata": 217,
+   "formato": "lunghi",
+   "formula": "Errore + cifra della multa nel titolo + nuovo codice.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@pagaremenotasse",
+   "titolo": "NUOVO CODICE DELLA STRADA: MULTE FINO A 665 EURO IN ROTATORIA!",
+   "link": "https://www.youtube.com/watch?v=FCOObWo87NY",
+   "views": 468408,
+   "durata": 404,
+   "formato": "lunghi",
+   "formula": "Stessa formula: rotatoria + multa in euro.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@pagaremenotasse",
+   "titolo": "CODICE DELLA STRADA: nuove regole per chi va in bici, per i pedoni e per le auto che le superano",
+   "link": "https://www.youtube.com/watch?v=WTGIWzRKtXg",
+   "views": 228151,
+   "durata": 584,
+   "formato": "lunghi",
+   "formula": "Sorpasso dei ciclisti (1,5 m) spiegato.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@GuidareOggi-AndreaBrusadin",
+   "titolo": "Sorpasso di un ciclista: ecco come fare la manovra in sicurezza",
+   "link": "https://www.youtube.com/watch?v=9TeUk0W7PCE",
+   "views": 148344,
+   "durata": 1008,
+   "formato": "lunghi",
+   "formula": "Sorpasso del ciclista con distanze, lezione lunga.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@MrLULlepaghediale",
+   "titolo": "ATTENZIONE a SUPERARE CHI VA IN BICI: in AUTO CONTA OGNI METRO!",
+   "link": "https://www.youtube.com/watch?v=hBFN9MYrURk",
+   "views": 140405,
+   "durata": 229,
+   "formato": "lunghi",
+   "formula": "Sorpasso bici + multa, 4 min.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@AutoscuoleZonta",
+   "titolo": "Uso dei dispositivi di illuminazione (prima fase)",
+   "link": "https://www.youtube.com/watch?v=1D3VbDtXxLw",
+   "views": 940671,
+   "durata": 1612,
+   "formato": "lunghi",
+   "formula": "Luci: tutte le domande della prima fase sui comandi luci.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@GuidareOggi-AndreaBrusadin",
+   "titolo": "LUCI DELL'AUTO ED ESAME DI GUIDA",
+   "link": "https://www.youtube.com/watch?v=3LahbkFDDNM",
+   "views": 636249,
+   "durata": 751,
+   "formato": "lunghi",
+   "formula": "Luci spiegate per l'esame.",
+   "nota": "EVERGREEN"
+  },
+  {
+   "piattaforma": "youtube",
+   "punteggio": null,
+   "mediana": null,
+   "commenti": null,
+   "usato_da_noi": false,
+   "data_trovato": "2026-12-18",
+   "canale": "@GuidareOggi-AndreaBrusadin",
+   "titolo": "LA SCHEDA IMPOSSIBILE - esame di teoria",
+   "link": "https://www.youtube.com/watch?v=6hR-yZqMi8o",
+   "views": 1242582,
+   "durata": 1193,
+   "formato": "lunghi",
+   "formula": "Sfida: la scheda piu' difficile, il fallimento promesso nel titolo.",
+   "nota": "EVERGREEN"
   }
  ],
  "formule": [
@@ -2498,6 +2701,41 @@
    "stato": "da provare",
    "risultato_nostro": null,
    "trovata": "2026-12-17"
+  },
+  {
+   "nome": "Multa in euro nel titolo ('l'errore che ti costa 665 euro')",
+   "descrizione": "Un errore comune + la cifra della sanzione + 'nuovo codice': Mr LUL 503.000, Pagare Meno Tasse 468.000 (rotatoria), 228.000 e 140.000 (sorpasso bici). Per noi: solo cifre e punti presi dal testo del CdS/tabella punti, mai dalla stampa o dalle bozze del codice 2026.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=I6f-RMHxqlg",
+    "https://www.youtube.com/watch?v=FCOObWo87NY",
+    "https://www.youtube.com/watch?v=hBFN9MYrURk"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-18"
+  },
+  {
+   "nome": "Tutorial lampo animato (manovra in meno di 3 minuti)",
+   "descrizione": "ParkingTutorial 16,2 mln (169 s) e Conduite Facile 7,6 mln (77 s): parcheggio a S animato, 3 riferimenti, niente introduzione. Il formato breve batte le lezioni lunghe dal vero (1,5 mln).",
+   "esempi": [
+    "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+    "https://www.youtube.com/watch?v=pB_iFY2jIdI"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-18"
+  },
+  {
+   "nome": "Sorpasso di ciclisti e monopattini (1,5 m)",
+   "descrizione": "Regola della legge 177/2024 ancora molto cercata: 3 canali diversi tra 140.000 e 228.000.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=WTGIWzRKtXg",
+    "https://www.youtube.com/watch?v=9TeUk0W7PCE",
+    "https://www.youtube.com/watch?v=hBFN9MYrURk"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-18"
   }
  ],
  "idee_lunghi": [
@@ -2912,6 +3150,44 @@
    "da_verificare": "CdS art. 147 e Regolamento (croce di S. Andrea, pannelli distanziometrici 50/100/150 m), domande della banca dati MIT",
    "stato": "nuova",
    "trovata": "2026-12-17"
+  },
+  {
+   "titolo_lavoro": "Parcheggio a S in 3 minuti: il metodo piu' semplice con 3 riferimenti (visto dall'alto)",
+   "formato": "lungo corto (3-4 min) con il risolutore di lungo_parcheggio_s: 3 passi, volante e marcia a schermo, errore in 3 s nell'hook",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+    "https://www.youtube.com/watch?v=pB_iFY2jIdI",
+    "https://www.youtube.com/watch?v=fBiiw9YeEuo"
+   ],
+   "perche_funziona": "Il tutorial di parcheggio piu' visto in italiano e' animato e dura meno di 3 minuti (16,2 mln); ora i lunghi possono durare da 3 minuti.",
+   "da_verificare": "Solo la manovra (nessuna regola); misure delle auto e margini come in lungo_parcheggio_s.py",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Superare una bici o un monopattino: il metro e mezzo, la linea continua e quando devi aspettare (visto dall'alto)",
+   "formato": "scene dall'alto (strada larga / stretta / linea continua / curva) + domande ufficiali sul sorpasso",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=WTGIWzRKtXg",
+    "https://www.youtube.com/watch?v=9TeUk0W7PCE",
+    "https://www.youtube.com/watch?v=hBFN9MYrURk"
+   ],
+   "perche_funziona": "3 canali diversi tra 140.000 e 228.000 sullo stesso tema; da noi le distanze si vedono con le quote disegnate.",
+   "da_verificare": "CdS art. 148 c. 9-bis (legge 177/2024, in vigore dal 14/12/2024) sul sito ACI o Normattiva; sanzione del c. 16 e punti dalla tabella art. 126-bis; monopattini equiparati ai velocipedi (verificare il testo vigente prima di dirlo)",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Rotatoria: 6 errori che ti costano multa e punti (precedenza, freccia, corsia, sorpasso)",
+   "formato": "rotatoria dall'alto di lungo_rotatoria.py, ogni errore con la X e la sanzione a schermo",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=I6f-RMHxqlg",
+    "https://www.youtube.com/watch?v=FCOObWo87NY"
+   ],
+   "perche_funziona": "Rotatoria + multa in euro: 503.000 e 468.000 in due canali; il nostro lungo rotatoria e' gia' pronto da riusare.",
+   "da_verificare": "Importi e punti SOLO dal testo vigente (art. 145, 154, 148 e tabella punti art. 126-bis); la stampa dice 167-665 euro e 5 punti per la precedenza: da confermare. Niente cifre delle bozze del nuovo codice 2026.",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
   }
  ],
  "idee_shorts": [
@@ -3536,6 +3812,63 @@
    "da_verificare": "Criteri di valutazione della prova pratica (MIT/Motorizzazione); se non c'e' una fonte chiara sull'arretramento, dire solo cosa fare (freno a mano / tenuta della frizione) senza promettere l'esito",
    "stato": "nuova",
    "trovata": "2026-12-17"
+  },
+  {
+   "titolo_lavoro": "Superi una bici: quanto spazio devi lasciare? 50 cm, 1 m o 1,5 m",
+   "formato": "dilemma dall'alto, 3 opzioni con quote, verdetto",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=hBFN9MYrURk"
+   ],
+   "perche_funziona": "Tema da 140-228.000 in 3 canali; risposta secca con numero.",
+   "da_verificare": "CdS art. 148 c. 9-bis (legge 177/2024, in vigore dal 14/12/2024) sul sito ACI o Normattiva; sanzione del c. 16 e punti dalla tabella art. 126-bis",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Parcheggio a S in 20 secondi: i 3 punti dove giri il volante",
+   "formato": "tutorial lampo animato (formato manovra di short.py, senza errore)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+    "https://www.youtube.com/watch?v=pB_iFY2jIdI"
+   ],
+   "perche_funziona": "Il parcheggio a S animato breve e' l'evergreen piu' grande della nicchia (16,2 e 7,6 mln).",
+   "da_verificare": "Solo manovra, controlli 15 cm del motore",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Auto gia' in rotatoria da sinistra, tu sei sulla linea: passi? SI/NO (e quanto costa sbagliare)",
+   "formato": "dilemma SI/NO in rotatoria dall'alto + multa e punti nel verdetto",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=I6f-RMHxqlg"
+   ],
+   "perche_funziona": "Formula multa-in-euro (500.000) applicata al nostro dilemma che rende di piu'.",
+   "da_verificare": "Precedenza in rotatoria col segnale 'dare precedenza' (art. 145) e sanzione/punti dal testo vigente",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Di notte fuori citta' con gli abbaglianti: arriva un'auto di fronte. Quando li spegni?",
+   "formato": "dilemma dall'alto notturno con i fasci luce",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=1D3VbDtXxLw",
+    "https://www.youtube.com/watch?v=3LahbkFDDNM"
+   ],
+   "perche_funziona": "Le luci sono un evergreen da 600-900.000 in 2 canali; scena notturna facile da animare.",
+   "da_verificare": "CdS art. 153 (uso dei dispositivi di illuminazione) e domande MIT sugli abbaglianti",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
+  },
+  {
+   "titolo_lavoro": "Monopattino davanti a te in corsia: vale anche per lui il metro e mezzo? SI/NO",
+   "formato": "dilemma SI/NO dall'alto con quota",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=WTGIWzRKtXg"
+   ],
+   "perche_funziona": "Variante del tema sorpasso bici, domanda che la gente si fa davvero.",
+   "da_verificare": "Equiparazione monopattini elettrici ai velocipedi nel testo vigente + art. 148 c. 9-bis; se non e' chiaro, scartare",
+   "stato": "nuova",
+   "trovata": "2026-12-18"
   }
  ],
  "esclusi": [
@@ -3567,7 +3900,16 @@
   "@WALicensing",
   "@nitaandbrothers7044",
   "@TheQuizOcean",
-  "@PracticeTestCentralYT"
+  "@PracticeTestCentralYT",
+  "@DrivingWithAlex",
+  "@DriveKItalia",
+  "@Fil",
+  "@Tg1_raiofficial",
+  "@TopMotorsItalia",
+  "@AlbertaMotorAssociation",
+  "@PatenteProc",
+  "@abcditalia",
+  "@PassMyDMVTest"
  ],
  "nota_iscritti": "iscritti non leggibili: YouTube blocca i metadati completi a yt-dlp (\"not a bot\"). Dal 11/12 le views degli Shorts YouTube vengono dal feed RSS (ultimi 15 upload) e le date dei lunghi da una seconda lettura in inglese; date \"2026-11-12\" = \"circa 1 mese fa\" (approssimate). TikTok ancora bloccato dalla rete.",
  "giri": [
@@ -3620,6 +3962,11 @@
    "data": "2026-12-17",
    "esito": "completo (YouTube); TikTok ancora bloccato (403)",
    "nota": "23 outlier nel mese, terzo giorno con 0 nuovi sopra 2,5x dai canali seguiti (unico 'nuovo' era un TG fuori nicchia, @ilmattino, ora escluso). Ricerca evergreen per views: cambio manuale/frizione (World Driving 3,8 mln, ZONDO 1,4 mln, JAES 886.000) scritta in regole_apprese; capitoli del libro (vigile 348.000, pannelli integrativi 249.000, passaggio a livello 178.000). Canali: dentro autoscuolaserena, fuori TheQuizOcean + 8 canali fuori nicchia in esclusi. vidIQ non usato (crediti fino al 22/12)."
+  },
+  {
+   "data": "2026-12-18",
+   "esito": "completo (YouTube); TikTok ancora bloccato (403)",
+   "nota": "25 outlier nel mese, quarto giorno senza outlier nuovi forti dai canali seguiti (solo masterroadsigns 100 USA 2,5x e ClearviewDriving rotatorie Spagna 2,3x; DriveKItalia Tesla 7,7x fuori nicchia, escluso). Evergreen per views: parcheggio a S animato breve (16,2 e 7,6 mln), rotatoria + multa 665 euro (503.000, 468.000), sorpasso bici 1,5 m (3 canali), luci (940.000, 636.000). 3 formule nuove, 3 idee lunghi + 5 Shorts. Canali: dentro AutoscuolaZara, fuori DrivingWithAlex + 8 fuori nicchia. vidIQ non usato (crediti fino al 22/12)."
   }
  ]
 }
