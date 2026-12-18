@@ -840,6 +840,16 @@
  ],
  "richieste_khadim": [
   {
+   "chiesto": "2026-12-18",
+   "stato": "da fare",
+   "priorita": 1,
+   "titolo_esatto": "Tutti i cartelli di obbligo spiegati in N minuti (N = durata vera del video, arrotondata)",
+   "slot": "07:00 del primo giorno libero (prossimo giro lungo)",
+   "durata": "dentro 3-15 minuti, scelta in base a quanti cartelli di obbligo ufficiali ci sono (art. 122 Regolamento CdS, figure II.80-II.99)",
+   "come": "formato 'segnali spiegati tutti in un video': ogni cartello di obbligo (direzione obbligatoria dritto/destra/sinistra, preselezione, passaggio consentito, rotatoria, limite minimo di velocita', catene, percorsi riservati a pedoni/bici/cavalli, fine obbligo...) con nome, cosa significa, dove si trova, errore tipico e una domanda vera dei quiz ministeriali. In segnali.py ci sono gia' dritto, destra, sinistra, passaggio_destra, rotatoria, catene: i cartelli mancanti vanno aggiunti solo con il disegno ufficiale (figure della banca dati quiz su raw.githubusercontent.com/Ed0ardo/QuizPatenteB/main/img_sign/<n>.png) e controllati sulla tavola. Miniatura: sfondo blu, muro di cartelli di obbligo, poco testo grande.",
+   "fonte_idea": "Khadim in chat il 18/12/2026"
+  },
+  {
    "chiesto": "2026-11-30",
    "stato": "fatto",
    "priorita": 1,
