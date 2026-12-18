@@ -648,7 +648,7 @@
     "esame teoria patente",
     "codice della strada"
    ],
-   "stato": "pronto, in attesa del si' di Khadim o del controllo delle 06:30",
+   "stato": "programmato in Metricool il 18/12 17:48 con il si' di Khadim (scheda)",
    "ispirato_da": [
     "https://www.youtube.com/@TheQuizOcean",
     "https://www.youtube.com/@AMABPatente",
@@ -661,7 +661,7 @@
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "uuid_metricool": null
+   "uuid_metricool": "3546554047485266221"
   }
  ],
  "cosa_funziona": {
