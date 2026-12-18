@@ -518,7 +518,8 @@
    "views_ultima_lettura": {
     "data": "2026-12-17 15:30",
     "views": 88
-   }
+   },
+   "views_7g": 104
   },
   {
    "data": "2026-12-13",
@@ -616,7 +617,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-17",
+  "aggiornato": "2026-12-18",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -636,11 +637,12 @@
    "14/12 15:30: Distanza 121 a 7 g (esperimento titolo-domanda su un numero: vince 4,3x la mediana quiz), Neve 54 a 3 g, Auto in panne 14 a 1 g. Mediana 7 g di tutti i lunghi 28 (quiz 28, manovre 54,5). Pesi: quiz 1,0, manovre 1,95, rotatorie 2,0 (1 solo video). L'inversione di marcia del 14/12 non e' uscita (nessun si' di Khadim): spostata al 15/12 07:00. Crediti Lumenon validi 4.382: nessun lungo nuovo possibile.",
    "15/12 15:30: Tutti i parcheggi 169, Uscita stretto 146 (~6,3 g), Sorpasso 133 (~5 g), Distanza 122, Rotatoria 102, Segnali precedenza 100, Limiti 79, Neve 64 (~4 g), Fermata e sosta 39, Parcheggio a S 34, Auto in panne 27 (~2,3 g), Inversione 5 (uscita stamattina). Nessun video nuovo a 7 g oggi: pesi invariati. Esperimento miniatura 'COME ESCO?' (uscita stretto): vince. Like/commenti ancora bloccati (yt-dlp: bot). Crediti Lumenon validi 4.382: il lungo del 16/12 (scheda d'esame n°1) e' pronto senza voce, serve la ricarica.",
    "16/12 15:30: Uscita parcheggio stretto 155 a 7 g (2,8x la mediana di tutti i lunghi); Inversione di marcia 78 a ~1,35 g, il miglior inizio di sempre (prima: Uscita 58 a 2,4 g); Sorpasso 139 a ~6,3 g; Auto in panne 45 a 3 g; Neve 74 a ~5 g. Commenti/like non leggibili (yt-dlp: www.google.com bloccato dal proxy). Crediti Lumenon validi ancora 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
-   "17/12 15:30: Tutti i parcheggi 201, Uscita stretto 163, Sorpasso 146 a 7 g, Rotatoria 139, Distanza 137, Inversione 135 a ~2,35 g (il miglior inizio: 78 a 1,35 g), Segnali precedenza 130, Limiti 97, Neve 88 (~6 g), Auto in panne 63 (~4,3 g), Fermata e sosta 51, Parcheggio a S 47. Esperimento hook a dilemma (Sorpasso): vince, 146 a 7 g = 5,2x la mediana dei quiz precedenti. Pesi ricalcolati (solo formati con 2+ video a 7 g, mediana generale 84): {'Manovre / parcheggio': 1.15, 'Quiz / simulazione esame': 0.89}. Rotatorie esce dai pesi (1 solo video a 7 g). Like/commenti ancora bloccati (www.google.com 403). Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta."
+   "17/12 15:30: Tutti i parcheggi 201, Uscita stretto 163, Sorpasso 146 a 7 g, Rotatoria 139, Distanza 137, Inversione 135 a ~2,35 g (il miglior inizio: 78 a 1,35 g), Segnali precedenza 130, Limiti 97, Neve 88 (~6 g), Auto in panne 63 (~4,3 g), Fermata e sosta 51, Parcheggio a S 47. Esperimento hook a dilemma (Sorpasso): vince, 146 a 7 g = 5,2x la mediana dei quiz precedenti. Pesi ricalcolati (solo formati con 2+ video a 7 g, mediana generale 84): {'Manovre / parcheggio': 1.15, 'Quiz / simulazione esame': 0.89}. Rotatorie esce dai pesi (1 solo video a 7 g). Like/commenti ancora bloccati (www.google.com 403). Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
+   "18/12 15:30: Tutti i parcheggi 219, Inversione 204 (~3,3 g, il miglior lungo a 3 g), Uscita stretto 173, Sorpasso 149, Distanza 143, Rotatoria 143, Segnali precedenza 135, Neve 104 a 7 g, Limiti 101, Auto in panne 74 (~5,3 g), Fermata e sosta 58, Parcheggio a S 51. Esperimento durata quiz (Neve, ~9:30): vince sulle views (104 a 7 g, 1,4x la mediana dei quiz precedenti 74,5), durata media non leggibile. Pesi ricalcolati (mediana generale 90.5): {'Manovre / parcheggio': 1.07, 'Quiz / simulazione esame': 1.15}. Per la prima volta i quiz (mediana 104) superano le manovre (97) a 7 g: gli ultimi 3 quiz con domanda/dilemma o tema concreto vanno tutti sopra 100. Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta."
   ],
   "pesi_formati": {
-   "Manovre / parcheggio": 1.15,
-   "Quiz / simulazione esame": 0.89
+   "Manovre / parcheggio": 1.07,
+   "Quiz / simulazione esame": 1.15
   },
   "durata_media_s": {
    "nota": "Metricool YTVV08, letto il 10/12",
@@ -749,8 +751,9 @@
    "base": "quiz da 10-11 minuti (29-30 domande)",
    "prova": "quiz da ~9 minuti (23 domande + 3 schede)",
    "ipotesi": "un quiz piu' corto viene guardato per una quota maggiore: durata media / durata totale sopra quella dei quiz da 10-11 minuti, views 7 g non sotto la mediana dei quiz",
-   "esito": null,
-   "esito_il": "2026-12-18"
+   "esito": "VINCE solo sulle views: 104 a 7 g = 1,4x la mediana 7 g dei quiz precedenti (74,5) e sopra la mediana di tutti i lunghi (90,5). La durata media non e' leggibile (yt-dlp senza metadati completi, Metricool non la da'): la parte 'quota guardata' resta non misurata. Deciso il 18/12.",
+   "esito_il": "2026-12-18",
+   "views_7g": 104
   },
   {
    "video": "2026-12-13 07:00",
@@ -915,6 +918,11 @@
    "data": "2026-12-17",
    "ora": "07:00",
    "motivo": "crediti Lumenon 4.382 (servono ~10.000 per ~10 min); la scheda d'esame n.1 gia' pronta senza voce aspetta la ricarica o la scelta di Khadim (scheda del 15/12). Il giro del 16/12 non prepara un secondo video senza voce."
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "07:00",
+   "motivo": "crediti Lumenon 4.382 (servono ~10.000 per ~10 min), scheda del 15/12 senza risposta: solo Passo 0 + push."
   }
  ],
  "preparati": [
