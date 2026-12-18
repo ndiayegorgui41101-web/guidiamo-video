@@ -1,37 +1,29 @@
 {
- "durata": 652.2,
+ "durata": 804.6,
  "capitoli": [
   {
    "t": 0,
-   "titolo": "Come funziona la scheda"
+   "titolo": "Il dilemma"
   },
   {
-   "t": 17.8,
-   "titolo": "Regole generali"
+   "t": 18.8,
+   "titolo": "Dare precedenza e STOP"
   },
   {
-   "t": 60.1,
-   "titolo": "I segnali"
+   "t": 248.4,
+   "titolo": "Quando hai la precedenza tu"
   },
   {
-   "t": 194.1,
-   "titolo": "Precedenze"
+   "t": 516.6,
+   "titolo": "Confluenze"
   },
   {
-   "t": 329.8,
-   "titolo": "Velocità e distanza"
+   "t": 622.2,
+   "titolo": "Precedenza a destra"
   },
   {
-   "t": 373.3,
-   "titolo": "Circolazione e sorpasso"
-  },
-  {
-   "t": 457.8,
-   "titolo": "Fermata, sosta e autostrada"
-  },
-  {
-   "t": 520.0,
-   "titolo": "Sicurezza, patente e veicolo"
+   "t": 673.8,
+   "titolo": "Strettoie e sensi unici alternati"
   }
  ]
 }

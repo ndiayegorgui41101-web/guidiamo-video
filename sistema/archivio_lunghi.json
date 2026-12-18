@@ -618,6 +618,52 @@
   {
    "data": "2026-12-19",
    "ora": "07:00",
+   "formato": "Segnali spiegati",
+   "sottoformato": "tutti i segnali di una categoria: 14 schede + 28 domande ministeriali",
+   "durata": "13:25",
+   "titolo": "Segnali di precedenza: tutti e 14 spiegati in 13 minuti",
+   "titoli_scartati": [
+    "Quiz patente 2026: i 14 segnali di precedenza da sapere",
+    "Segnali di precedenza 2026: quando devi fermarti davvero?"
+   ],
+   "leva_titolo": "parola chiave di ricerca all'inizio + completezza (tutti e 14) + durata vera",
+   "miniatura": "A: dare precedenza grande + DEVI FERMARTI? SI/NO (dilemma dell'hook)",
+   "esperimento": "formato 'segnali spiegati tutti in un video' (richiesta di Khadim), hook a dilemma",
+   "file": "video/2026-12-19_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-19_0700_lungo_A.jpg",
+    "video/2026-12-19_0700_lungo_B.jpg",
+    "video/2026-12-19_0700_lungo_C.jpg"
+   ],
+   "descrizione": "Segnali di precedenza: tutti e 14 i segnali del quiz patente B spiegati uno per uno, dal dare precedenza allo STOP, dal diritto di precedenza alle confluenze e ai sensi unici alternati. Dopo ogni segnale, 2 domande vere dei quiz ministeriali (28 in tutto). Così all'esame non li confondi più.\n\nCapitoli\n00:00 Il dilemma\n00:18 Dare precedenza e STOP\n04:08 Quando hai la precedenza tu\n08:36 Confluenze\n10:22 Precedenza a destra\n11:13 Strettoie e sensi unici alternati\n\nFonti: banca dati ufficiale dei quiz ministeriali patente B, argomento Segnali di precedenza (14 segnali, figure ufficiali).\n\n#segnalidiprecedenza #quizpatente #patenteb #esamepatente #segnalistradali #scuolaguida #guidiamo",
+   "tags": [
+    "segnali di precedenza",
+    "segnali stradali",
+    "quiz patente 2026",
+    "patente b",
+    "esame patente",
+    "dare precedenza",
+    "segnale stop",
+    "diritto di precedenza",
+    "scuola guida",
+    "codice della strada"
+   ],
+   "stato": "pronto, da programmare (si' di Khadim 18/12)",
+   "ispirato_da": [
+    "https://www.youtube.com/results?search_query=segnali+di+precedenza+patente+spiegati (Autoscuola Jolanda 573.000, Mario Racconta 271.000, Guidare Oggi 246.000)"
+   ],
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": null
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "07:00",
    "formato": "Quiz / simulazione esame",
    "sottoformato": "scheda d'esame mista n°1 (30 domande, 22 argomenti)",
    "durata": "10:52",
@@ -629,11 +675,11 @@
    "leva_titolo": "sfida con i numeri veri dell'esame (30 domande, max 3 errori), in forma di domanda",
    "miniatura": "A: SCHEDA N°1 / 30 DOMANDE MISTE / PROMOSSO?",
    "esperimento": "formato: scheda d'esame mista numerata contro quiz a tema",
-   "file": "video/2026-12-19_0700_lungo.mp4",
+   "file": "video/2026-12-20_0700_lungo.mp4",
    "miniature": [
-    "video/2026-12-19_0700_lungo_A.jpg",
-    "video/2026-12-19_0700_lungo_B.jpg",
-    "video/2026-12-19_0700_lungo_C.jpg"
+    "video/2026-12-20_0700_lungo_A.jpg",
+    "video/2026-12-20_0700_lungo_B.jpg",
+    "video/2026-12-20_0700_lungo_C.jpg"
    ],
    "descrizione": "Quiz patente 2026: la scheda d'esame n°1 con 30 domande miste, come all'esame di teoria della patente B. Segnali, precedenze, velocità, sorpasso, sosta, autostrada e primo soccorso: sono tutte domande vere dei quiz ministeriali. Puoi sbagliarne al massimo 3: conta i tuoi errori e scrivi il risultato nei commenti.\n\nCapitoli\n00:00 Come funziona la scheda\n00:17 Regole generali\n01:00 I segnali\n03:14 Precedenze\n05:29 Velocità e distanza\n06:13 Circolazione e sorpasso\n07:37 Fermata, sosta e autostrada\n08:40 Sicurezza, patente e veicolo\n\nFonti: domande della banca dati ufficiale dei quiz ministeriali patente B (30 domande di 22 argomenti); regole d'esame: 30 domande in 20 minuti, massimo 3 errori.\n\n#quizpatente #patenteb #esamepatente #quizpatente2026 #schedaesame #scuolaguida #guidiamo",
    "tags": [
@@ -648,7 +694,7 @@
     "esame teoria patente",
     "codice della strada"
    ],
-   "stato": "programmato in Metricool il 18/12 17:48 con il si' di Khadim (scheda)",
+   "stato": "spostata al 20/12 07:00 (scelta di Khadim 18/12: i segnali di precedenza escono il 19/12)",
    "ispirato_da": [
     "https://www.youtube.com/@TheQuizOcean",
     "https://www.youtube.com/@AMABPatente",
@@ -827,7 +873,7 @@
    "nota_intermedia": "16/12: 78 views a ~1,35 g, il miglior inizio di un lungo (Uscita stretto 58 a 2,4 g). Esito a 7 g il 22/12."
   },
   {
-   "video": "2026-12-19 07:00 (preparato per il 16/12, voce fatta il 18/12)",
+   "video": "2026-12-20 07:00 (preparato per il 16/12, voce fatta il 18/12)",
    "formato": "Quiz / simulazione esame",
    "variabile": "formato",
    "base": "quiz a tema (un argomento, es. sorpasso, neve)",
@@ -835,19 +881,30 @@
    "ipotesi": "una serie numerata di simulazioni d'esame miste porta piu' views 7 g dei quiz a tema (concorrenti: TheQuizOcean, AMABPatente, sgpatente 2,4x) e fa tornare gli spettatori (n°2, n°3)",
    "esito": null,
    "views_7g": null,
+   "esito_il": "2026-12-27"
+  },
+  {
+   "video": "2026-12-19 07:00",
+   "formato": "Segnali spiegati",
+   "variabile": "formato",
+   "base": "quiz a tema",
+   "prova": "tutti i segnali di una categoria spiegati (scheda + 2 domande ciascuno), richiesta di Khadim",
+   "ipotesi": "il formato 'tutti i segnali di X' e' l'evergreen piu' visto dei concorrenti (precedenza 573.000): views 7 g sopra la mediana dei quiz (104)",
+   "esito": null,
    "esito_il": "2026-12-26"
   }
  ],
  "richieste_khadim": [
   {
    "chiesto": "2026-12-18",
-   "stato": "da fare",
+   "stato": "fatto",
    "priorita": 1,
    "titolo_esatto": "Tutti i segnali di precedenza spiegati in N minuti (N = durata vera del video, arrotondata)",
    "slot": "07:00 del primo giorno libero (prossimo giro lungo)",
    "durata": "dentro 3-15 minuti, in base a quanti segnali di precedenza ufficiali ci sono (art. 106-114 Regolamento CdS)",
    "come": "Khadim (18/12): prima 'tutti i cartelli di obbligo', poi 'fallo con l'argomento piu' richiesto'. Scelta dai dati (ricerca YouTube 18/12, 'segnali di X patente spiegati', per views): PRECEDENZA e' la categoria piu' vista (Autoscuola Jolanda 573.000, Mario Racconta 271.000, Guidare Oggi 246.000), poi pericolo (439.000/228.000/192.000), divieto (312.000/227.000), obbligo (351.000/150.000). Formato 'segnali spiegati tutti in un video': ogni segnale di precedenza (dare precedenza, fermarsi e dare precedenza/stop, preavvisi con pannello distanza, diritto di precedenza, fine diritto di precedenza, intersezione con diritto, incrocio con precedenza a destra, confluenza, dare precedenza nei sensi unici alternati, diritto nei sensi unici alternati) con nome, cosa significa, dove si trova, errore tipico, confronto con il segnale simile e una domanda vera dei quiz ministeriali; dove aiuta, un incrocio animato dall'alto (guida a destra, controllo collisioni). In segnali.py ci sono gia' precedenza, stop, diritto_precedenza, incrocio_destra, intersezione_diritto, alternato_dare, alternato_diritto: i mancanti solo con disegno ufficiale (img_sign della banca dati quiz) e controllo sulla tavola. Attenzione: il 30/11 e' uscito il QUIZ 'Segnali di precedenza: le 30 domande...' (28 views a 7 g): questo e' un formato diverso (spiegato), titolo e miniatura non devono sembrare lo stesso video. Idea 'cartelli di obbligo' tenuta in coda in idee_prossime.",
-   "fonte_idea": "Khadim in chat il 18/12/2026"
+   "fonte_idea": "Khadim in chat il 18/12/2026",
+   "fatto_il": "2026-12-19 07:00"
   },
   {
    "chiesto": "2026-11-30",
