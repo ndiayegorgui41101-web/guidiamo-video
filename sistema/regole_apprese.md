@@ -131,7 +131,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - 6/12 sera: la coda e' stata svuotata dalla chat con Khadim (voce generata li'): rotatoria 6/12 20:00, quiz distanza 7/12 07:00. Il giro del 7/12 prepara il video dell'8/12. CAUSA DEI SALTI 4-6/12: LUMENON_API_KEY assente nell'ambiente del giro automatico.
 
 ## Richieste di Khadim da fare (hanno la precedenza sulle idee del giorno)
-- [Khadim, 18/12] "Tutti i cartelli di obbligo spiegati in N minuti" (N = durata vera): prossimo lungo libero, prima delle idee del giorno. Dettagli in archivio_lunghi.json -> richieste_khadim.
+- [Khadim, 18/12] "Tutti i segnali di precedenza spiegati in N minuti" (N = durata vera; Khadim ha chiesto la categoria di cartelli piu' richiesta: precedenza e' la piu' vista su YouTube, 573.000/271.000/246.000): prossimo lungo libero, prima delle idee del giorno. Dettagli in archivio_lunghi.json -> richieste_khadim.
 - [30/11] "Tutti i parcheggi spiegati in 10 minuti" (titolo esatto), slot 18:00 del primo giorno libero, 9:30-10:30 minuti. Dettagli in archivio_lunghi.json -> richieste_khadim. Quando e' pubblicato, segna la richiesta come fatta.
 
 ## Esperimenti in corso

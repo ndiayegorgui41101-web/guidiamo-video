@@ -843,10 +843,10 @@
    "chiesto": "2026-12-18",
    "stato": "da fare",
    "priorita": 1,
-   "titolo_esatto": "Tutti i cartelli di obbligo spiegati in N minuti (N = durata vera del video, arrotondata)",
+   "titolo_esatto": "Tutti i segnali di precedenza spiegati in N minuti (N = durata vera del video, arrotondata)",
    "slot": "07:00 del primo giorno libero (prossimo giro lungo)",
-   "durata": "dentro 3-15 minuti, scelta in base a quanti cartelli di obbligo ufficiali ci sono (art. 122 Regolamento CdS, figure II.80-II.99)",
-   "come": "formato 'segnali spiegati tutti in un video': ogni cartello di obbligo (direzione obbligatoria dritto/destra/sinistra, preselezione, passaggio consentito, rotatoria, limite minimo di velocita', catene, percorsi riservati a pedoni/bici/cavalli, fine obbligo...) con nome, cosa significa, dove si trova, errore tipico e una domanda vera dei quiz ministeriali. In segnali.py ci sono gia' dritto, destra, sinistra, passaggio_destra, rotatoria, catene: i cartelli mancanti vanno aggiunti solo con il disegno ufficiale (figure della banca dati quiz su raw.githubusercontent.com/Ed0ardo/QuizPatenteB/main/img_sign/<n>.png) e controllati sulla tavola. Miniatura: sfondo blu, muro di cartelli di obbligo, poco testo grande.",
+   "durata": "dentro 3-15 minuti, in base a quanti segnali di precedenza ufficiali ci sono (art. 106-114 Regolamento CdS)",
+   "come": "Khadim (18/12): prima 'tutti i cartelli di obbligo', poi 'fallo con l'argomento piu' richiesto'. Scelta dai dati (ricerca YouTube 18/12, 'segnali di X patente spiegati', per views): PRECEDENZA e' la categoria piu' vista (Autoscuola Jolanda 573.000, Mario Racconta 271.000, Guidare Oggi 246.000), poi pericolo (439.000/228.000/192.000), divieto (312.000/227.000), obbligo (351.000/150.000). Formato 'segnali spiegati tutti in un video': ogni segnale di precedenza (dare precedenza, fermarsi e dare precedenza/stop, preavvisi con pannello distanza, diritto di precedenza, fine diritto di precedenza, intersezione con diritto, incrocio con precedenza a destra, confluenza, dare precedenza nei sensi unici alternati, diritto nei sensi unici alternati) con nome, cosa significa, dove si trova, errore tipico, confronto con il segnale simile e una domanda vera dei quiz ministeriali; dove aiuta, un incrocio animato dall'alto (guida a destra, controllo collisioni). In segnali.py ci sono gia' precedenza, stop, diritto_precedenza, incrocio_destra, intersezione_diritto, alternato_dare, alternato_diritto: i mancanti solo con disegno ufficiale (img_sign della banca dati quiz) e controllo sulla tavola. Attenzione: il 30/11 e' uscito il QUIZ 'Segnali di precedenza: le 30 domande...' (28 views a 7 g): questo e' un formato diverso (spiegato), titolo e miniatura non devono sembrare lo stesso video. Idea 'cartelli di obbligo' tenuta in coda in idee_prossime.",
    "fonte_idea": "Khadim in chat il 18/12/2026"
   },
   {
@@ -986,6 +986,10 @@
  ],
  "preparati": [],
  "idee_prossime": [
+  {
+   "idea": "Tutti i cartelli di obbligo spiegati in N minuti",
+   "da": "Khadim 18/12 (prima versione della richiesta)"
+  },
   {
    "data": "2026-12-04",
    "idea": "segnali di pericolo 'tutti in un video' (Mario Racconta lezione 3: 434K, 11.7x; parte 2: 275K, 5.95x) - prima serve aggiungere i triangoli di pericolo a segnali.py con disegno ufficiale verificato",
