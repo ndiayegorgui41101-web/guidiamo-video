@@ -1631,17 +1631,17 @@
     "youtube": {
      "1g": 1679,
      "3g": 2246,
-     "7g": null
+     "7g": 2621
     },
     "facebook": {
      "1g": 1511,
      "3g": 5529,
-     "7g": null
+     "7g": 5605
     },
     "tiktok": {
      "1g": 413,
      "3g": 1496,
-     "7g": null
+     "7g": 1806
     }
    },
    "letture": [
@@ -1663,6 +1663,13 @@
      "youtube": 2246,
      "facebook": 5529,
      "tiktok": 1496
+    },
+    {
+     "quando": "2026-12-18 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 2621,
+     "facebook": 5605,
+     "tiktok": 1806
     }
    ],
    "uuid_metricool": "8854909605958600637",
@@ -1684,17 +1691,17 @@
     "youtube": {
      "1g": 1232,
      "3g": 1718,
-     "7g": null
+     "7g": 1835
     },
     "facebook": {
      "1g": 4965,
      "3g": 5261,
-     "7g": null
+     "7g": 5420
     },
     "tiktok": {
      "1g": 513,
      "3g": 587,
-     "7g": null
+     "7g": 621
     }
    },
    "letture": [
@@ -1716,6 +1723,13 @@
      "youtube": 1718,
      "facebook": 5261,
      "tiktok": 587
+    },
+    {
+     "quando": "2026-12-18 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1835,
+     "facebook": 5420,
+     "tiktok": 621
     }
    ],
    "uuid_metricool": "-2489905567150749871",
@@ -1737,17 +1751,17 @@
     "youtube": {
      "1g": 1233,
      "3g": 1533,
-     "7g": null
+     "7g": 1679
     },
     "facebook": {
      "1g": 441,
      "3g": 2257,
-     "7g": null
+     "7g": 2282
     },
     "tiktok": {
      "1g": 433,
      "3g": 935,
-     "7g": null
+     "7g": 1463
     }
    },
    "letture": [
@@ -1765,6 +1779,13 @@
      "youtube": 1533,
      "facebook": 2257,
      "tiktok": 935
+    },
+    {
+     "quando": "2026-12-18 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 1679,
+     "facebook": 2282,
+     "tiktok": 1463
     }
    ],
    "uuid_metricool": "-177543609811319241",
@@ -1878,6 +1899,13 @@
      "youtube": 5440,
      "facebook": 4339,
      "tiktok": 3193
+    },
+    {
+     "quando": "2026-12-18 16:50",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 7314,
+     "facebook": 5550,
+     "tiktok": 10444
     }
    ],
    "uuid_metricool": "-6483526462357090801",
@@ -1885,7 +1913,7 @@
    "nota": "programmato in Metricool il 12/12 07:16 (YouTube+Facebook+TikTok in un post)"
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-19",
    "ora": "08:00",
    "formato": "quiz",
    "argomento": "Senso unico alternato: dare precedenza a chi arriva di fronte + trappola semaforo verde + confronto con il diritto di precedenza",
@@ -1916,11 +1944,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "ab8cb7a2-eed1-4199-bd2e-38a235b93441",
-   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12)",
    "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-19",
    "ora": "12:00",
    "formato": "argomento",
    "argomento": "Uscita persa in autostrada: retromarcia vietata (anche corsia d'emergenza), niente inversione, prosegui all'uscita dopo",
@@ -1951,11 +1979,11 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "68c09b7e-18ec-47fa-8077-c5680910fd20",
-   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12)",
    "preparato_il": "2026-12-12"
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-19",
    "ora": "17:00",
    "formato": "manovra",
    "argomento": "Pettine in avanti: errore con il posto accanto occupato (muso sull'auto vicina), poi i 3 passi con il posto accanto libero",
@@ -1986,7 +2014,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "01edf33e-a479-4392-9981-e1de3206e201",
-   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12)",
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12)",
    "preparato_il": "2026-12-12"
   },
   {
