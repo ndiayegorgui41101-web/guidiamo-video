@@ -624,7 +624,37 @@ def scheda_C():   # muro di cartelli misti + sfida
     testo_box(img, (TW / 2, 420), 'ESAME 2026', 110, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
     logo(img); return img
 
-GRUPPI = {'scheda': (scheda_A, scheda_B, scheda_C), 'inversione': (inversione_A, inversione_B, inversione_C), 'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
+# ---------- tutti i segnali di precedenza spiegati (richiesta di Khadim 18/12) ----------
+TUTTI_PREC = ['precedenza', 'stop', 'preavviso_precedenza', 'preavviso_stop', 'diritto_precedenza', 'fine_diritto_precedenza', 'intersezione_diritto',
+              'intersezione_t_destra', 'intersezione_t_sinistra', 'confluenza_destra', 'confluenza_sinistra', 'incrocio_destra', 'alternato_dare', 'alternato_diritto']
+
+def segnaliprec_A():   # il dilemma dell'hook: dare precedenza grande + DEVI FERMARTI? SI/NO
+    img = sfondo_blu()
+    incolla_segnale(img, 'precedenza', 300, 400, 470, -4)
+    testo_box(img, (920, 150), 'DEVI', 104, anchor='mt')
+    testo_box(img, (920, 290), 'FERMARTI?', 104, anchor='mt')
+    testo_box(img, (800, 470), 'SÌ', 90, fg=BIANCO, bg=(29, 154, 78), anchor='mt')
+    testo_box(img, (1040, 470), 'NO', 90, fg=BIANCO, bg=ROSSO, anchor='mt')
+    logo(img); return img
+
+def segnaliprec_B():   # muro con tutti e 14 + TUTTI E 14
+    img = sfondo_blu(); rng = np.random.default_rng(3)
+    for i, t in enumerate(TUTTI_PREC):
+        r, c = divmod(i, 7)
+        incolla_segnale(img, t, 110 + c * 177, 200 + r * 330 + (c % 2) * 40, 190, int(rng.integers(-7, 7)))
+    ov = Image.new('RGBA', (TW, TH), (8, 20, 40, 80)); img.alpha_composite(ov)
+    testo_box(img, (TW / 2, 250), 'TUTTI E 14', 130, anchor='mt', ang=-2)
+    testo_box(img, (TW / 2, 440), 'LI SAI?', 110, fg=BIANCO, bg=ROSSO, anchor='mt', ang=2)
+    logo(img); return img
+
+def segnaliprec_C():   # confronto: quale ti obbliga a fermarti?
+    img = sfondo_blu()
+    testo_box(img, (TW / 2 + 60, 110), 'QUALE TI FERMA?', 96, anchor='mt')
+    incolla_segnale(img, 'precedenza', 380, 430, 360, -3)
+    incolla_segnale(img, 'stop', 900, 430, 330, 3)
+    logo(img); return img
+
+GRUPPI = {'segnaliprec': (segnaliprec_A, segnaliprec_B, segnaliprec_C), 'scheda': (scheda_A, scheda_B, scheda_C), 'inversione': (inversione_A, inversione_B, inversione_C), 'panne': (panne_A, panne_B, panne_C), 'inverno': (inverno_A, inverno_B, inverno_C), 'sorpasso': (sorpasso_A, sorpasso_B, sorpasso_C), 'uscita': (uscita_A, uscita_B, uscita_C), 'distanza': (distanza_A, distanza_B, distanza_C), 'rotatoria': (rotatoria_A, rotatoria_B, rotatoria_C), 'tutti': (tutti_A, tutti_B, tutti_C), 'sosta': (sosta_A, sosta_B, sosta_C), 'parcheggio': (parcheggio_A, parcheggio_B, parcheggio_C), 'quiz': (quiz_A, quiz_B, quiz_C),
           'precedenza': (precedenza_A, precedenza_B, precedenza_C), 'limiti': (limiti_A, limiti_B, limiti_C)}
 
 def griglia(imgs, out):

@@ -1,0 +1,532 @@
+{
+ "titolo": "SEGNALI DI PRECEDENZA",
+ "sottotitolo": "14 segnali spiegati + 28 domande del quiz",
+ "capitolo_intro": "Il dilemma",
+ "segnali_intro": [
+  [
+   "precedenza",
+   null
+  ],
+  [
+   "stop",
+   null
+  ],
+  [
+   "diritto_precedenza",
+   null
+  ]
+ ],
+ "etichetta_spiega": "IL SEGNALE",
+ "intro": "Arrivi a un incrocio. C'è il triangolo rovesciato, il dare precedenza, e non arriva nessuno. Devi fermarti lo stesso? Tanti all'esame sbagliano. Oggi vediamo tutti e quattordici i segnali di precedenza del quiz patente, uno per uno, e dopo ognuno due domande vere del quiz ministeriale.",
+ "outro": "Questi erano tutti i segnali di precedenza. Il triangolo rovesciato e lo STOP ti fanno dare la precedenza, il rombo giallo e i triangoli con la linea grossa te la danno, e nelle strettoie decide il colore della tua freccia. Quante domande hai sbagliato? Scrivilo nei commenti.",
+ "domande": [
+  {
+   "tipo": "spiega",
+   "segnale": "precedenza",
+   "nome": "DARE PRECEDENZA",
+   "spiega": "Precedenza a destra e a sinistra ai veicoli della strada che incroci. Fermarsi non è obbligatorio, se nessuno arriva.",
+   "voce_q": "Il primo è il più famoso. Il triangolo rovesciato: dare precedenza. Lo trovi sulla strada secondaria, prima di un incrocio o di un'immissione. Devi dare la precedenza ai veicoli che arrivano sia da destra che da sinistra. Ma non sei obbligato a fermarti: se rallentando vedi che non arriva nessuno, passi.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "capitolo": "Dare precedenza e STOP"
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "In presenza del segnale raffigurato non occorre fermarsi all'incrocio se, rallentando, si ha modo di vedere che non vi sono veicoli in arrivo, sia da destra che da sinistra",
+   "voce_q": "Domanda uno. Vero o falso? In presenza del segnale raffigurato non occorre fermarsi all'incrocio se, rallentando, si ha modo di vedere che non vi sono veicoli in arrivo, sia da destra che da sinistra.",
+   "giusta": true,
+   "nome": "NON SEMPRE TI FERMI",
+   "spiega": "Rallenti, guardi, e se è libero passi.",
+   "voce_r": "Vero. Con il dare precedenza non devi fermarti per forza. Se rallentando vedi che non arriva nessuno, né da destra né da sinistra, puoi passare.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/dare-precedenza/7",
+   "testo_ufficiale": "In presenza del segnale raffigurato non occorre fermarsi all'incrocio se, rallentando, si ha modo di vedere che non vi sono veicoli in arrivo, sia da destra che da sinistra"
+  },
+  {
+   "segnale": "precedenza",
+   "testo": "Questo segnale obbliga a fermarsi prima di impegnare l'incrocio",
+   "voce_q": "Domanda due. Vero o falso? Questo segnale obbliga a fermarsi prima di impegnare l'incrocio.",
+   "giusta": false,
+   "nome": "FERMARSI? NO",
+   "spiega": "Fermarsi sempre è l'obbligo dello STOP.",
+   "voce_r": "Falso. L'obbligo di fermarsi sempre è dello STOP. Il dare precedenza ti chiede solo di cedere il passo.",
+   "confronto": [
+    "stop",
+    "STOP"
+   ],
+   "fonte": "segnali-precedenza/dare-precedenza/17",
+   "testo_ufficiale": "Il segnale raffigurato obbliga a fermarsi prima di impegnare l'incrocio"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "stop",
+   "nome": "FERMARSI E DARE PRECEDENZA",
+   "spiega": "Ti fermi sempre alla striscia di arresto, poi dai la precedenza a destra e a sinistra.",
+   "voce_q": "Lo STOP invece non perdona. Ti fermi sempre, alla striscia di arresto, anche se la strada è vuota. Poi dai la precedenza a destra e a sinistra. Lo trovi di solito negli incroci con poca visibilità o particolarmente pericolosi.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "stop",
+   "testo": "Questo segnale impone di fermarsi all'incrocio anche in presenza di semaforo a luce lampeggiante gialla",
+   "voce_q": "Domanda tre. Vero o falso? Questo segnale impone di fermarsi all'incrocio anche in presenza di semaforo a luce lampeggiante gialla.",
+   "giusta": true,
+   "nome": "ANCHE COL GIALLO LAMPEGGIANTE",
+   "spiega": "Il giallo lampeggiante non toglie lo STOP.",
+   "voce_r": "Vero. Se il semaforo lampeggia giallo vale il segnale: con lo STOP ti fermi comunque.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/segnale-stop/3",
+   "testo_ufficiale": "Il segnale raffigurato impone di fermarsi all'incrocio anche in presenza di semaforo a luce lampeggiante gialla"
+  },
+  {
+   "segnale": "stop",
+   "testo": "Questo segnale obbliga ad arrestarsi solo se sopraggiungono altri veicoli",
+   "voce_q": "Domanda quattro. Vero o falso? Questo segnale obbliga ad arrestarsi solo se sopraggiungono altri veicoli.",
+   "giusta": false,
+   "nome": "SEMPRE, NON SOLO SE ARRIVA QUALCUNO",
+   "spiega": "Ti fermi anche a strada vuota.",
+   "voce_r": "Falso. Allo STOP ti fermi sempre, anche se non arriva nessuno.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/segnale-stop/17",
+   "testo_ufficiale": "Il segnale raffigurato obbliga ad arrestarsi solo se sopraggiungono altri veicoli"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "preavviso_precedenza",
+   "nome": "PREAVVISO DI DARE PRECEDENZA",
+   "spiega": "Il pannello dice tra quanti metri c'è l'incrocio in cui dovrai dare precedenza.",
+   "voce_q": "Fuori città, il dare precedenza arriva spesso con un avviso prima. È lo stesso triangolo con un pannello sopra: trecentoventi metri. Ti dice a che distanza c'è l'incrocio in cui dovrai dare la precedenza. Intanto cominci a rallentare.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "preavviso_precedenza",
+   "testo": "Questo segnale indica la distanza dall'incrocio in cui dobbiamo dare precedenza",
+   "voce_q": "Domanda cinque. Vero o falso? Questo segnale indica la distanza dall'incrocio in cui dobbiamo dare precedenza.",
+   "giusta": true,
+   "nome": "DISTANZA DALL'INCROCIO",
+   "spiega": "Il pannello indica i metri.",
+   "voce_r": "Vero. Il pannello indica la distanza dall'incrocio in cui dovrai dare la precedenza.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/preavviso-precedenza/3",
+   "testo_ufficiale": "Il segnale raffigurato indica la distanza dall'incrocio in cui dobbiamo dare precedenza"
+  },
+  {
+   "segnale": "preavviso_precedenza",
+   "testo": "Questo segnale è un preavviso di fermarsi e dare precedenza",
+   "voce_q": "Domanda sei. Vero o falso? Questo segnale è un preavviso di fermarsi e dare precedenza.",
+   "giusta": false,
+   "nome": "NON È LO STOP",
+   "spiega": "Il preavviso dello STOP ha scritto STOP.",
+   "voce_r": "Falso. Questo è il preavviso di dare precedenza. Quello dello STOP ha scritto STOP sul pannello.",
+   "confronto": [
+    "preavviso_stop",
+    "PREAVVISO DI STOP"
+   ],
+   "fonte": "segnali-precedenza/preavviso-precedenza/7",
+   "testo_ufficiale": "Il segnale raffigurato è un preavviso di fermarsi e dare precedenza"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "preavviso_stop",
+   "nome": "PREAVVISO DI STOP",
+   "spiega": "Sul pannello c'è scritto STOP e la distanza: tra 320 metri dovrai fermarti.",
+   "voce_q": "E qui la differenza è una parola. Se sul pannello c'è scritto STOP, il segnale ti avvisa che tra trecentoventi metri c'è uno STOP. Lì dovrai fermarti e dare la precedenza a destra e a sinistra.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "preavviso_stop",
+   "testo": "Questo segnale preannuncia un segnale di STOP a 320 metri",
+   "voce_q": "Domanda sette. Vero o falso? Questo segnale preannuncia un segnale di STOP a 320 metri.",
+   "giusta": true,
+   "nome": "STOP TRA 320 METRI",
+   "spiega": "Il pannello lo dice chiaro.",
+   "voce_r": "Vero. Preannuncia un segnale di STOP a trecentoventi metri.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/preavviso-stop/1",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia un segnale di STOP a 320 metri"
+  },
+  {
+   "segnale": "preavviso_stop",
+   "testo": "Questo segnale obbliga solo a rallentare e, se necessario, a dare la precedenza all'incrocio a 320 metri",
+   "voce_q": "Domanda otto. Vero o falso? Questo segnale obbliga solo a rallentare e, se necessario, a dare la precedenza all'incrocio a 320 metri.",
+   "giusta": false,
+   "nome": "NON SOLO RALLENTARE",
+   "spiega": "Lì ti dovrai fermare.",
+   "voce_r": "Falso. Non basta rallentare: all'incrocio c'è lo STOP, quindi dovrai fermarti.",
+   "confronto": [
+    "preavviso_precedenza",
+    "PREAVVISO DARE PRECEDENZA"
+   ],
+   "fonte": "segnali-precedenza/preavviso-stop/6",
+   "testo_ufficiale": "Il segnale raffigurato obbliga solo a rallentare e, se necessario, a dare la precedenza all'incrocio a 320 metri"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "diritto_precedenza",
+   "nome": "DIRITTO DI PRECEDENZA",
+   "spiega": "Inizia una strada con diritto di precedenza. Chi arriva dalle laterali trova il dare precedenza o lo STOP.",
+   "voce_q": "Ora i segnali che ti danno la precedenza. Il rombo giallo dice che inizia una strada con diritto di precedenza. Chi arriva dalle strade laterali trova il dare precedenza o lo STOP. Ma attenzione: devi comunque assicurarti che te la diano, e moderare la velocità vicino agli incroci.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "capitolo": "Quando hai la precedenza tu"
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "In presenza del segnale raffigurato bisogna comunque assicurarsi che i veicoli provenienti dalle strade laterali diano la precedenza",
+   "voce_q": "Domanda nove. Vero o falso? In presenza del segnale raffigurato bisogna comunque assicurarsi che i veicoli provenienti dalle strade laterali diano la precedenza.",
+   "giusta": true,
+   "nome": "CONTROLLA CHE TE LA DIANO",
+   "spiega": "Avere la precedenza non è una garanzia.",
+   "voce_r": "Vero. Anche con il diritto di precedenza, ti assicuri che chi arriva dalle laterali te la dia.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/strada-diritto-precedenza/4",
+   "testo_ufficiale": "In presenza del segnale raffigurato bisogna comunque assicurarsi che i veicoli provenienti dalle strade laterali diano la precedenza"
+  },
+  {
+   "segnale": "diritto_precedenza",
+   "testo": "In presenza del segnale raffigurato non occorrono particolari cautele perché si ha la precedenza",
+   "voce_q": "Domanda dieci. Vero o falso? In presenza del segnale raffigurato non occorrono particolari cautele perché si ha la precedenza.",
+   "giusta": false,
+   "nome": "LA PRUDENZA SERVE SEMPRE",
+   "spiega": "Rallenti vicino agli incroci.",
+   "voce_r": "Falso. Servono comunque cautele: vicino agli incroci si modera la velocità.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/strada-diritto-precedenza/20",
+   "testo_ufficiale": "In presenza del segnale raffigurato non occorrono particolari cautele perché si ha la precedenza"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "fine_diritto_precedenza",
+   "nome": "FINE DEL DIRITTO DI PRECEDENZA",
+   "spiega": "Finisce la strada con diritto di precedenza: torna la regola generale, precedenza a destra.",
+   "voce_q": "Lo stesso rombo, barrato da una banda nera, dice che il diritto di precedenza è finito. Da qui torna la regola generale: agli incroci, di norma, dai la precedenza a destra. E dopo può arrivare anche uno STOP.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "fine_diritto_precedenza",
+   "testo": "Questo segnale indica che dopo di esso si dovrà, di norma, dare la precedenza a destra",
+   "voce_q": "Domanda undici. Vero o falso? Questo segnale indica che dopo di esso si dovrà, di norma, dare la precedenza a destra.",
+   "giusta": true,
+   "nome": "DI NORMA PRECEDENZA A DESTRA",
+   "spiega": "Torna la regola generale.",
+   "voce_r": "Vero. Dopo questo segnale, di norma, dai la precedenza a chi arriva da destra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/fine-diritto-precedenza/8",
+   "testo_ufficiale": "Il segnale raffigurato indica che dopo di esso si dovrà, di norma, dare la precedenza a destra"
+  },
+  {
+   "segnale": "fine_diritto_precedenza",
+   "testo": "Questo segnale è un segnale di indicazione",
+   "voce_q": "Domanda dodici. Vero o falso? Questo segnale è un segnale di indicazione.",
+   "giusta": false,
+   "nome": "NON È DI INDICAZIONE",
+   "spiega": "È un segnale di precedenza.",
+   "voce_r": "Falso. Non è un segnale di indicazione: è un segnale di precedenza.",
+   "confronto": [
+    "diritto_precedenza",
+    "DIRITTO DI PRECEDENZA"
+   ],
+   "fonte": "segnali-precedenza/fine-diritto-precedenza/10",
+   "testo_ufficiale": "Il segnale raffigurato è un segnale di indicazione"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "intersezione_diritto",
+   "nome": "INTERSEZIONE CON DIRITTO DI PRECEDENZA",
+   "spiega": "Incrocio con strade meno importanti: hai la precedenza su chi arriva da destra e da sinistra.",
+   "voce_q": "Il triangolo con la croce nera, una linea grossa e una sottile, annuncia un incrocio con strade di minore importanza. Hai la precedenza su chi arriva sia da destra che da sinistra. Se c'è un agente che dirige il traffico, però, vale quello che dice lui.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Questo segnale, all'incrocio, ci dà la precedenza sui veicoli provenienti sia da destra che da sinistra",
+   "voce_q": "Domanda tredici. Vero o falso? Questo segnale, all'incrocio, ci dà la precedenza sui veicoli provenienti sia da destra che da sinistra.",
+   "giusta": true,
+   "nome": "PRECEDENZA A TE",
+   "spiega": "Su destra e sinistra.",
+   "voce_r": "Vero. All'incrocio hai la precedenza sui veicoli che arrivano sia da destra che da sinistra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/incrocio-con-precedenza/3",
+   "testo_ufficiale": "Il segnale raffigurato, all'incrocio, ci dà la precedenza sui veicoli provenienti sia da destra che da sinistra"
+  },
+  {
+   "segnale": "intersezione_diritto",
+   "testo": "Questo segnale preannuncia un incrocio nel quale bisogna dare la precedenza",
+   "voce_q": "Domanda quattordici. Vero o falso? Questo segnale preannuncia un incrocio nel quale bisogna dare la precedenza.",
+   "giusta": false,
+   "nome": "NON DEVI DARLA TU",
+   "spiega": "La danno le strade laterali.",
+   "voce_r": "Falso. In questo incrocio la precedenza ce l'hai tu: la danno quelli delle strade laterali.",
+   "confronto": [
+    "incrocio_destra",
+    "PRECEDENZA A DESTRA"
+   ],
+   "fonte": "segnali-precedenza/incrocio-con-precedenza/13",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia un incrocio nel quale bisogna dare la precedenza"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "intersezione_t_destra",
+   "nome": "INTERSEZIONE A T A DESTRA",
+   "spiega": "Da destra arriva una strada meno importante: tu hai la precedenza.",
+   "voce_q": "Se la linea sottile c'è solo da un lato, l'incrocio è a T. Qui la strada secondaria arriva da destra. Tu sei sulla strada principale e hai la precedenza su chi arriva da destra.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "intersezione_t_destra",
+   "testo": "Questo segnale preannuncia che si incrocia a destra una strada di minore importanza",
+   "voce_q": "Domanda quindici. Vero o falso? Questo segnale preannuncia che si incrocia a destra una strada di minore importanza.",
+   "giusta": true,
+   "nome": "STRADA MINORE A DESTRA",
+   "spiega": "La linea sottile è a destra.",
+   "voce_r": "Vero. Preannuncia che a destra si incrocia una strada di minore importanza.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/intersezione-T-destra/0",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia che si incrocia a destra una strada di minore importanza"
+  },
+  {
+   "segnale": "intersezione_t_destra",
+   "testo": "Questo segnale vieta la svolta a destra",
+   "voce_q": "Domanda sedici. Vero o falso? Questo segnale vieta la svolta a destra.",
+   "giusta": false,
+   "nome": "NON VIETA NIENTE",
+   "spiega": "Puoi svoltare a destra.",
+   "voce_r": "Falso. Non vieta la svolta: è un segnale di precedenza, non di divieto.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/intersezione-T-destra/7",
+   "testo_ufficiale": "Il segnale raffigurato vieta la svolta a destra"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "intersezione_t_sinistra",
+   "nome": "INTERSEZIONE A T A SINISTRA",
+   "spiega": "Da sinistra arriva una strada meno importante: tu hai la precedenza.",
+   "voce_q": "Lo stesso, a specchio. La linea sottile è a sinistra: la strada secondaria arriva da sinistra, e tu hai la precedenza su chi arriva da lì.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "intersezione_t_sinistra",
+   "testo": "Questo segnale preannuncia un incrocio in cui si ha la precedenza sui veicoli provenienti da sinistra",
+   "voce_q": "Domanda diciassette. Vero o falso? Questo segnale preannuncia un incrocio in cui si ha la precedenza sui veicoli provenienti da sinistra.",
+   "giusta": true,
+   "nome": "PRECEDENZA SU CHI VIENE DA SINISTRA",
+   "spiega": "Tu sei sulla principale.",
+   "voce_r": "Vero. Preannuncia un incrocio in cui hai la precedenza sui veicoli che arrivano da sinistra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/intersezione-T-sinistra/5",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia un incrocio in cui si ha la precedenza sui veicoli provenienti da sinistra"
+  },
+  {
+   "segnale": "intersezione_t_sinistra",
+   "testo": "Questo segnale preannuncia sulla sinistra una strada senza uscita",
+   "voce_q": "Domanda diciotto. Vero o falso? Questo segnale preannuncia sulla sinistra una strada senza uscita.",
+   "giusta": false,
+   "nome": "NON È UNA STRADA SENZA USCITA",
+   "spiega": "È un incrocio.",
+   "voce_r": "Falso. Non annuncia una strada senza uscita: annuncia un incrocio con una strada secondaria a sinistra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/intersezione-T-sinistra/6",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia sulla sinistra una strada senza uscita"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "confluenza_destra",
+   "nome": "CONFLUENZA A DESTRA",
+   "spiega": "Da destra si immettono veicoli con una corsia di accelerazione: tu hai la precedenza.",
+   "voce_q": "Qui la linea sottile è obliqua: è una confluenza. Da destra si immettono altri veicoli, con una corsia di accelerazione. Tu hai la precedenza: sulla loro rampa c'è il dare precedenza. Lo trovi anche in autostrada. Usa comunque prudenza.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "capitolo": "Confluenze"
+  },
+  {
+   "segnale": "confluenza_destra",
+   "testo": "Questo segnale indica che abbiamo la precedenza sui veicoli che si immettono da destra",
+   "voce_q": "Domanda diciannove. Vero o falso? Questo segnale indica che abbiamo la precedenza sui veicoli che si immettono da destra.",
+   "giusta": true,
+   "nome": "PRECEDENZA A TE",
+   "spiega": "Chi si immette la deve dare.",
+   "voce_r": "Vero. Hai la precedenza sui veicoli che si immettono da destra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/confluenza-destra/4",
+   "testo_ufficiale": "Il segnale raffigurato indica che abbiamo la precedenza sui veicoli che si immettono da destra"
+  },
+  {
+   "segnale": "confluenza_destra",
+   "testo": "Questo segnale preannuncia di dare precedenza ai veicoli provenienti da destra",
+   "voce_q": "Domanda venti. Vero o falso? Questo segnale preannuncia di dare precedenza ai veicoli provenienti da destra.",
+   "giusta": false,
+   "nome": "NON DAI TU LA PRECEDENZA",
+   "spiega": "Sei sulla strada principale.",
+   "voce_r": "Falso. Non devi dare tu la precedenza: la dà chi si immette.",
+   "confronto": [
+    "intersezione_t_destra",
+    "INTERSEZIONE A T"
+   ],
+   "fonte": "segnali-precedenza/confluenza-destra/7",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia di dare precedenza ai veicoli provenienti da destra"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "confluenza_sinistra",
+   "nome": "CONFLUENZA A SINISTRA",
+   "spiega": "Da sinistra si immettono veicoli con una corsia di accelerazione: tu hai la precedenza.",
+   "voce_q": "E la confluenza a sinistra. Si trova sulle carreggiate a senso unico: l'immissione arriva da sinistra, con la sua corsia di accelerazione. Anche qui chi si immette trova il dare precedenza.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "confluenza_sinistra",
+   "testo": "Questo segnale comporta la presenza del segnale DARE PRECEDENZA sulla strada di immissione laterale",
+   "voce_q": "Domanda ventuno. Vero o falso? Questo segnale comporta la presenza del segnale DARE PRECEDENZA sulla strada di immissione laterale.",
+   "giusta": true,
+   "nome": "LORO HANNO IL DARE PRECEDENZA",
+   "spiega": "Sulla strada che si immette.",
+   "voce_r": "Vero. Sulla strada di immissione laterale c'è il segnale dare precedenza.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/confluenza-sinistra/5",
+   "testo_ufficiale": "Il segnale raffigurato comporta la presenza del segnale DARE PRECEDENZA sulla strada di immissione laterale"
+  },
+  {
+   "segnale": "confluenza_sinistra",
+   "testo": "Questo segnale prescrive di dare la precedenza ai veicoli provenienti da sinistra",
+   "voce_q": "Domanda ventidue. Vero o falso? Questo segnale prescrive di dare la precedenza ai veicoli provenienti da sinistra.",
+   "giusta": false,
+   "nome": "NON DAI TU LA PRECEDENZA",
+   "spiega": "Sei sulla strada principale.",
+   "voce_r": "Falso. Non devi dare la precedenza a chi arriva da sinistra: sono loro che si immettono.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/confluenza-sinistra/7",
+   "testo_ufficiale": "Il segnale raffigurato prescrive di dare la precedenza ai veicoli provenienti da sinistra"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "incrocio_destra",
+   "nome": "INCROCIO CON PRECEDENZA A DESTRA",
+   "spiega": "Incrocio senza altri segnali: vale la regola generale, precedenza a chi arriva da destra.",
+   "voce_q": "Attenzione a non confonderlo. Il triangolo con la X nera annuncia un incrocio in cui vale la regola generale: dai la precedenza a chi arriva da destra. Non lo trovi su una strada con diritto di precedenza.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "capitolo": "Precedenza a destra"
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Questo segnale preannuncia un incrocio in cui vale la regola generale di dare la precedenza a destra",
+   "voce_q": "Domanda ventitré. Vero o falso? Questo segnale preannuncia un incrocio in cui vale la regola generale di dare la precedenza a destra.",
+   "giusta": true,
+   "nome": "REGOLA GENERALE",
+   "spiega": "Precedenza a destra.",
+   "voce_r": "Vero. Preannuncia un incrocio in cui vale la regola generale: precedenza a destra.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/incrocio-precedenza-destra/0",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia un incrocio in cui vale la regola generale di dare la precedenza a destra"
+  },
+  {
+   "segnale": "incrocio_destra",
+   "testo": "Questo segnale precede il segnale di STOP",
+   "voce_q": "Domanda ventiquattro. Vero o falso? Questo segnale precede il segnale di STOP.",
+   "giusta": false,
+   "nome": "NON ANNUNCIA LO STOP",
+   "spiega": "All'incrocio non c'è un altro cartello.",
+   "voce_r": "Falso. Non precede lo STOP: all'incrocio vale semplicemente la precedenza a destra.",
+   "confronto": [
+    "intersezione_diritto",
+    "INTERSEZIONE CON DIRITTO"
+   ],
+   "fonte": "segnali-precedenza/incrocio-precedenza-destra/7",
+   "testo_ufficiale": "Il segnale raffigurato precede il segnale di STOP"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "alternato_dare",
+   "nome": "DARE PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Strettoia dove passa una sola fila: dai la precedenza a chi arriva di fronte.",
+   "voce_q": "Ultimi due, le strettoie. Il cerchio rosso con due frecce: la tua è rossa, quella di fronte è nera. Dove passa una sola fila di veicoli, devi dare la precedenza a chi arriva dal senso opposto. Lo trovi anche nei lavori stradali.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": "",
+   "capitolo": "Strettoie e sensi unici alternati"
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "Questo segnale impone, nelle strettoie, di dare precedenza ai veicoli provenienti dal senso opposto",
+   "voce_q": "Domanda venticinque. Vero o falso? Questo segnale impone, nelle strettoie, di dare precedenza ai veicoli provenienti dal senso opposto.",
+   "giusta": true,
+   "nome": "PRECEDENZA A CHI VIENE DI FRONTE",
+   "spiega": "Nella strettoia aspetti tu.",
+   "voce_r": "Vero. Nelle strettoie devi dare la precedenza ai veicoli che arrivano dal senso opposto.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/sensi-unici-alternati/0",
+   "testo_ufficiale": "Il segnale raffigurato impone, nelle strettoie, di dare precedenza ai veicoli provenienti dal senso opposto"
+  },
+  {
+   "segnale": "alternato_dare",
+   "testo": "Questo segnale preannuncia il diritto di precedenza nei sensi unici alternati",
+   "voce_q": "Domanda ventisei. Vero o falso? Questo segnale preannuncia il diritto di precedenza nei sensi unici alternati.",
+   "giusta": false,
+   "nome": "NON HAI TU IL DIRITTO",
+   "spiega": "Il diritto è il quadrato blu.",
+   "voce_r": "Falso. Questo segnale ti obbliga a dare la precedenza. Il diritto di precedenza è il quadrato blu.",
+   "confronto": [
+    "alternato_diritto",
+    "DIRITTO NELLA STRETTOIA"
+   ],
+   "fonte": "segnali-precedenza/sensi-unici-alternati/18",
+   "testo_ufficiale": "Il segnale raffigurato preannuncia il diritto di precedenza nei sensi unici alternati"
+  },
+  {
+   "tipo": "spiega",
+   "segnale": "alternato_diritto",
+   "nome": "DIRITTO DI PRECEDENZA NEL SENSO UNICO ALTERNATO",
+   "spiega": "Nella strettoia passi prima tu, dopo esserti assicurato che chi arriva di fronte ti dia la precedenza.",
+   "voce_q": "Il quadrato blu è il contrario: la tua freccia è bianca, quella di fronte è rossa. Nella strettoia hai tu la precedenza. Ma passi solo dopo esserti assicurato che chi arriva di fronte te l'abbia data.",
+   "voce_r": "",
+   "giusta": true,
+   "testo": ""
+  },
+  {
+   "segnale": "alternato_diritto",
+   "testo": "In presenza del segnale raffigurato possiamo percorrere la strettoia, dopo esserci assicurati di aver ottenuto la precedenza",
+   "voce_q": "Domanda ventisette. Vero o falso? In presenza del segnale raffigurato possiamo percorrere la strettoia, dopo esserci assicurati di aver ottenuto la precedenza.",
+   "giusta": true,
+   "nome": "PASSI, MA CONTROLLA",
+   "spiega": "Prima ti assicuri di averla.",
+   "voce_r": "Vero. Puoi percorrere la strettoia dopo esserti assicurato di avere la precedenza.",
+   "confronto": null,
+   "fonte": "segnali-precedenza/diritto-precedenza-sensi-unici/1",
+   "testo_ufficiale": "In presenza del segnale raffigurato possiamo percorrere la strettoia, dopo esserci assicurati di aver ottenuto la precedenza"
+  },
+  {
+   "segnale": "alternato_diritto",
+   "testo": "In presenza del segnale raffigurato si deve dare la precedenza ai veicoli che provengono dal senso opposto",
+   "voce_q": "Domanda ventotto. Vero o falso? In presenza del segnale raffigurato si deve dare la precedenza ai veicoli che provengono dal senso opposto.",
+   "giusta": false,
+   "nome": "LA PRECEDENZA È TUA",
+   "spiega": "Sono gli altri che aspettano.",
+   "voce_r": "Falso. Qui la precedenza ce l'hai tu: sono quelli di fronte che devono darla.",
+   "confronto": [
+    "alternato_dare",
+    "DARE PRECEDENZA NELLA STRETTOIA"
+   ],
+   "fonte": "segnali-precedenza/diritto-precedenza-sensi-unici/9",
+   "testo_ufficiale": "In presenza del segnale raffigurato si deve dare la precedenza ai veicoli che provengono dal senso opposto"
+  }
+ ]
+}

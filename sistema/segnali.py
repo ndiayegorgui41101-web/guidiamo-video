@@ -21,6 +21,20 @@ ELENCO = {
     'alternato_diritto': 'Diritto di precedenza nel senso unico alternato',
     'divieto_sorpasso': 'Divieto di sorpasso', 'fine_divieto_sorpasso': 'Fine del divieto di sorpasso',
     'catene': 'Catene per neve obbligatorie (circolazione solo con catene o pneumatici invernali)',
+    'preavviso_precedenza': 'Preavviso di dare precedenza (con pannello della distanza)',
+    'preavviso_stop': 'Preavviso di fermarsi e dare precedenza (con pannello STOP e distanza)',
+    'fine_diritto_precedenza': 'Fine del diritto di precedenza',
+    'intersezione_t_destra': 'Intersezione a T con diritto di precedenza, strada secondaria a destra',
+    'intersezione_t_sinistra': 'Intersezione a T con diritto di precedenza, strada secondaria a sinistra',
+    'confluenza_destra': 'Confluenza a destra',
+    'confluenza_sinistra': 'Confluenza a sinistra',
+}
+# segnali disegnati con la figura ufficiale della banca dati dei quiz ministeriali (img_sign/<n>.png), sfondo bianco esterno tolto
+UFFICIALI = {
+    'preavviso_precedenza': 'precedenza_precedenza_preavviso_quiz42.png', 'preavviso_stop': 'precedenza_stop_preavviso_quiz43.png',
+    'fine_diritto_precedenza': 'precedenza_fine_diritto_precedenza_quiz46.png',
+    'intersezione_t_destra': 'precedenza_intersezione_t_destra_quiz48.png', 'intersezione_t_sinistra': 'precedenza_intersezione_t_sinistra_quiz49.png',
+    'confluenza_destra': 'precedenza_confluenza_destra_quiz50.png', 'confluenza_sinistra': 'precedenza_confluenza_sinistra_quiz51.png',
 }
 import os
 _DIR = os.path.dirname(os.path.abspath(__file__))
@@ -70,8 +84,25 @@ def _auto_fronte(g, cx, cy, w, col, fondo=BIANCO):
     for sx in (-1, 1):                                                                                              # ruote
         g.rectangle([cx + sx * w * 0.38 - w * 0.07, bot - w * 0.01, cx + sx * w * 0.38 + w * 0.07, bot + w * 0.11], fill=col)
 
+def _ufficiale(nome, d):
+    """figura ufficiale dei quiz: tolgo il bianco esterno (riempimento dai bordi), la metto in un quadrato d x ~1.12d come gli altri"""
+    S = 3; D = d * S; m = int(D * 0.06); W = D + 2 * m
+    src = Image.open(os.path.join(_DIR, 'img_segnali', nome)).convert('RGBA'); src = src.resize((src.width * 3, src.height * 3), Image.LANCZOS)
+    a = np.array(src); rgb = a[..., :3].astype(int); bianco = (rgb.min(axis=2) > 235)
+    mk = Image.fromarray(np.where(rgb.min(axis=2) > 225, 255, 0).astype(np.uint8)).copy(); w, h = mk.size
+    for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1), (w // 2, 0), (w // 2, h - 1), (0, h // 2), (w - 1, h // 2)]:
+        if mk.getpixel(xy) == 255: ImageDraw.floodfill(mk, xy, 128)
+    fuori = np.array(Image.fromarray(np.where(np.array(mk) == 128, 255, 0).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 0
+    fuori &= rgb.min(axis=2) > 170
+    a[..., 3] = np.where(fuori, 0, a[..., 3]); src = Image.fromarray(a)
+    k = D / max(src.width, src.height); src = src.resize((int(src.width * k), int(src.height * k)), Image.LANCZOS)
+    im = Image.new('RGBA', (W, W), (0, 0, 0, 0)); im.alpha_composite(src, ((W - src.width) // 2, (W - src.height) // 2))
+    im = _lucido(im, 0.2)
+    return im.resize((W // S, W // S), Image.LANCZOS)
+
 def segnale(tipo, d=300, valore=None):
     if tipo not in ELENCO: raise KeyError(f'segnale {tipo!r} non nella libreria: {sorted(ELENCO)}')
+    if tipo in UFFICIALI: return _ufficiale(UFFICIALI[tipo], d)
     S = 3; D = d * S; m = int(D * 0.06); W = D + 2 * m
     im = Image.new('RGBA', (W, W), (0, 0, 0, 0)); g = ImageDraw.Draw(im)
     c = W / 2; r = D / 2
