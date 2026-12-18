@@ -614,6 +614,54 @@
     "views": 135
    },
    "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo; 3g letto a ~2,35 g (17/12 15:30): 135"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "sottoformato": "scheda d'esame mista n°1 (30 domande, 22 argomenti)",
+   "durata": "10:52",
+   "titolo": "Quiz patente 2026: riesci a fare massimo 3 errori su 30?",
+   "titoli_scartati": [
+    "Quiz patente B 2026: scheda d'esame n°1, 30 domande miste",
+    "Esame teoria patente 2026: 30 domande vere, quante ne sbagli?"
+   ],
+   "leva_titolo": "sfida con i numeri veri dell'esame (30 domande, max 3 errori), in forma di domanda",
+   "miniatura": "A: SCHEDA N°1 / 30 DOMANDE MISTE / PROMOSSO?",
+   "esperimento": "formato: scheda d'esame mista numerata contro quiz a tema",
+   "file": "video/2026-12-19_0700_lungo.mp4",
+   "miniature": [
+    "video/2026-12-19_0700_lungo_A.jpg",
+    "video/2026-12-19_0700_lungo_B.jpg",
+    "video/2026-12-19_0700_lungo_C.jpg"
+   ],
+   "descrizione": "Quiz patente 2026: la scheda d'esame n°1 con 30 domande miste, come all'esame di teoria della patente B. Segnali, precedenze, velocità, sorpasso, sosta, autostrada e primo soccorso: sono tutte domande vere dei quiz ministeriali. Puoi sbagliarne al massimo 3: conta i tuoi errori e scrivi il risultato nei commenti.\n\nCapitoli\n00:00 Come funziona la scheda\n00:17 Regole generali\n01:00 I segnali\n03:14 Precedenze\n05:29 Velocità e distanza\n06:13 Circolazione e sorpasso\n07:37 Fermata, sosta e autostrada\n08:40 Sicurezza, patente e veicolo\n\nFonti: domande della banca dati ufficiale dei quiz ministeriali patente B (30 domande di 22 argomenti); regole d'esame: 30 domande in 20 minuti, massimo 3 errori.\n\n#quizpatente #patenteb #esamepatente #quizpatente2026 #schedaesame #scuolaguida #guidiamo",
+   "tags": [
+    "quiz patente 2026",
+    "quiz patente b",
+    "esame patente",
+    "scheda esame patente",
+    "simulazione esame teoria",
+    "quiz ministeriali",
+    "patente b",
+    "scuola guida",
+    "esame teoria patente",
+    "codice della strada"
+   ],
+   "stato": "pronto, in attesa del si' di Khadim o del controllo delle 06:30",
+   "ispirato_da": [
+    "https://www.youtube.com/@TheQuizOcean",
+    "https://www.youtube.com/@AMABPatente",
+    "https://www.youtube.com/watch?v=ogluufR8Hto"
+   ],
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": null
   }
  ],
  "cosa_funziona": {
@@ -779,14 +827,15 @@
    "nota_intermedia": "16/12: 78 views a ~1,35 g, il miglior inizio di un lungo (Uscita stretto 58 a 2,4 g). Esito a 7 g il 22/12."
   },
   {
-   "video": "2026-12-16 07:00 (in attesa di crediti Lumenon)",
+   "video": "2026-12-19 07:00 (preparato per il 16/12, voce fatta il 18/12)",
    "formato": "Quiz / simulazione esame",
    "variabile": "formato",
    "base": "quiz a tema (un argomento, es. sorpasso, neve)",
    "prova": "scheda d'esame mista numerata (n°1 di una serie): 30 domande di 22 argomenti diversi, come all'esame vero",
    "ipotesi": "una serie numerata di simulazioni d'esame miste porta piu' views 7 g dei quiz a tema (concorrenti: TheQuizOcean, AMABPatente, sgpatente 2,4x) e fa tornare gli spettatori (n°2, n°3)",
    "esito": null,
-   "views_7g": null
+   "views_7g": null,
+   "esito_il": "2026-12-26"
   }
  ],
  "richieste_khadim": [
@@ -922,34 +971,10 @@
   {
    "data": "2026-12-19",
    "ora": "07:00",
-   "motivo": "crediti Lumenon 4.382 (servono ~10.000 per ~10 min), scheda del 15/12 senza risposta: solo Passo 0 + push."
+   "motivo": "crediti Lumenon 4.382 (servono ~10.000 per ~10 min), scheda del 15/12 senza risposta: solo Passo 0 + push. AGGIORNAMENTO 18/12 17:20: Khadim ha ricaricato (254.277 crediti validi): la scheda d'esame n.1 e' stata fatta con la voce per il 19/12 07:00."
   }
  ],
- "preparati": [
-  {
-   "data": "2026-12-16",
-   "ora": "07:00",
-   "formato": "Quiz / simulazione esame",
-   "argomento": "scheda d'esame n°1: 30 domande miste dai quiz ministeriali (22 argomenti)",
-   "quiz_json": "sistema/quiz_2026-12-16_0700.json",
-   "build": "sistema/quiz_2026-12-16_0700_build.py",
-   "titolo_scelto": "Quiz patente 2026: riesci a fare massimo 3 errori su 30?",
-   "titoli_scartati": [
-    "Quiz patente B 2026: scheda d'esame n°1, 30 domande miste",
-    "Esame teoria patente 2026: 30 domande vere, quante ne sbagli?"
-   ],
-   "leva_titolo": "sfida con i numeri veri dell'esame (30 domande, max 3 errori), in forma di domanda",
-   "miniature": "miniature.py gruppo 'scheda' (A: SCHEDA N°1 + PROMOSSO?; B: QUANTE NE SBAGLI? 3 X; C: muro di cartelli SAI TUTTO? ESAME 2026)",
-   "durata_senza_voce": "10:46",
-   "voce": false,
-   "stato": "in attesa: crediti Lumenon 4.382, ne servono ~10.000 per ~10 min. Appena Khadim ricarica: voce_pregen.py, render, ffprobe, -14 LUFS, capitoli, Metricool.",
-   "ispirato_da": [
-    "https://www.youtube.com/@TheQuizOcean",
-    "https://www.youtube.com/@AMABPatente",
-    "https://www.youtube.com/watch?v=ogluufR8Hto"
-   ]
-  }
- ],
+ "preparati": [],
  "idee_prossime": [
   {
    "data": "2026-12-04",

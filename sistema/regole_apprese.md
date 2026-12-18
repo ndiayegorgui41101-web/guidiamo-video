@@ -22,7 +22,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - ESPERIMENTO 10/12 (durata quiz ~9:30, Neve): VINCE sulle views, 104 a 7 g = 1,4x la mediana dei quiz precedenti (74,5). La durata media non e' leggibile da qui, quindi la parte 'quota guardata' resta non provata. Non ripetere.
 - Pesi formati (mediana generale 90,5): quiz 1,15 (mediana 104), manovre 1,07 (mediana 97). [ipotesi forte - 18/12] I quiz con dilemma, numero o situazione concreta (Distanza 121, Sorpasso 146, Neve 104) battono i quiz-argomento (Precedenza 28, Fermata 16): 3 su 3. Con un quarto caso diventa confermata.
 - Inversione di marcia 204 a ~3,3 g: gia' sopra tutti i lunghi a 7 g (il massimo era 155). L'hook 'errore subito' quasi certamente vince (esito 22/12).
-- 18/12: crediti Lumenon validi ancora 4.382, scheda del 15/12 senza risposta. Nessun video nuovo: il 19/12 alle 07:00 non esce un lungo.
+- 18/12: alle 17:20 Khadim ha ricaricato Lumenon (254.277 validi). La scheda d'esame n.1 (10:52, -14,4 LUFS, 20 MB) e' pronta per il 19/12 alle 07:00. Voce di 62 battute in ~10 min, render ~4 min.
 
 ## Dati dei nostri video (aggiornato 17/12)
 - 17/12 15:30 (yt-dlp, lista del canale): Tutti i parcheggi 201, Uscita parcheggio stretto 163, Sorpasso 146 (7 g), Rotatoria 139, Distanza 137, Inversione 135 (~2,35 g), Segnali di precedenza 130, Limiti 97, Neve 88 (~6 g), Auto in panne 63 (~4,3 g), Fermata e sosta 51, Parcheggio a S 47.
@@ -134,7 +134,7 @@ Non si toccano mai le regole di sicurezza: zero errori sul Codice della Strada, 
 - [30/11] "Tutti i parcheggi spiegati in 10 minuti" (titolo esatto), slot 18:00 del primo giorno libero, 9:30-10:30 minuti. Dettagli in archivio_lunghi.json -> richieste_khadim. Quando e' pubblicato, segna la richiesta come fatta.
 
 ## Esperimenti in corso
-- [15/12] 16/12 07:00 (in attesa di voce): FORMATO = scheda d'esame mista numerata (n°1 di una serie, 30 domande di 22 argomenti, quiz_2026-12-16_0700.json) contro quiz a tema. Misura: views 7 g contro la mediana dei quiz. Titolo-sfida con i numeri veri dell'esame (max 3 errori su 30).
+- [15/12] Esce il 19/12 07:00 (voce fatta il 18/12 dopo la ricarica, esito 26/12): FORMATO = scheda d'esame mista numerata (n°1 di una serie, 30 domande di 22 argomenti, quiz_2026-12-16_0700.json) contro quiz a tema. Misura: views 7 g contro la mediana dei quiz. Titolo-sfida con i numeri veri dell'esame (max 3 errori su 30).
 - [14/12] L'inversione di marcia non e' uscita il 14/12: esce il 15/12 07:00 (esito esperimento hook il 22/12).
 - [13/12] 14/12 07:00 (inversione di marcia, animazione + quiz finale): TIPO DI HOOK = l'errore preciso nei primi 3 secondi (inversione in una volta sola, il muso arriva sul marciapiede, 'SBAGLIATO' + X), poi la soluzione; base = hook a parole con la manovra giusta che scorre (rotatoria, uscita). Ipotesi: alza la durata media dei primi 30 s degli animati (rotatoria 22 s) e le views 7 g sopra la mediana delle manovre. Esito 21/12.
 - [11/12] 12/12 07:00 (quiz auto in panne): LEVA DEL TITOLO 'situazione in seconda persona' ('Auto in panne fuori citta': cosa fai?') contro titolo-argomento. Misura: views 7 g contro la mediana dei quiz. Esito 19/12.
