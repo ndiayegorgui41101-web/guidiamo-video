@@ -617,7 +617,7 @@
   },
   {
    "data": "2026-12-19",
-   "ora": "07:00",
+   "ora": "16:52",
    "formato": "Segnali spiegati",
    "sottoformato": "tutti i segnali di una categoria: 14 schede + 28 domande ministeriali",
    "durata": "13:25",
@@ -648,11 +648,11 @@
     "scuola guida",
     "codice della strada"
    ],
-   "stato": "NON USCITO: Metricool YouTube ERROR alle 07:00 (Quota exceeded Video Uploads per day, progetto API di Metricool). Da ripubblicare col si di Khadim.",
+   "stato": "Uscito il 19/12 alle 16:52 (riprogrammato su richiesta di Khadim dopo l'errore quota YouTube di Metricool alle 07:00).",
    "ispirato_da": [
     "https://www.youtube.com/results?search_query=segnali+di+precedenza+patente+spiegati (Autoscuola Jolanda 573.000, Mario Racconta 271.000, Guidare Oggi 246.000)"
    ],
-   "link": null,
+   "link": "https://www.youtube.com/watch?v=BLP6DAl4X78",
    "views_1g": null,
    "views_3g": null,
    "views_7g": null,
@@ -660,7 +660,7 @@
    "like": null,
    "commenti": null,
    "uuid_metricool": "1671107660694965645",
-   "uscito": false
+   "uscito": true
   },
   {
    "data": "2026-12-20",
