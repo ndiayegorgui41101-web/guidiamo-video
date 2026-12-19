@@ -1,0 +1,11 @@
+{"formato": "incrocio_ordine",
+ "ding": [3],
+ "battute": [
+  {"voce": "Tre auto, un incrocio senza cartelli. Chi passa per prima?", "chiave": ["Tre", "cartelli.", "prima?"], "min": 3.8},
+  {"voce": "Tu sei la rossa. La blu arriva dalla tua destra, la verde da sinistra.", "chiave": ["rossa.", "blu", "destra,", "verde"], "min": 4.2},
+  {"voce": "", "pausa": 4},
+  {"voce": "Prima passa la blu: alla sua destra non arriva nessuno.", "chiave": ["blu:", "nessuno."], "min": 3.6},
+  {"voce": "Poi tocca a te: ora la tua destra è libera.", "chiave": ["te:", "libera."], "min": 3.2},
+  {"voce": "Ultima la verde, perché tu le arrivavi da destra.", "chiave": ["Ultima", "destra."], "min": 3.6},
+  {"voce": "Senza cartelli vale la regola generale: precedenza a chi viene da destra. Tu avevi indovinato?", "chiave": ["regola", "generale:", "destra.", "indovinato?"], "extra": 1.0}
+ ]}

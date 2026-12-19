@@ -1,0 +1,10 @@
+{"formato": "sorpasso_destra",
+ "ding": [2],
+ "battute": [
+  {"voce": "Quello davanti mette la freccia a sinistra. Lo superi a destra?", "chiave": ["freccia", "sinistra.", "destra?"], "min": 4.4},
+  {"voce": "", "pausa": 4},
+  {"voce": "Sì. Anzi, lo devi superare proprio a destra: lo dice il Codice, quando chi ti precede segnala che svolta a sinistra.", "chiave": ["Sì.", "destra:", "Codice,"], "min": 6.5},
+  {"voce": "Ma solo se si è già spostato verso il centro, e c'è lo spazio per passare.", "chiave": ["centro,", "spazio"], "min": 4.5},
+  {"voce": "All'esame è falso dire che il sorpasso a destra è sempre vietato.", "chiave": ["falso", "sempre", "vietato."], "min": 4.0},
+  {"voce": "Tu lo sapevi? Scrivilo nei commenti.", "chiave": ["sapevi?", "commenti."], "extra": 1.0}
+ ]}

@@ -1,0 +1,10 @@
+{"formato": "parcheggio_s_3d",
+ "ding": [5],
+ "battute": [
+  {"voce": "Parcheggio a S: bastano quattro mosse di volante. Guardale in 3D.", "chiave": ["S:", "quattro", "3D."], "min": 4.0},
+  {"voce": "Uno. Affiancati all'auto davanti, a circa un metro, e metti la freccia a destra.", "chiave": ["Uno.", "metro,", "freccia"], "min": 4.6},
+  {"voce": "Due. Retromarcia, controlla specchietti e angolo cieco, poi volante tutto a destra fino a circa quarantacinque gradi.", "chiave": ["Due.", "tutto", "destra"], "min": 6.0},
+  {"voce": "Tre. Ruote dritte, e indietro finché il tuo angolo anteriore destro supera l'auto davanti.", "chiave": ["Tre.", "dritte,"], "min": 4.8},
+  {"voce": "Quattro. Tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.", "chiave": ["Quattro.", "sinistra:", "parallela"], "min": 5.0},
+  {"voce": "Raddrizza e centrati nello spazio. Salva il video per il prossimo parcheggio.", "chiave": ["Raddrizza", "Salva"], "extra": 1.0}
+ ]}

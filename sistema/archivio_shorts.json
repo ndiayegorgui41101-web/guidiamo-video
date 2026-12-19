@@ -267,6 +267,36 @@
     "nostro S errore n°1 10/12: TikTok 15.875 a 3 g (record)",
     "S errore n°2 12/12: TikTok 1.232 a 1 g (3,5x il n°1 a 1 g)"
    ]
+  },
+  {
+   "data": "2026-12-19",
+   "per": "2026-12-20 08:00",
+   "formato": "quiz",
+   "argomento": "Incrocio senza segnali, 3 auto dritte: ordine blu (a destra nessuno), rossa, verde (CdS art. 145 c.2, regola generale della precedenza a destra)",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/-8ouKzfxOLQ",
+    "https://www.youtube.com/@AMABPatente"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "per": "2026-12-20 12:00",
+   "formato": "argomento",
+   "argomento": "Sorpasso a destra di chi ha segnalato la svolta a sinistra e si e' spostato verso il centro (CdS art. 148 c.7; quiz: 'sempre vietato a destra' FALSO). Svolta in un passo carrabile, nessun incrocio",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=pljk0fhMKjc",
+    "https://www.youtube.com/watch?v=TYYktpfWicc"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "per": "2026-12-20 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S in 4 mosse di volante (tutorial senza errore, T.manovra_s), in 3D",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+    "https://www.youtube.com/watch?v=pB_iFY2jIdI"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -1872,17 +1902,17 @@
     "youtube": {
      "1g": 2326,
      "3g": 6612,
-     "7g": null
+     "7g": 7485
     },
     "facebook": {
      "1g": 638,
      "3g": 5024,
-     "7g": null
+     "7g": 5663
     },
     "tiktok": {
      "1g": 1232,
      "3g": 4080,
-     "7g": null
+     "7g": 12218
     }
    },
    "letture": [
@@ -1906,6 +1936,13 @@
      "youtube": 7314,
      "facebook": 5550,
      "tiktok": 10444
+    },
+    {
+     "quando": "2026-12-19 16:55",
+     "fonte": "feed RSS YouTube + Metricool",
+     "youtube": 7485,
+     "facebook": 5663,
+     "tiktok": 12218
     }
    ],
    "uuid_metricool": "-6483526462357090801",
@@ -1922,8 +1959,8 @@
    "durata": 45.1,
    "ispirato_da": null,
    "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7720907144983219478",
+   "link_facebook": "https://facebook.com/reel/1355370643345213",
    "views": {
     "youtube": {
      "1g": null,
@@ -1944,7 +1981,7 @@
    "letture": [],
    "uuid_metricool": "-6109959859392527565",
    "vidiq_upload_id": "ab8cb7a2-eed1-4199-bd2e-38a235b93441",
-   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12); PROGRAMMATO il 18/12 17:22 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12); PROGRAMMATO il 18/12 17:22 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda | 19/12: YouTube ERROR quota Video Uploads per day (Metricool), uscito solo su FB e TikTok",
    "preparato_il": "2026-12-12"
   },
   {
@@ -1956,9 +1993,9 @@
    "hook": null,
    "durata": 37.9,
    "ispirato_da": "https://www.youtube.com/shorts/7apQWVbkcyY",
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/rpJhQjHxOuY",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7720969612212407574",
+   "link_facebook": "https://facebook.com/reel/1201168039148372",
    "views": {
     "youtube": {
      "1g": null,
@@ -1976,7 +2013,13 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-19 16:55",
+     "fonte": "feed RSS YouTube (~5 h)",
+     "youtube": 1565
+    }
+   ],
    "uuid_metricool": "1421506962109123844",
    "vidiq_upload_id": "68c09b7e-18ec-47fa-8077-c5680910fd20",
    "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12); PROGRAMMATO il 18/12 17:22 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
@@ -2121,6 +2164,120 @@
    "vidiq_upload_id": "51967527-b627-47e6-94f9-232fd25fa638",
    "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo)",
    "preparato_il": "2026-12-13"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Incrocio senza segnali, 3 auto dritte: ordine blu (a destra nessuno), rossa, verde (CdS art. 145 c.2, regola generale della precedenza a destra)",
+   "titolo": "Incrocio senza cartelli e 3 auto: chi passa per prima? 🚗🤔",
+   "hook": "Tre auto, un incrocio senza cartelli. Chi passa per prima?",
+   "durata": 31.6,
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/-8ouKzfxOLQ",
+    "https://www.youtube.com/@AMABPatente"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
+   "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
+   "preparato_il": "2026-12-19"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Sorpasso a destra di chi ha segnalato la svolta a sinistra e si e' spostato verso il centro (CdS art. 148 c.7; quiz: 'sempre vietato a destra' FALSO). Svolta in un passo carrabile, nessun incrocio",
+   "titolo": "Quello davanti mette la freccia a sinistra: lo superi a destra? 🚗🤔",
+   "hook": "Quello davanti mette la freccia a sinistra. Lo superi a destra?",
+   "durata": 29.0,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=pljk0fhMKjc",
+    "https://www.youtube.com/watch?v=TYYktpfWicc"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
+   "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
+   "preparato_il": "2026-12-19"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S in 4 mosse di volante (tutorial senza errore, T.manovra_s), in 3D",
+   "titolo": "Parcheggio a S: bastano 4 mosse di volante (in 3D) 🚗✅",
+   "hook": "Parcheggio a S: bastano quattro mosse di volante. Guardale in 3D.",
+   "durata": 36.2,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=l4LcfZeS4qw",
+    "https://www.youtube.com/watch?v=pB_iFY2jIdI"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
+   "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
+   "preparato_il": "2026-12-19"
   }
  ],
  "esperimenti": [
@@ -2269,6 +2426,27 @@
    "variabile": "serie numerata 'errore n°3' (terzo episodio di fila della formula errore preciso sul parcheggio a S)",
    "ipotesi": "TikTok a 1 g almeno 1.232 (pari al n°2) e FB a 3 g sopra 4.000",
    "esito_il": "2026-12-22",
+   "esito": null
+  },
+  {
+   "video": "2026-12-20 08:00 quiz",
+   "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
+   "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'quiz' nello stile 2D",
+   "esito_il": "2026-12-27",
+   "esito": null
+  },
+  {
+   "video": "2026-12-20 12:00 argomento",
+   "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
+   "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'argomento' nello stile 2D",
+   "esito_il": "2026-12-27",
+   "esito": null
+  },
+  {
+   "video": "2026-12-20 17:00 manovra",
+   "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
+   "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'manovra' nello stile 2D",
+   "esito_il": "2026-12-27",
    "esito": null
   }
  ],
