@@ -709,6 +709,35 @@
    "like": null,
    "commenti": null,
    "uuid_metricool": "3546554047485266221"
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "17:31",
+   "formato": "Spiegato + quiz (stile 3D a tutto schermo)",
+   "sottoformato": "parole trabocchetto: sempre, mai, solo (15 domande ministeriali + conteggi sulla banca dati)",
+   "durata": "6:43",
+   "titolo": "SEMPRE, MAI, SOLO: le parole del quiz che ti fanno sbagliare",
+   "leva_titolo": "titolo scelto da Khadim; miniatura con 'SEMPRE, MAI, SOLO'",
+   "miniatura": "SEMPRE, MAI, SOLO su ritagli sopra l'incrocio 3D",
+   "esperimento": "primo lungo nello stile 3D a tutto schermo con sottotitoli a ritagli",
+   "file": "video/2026-12-19_lungo_sempre_mai_solo.mp4 (ramo claude/project-thread-l4f9ge)",
+   "miniature": [
+    "video/2026-12-19_lungo_sempre_mai_solo.jpg"
+   ],
+   "descrizione": "SEMPRE, MAI, SOLO: sono le parole del quiz patente che ti fanno sbagliare di più. Abbiamo contato le 7.139 domande della banca dati dei quiz ministeriali patente B: in tutto la metà è vera, ma con \"sempre\" è vera solo una su tre, con \"solo\" una su quattro e con \"mai\" 11 domande su 12 sono false. Il trucco però non funziona ogni volta: in questo video vedi 15 domande ufficiali, anche quelle dove \"sempre\" e \"solo\" rendono la frase vera, e alla fine una prova da 4 domande. Scrivi nei commenti quante ne hai prese.\n\nCapitoli\n00:00 La domanda della rotatoria\n01:05 SEMPRE\n02:36 MAI\n03:19 SOLO\n04:42 In ogni caso ed esclusivamente\n05:00 Prova finale: 4 domande\n06:10 Il metodo\n\nFonti: banca dati dei quiz ministeriali patente B (7.139 domande, conteggio fatto da noi su tutte le domande che contengono le parole); regole sul Codice della Strada (precedenza in rotatoria, sorpasso a destra, sosta, inversione di marcia).\n\n#quizpatente #patenteb #esamepatente #quizpatente2026 #trucchiquiz #scuolaguida #guidiamo",
+   "stato": "pubblicato su YouTube il 19/12 alle 17:31 (richiesta di Khadim: 'pubblicalo adesso')",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=k04iF-GivvY",
+    "https://www.youtube.com/watch?v=mmirR0S7dVE"
+   ],
+   "link": "https://www.youtube.com/watch?v=bKtuSiKdvOI",
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": "-7720194369441348688"
   }
  ],
  "cosa_funziona": {

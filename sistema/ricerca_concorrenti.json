@@ -3399,7 +3399,7 @@
    ],
    "perche_funziona": "Formula in 4 canali (164.000-953.000). Noi aggiungiamo il dato vero: con Python contiamo nella banca dati quante domande con 'sempre'/'mai'/'solo' sono vere o false, cosi' il trucco diventa una percentuale e non un mito.",
    "da_verificare": "Banca dati quiz ministeriali (Ed0ardo/QuizPatenteB): conteggio V/F per parola calcolato con Python; nessuna percentuale inventata.",
-   "stato": "nuova",
+   "stato": "usata 2026-12-19",
    "trovata": "2026-12-19"
   },
   {
