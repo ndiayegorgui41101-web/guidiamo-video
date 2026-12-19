@@ -743,7 +743,7 @@
     "scuola guida",
     "codice della strada"
    ],
-   "stato": "da programmare in Metricool il 20/12 10:00 (scelta di Khadim)",
+   "stato": "programmato in Metricool per il 20/12 10:00 (scelta di Khadim, 19/12)",
    "sorgenti": "sistema/lungo_obbligo/",
    "link": null,
    "views_1g": null,
@@ -752,7 +752,7 @@
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "uuid_metricool": null
+   "uuid_metricool": "6330940076193565258"
   }
  ],
  "cosa_funziona": {
