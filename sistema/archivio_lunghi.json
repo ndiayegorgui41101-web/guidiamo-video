@@ -709,6 +709,50 @@
    "like": null,
    "commenti": null,
    "uuid_metricool": "3546554047485266221"
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "10:00",
+   "formato": "Segnali spiegati",
+   "sottoformato": "tutti i 29 segnali di obbligo, stile 3D a tutto schermo + ritagli (primo lungo in questo stile)",
+   "durata": "7:48",
+   "titolo": "Tutti i cartelli di obbligo spiegati in 8 minuti",
+   "titoli_scartati": [
+    "Segnali di obbligo: tutti e 29 spiegati in 8 minuti",
+    "Quiz patente 2026: i 29 cartelli di obbligo e le domande trabocchetto"
+   ],
+   "leva_titolo": "titolo esatto chiesto da Khadim (formato 'tutti i X spiegati in N minuti')",
+   "miniatura": "A: incrocio 3D + 3 cartelli + TUTTI E 29 / IN 8 MINUTI",
+   "esperimento": "stile: animazione 3D a tutto schermo con sottotitoli a ritagli contro le schede 2D",
+   "file": "video/2026-12-20_1000_lungo.mp4",
+   "miniature": [
+    "video/2026-12-20_1000_lungo_A.jpg",
+    "video/2026-12-20_1000_lungo_B.jpg",
+    "video/2026-12-20_1000_lungo_C.jpg"
+   ],
+   "descrizione": "Tutti i 29 cartelli di obbligo del quiz patente B spiegati uno per uno, in animazione 3D: direzione obbligatoria, preavvisi, direzioni consentite, passaggio obbligatorio, rotatoria, limite minimo di velocità, catene per neve, percorsi pedonali e ciclabili, animali da sella e i segnali di ALT (dogana, polizia, stazione). Per ogni cartello c'è la domanda del quiz dove si sbaglia di più, con la risposta.\n\nCapitoli\n00:00 29 cartelli di obbligo\n00:13 Direzione obbligatoria\n01:02 Preavviso di direzione obbligatoria\n01:31 Direzioni consentite\n02:17 Passaggio obbligatorio e passaggi consentiti\n03:08 Rotatoria\n03:26 Svolta obbligatoria per autocarri\n03:46 Limite minimo di velocità\n04:17 Catene per neve obbligatorie\n04:33 Percorso pedonale e pista ciclabile\n06:23 Percorso per animali da sella\n06:52 Alt dogana, polizia e stazione\n07:31 Ripasso finale\n\nFonti: banca dati ufficiale dei quiz ministeriali patente B, argomento Segnali di obbligo (29 segnali, figure ufficiali).\n\n#segnalidiobbligo #quizpatente #patenteb #esamepatente #segnalistradali #scuolaguida #guidiamo",
+   "tags": [
+    "segnali di obbligo",
+    "cartelli di obbligo",
+    "segnali stradali",
+    "quiz patente 2026",
+    "patente b",
+    "esame patente",
+    "passaggio obbligatorio",
+    "limite minimo di velocità",
+    "scuola guida",
+    "codice della strada"
+   ],
+   "stato": "da programmare in Metricool il 20/12 10:00 (scelta di Khadim)",
+   "sorgenti": "sistema/lungo_obbligo/",
+   "link": null,
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": null
   }
  ],
  "cosa_funziona": {
@@ -901,6 +945,15 @@
    "chiesto": "2026-12-18",
    "stato": "fatto",
    "priorita": 1,
+   "titolo_esatto": "Tutti i cartelli di obbligo spiegati in N minuti",
+   "slot": "20/12 10:00 (Khadim, 19/12)",
+   "fonte_idea": "Khadim in chat il 18/12/2026",
+   "fatto_il": "2026-12-20 10:00"
+  },
+  {
+   "chiesto": "2026-12-18",
+   "stato": "fatto",
+   "priorita": 1,
    "titolo_esatto": "Tutti i segnali di precedenza spiegati in N minuti (N = durata vera del video, arrotondata)",
    "slot": "07:00 del primo giorno libero (prossimo giro lungo)",
    "durata": "dentro 3-15 minuti, in base a quanti segnali di precedenza ufficiali ci sono (art. 106-114 Regolamento CdS)",
@@ -1045,10 +1098,6 @@
  ],
  "preparati": [],
  "idee_prossime": [
-  {
-   "idea": "Tutti i cartelli di obbligo spiegati in N minuti",
-   "da": "Khadim 18/12 (prima versione della richiesta)"
-  },
   {
    "data": "2026-12-04",
    "idea": "segnali di pericolo 'tutti in un video' (Mario Racconta lezione 3: 434K, 11.7x; parte 2: 275K, 5.95x) - prima serve aggiungere i triangoli di pericolo a segnali.py con disegno ufficiale verificato",

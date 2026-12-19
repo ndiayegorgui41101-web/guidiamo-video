@@ -1,0 +1,138 @@
+[
+ {"id":"intro","img":null,"scena":{"tipo":"I","auto":"dritto","ok":["dritto"],"lontano":false},"righe":[
+  ["Ventinove cartelli di obbligo, tutti in un video.",["Ventinove","obbligo,"]],
+  ["Quasi tutti sono tondi e blu, con il disegno bianco, e ti dicono cosa devi fare.",["tondi","blu,","devi"]],
+  ["Per ognuno vedi cosa vuol dire e la domanda del quiz dove si sbaglia di più.",["quiz"]]]},
+ {"id":"direzione-dritto","img":93,"nome":"DIREZIONE OBBLIGATORIA DIRITTO","scena":{"tipo":"I","auto":"dritto","ok":["dritto"]},"righe":[
+  ["Freccia in su: direzione obbligatoria diritto.",["obbligatoria","diritto."]],
+  ["All'incrocio puoi solo andare avanti. Niente svolta a destra e niente svolta a sinistra.",["avanti."]],
+  ["Al quiz: esclude che arrivino veicoli di fronte?",["quiz:"]],
+  ["Falso! Non è un senso unico, è solo la direzione da prendere.",["Falso!"],"FALSO"]]},
+ {"id":"direzione-destra","img":95,"nome":"DIREZIONE OBBLIGATORIA A DESTRA","scena":{"tipo":"I","auto":"destra","ok":["destra"]},"righe":[
+  ["Freccia a destra: direzione obbligatoria a destra.",["obbligatoria","destra."]],
+  ["La trovi proprio all'incrocio, e lì devi girare a destra.",["girare"]],
+  ["Al quiz: indica preavviso di curva a destra?",["quiz:"]],
+  ["Falso! La curva pericolosa è un triangolo. Questo è un obbligo.",["Falso!"],"FALSO"]]},
+ {"id":"direzione-sinistra","img":94,"nome":"DIREZIONE OBBLIGATORIA A SINISTRA","scena":{"tipo":"I","auto":"sinistra","ok":["sinistra"]},"righe":[
+  ["Stessa cosa a sinistra: direzione obbligatoria a sinistra.",["obbligatoria","sinistra."]],
+  ["Al quiz: indica di passare a sinistra di un ostacolo?",["quiz:"]],
+  ["Falso! Per l'ostacolo c'è un'altra freccia, la vedi tra poco.",["Falso!"],"FALSO"]]},
+ {"id":"preavviso-direzione-destra","img":96,"nome":"PREAVVISO DI DIREZIONE OBBLIGATORIA A DESTRA","scena":{"tipo":"I","auto":"destra","ok":["destra"],"lontano":true},"righe":[
+  ["La freccia curva è il preavviso di direzione obbligatoria a destra.",["preavviso","destra."]],
+  ["Sta prima dell'incrocio, così hai tempo di spostarti a destra e mettere la freccia.",["prima"]],
+  ["Al quiz: obbliga a svoltare subito a destra?",["quiz:"]],
+  ["Falso! Giri al prossimo incrocio, non adesso.",["Falso!"],"FALSO"]]},
+ {"id":"preavviso-direzione-sinistra","img":97,"nome":"PREAVVISO DI DIREZIONE OBBLIGATORIA A SINISTRA","scena":{"tipo":"I","auto":"sinistra","ok":["sinistra"],"lontano":true},"righe":[
+  ["Il preavviso a sinistra funziona uguale.",["preavviso","sinistra"]],
+  ["Al quiz: preannuncia che non è consentito proseguire diritto?",["quiz:"]],
+  ["Vero! Più avanti potrai girare solo a sinistra.",["Vero!"],"VERO"]]},
+ {"id":"dritto-destra","img":99,"nome":"DIREZIONI CONSENTITE DIRITTO E DESTRA","scena":{"tipo":"I","auto":"destra","ok":["dritto","destra"]},"righe":[
+  ["Due frecce, diritto e destra: sono le direzioni consentite.",["direzioni","consentite."]],
+  ["Puoi scegliere una delle due. A sinistra invece no.",["sinistra"]],
+  ["Al quiz: consente solo di proseguire diritto?",["quiz:"]],
+  ["Falso! Puoi anche girare a destra.",["Falso!"],"FALSO"]]},
+ {"id":"dritto-sinistra","img":100,"nome":"DIREZIONI CONSENTITE DIRITTO E SINISTRA","scena":{"tipo":"I","auto":"sinistra","ok":["dritto","sinistra"]},"righe":[
+  ["Diritto e sinistra: vai avanti o giri a sinistra, ma a destra no.",["Diritto","sinistra:"]],
+  ["Al quiz: indica che le corsie disponibili diventano due?",["quiz:"]],
+  ["Falso! Parla di direzioni, non di corsie.",["Falso!"],"FALSO"]]},
+ {"id":"obbligo-destra-sinistra","img":98,"nome":"DIREZIONI CONSENTITE DESTRA E SINISTRA","scena":{"tipo":"I","auto":"destra","ok":["destra","sinistra"]},"righe":[
+  ["Destra e sinistra: puoi girare da una parte o dall'altra, ma diritto non si va.",["Destra","sinistra:"]],
+  ["Al quiz: puoi passare a destra o a sinistra di un'isola spartitraffico?",["quiz:"]],
+  ["Falso! Per gli ostacoli ci sono le frecce rivolte in basso. Eccole.",["Falso!"],"FALSO"]]},
+ {"id":"passaggio-destra","img":102,"nome":"PASSAGGIO OBBLIGATORIO A DESTRA","scena":{"tipo":"O","lato":"destra","ok":["destra"]},"righe":[
+  ["Freccia inclinata in basso a destra: passaggio obbligatorio a destra.",["passaggio","destra."]],
+  ["Lo trovi su spartitraffico e salvagente. Passi a destra e l'ostacolo ti resta a sinistra.",["destra"]],
+  ["Al quiz: obbliga i conducenti a svoltare a destra?",["quiz:"]],
+  ["Falso! Non giri, passi accanto all'ostacolo.",["Falso!"],"FALSO"]]},
+ {"id":"passaggio-sinistra","img":101,"nome":"PASSAGGIO OBBLIGATORIO A SINISTRA","scena":{"tipo":"O","lato":"sinistra","ok":["sinistra"]},"righe":[
+  ["Al contrario, passaggio obbligatorio a sinistra: passi a sinistra e l'ostacolo resta alla tua destra.",["passaggio","sinistra:"]],
+  ["Al quiz: bisogna superare il salvagente lasciandolo alla propria sinistra?",["quiz:"]],
+  ["Falso! A sinistra ci passi tu, il salvagente resta a destra.",["Falso!"],"FALSO"]]},
+ {"id":"passaggio-destra-sinistra","img":103,"nome":"PASSAGGI CONSENTITI","scena":{"tipo":"O","lato":"destra","ok":["destra","sinistra"]},"righe":[
+  ["Due frecce in basso: passaggi consentiti. A destra o a sinistra, scegli tu.",["passaggi","consentiti."]],
+  ["Al quiz: obbliga a svoltare a sinistra o a destra all'incrocio?",["quiz:"]],
+  ["Falso! Qui non c'è un incrocio, c'è un ostacolo da aggirare.",["Falso!"],"FALSO"]]},
+ {"id":"rotatoria","img":104,"nome":"ROTATORIA","scena":{"tipo":"R"},"righe":[
+  ["Tre frecce in cerchio: rotatoria.",["rotatoria."]],
+  ["Sta prima di entrare, e dentro giri nel verso delle frecce, in senso antiorario.",["antiorario."]],
+  ["Al quiz: è posto sulla colonnina al centro della rotatoria?",["quiz:"]],
+  ["Falso! Lo trovi prima dello sbocco, non al centro.",["Falso!"],"FALSO"]]},
+ {"id":"svolta-veicoli-pesanti","img":150,"nome":"SVOLTA OBBLIGATORIA PER AUTOCARRI","scena":{"tipo":"I","auto":"dritto","camion":"destra","ok":["destra"],"lontano":true},"righe":[
+  ["Freccia e camion sul pannello bianco: è un preavviso solo per gli autocarri.",["autocarri."]],
+  ["Gli autocarri sopra le tre tonnellate e mezzo devono svoltare a destra. Le auto possono andare diritto.",["autocarri","destra."]],
+  ["Al quiz: per gli autocarri è consigliato svoltare a destra?",["quiz:"]],
+  ["Falso! È un obbligo, non un consiglio.",["Falso!"],"FALSO"]]},
+ {"id":"limite-minimo-velocita","img":105,"nome":"LIMITE MINIMO DI VELOCITÀ","scena":{"tipo":"S","var":"minimo"},"righe":[
+  ["Numero bianco su fondo blu: limite minimo di velocità.",["minimo"]],
+  ["Sotto i trenta all'ora non puoi andare. Sopra sì, fino al limite massimo di quella strada.",["Sotto","trenta"]],
+  ["Al quiz: prescrive di marciare alla velocità costante di trenta all'ora?",["quiz:"]],
+  ["Falso! Almeno trenta, non esattamente trenta.",["Falso!"],"FALSO"]]},
+ {"id":"fine-limite-minimo-velocita","img":106,"nome":"FINE DEL LIMITE MINIMO DI VELOCITÀ","scena":{"tipo":"S","var":"minimo","fine":true},"righe":[
+  ["Con la barra rossa è la fine del limite minimo.",["fine","minimo."]],
+  ["Al quiz: indica la fine del limite massimo di velocità?",["quiz:"]],
+  ["Falso! Finisce solo l'obbligo di andare almeno a trenta.",["Falso!"],"FALSO"]]},
+ {"id":"obbligo-catene","img":107,"nome":"CATENE PER NEVE OBBLIGATORIE","scena":{"tipo":"S","var":"catene"},"righe":[
+  ["Pneumatico con le catene: catene per neve obbligatorie.",["catene","obbligatorie."]],
+  ["Da qui passi solo con le catene o con i pneumatici invernali.",["catene","invernali."]],
+  ["Al quiz: vieta la circolazione ai veicoli con le catene?",["quiz:"]],
+  ["Falso! È proprio il contrario.",["Falso!"],"FALSO"]]},
+ {"id":"percorso-pedonale","img":108,"nome":"PERCORSO PEDONALE","scena":{"tipo":"P","chi":"pedoni"},"righe":[
+  ["L'omino bianco: percorso pedonale. Qui camminano solo i pedoni.",["percorso","pedonale."]],
+  ["Al quiz: indica un attraversamento pedonale?",["quiz:"]],
+  ["Falso! È una strada solo per chi va a piedi, le strisce sono un altro segnale.",["Falso!"],"FALSO"]]},
+ {"id":"fine-percorso-pedonale","img":109,"nome":"FINE DEL PERCORSO PEDONALE","scena":{"tipo":"P","chi":"pedoni","fine":true},"righe":[
+  ["Con la barra rossa finisce il percorso pedonale.",["finisce"]],
+  ["Al quiz: vieta ai pedoni di attraversare la strada?",["quiz:"]],
+  ["Falso! Finisce il percorso e basta.",["Falso!"],"FALSO"]]},
+ {"id":"percorso-biciclette","img":110,"nome":"PISTA CICLABILE","scena":{"tipo":"P","chi":"bici"},"righe":[
+  ["La bicicletta: pista ciclabile. Auto e moto non ci entrano.",["pista","ciclabile."]],
+  ["Al quiz: è una pista riservata alle biciclette e ai ciclomotori?",["quiz:"]],
+  ["Falso! I ciclomotori qui non possono passare.",["Falso!"],"FALSO"]]},
+ {"id":"fine-percorso-biciclette","img":111,"nome":"FINE DELLA PISTA CICLABILE","scena":{"tipo":"P","chi":"bici","fine":true},"righe":[
+  ["Con la barra rossa, fine della pista ciclabile.",["fine","ciclabile."]],
+  ["Al quiz: vieta il transito alle biciclette e ai ciclomotori?",["quiz:"]],
+  ["Falso! Finisce solo la pista.",["Falso!"],"FALSO"]]},
+ {"id":"pista-ciclabile-marciapiede","img":112,"nome":"PISTA CICLABILE ACCANTO AL MARCIAPIEDE","scena":{"tipo":"P","chi":"separato"},"righe":[
+  ["Diviso in due da una riga bianca: pista ciclabile accanto al marciapiede.",["riga","marciapiede."]],
+  ["Pedoni da una parte, biciclette dall'altra.",["Pedoni","biciclette"]],
+  ["Al quiz: indica un percorso unico per pedoni e ciclisti?",["quiz:"]],
+  ["Falso! La riga vuol dire che sono separati.",["Falso!"],"FALSO"]]},
+ {"id":"pedoni-ciclisti","img":113,"nome":"PERCORSO PEDONALE E CICLABILE","scena":{"tipo":"P","chi":"misto"},"righe":[
+  ["Omino e bici uno sopra l'altro, senza riga: percorso pedonale e ciclabile. Qui si sta insieme.",["senza","insieme."]],
+  ["Al quiz: indica una pista ciclabile a fianco del marciapiede?",["quiz:"]],
+  ["Falso! Senza la riga è un percorso unico.",["Falso!"],"FALSO"]]},
+ {"id":"fine-pista-marciapiede","img":114,"nome":"FINE DELLA PISTA CICLABILE ACCANTO AL MARCIAPIEDE","scena":{"tipo":"P","chi":"separato","fine":true},"righe":[
+  ["Con la riga e la barra rossa: fine della pista accanto al marciapiede.",["riga","fine"]],
+  ["Al quiz: vieta il transito a tutti i veicoli a due ruote?",["quiz:"]],
+  ["Falso! Segna solo dove finisce la pista.",["Falso!"],"FALSO"]]},
+ {"id":"fine-percorso-ciclisti-pedoni","img":115,"nome":"FINE DEL PERCORSO PEDONALE E CICLABILE","scena":{"tipo":"P","chi":"misto","fine":true},"righe":[
+  ["Senza riga e con la barra rossa: fine del percorso pedonale e ciclabile.",["Senza","fine"]],
+  ["Al quiz: indica la fine della sola pista ciclabile?",["quiz:"]],
+  ["Falso! Finisce per pedoni e ciclisti insieme.",["Falso!"],"FALSO"]]},
+ {"id":"animali-sella-soma","img":116,"nome":"PERCORSO RISERVATO AGLI ANIMALI DA SELLA","scena":{"tipo":"P","chi":"cavalli"},"righe":[
+  ["Il cavallo con il cavaliere: percorso riservato agli animali da sella e da soma.",["cavallo","riservato"]],
+  ["I veicoli non ci entrano, nemmeno le biciclette.",["veicoli"]],
+  ["Al quiz: preannuncia la presenza di animali vaganti?",["quiz:"]],
+  ["Falso! Gli animali vaganti hanno il triangolo di pericolo.",["Falso!"],"FALSO"]]},
+ {"id":"fine-percorso-sella-soma","img":117,"nome":"FINE DEL PERCORSO PER ANIMALI DA SELLA","scena":{"tipo":"P","chi":"cavalli","fine":true},"righe":[
+  ["Con la barra rossa finisce il percorso per i cavalli.",["finisce"]],
+  ["Al quiz: è posto in vicinanza di un ippodromo?",["quiz:"]],
+  ["Falso! Segna la fine del percorso, l'ippodromo non c'entra.",["Falso!"],"FALSO"]]},
+ {"id":"alt-dogana","img":118,"nome":"ALT DOGANA","scena":{"tipo":"S","var":"alt","scritta":"DOGANA"},"righe":[
+  ["Bordo rosso e scritta dogana: alt, dogana.",["alt,","dogana."]],
+  ["Ti fermi al varco anche se non hai niente da dichiarare.",["fermi"]],
+  ["Al quiz: obbliga a fermarsi solo se si hanno merci da dichiarare?",["quiz:"]],
+  ["Falso! Ti fermi sempre.",["Falso!"],"FALSO"]]},
+ {"id":"alt-polizia","img":119,"nome":"ALT POLIZIA","scena":{"tipo":"S","var":"alt","scritta":"POLIZIA"},"righe":[
+  ["Alt polizia: è un posto di blocco, e ti devi fermare.",["polizia:","fermare."]],
+  ["Al quiz: obbliga solo a rallentare per essere pronti a fermarsi?",["quiz:"]],
+  ["Falso! Devi arrestarti.",["Falso!"],"FALSO"]]},
+ {"id":"alt-stazione","img":120,"nome":"ALT STAZIONE","scena":{"tipo":"S","var":"alt","scritta":"STAZIONE"},"righe":[
+  ["Alt stazione: è il casello all'ingresso dell'autostrada, e lì ti fermi.",["stazione:","casello"]],
+  ["Al quiz: preannuncia una stazione ferroviaria?",["quiz:"]],
+  ["Falso! È la stazione autostradale.",["Falso!"],"FALSO"]]},
+ {"id":"finale","img":null,"scena":{"tipo":"G"},"righe":[
+  ["Eccoli tutti e ventinove.",["ventinove."]],
+  ["Al quiz ricorda questo: tondo blu vuol dire obbligo, la barra rossa vuol dire che l'obbligo finisce.",["obbligo,","finisce."]],
+  ["Se ti è servito, iscriviti a Guidiamo: il prossimo video è sui segnali di divieto.",["Guidiamo:"]]]}
+]
