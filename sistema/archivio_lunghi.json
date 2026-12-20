@@ -701,14 +701,15 @@
     "https://www.youtube.com/@AMABPatente",
     "https://www.youtube.com/watch?v=ogluufR8Hto"
    ],
-   "link": null,
+   "link": "https://www.youtube.com/watch?v=aNB8M0X-3t8",
    "views_1g": null,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
    "like": null,
    "commenti": null,
-   "uuid_metricool": "3546554047485266221"
+   "uuid_metricool": "3546554047485266221",
+   "uscito": true
   }
  ],
  "cosa_funziona": {
