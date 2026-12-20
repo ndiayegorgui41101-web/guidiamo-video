@@ -255,7 +255,192 @@ def parcheggio_s_3d(cp, tl, n):
     sfx = []
     return {'road': {'type': 'rettilineo', 'half_r': HR, 'half_l': 3.5}, 'cars': cars, 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': sfx}
 
-FORMATI = {'incrocio_ordine': incrocio_ordine, 'sorpasso_destra': sorpasso_destra, 'parcheggio_s_3d': parcheggio_s_3d}
+# ------------------------------------------------------------------ strada urbana con stalli lungo il marciapiede di destra (21/12)
+HR_U, HL_U, STALLO = 5.5, 3.3, 2.2          # corsia di marcia 3,3 m + stalli da 2,2 m; corsia opposta 3,3 m
+Z_LANE, Z_PARK, Z_OPP = 1.65, HR_U - 1.2, -1.65
+
+def controlla_urbana(cars, n, in_marcia):
+    """auto in marcia sempre nella loro corsia (mai oltre la mezzeria, mai negli stalli tranne chi ne esce),
+    auto negli stalli ad almeno 15 cm dal cordolo"""
+    for c in cars:
+        for i in range(0, n, 3):
+            pz = [q[1] for q in poligono(*c['frames'][i][:3])]
+            if c['id'] in in_marcia: assert min(pz) > 0.05 and max(pz) < HR_U - STALLO + 0.4, f"{c['id']} fuori corsia a {i / FPS:.2f}s"
+            elif c['id'].startswith('opp'): assert max(pz) < -0.05 and min(pz) > -HL_U + 0.1, f"{c['id']} fuori corsia"
+            else: assert max(pz) < HR_U - 0.15, f"{c['id']} sul cordolo"
+
+def traffico_opposto(n, D, x0s, v=8.0):
+    out = []
+    for k, x0 in enumerate(x0s):
+        c, _ = auto_su_retta(f'opp{k}', [VERDE, BIANCA, GRIGIA, ROSSA][k % 4] if k % 4 != 3 else '#d9a514', n, [-1, 0, D], [-v, 0, v * D], x0, Z_OPP, -1, 0)
+        out.append(c)
+    return out
+
+# ------------------------------------------------------------------ FORMATO: quiz arresto, fermata o sosta (21/12)
+def fermata_sosta(cp, tl, n):
+    """CdS art. 157 c.1 e quiz ministeriali: ARRESTO = interruzione della marcia per esigenze della circolazione (V);
+    FERMATA = temporanea sospensione per far salire/scendere persone o per esigenze di brevissima durata, conducente
+    presente e pronto a ripartire (V; 'durante la fermata puo' allontanarsi per brevissimo tempo' = F);
+    SOSTA = sospensione protratta nel tempo con possibilita' di allontanarsi (V).
+    A = bianca nello stallo, spenta (sosta); B = blu ferma in corsia con la freccia a sinistra, aspetta che passino le auto
+    di fronte per entrare nel passo carrabile (arresto); C = grigia nello stallo con le luci di stop accese (conducente a bordo,
+    fermata). Fasi: 0 domanda, 1 pausa, 2 A, 3 B, 4 C, 5 trappola, 6 finale."""
+    T0 = [s['t0'] for s in tl]; D = n / FPS
+    xa, xb, xc = -20.0, 15.4, 31.0
+    A = auto_ferma('A', BIANCA, xa, Z_PARK, math.pi / 2, n)
+    B = auto_ferma('B', BLU, xb, Z_LANE - 0.5, math.pi / 2, n)
+    for f in B['frames']: pass
+    B['frames'] = [[xb, Z_LANE - 0.5, math.pi / 2, 0, 0.55, -1, 0, 0] for _ in range(n)]
+    C = {'id': 'C', 'color': GRIGIA, 'frames': [[xc, Z_PARK, math.pi / 2, 0, 0.55, 0, 0, 0] for _ in range(n)]}
+    # traffico di fronte continuo (motivo dell'arresto della blu)
+    opp = traffico_opposto(n, D, [40, 58, 79, 101, 118, 140, 163, 181, 204, 226, 247, 268, 290])
+    cars = [A, B, C] + opp
+    nessun_urto(cars, n); controlla_urbana(cars, n, in_marcia={'B'})
+    ov = [{'type': 'badge', 'car': 'A', 'label': 'A', 'color': CORALLO, 't0': 0.6, 't1': D},
+          {'type': 'badge', 'car': 'B', 'label': 'B', 'color': BLU, 't0': 1.0, 't1': D},
+          {'type': 'badge', 'car': 'C', 'label': 'C', 'color': GRIGIA, 't0': 1.4, 't1': D},
+          {'type': 'sticker', 'text': 'ARRESTO · FERMATA · SOSTA', 'x': 540, 'y': 230, 'rot': -3, 't0': 0.3, 't1': T0[1], 'bg': GIALLO, 'size': 48},
+          {'type': 'sticker', 'text': 'SCRIVI A, B, C', 'x': 540, 'y': 455, 'rot': 2, 't0': T0[1], 't1': T0[2], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 56},
+          {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'sticker', 'text': 'A = SOSTA', 'x': 540, 'y': 230, 'rot': -3, 't0': T0[2] + .1, 't1': T0[3], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 60},
+          {'type': 'sticker', 'text': 'CONDUCENTE VIA', 'x': 540, 'y': 360, 'rot': 2, 't0': T0[2] + .8, 't1': T0[3], 'bg': GIALLO, 'size': 46},
+          {'type': 'sticker', 'text': 'B = ARRESTO', 'x': 540, 'y': 230, 'rot': 3, 't0': T0[3] + .1, 't1': T0[4], 'bg': BLU, 'fg': '#fff', 'size': 60},
+          {'type': 'sticker', 'text': 'FERMO PER IL TRAFFICO', 'x': 540, 'y': 360, 'rot': -2, 't0': T0[3] + .8, 't1': T0[4], 'bg': GIALLO, 'size': 46},
+          {'type': 'sticker', 'text': 'C = FERMATA', 'x': 540, 'y': 230, 'rot': -2, 't0': T0[4] + .1, 't1': T0[5], 'bg': GRIGIA, 'fg': '#fff', 'size': 60},
+          {'type': 'sticker', 'text': 'CONDUCENTE A BORDO', 'x': 540, 'y': 360, 'rot': 2, 't0': T0[4] + .8, 't1': T0[5], 'bg': GIALLO, 'size': 46},
+          {'type': 'sticker', 'text': '"MI ALLONTANO UN ATTIMO"', 'x': 540, 'y': 230, 'rot': -2, 't0': T0[5] + .1, 't1': D, 'bg': GIALLO, 'size': 44},
+          {'type': 'sticker', 'text': 'IN FERMATA = FALSO', 'x': 540, 'y': 350, 'rot': 3, 't0': T0[5] + 1.2, 't1': D, 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 52}]
+    k = lambda *v: (lambda t: v)
+    vista = (k(-42, 11, 3.5), k(8, 0, 1.4), 52)
+    keys = [(0, k(-34, 2.2, 3.2), k(-20, 1.0, 3.4), 50), (1.6, *vista), (T0[2] - .2, *vista),
+            (T0[2] + .7, k(-29.5, 3.6, .4), k(-20, .7, 4.2), 50), (T0[3] - .3, k(-29, 3.4, .6), k(-20, .7, 4.2), 50),
+            (T0[3] + .7, k(5.5, 4.2, 3.0), k(17, .6, -.4), 52), (T0[4] - .3, k(6.2, 4.0, 3.2), k(17, .6, -.6), 52),
+            (T0[4] + .7, k(21.5, 3.6, .6), k(31, .7, 4.0), 50), (T0[5] - .2, k(22, 3.4, .8), k(31, .7, 4.0), 50),
+            (T0[5] + .8, k(-36, 12, 4), k(10, 0, 1.6), 52), (D, k(-33, 12.5, 4.2), k(12, 0, 1.6), 52)]
+    sfx = [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]
+    return {'road': {'type': 'rettilineo', 'half_r': HR_U, 'half_l': HL_U, 'passo': [18, 24], 'parcheggi': STALLO, 'stalli': 1}, 'cars': cars,
+            'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': sfx}
+
+# ------------------------------------------------------------------ FORMATO: clacson in citta' (21/12)
+def clacson_citta(cp, tl, n):
+    """CdS art. 156 c.3: nei centri abitati le segnalazioni acustiche sono vietate salvo i casi di effettivo e immediato
+    pericolo. Quiz: 'quando al via libera il veicolo che precede tarda a ripartire e' opportuno evitare di suonare con insistenza' V,
+    '... richiamare con il clacson l'attenzione' F. Scena: TU (rossa) ferma dietro la blu che non riparte; poi la blu parte,
+    la rossa la segue; la grigia esce dallo stallo senza vederla: un colpo breve, la grigia si ferma, la rossa frena.
+    Fasi: 0 domanda, 1 pausa, 2 verdetto, 3 esame + ripartenza, 4 pericolo + clacson, 5 finale."""
+    T0 = [s['t0'] for s in tl]; D = n / FPS
+    ta = T0[3] + 0.5                                   # la blu riparte
+    tr = ta + 0.9                                      # la rossa la segue
+    th = T0[4] + 3.6                                   # colpo di clacson (dopo 'non ti ha visto')
+    v = 6.0
+    s_h = 4.0 + v * (th - tr - 1.6)                    # strada fatta dalla rossa al clacson
+    red, sr = auto_su_retta('rossa', ROSSA, n, [-2, 0, tr, tr + 1.6, th, th + 1.9, D],
+                            [0, 0, 0, 4.0, s_h, s_h + 5.2, s_h + 5.2 + 0.001], -6.0, Z_LANE, 1, 0)
+    blue, sb = auto_su_retta('blu', BLU, n, [-2, 0, ta, ta + 2.5, D], [0, 0, 0, 9.0, 9.0 + 11 * (D - ta - 2.5)], 0.0, Z_LANE, 1, 0)
+    xg = -6.0 + s_h + 2.15 + 8.5 + 2.15                # grigia nello stallo, 8,5 m davanti al muso della rossa al clacson
+    tg = th - 0.9                                       # la grigia inizia a uscire (freccia a sinistra) poco prima del clacson
+    # la grigia esce dallo stallo con il modello a bicicletta: asse posteriore su un arco a sinistra (R 5,5 m), si ferma dopo 1,7 m
+    grey = auto_ferma('grigia', GRIGIA, xg, Z_PARK, math.pi / 2, n)
+    sg = pchip([-2, 0, tg, th + 0.5, th + 1.1, D], [0, 0, 0, 1.45, 1.7, 1.7 + 0.001])(np.arange(n) / FPS)
+    kc = 1 / 5.5; xr0 = xg - P.C_OFF
+    for i in range(n):
+        a = kc * sg[i]; rx, rz = xr0 + math.sin(a) / kc, Z_PARK - (1 - math.cos(a)) / kc
+        st = math.atan(P.PASSO * kc) if 0.02 < sg[i] < 1.69 else 0.0
+        grey['frames'][i] = [round(rx + P.C_OFF * math.cos(a), 4), round(rz - P.C_OFF * math.sin(a), 4), round(math.pi / 2 + a, 5), round(st, 3),
+                             0.0, 1 if i / FPS > tg - 1.5 else 0, round(float(sg[i]), 3), 0]
+    gb = freni(sg, n)
+    for i in range(n): grey['frames'][i][4] = round(gb[i], 3) if i / FPS > tg - 1.5 else 0.0
+    parked = [auto_ferma(f'p{k}', c, x, Z_PARK, math.pi / 2, n) for k, (c, x) in enumerate(
+        [(BIANCA, xg - 7.2), (VERDE, xg + 7.0), ('#d9a514', xg + 14.0), (BIANCA, -14.0), (VERDE, -21.0)])]
+    opp = traffico_opposto(n, D, [50, 85, 120, 150, 190, 230, 270])
+    cars = [red, blue, grey] + parked + opp
+    nessun_urto(cars, n); controlla_urbana(cars, n, in_marcia={'rossa', 'blu'})
+    # la blu ha gia' superato la grigia quando questa inizia a uscire; la rossa resta a 1 m o piu' dalla grigia
+    assert blue['frames'][int(tg * FPS)][0] - L3 / 2 > xg + L3 / 2 + 3, 'la blu non ha ancora superato la grigia'
+    dmin = min(math.dist(a, b) for i in range(int(tg * FPS), n, 3) for a in poligono(*red['frames'][i][:3]) for b in poligono(*grey['frames'][i][:3]))
+    assert dmin > 1.0, f'rossa troppo vicina alla grigia ({dmin:.2f} m)'
+    print(f'clacson: distanza minima rossa-grigia {dmin:.2f} m; grigia in x={xg:.1f}')
+    ov = [{'type': 'badge', 'car': 'rossa', 'label': 'TU', 'color': ROSSA, 't0': 0.8, 't1': T0[2]},
+          {'type': 'sticker', 'text': 'È VERDE DA 3 SECONDI', 'x': 540, 'y': 230, 'rot': -3, 't0': 0.3, 't1': T0[1], 'bg': '#1e8a46', 'fg': '#fff', 'size': 50},
+          {'type': 'sticker', 'text': 'SCRIVI SÌ O NO', 'x': 540, 'y': 455, 'rot': 2, 't0': T0[1], 't1': T0[2], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 56},
+          {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'sticker', 'text': 'NO', 'x': 540, 'y': 240, 'rot': -3, 't0': T0[2] + .1, 't1': T0[3], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 76},
+          {'type': 'sticker', 'text': 'IN CITTÀ: SOLO PERICOLO IMMEDIATO', 'x': 540, 'y': 370, 'rot': 2, 't0': T0[2] + 1.2, 't1': T0[4], 'bg': GIALLO, 'size': 40},
+          {'type': 'sticker', 'text': 'UN COLPO BREVE', 'x': 540, 'y': 240, 'rot': -2, 't0': th, 't1': T0[5], 'bg': '#1e8a46', 'fg': '#fff', 'size': 60},
+          {'type': 'badge', 'car': 'grigia', 'label': '!', 'color': '#f59e0b', 't0': tg + .2, 't1': T0[5]}]
+    rp = lambda t: red['frames'][min(n - 1, int(t * FPS))]
+    keys = [(0, lambda t: (rp(t)[0] - 7.5, 2.3, rp(t)[1] - .6), lambda t: (rp(t)[0] + 10, .9, rp(t)[1] + .2), 50),
+            (T0[2] - .3, lambda t: (rp(t)[0] - 7.5, 2.3, rp(t)[1] - .6), lambda t: (rp(t)[0] + 10, .9, rp(t)[1] + .2), 50),
+            (T0[2] + .8, lambda t: (rp(t)[0] - 10, 9, rp(t)[1] - 3.5), lambda t: (rp(t)[0] + 9, 0, rp(t)[1] + .8), 52),
+            (T0[4] - .2, lambda t: (rp(t)[0] - 10, 9, rp(t)[1] - 3.5), lambda t: (rp(t)[0] + 9, 0, rp(t)[1] + .8), 52),
+            (T0[4] + 1.0, lambda t: (rp(t)[0] - 7, 11, rp(t)[1] - 4.5), lambda t: (xg - 3, 0, 2.6), 52),
+            (D, lambda t: (rp(t)[0] - 7, 11.5, rp(t)[1] - 4.5), lambda t: (xg - 3, 0, 2.6), 52)]
+    sfx = [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))] + [(th, 'clacson')]
+    return {'road': {'type': 'rettilineo', 'half_r': HR_U, 'half_l': HL_U, 'parcheggi': STALLO, 'stalli': 1, 'semaforo': 2.6}, 'cars': cars,
+            'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': sfx}
+
+# ------------------------------------------------------------------ FORMATO: parcheggio a S, errore n.1 in 3D (21/12)
+def parcheggio_s_errore_3d(cp, tl, n):
+    """come parcheggio_s_3d, ma prima l'errore n.1 (T.errore_s: troppo indietro dritto prima di girare a sinistra, la ruota
+    posteriore destra arriva sul cordolo; traiettoria troncata da T.tronca, mai mostrata oltre). Fasi: 0 errore (hook),
+    1 fermo + motivo, 2 passo 1 (riavvolgiamo, affiancati), 3..5 passi 2-4, 6 centrati e fine."""
+    P.Y_MEZZERIA = 6.3
+    g, statici, xA, xB = TT.manovra_s()
+    ok, msg = TT.controlla(g, statici, 0.15, bordo_alto=P.Y_MEZZERIA - 0.15, bordo_basso=0.15)
+    if not ok: raise SystemExit('PARCHEGGIO S: ' + msg)
+    err, punto = TT.errore_s(g, statici)
+    HR = 6.3; T0 = [s['t0'] for s in tl]; T1 = [s['t1'] for s in tl]; D = n / FPS
+    fasi = {0: (err, 0.5, T1[0] - 0.4), 2: (g[1], T0[2] + .1, T1[2] - 0.5), 3: (g[2], T0[3] + .3, T1[3] - .4), 4: (g[3], T0[4] + .3, T1[4] - .4),
+            5: (g[4], T0[5] + .3, T1[5] - .4), 6: (g[5], T0[6] + .3, T1[6] - 1.2)}
+    def posa(t):
+        prec = None
+        for k in sorted(fasi):
+            segs, ta, tb = fasi[k]
+            if t < ta: return S.posa_segs(prec, 999, 1) if prec else S.posa_segs(segs, 0, 1)
+            if t <= tb: return S.posa_segs(segs, t - ta, tb - ta)
+            prec = segs
+        return S.posa_segs(prec, 999, 1)
+    fr, dist, prev = [], 0.0, None
+    for i in range(n):
+        t = i / FPS; x, y, th, st, retro = posa(t)
+        cx, cy = x + P.C_OFF * math.cos(th), y + P.C_OFF * math.sin(th)
+        if prev and math.dist(prev, (x, y)) < 1.0: dist += (-1 if retro else 1) * math.dist(prev, (x, y))
+        prev = (x, y)
+        errore = t < T0[2]
+        fr.append([cx, HR - cy, math.pi / 2 + th, st, 0, 1 if (t < T1[5] and not (T0[1] <= t < T0[2])) else 0, dist,
+                   1 if retro and (t < T0[1] or T0[3] <= t < T1[5]) else 0])
+    for i in range(n):
+        mv = i > 0 and 1e-4 < math.dist(fr[i][:2], fr[i - 1][:2]) < 1.0
+        fr[i][4] = 0.0 if mv else (0.55 if i > 3 else 0.0)
+        fr[i] = [round(v, 4) if isinstance(v, float) else v for v in fr[i]]
+    cars = [{'id': 'rossa', 'color': ROSSA, 'frames': fr}]
+    cols = [BLU, GRIGIA]
+    for k, (x, y, th, _) in enumerate(statici): cars.append(auto_ferma(f'p{k}', cols[k], x, HR - y, math.pi / 2 + th, n))
+    for k, x in enumerate((xA + 9.5, xB - 9.0)):
+        cars.append(auto_ferma(f'q{k}', [BIANCA, VERDE][k], x, HR - P.Y_PARK, math.pi / 2, n))
+    px, pz = punto[0], HR - punto[1]; r = .55
+    passi = ['1 · AFFIANCATI A 1 M', '2 · TUTTO A DESTRA', '3 · RUOTE DRITTE', '4 · TUTTO A SINISTRA', 'PARCHEGGIATO!']
+    ov = [{'type': 'sticker', 'text': 'ERRORE N°1', 'x': 330, 'y': 230, 'rot': -3, 't0': .3, 't1': T0[2], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 58},
+          {'type': 'sticker', 'text': 'MARCIAPIEDE!', 'x': 560, 'y': 340, 'rot': 3, 't0': T1[0] - .4, 't1': T0[2], 'bg': GIALLO, 'size': 56},
+          {'type': 'path', 'pts': [[px - r, pz - r], [px + r, pz + r]], 'color': '#ff3b3b', 't0': T1[0] - .4, 't1': T0[2], 'w': .22},
+          {'type': 'path', 'pts': [[px - r, pz + r], [px + r, pz - r]], 'color': '#ff3b3b', 't0': T1[0] - .4, 't1': T0[2], 'w': .22},
+          {'type': 'sticker', 'text': 'TROPPO INDIETRO', 'x': 540, 'y': 450, 'rot': -2, 't0': T0[1] + .2, 't1': T0[2], 'bg': GIALLO, 'size': 52}]
+    for k in range(5):
+        ov.append({'type': 'sticker', 'text': passi[k], 'x': 420, 'y': 230, 'rot': -2 if k % 2 else 2, 't0': T0[k + 2], 't1': T1[k + 2] if k < 4 else D,
+                   'bg': GIALLO if k < 4 else '#1e8a46', 'fg': INK if k < 4 else '#fff', 'size': 48})
+    ov.append({'type': 'volante', 'car': 'rossa', 'max': P.DELTA_MAX, 't0': T0[2], 't1': T1[5],
+               'labels': [[T0[2], T0[3], 'DRITTO'], [T0[3], T0[4], 'TUTTO A DESTRA'], [T0[4], T0[5], 'DRITTO'], [T0[5], T1[5], 'TUTTO A SINISTRA']]})
+    ov.append({'type': 'sticker', 'text': 'R', 'x': 900, 'y': 560, 'rot': 0, 't0': T0[3], 't1': T1[5], 'bg': CORALLO, 'fg': '#fff', 'size': 48})
+    xc = (xA + xB) / 2; zc = HR - P.Y_PARK
+    alto = lambda t: (xc - 12.0, 14.5, zc - 6.0); guarda = lambda t: (xc - .3, 0, zc - .8)
+    vicino = lambda t: (xc - 10.0, 12.0, zc - 5.2); punta = lambda t: (xc - .6, 0, zc - .4)
+    keys = [(0, vicino, punta, 50), (T0[2] - .1, vicino, punta, 50),
+            (T0[2] + .9, alto, guarda, 50), (T1[5], lambda t: (xc - 10.5, 15.5, zc - 5.0), lambda t: (xc - .2, 0, zc - .4), 50),
+            (D, lambda t: (xc - 7.5, 12.5, zc - 4.0), lambda t: (xc + .6, 0, zc), 50)]
+    return {'road': {'type': 'rettilineo', 'half_r': HR, 'half_l': 3.5}, 'cars': cars, 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': []}
+
+FORMATI = {'incrocio_ordine': incrocio_ordine, 'sorpasso_destra': sorpasso_destra, 'parcheggio_s_3d': parcheggio_s_3d,
+           'fermata_sosta': fermata_sosta, 'clacson_citta': clacson_citta, 'parcheggio_s_errore_3d': parcheggio_s_errore_3d}
 
 # ------------------------------------------------------------------ rendering
 def server():

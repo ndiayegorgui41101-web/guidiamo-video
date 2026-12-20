@@ -1,0 +1,54 @@
+{
+ "formato": "clacson_citta",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "È verde, ma quello davanti non riparte. Suoni il clacson?",
+   "chiave": [
+    "verde,",
+    "clacson?"
+   ],
+   "min": 4.2
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "No. In città il clacson è vietato, tranne quando c'è un pericolo effettivo e immediato.",
+   "chiave": [
+    "No.",
+    "vietato,",
+    "immediato."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "Chi è lento a ripartire non è un pericolo. Anche all'esame, suonare per mettergli fretta è la risposta sbagliata.",
+   "chiave": [
+    "pericolo.",
+    "sbagliata."
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "E quando si suona? Se un'auto esce dal parcheggio e non ti ha visto: un colpo breve, e intanto freni.",
+   "chiave": [
+    "parcheggio",
+    "breve,",
+    "freni."
+   ],
+   "min": 7.5
+  },
+  {
+   "voce": "Tu lo usi spesso? Scrivilo nei commenti.",
+   "chiave": [
+    "spesso?",
+    "commenti."
+   ],
+   "extra": 1.0
+  }
+ ]
+}

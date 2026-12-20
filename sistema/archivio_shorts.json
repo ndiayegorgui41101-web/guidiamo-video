@@ -297,6 +297,36 @@
     "https://www.youtube.com/watch?v=l4LcfZeS4qw",
     "https://www.youtube.com/watch?v=pB_iFY2jIdI"
    ]
+  },
+  {
+   "data": "2026-12-20",
+   "per": "2026-12-21 08:00",
+   "formato": "quiz",
+   "argomento": "Arresto, fermata o sosta: 3 auto ferme da abbinare (A sosta, B arresto, C fermata); trappola 'in fermata puoi allontanarti un attimo' = FALSO (CdS art. 157 c.1 + quiz ministeriali)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=shUaeWyYM38",
+    "https://www.youtube.com/watch?v=TBZVeIJRJz0",
+    "https://www.youtube.com/watch?v=00vgxisBS6Q"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "per": "2026-12-21 12:00",
+   "formato": "argomento",
+   "argomento": "Clacson in citta': vietato salvo pericolo effettivo e immediato (CdS art. 156 c.3); chi tarda a ripartire al verde non e' un pericolo (quiz: evitare di suonare con insistenza V); auto che esce dallo stallo senza vederti: un colpo breve",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=QoxBBjRENe4",
+    "https://www.youtube.com/watch?v=Ir7_qG0U3xE"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "per": "2026-12-21 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.1 (troppo indietro prima di girare a sinistra, ruota sul marciapiede; T.errore_s) poi i 4 passi, in 3D",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/UhFYpFZ_oc4"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -1968,12 +1998,12 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 883,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 528,
      "3g": null,
      "7g": null
     }
@@ -1998,17 +2028,17 @@
    "link_facebook": "https://facebook.com/reel/1201168039148372",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 7879,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1072,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 362,
      "3g": null,
      "7g": null
     }
@@ -2034,22 +2064,22 @@
    "hook": null,
    "durata": 42.2,
    "ispirato_da": null,
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/z24zz8XBLKc",
    "link_tiktok": null,
    "link_facebook": null,
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2378,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 636,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 450,
      "3g": null,
      "7g": null
     }
@@ -2201,7 +2231,8 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
-   "preparato_il": "2026-12-19"
+   "preparato_il": "2026-12-19",
+   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
   },
   {
    "data": "2026-12-20",
@@ -2239,7 +2270,8 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
-   "preparato_il": "2026-12-19"
+   "preparato_il": "2026-12-19",
+   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
   },
   {
    "data": "2026-12-20",
@@ -2277,7 +2309,122 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
-   "preparato_il": "2026-12-19"
+   "preparato_il": "2026-12-19",
+   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
+  },
+  {
+   "data": "2026-12-21",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Arresto, fermata o sosta: 3 auto ferme da abbinare (A sosta, B arresto, C fermata); trappola 'in fermata puoi allontanarti un attimo' = FALSO (CdS art. 157 c.1 + quiz ministeriali)",
+   "titolo": "Arresto, fermata o sosta: sai riconoscerle? 🚗🤔",
+   "hook": "Tre auto ferme. Una è in arresto, una in fermata, una in sosta. Sai dire quale?",
+   "durata": 39.0,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=shUaeWyYM38",
+    "https://www.youtube.com/watch?v=TBZVeIJRJz0",
+    "https://www.youtube.com/watch?v=00vgxisBS6Q"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
+   "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
+   "preparato_il": "2026-12-20"
+  },
+  {
+   "data": "2026-12-21",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Clacson in citta': vietato salvo pericolo effettivo e immediato (CdS art. 156 c.3); chi tarda a ripartire al verde non e' un pericolo (quiz: evitare di suonare con insistenza V); auto che esce dallo stallo senza vederti: un colpo breve",
+   "titolo": "È verde e quello davanti non parte: suoni il clacson? 🚦🤔",
+   "hook": "È verde, ma quello davanti non riparte. Suoni il clacson?",
+   "durata": 32.7,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=QoxBBjRENe4",
+    "https://www.youtube.com/watch?v=Ir7_qG0U3xE"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
+   "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
+   "preparato_il": "2026-12-20"
+  },
+  {
+   "data": "2026-12-21",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.1 (troppo indietro prima di girare a sinistra, ruota sul marciapiede; T.errore_s) poi i 4 passi, in 3D",
+   "titolo": "Parcheggio a S: perché la ruota sale sul marciapiede? (in 3D) 🚗❌",
+   "hook": "Parcheggio a S, e la ruota posteriore sale sul marciapiede. Perché?",
+   "durata": 39.3,
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/UhFYpFZ_oc4"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
+   "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
+   "preparato_il": "2026-12-20"
   }
  ],
  "esperimenti": [
@@ -2447,6 +2594,27 @@
    "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
    "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'manovra' nello stile 2D",
    "esito_il": "2026-12-27",
+   "esito": null
+  },
+  {
+   "video": "2026-12-21 08:00 quiz",
+   "variabile": "formato 'abbina 3' (A, B, C da abbinare a 3 parole) invece della domanda singola",
+   "ipotesi": "piu' commenti e views a 3 g sopra la mediana dei quiz (YT 1.400, FB 309)",
+   "esito_il": "2026-12-28",
+   "esito": null
+  },
+  {
+   "video": "2026-12-21 12:00 argomento",
+   "variabile": "hook su una situazione irritante di tutti i giorni + suono vero (clacson) nel momento chiave",
+   "ipotesi": "views a 3 g sopra la mediana degli argomenti (YT 1.600, FB 437)",
+   "esito_il": "2026-12-28",
+   "esito": null
+  },
+  {
+   "video": "2026-12-21 17:00 manovra",
+   "variabile": "STESSO argomento dello Short 2D del 10/12 (errore n.1: YT 2.002, FB 5.007, TT 19.992 a 7 g), cambia solo lo stile 3D",
+   "ipotesi": "confronto pulito 2D contro 3D a parita' di argomento: 3D sopra il 2D su almeno 2 reti su 3 a 7 g",
+   "esito_il": "2026-12-28",
    "esito": null
   }
  ],

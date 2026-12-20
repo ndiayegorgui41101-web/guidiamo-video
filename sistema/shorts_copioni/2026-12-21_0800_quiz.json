@@ -1,0 +1,63 @@
+{
+ "formato": "fermata_sosta",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Tre auto ferme. Una è in arresto, una in fermata, una in sosta. Sai dire quale?",
+   "chiave": [
+    "arresto,",
+    "fermata,",
+    "sosta.",
+    "quale?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "A è in sosta: il conducente è sceso e se n'è andato. Può restare lì a lungo.",
+   "chiave": [
+    "sosta:",
+    "andato."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "B è in arresto: si è fermata per il traffico. Aspetta che passino le auto di fronte, poi gira a sinistra.",
+   "chiave": [
+    "arresto:",
+    "traffico."
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "C è in fermata: il conducente resta a bordo e fa scendere un passeggero.",
+   "chiave": [
+    "fermata:",
+    "bordo"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "All'esame c'è la trappola: in fermata puoi allontanarti un attimo? Falso. Devi restare pronto a ripartire.",
+   "chiave": [
+    "trappola:",
+    "Falso.",
+    "ripartire."
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Quante ne hai indovinate? Scrivilo nei commenti.",
+   "chiave": [
+    "indovinate?",
+    "commenti."
+   ],
+   "extra": 1.0
+  }
+ ]
+}
