@@ -121,6 +121,15 @@
     "banca dati quiz ministeriali patente B (Ed0ardo/QuizPatenteB)",
     "https://aci.gov.it/codice-della-strada/art-154/"
    ]
+  },
+  {
+   "data": "2026-12-20",
+   "argomento": "Pioggia e aquaplaning: limiti 110/90, frenata, luci, cartelli (quiz 23 domande, stile 3D con pioggia)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=TdwuftIUwYY",
+    "https://www.youtube.com/watch?v=9XNG8GagOZE"
+   ],
+   "fonte": "ricerca_concorrenti 20/12 (idea lunghi)"
   }
  ],
  "video_pubblicati": [
@@ -150,7 +159,11 @@
     "data": "2026-12-19 15:25",
     "views": 54
    },
-   "durata_media_s": 41
+   "durata_media_s": 41,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 55
+   }
   },
   {
    "data": "2026-11-30",
@@ -178,7 +191,11 @@
     "data": "2026-12-19 15:25",
     "views": 137
    },
-   "durata_media_s": 245
+   "durata_media_s": 245,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 148
+   }
   },
   {
    "data": "2026-11-30",
@@ -208,7 +225,11 @@
     "data": "2026-12-19 15:25",
     "views": 109
    },
-   "durata_media_s": 259
+   "durata_media_s": 259,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 112
+   }
   },
   {
    "data": "2026-12-03",
@@ -238,7 +259,11 @@
     "data": "2026-12-19 15:25",
     "views": 62
    },
-   "durata_media_s": 197
+   "durata_media_s": 197,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 66
+   }
   },
   {
    "data": "2026-12-03",
@@ -265,7 +290,11 @@
     "data": "2026-12-19 15:25",
     "views": 230
    },
-   "durata_media_s": 86
+   "durata_media_s": 86,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 242
+   }
   },
   {
    "data": "2026-12-06",
@@ -313,7 +342,11 @@
    "views_1g": 12,
    "views_3g": 13,
    "durata_media_s": 22,
-   "views_7g": 84
+   "views_7g": 84,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 170
+   }
   },
   {
    "data": "2026-12-07",
@@ -363,7 +396,11 @@
    "views_3g": 54,
    "like": 1,
    "durata_media_s": 45,
-   "views_7g": 121
+   "views_7g": 121,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 153
+   }
   },
   {
    "data": "2026-12-09",
@@ -413,6 +450,10 @@
    "views_ultima_lettura": {
     "data": "2026-12-19 15:25",
     "views": 178
+   },
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 195
    }
   },
   {
@@ -466,7 +507,11 @@
     "data": "2026-12-19 15:25",
     "views": 153
    },
-   "views_7g": 146
+   "views_7g": 146,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 162
+   }
   },
   {
    "data": "2026-12-11",
@@ -519,7 +564,11 @@
     "data": "2026-12-19 15:25",
     "views": 112
    },
-   "views_7g": 104
+   "views_7g": 104,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 118
+   }
   },
   {
    "data": "2026-12-13",
@@ -538,7 +587,7 @@
    "link": "https://www.youtube.com/watch?v=k7P50UNBlXM",
    "views_1g": 14,
    "views_3g": 45,
-   "views_7g": null,
+   "views_7g": 96,
    "views_30g": null,
    "like": null,
    "commenti": null,
@@ -564,7 +613,11 @@
     "data": "2026-12-19 15:25",
     "views": 88
    },
-   "views_note": "3g letto a ~3,35 g (16/12 15:30): 45"
+   "views_note": "3g letto a ~3,35 g (16/12 15:30): 45",
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 96
+   }
   },
   {
    "data": "2026-12-15",
@@ -613,7 +666,11 @@
     "data": "2026-12-19 15:25",
     "views": 231
    },
-   "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo; 3g letto a ~2,35 g (17/12 15:30): 135"
+   "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo; 3g letto a ~2,35 g (17/12 15:30): 135",
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 239
+   }
   },
   {
    "data": "2026-12-19",
@@ -653,14 +710,18 @@
     "https://www.youtube.com/results?search_query=segnali+di+precedenza+patente+spiegati (Autoscuola Jolanda 573.000, Mario Racconta 271.000, Guidare Oggi 246.000)"
    ],
    "link": "https://www.youtube.com/watch?v=BLP6DAl4X78",
-   "views_1g": null,
+   "views_1g": 2,
    "views_3g": null,
    "views_7g": null,
    "views_30g": null,
    "like": null,
    "commenti": null,
    "uuid_metricool": "1671107660694965645",
-   "uscito": true
+   "uscito": true,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 2
+   }
   },
   {
    "data": "2026-12-20",
@@ -709,11 +770,97 @@
    "like": null,
    "commenti": null,
    "uuid_metricool": "3546554047485266221",
-   "uscito": true
+   "uscito": true,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 2
+   }
+  },
+  {
+   "data": "2026-12-19",
+   "ora": "17:31",
+   "formato": "Spiegato + quiz (stile 3D a tutto schermo)",
+   "sottoformato": "parole trabocchetto: sempre, mai, solo (15 domande ministeriali + conteggi sulla banca dati)",
+   "durata": "6:43",
+   "titolo": "SEMPRE, MAI, SOLO: le parole del quiz che ti fanno sbagliare",
+   "leva_titolo": "titolo scelto da Khadim; miniatura con 'SEMPRE, MAI, SOLO'",
+   "miniatura": "SEMPRE, MAI, SOLO su ritagli sopra l'incrocio 3D",
+   "esperimento": "primo lungo nello stile 3D a tutto schermo con sottotitoli a ritagli",
+   "file": "video/2026-12-19_lungo_sempre_mai_solo.mp4 (ramo claude/project-thread-l4f9ge)",
+   "miniature": [
+    "video/2026-12-19_lungo_sempre_mai_solo.jpg"
+   ],
+   "descrizione": "SEMPRE, MAI, SOLO: sono le parole del quiz patente che ti fanno sbagliare di più. Abbiamo contato le 7.139 domande della banca dati dei quiz ministeriali patente B: in tutto la metà è vera, ma con \"sempre\" è vera solo una su tre, con \"solo\" una su quattro e con \"mai\" 11 domande su 12 sono false. Il trucco però non funziona ogni volta: in questo video vedi 15 domande ufficiali, anche quelle dove \"sempre\" e \"solo\" rendono la frase vera, e alla fine una prova da 4 domande. Scrivi nei commenti quante ne hai prese.\n\nCapitoli\n00:00 La domanda della rotatoria\n01:05 SEMPRE\n02:36 MAI\n03:19 SOLO\n04:42 In ogni caso ed esclusivamente\n05:00 Prova finale: 4 domande\n06:10 Il metodo\n\nFonti: banca dati dei quiz ministeriali patente B (7.139 domande, conteggio fatto da noi su tutte le domande che contengono le parole); regole sul Codice della Strada (precedenza in rotatoria, sorpasso a destra, sosta, inversione di marcia).\n\n#quizpatente #patenteb #esamepatente #quizpatente2026 #trucchiquiz #scuolaguida #guidiamo",
+   "stato": "pubblicato su YouTube il 19/12 alle 17:31 (richiesta di Khadim: 'pubblicalo adesso')",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=k04iF-GivvY",
+    "https://www.youtube.com/watch?v=mmirR0S7dVE"
+   ],
+   "link": "https://www.youtube.com/watch?v=bKtuSiKdvOI",
+   "views_1g": 4,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": "-7720194369441348688",
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 4
+   }
+  },
+  {
+   "data": "2026-12-20",
+   "ora": "10:00",
+   "formato": "Segnali spiegati",
+   "sottoformato": "tutti i 29 segnali di obbligo, stile 3D a tutto schermo + ritagli (primo lungo in questo stile)",
+   "durata": "7:48",
+   "titolo": "Tutti i cartelli di obbligo spiegati in 8 minuti",
+   "titoli_scartati": [
+    "Segnali di obbligo: tutti e 29 spiegati in 8 minuti",
+    "Quiz patente 2026: i 29 cartelli di obbligo e le domande trabocchetto"
+   ],
+   "leva_titolo": "titolo esatto chiesto da Khadim (formato 'tutti i X spiegati in N minuti')",
+   "miniatura": "A: incrocio 3D + 3 cartelli + TUTTI E 29 / IN 8 MINUTI",
+   "esperimento": "stile: animazione 3D a tutto schermo con sottotitoli a ritagli contro le schede 2D",
+   "file": "video/2026-12-20_1000_lungo.mp4",
+   "miniature": [
+    "video/2026-12-20_1000_lungo_A.jpg",
+    "video/2026-12-20_1000_lungo_B.jpg",
+    "video/2026-12-20_1000_lungo_C.jpg"
+   ],
+   "descrizione": "Tutti i 29 cartelli di obbligo del quiz patente B spiegati uno per uno, in animazione 3D: direzione obbligatoria, preavvisi, direzioni consentite, passaggio obbligatorio, rotatoria, limite minimo di velocità, catene per neve, percorsi pedonali e ciclabili, animali da sella e i segnali di ALT (dogana, polizia, stazione). Per ogni cartello c'è la domanda del quiz dove si sbaglia di più, con la risposta.\n\nCapitoli\n00:00 29 cartelli di obbligo\n00:13 Direzione obbligatoria\n01:02 Preavviso di direzione obbligatoria\n01:31 Direzioni consentite\n02:17 Passaggio obbligatorio e passaggi consentiti\n03:08 Rotatoria\n03:26 Svolta obbligatoria per autocarri\n03:46 Limite minimo di velocità\n04:17 Catene per neve obbligatorie\n04:33 Percorso pedonale e pista ciclabile\n06:23 Percorso per animali da sella\n06:52 Alt dogana, polizia e stazione\n07:31 Ripasso finale\n\nFonti: banca dati ufficiale dei quiz ministeriali patente B, argomento Segnali di obbligo (29 segnali, figure ufficiali).\n\n#segnalidiobbligo #quizpatente #patenteb #esamepatente #segnalistradali #scuolaguida #guidiamo",
+   "tags": [
+    "segnali di obbligo",
+    "cartelli di obbligo",
+    "segnali stradali",
+    "quiz patente 2026",
+    "patente b",
+    "esame patente",
+    "passaggio obbligatorio",
+    "limite minimo di velocità",
+    "scuola guida",
+    "codice della strada"
+   ],
+   "stato": "programmato in Metricool per il 20/12 10:00 (scelta di Khadim, 19/12)",
+   "sorgenti": "sistema/lungo_obbligo/",
+   "link": "https://www.youtube.com/watch?v=Us8KFDGNO0k",
+   "views_1g": null,
+   "views_3g": null,
+   "views_7g": null,
+   "views_30g": null,
+   "like": null,
+   "commenti": null,
+   "uuid_metricool": "6330940076193565258",
+   "uscito": true,
+   "views_ultimo": {
+    "data": "2026-12-20",
+    "views": 4
+   }
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-19",
+  "aggiornato": "2026-12-20",
   "formati": {},
   "note": [
    "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -735,11 +882,12 @@
    "16/12 15:30: Uscita parcheggio stretto 155 a 7 g (2,8x la mediana di tutti i lunghi); Inversione di marcia 78 a ~1,35 g, il miglior inizio di sempre (prima: Uscita 58 a 2,4 g); Sorpasso 139 a ~6,3 g; Auto in panne 45 a 3 g; Neve 74 a ~5 g. Commenti/like non leggibili (yt-dlp: www.google.com bloccato dal proxy). Crediti Lumenon validi ancora 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
    "17/12 15:30: Tutti i parcheggi 201, Uscita stretto 163, Sorpasso 146 a 7 g, Rotatoria 139, Distanza 137, Inversione 135 a ~2,35 g (il miglior inizio: 78 a 1,35 g), Segnali precedenza 130, Limiti 97, Neve 88 (~6 g), Auto in panne 63 (~4,3 g), Fermata e sosta 51, Parcheggio a S 47. Esperimento hook a dilemma (Sorpasso): vince, 146 a 7 g = 5,2x la mediana dei quiz precedenti. Pesi ricalcolati (solo formati con 2+ video a 7 g, mediana generale 84): {'Manovre / parcheggio': 1.15, 'Quiz / simulazione esame': 0.89}. Rotatorie esce dai pesi (1 solo video a 7 g). Like/commenti ancora bloccati (www.google.com 403). Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
    "18/12 15:30: Tutti i parcheggi 219, Inversione 204 (~3,3 g, il miglior lungo a 3 g), Uscita stretto 173, Sorpasso 149, Distanza 143, Rotatoria 143, Segnali precedenza 135, Neve 104 a 7 g, Limiti 101, Auto in panne 74 (~5,3 g), Fermata e sosta 58, Parcheggio a S 51. Esperimento durata quiz (Neve, ~9:30): vince sulle views (104 a 7 g, 1,4x la mediana dei quiz precedenti 74,5), durata media non leggibile. Pesi ricalcolati (mediana generale 90.5): {'Manovre / parcheggio': 1.07, 'Quiz / simulazione esame': 1.15}. Per la prima volta i quiz (mediana 104) superano le manovre (97) a 7 g: gli ultimi 3 quiz con domanda/dilemma o tema concreto vanno tutti sopra 100. Crediti Lumenon validi 4.382: nessun lungo nuovo, la scheda d'esame n.1 resta pronta.",
-   "19/12 15:25: Tutti i parcheggi 230, Inversione 231 (~4,3 g, ora il lungo piu' visto), Uscita stretto 178, Rotatoria 157, Sorpasso 153, Distanza 146, Segnali precedenza (quiz) 137, Neve 112, Limiti 109, Auto in panne 88 (~6,3 g), Fermata e sosta 62, Parcheggio a S 54. Nessun video nuovo a 7 g oggi: pesi invariati. Il lungo del 19/12 (segnali di precedenza spiegati) NON e' uscito: Metricool ha dato errore YouTube 'Quota exceeded Video Uploads per day' alle 07:00 (anche lo Short delle 08:00; quello delle 12:00 invece e' uscito). La quota giornaliera di YouTube si azzera a mezzanotte del Pacifico = 09:00 in Italia: i post prima delle 09:00 sono a rischio."
+   "19/12 15:25: Tutti i parcheggi 230, Inversione 231 (~4,3 g, ora il lungo piu' visto), Uscita stretto 178, Rotatoria 157, Sorpasso 153, Distanza 146, Segnali precedenza (quiz) 137, Neve 112, Limiti 109, Auto in panne 88 (~6,3 g), Fermata e sosta 62, Parcheggio a S 54. Nessun video nuovo a 7 g oggi: pesi invariati. Il lungo del 19/12 (segnali di precedenza spiegati) NON e' uscito: Metricool ha dato errore YouTube 'Quota exceeded Video Uploads per day' alle 07:00 (anche lo Short delle 08:00; quello delle 12:00 invece e' uscito). La quota giornaliera di YouTube si azzera a mezzanotte del Pacifico = 09:00 in Italia: i post prima delle 09:00 sono a rischio.",
+   "20/12: Auto in panne 96 a 7 g. Mediana 7 g di tutti i lunghi 96; quiz 100 (peso 1,04), manovre 97 (1,01): formati alla pari. Inversione 239 a 5 g (il lungo piu' visto dopo Tutti i parcheggi 242). I 4 lunghi del 19-20/12 (3D e schede) partono piano: 2-4 views a ~1 g, come tutti i lunghi (crescono nei giorni successivi)."
   ],
   "pesi_formati": {
-   "Manovre / parcheggio": 1.07,
-   "Quiz / simulazione esame": 1.15
+   "Quiz / simulazione esame": 1.04,
+   "Manovre / parcheggio": 1.01
   },
   "durata_media_s": {
    "nota": "Metricool YTVV08, letto il 10/12",
@@ -859,8 +1007,8 @@
    "base": "parola chiave + argomento ('Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande')",
    "prova": "situazione in seconda persona: 'Auto in panne fuori città: cosa fai? Quiz patente 2026'",
    "ipotesi": "una situazione che fa paura e chiede allo spettatore cosa farebbe porta piu' click di un titolo-argomento: views 7 g sopra la mediana dei quiz",
-   "esito": null,
-   "views_7g": null,
+   "esito": "PARI/PERDE di poco: 96 views a 7 g = 0,92x la mediana 7 g dei quiz precedenti (104). Il titolo 'situazione in seconda persona' non batte il titolo-argomento con numero (Neve 104, Distanza 121, Sorpasso 146). Deciso il 20/12.",
+   "views_7g": 96,
    "esito_il": "2026-12-20",
    "nota": "diverso dall'esperimento del 7/12 (curiosita' su un numero)"
   },
@@ -895,6 +1043,17 @@
    "ipotesi": "il formato 'tutti i segnali di X' e' l'evergreen piu' visto dei concorrenti (precedenza 573.000): views 7 g sopra la mediana dei quiz (104)",
    "esito": null,
    "esito_il": "2026-12-26"
+  },
+  {
+   "video": "2026-12-21 07:00",
+   "formato": "Quiz / simulazione esame",
+   "variabile": "stile della miniatura",
+   "base": "miniatura su sfondo blu con cartelli e testo (quiz) o fotogramma 3D con parole a ritagli (19-20/12)",
+   "prova": "cartello di limite 130 grande sul fotogramma 3D con la pioggia + punto di domanda + 'CON LA PIOGGIA' (la domanda dell'hook in forma di cartello)",
+   "ipotesi": "un cartello reale riconoscibile con un ? (la domanda del titolo vista) porta piu' click: views 7 g sopra la mediana dei quiz (100)",
+   "esito": null,
+   "views_7g": null,
+   "esito_il": "2026-12-28"
   }
  ],
  "richieste_khadim": [
@@ -1044,7 +1203,26 @@
    "motivo": "crediti Lumenon 4.382 (servono ~10.000 per ~10 min), scheda del 15/12 senza risposta: solo Passo 0 + push. AGGIORNAMENTO 18/12 17:20: Khadim ha ricaricato (254.277 crediti validi): la scheda d'esame n.1 e' stata fatta con la voce per il 19/12 07:00."
   }
  ],
- "preparati": [],
+ "preparati": [
+  {
+   "data": "2026-12-21",
+   "ora": "07:00",
+   "formato": "Quiz / simulazione esame",
+   "sottoformato": "quiz a tema pioggia, stile 3D a tutto schermo con pioggia + ritagli (23 domande ministeriali)",
+   "durata": "7:49",
+   "titolo": "Piove: in autostrada vai ancora a 130? Quiz patente 2026",
+   "titoli_scartati": [
+    "Quiz patente 2026: pioggia e aquaplaning in 23 domande",
+    "Pioggia e aquaplaning: le 23 domande del quiz che fanno bocciare"
+   ],
+   "leva_titolo": "dilemma con numero vero in seconda persona (Sorpasso/Distanza)",
+   "miniatura": "A: cartello 130 + ? + CON LA PIOGGIA su fotogramma 3D",
+   "esperimento": "stile della miniatura",
+   "file": "video/2026-12-21_0700_lungo.mp4",
+   "sorgenti": "sistema/lungo_pioggia/",
+   "stato": "pronto, in attesa del si di Khadim"
+  }
+ ],
  "idee_prossime": [
   {
    "idea": "Tutti i cartelli di obbligo spiegati in N minuti",
