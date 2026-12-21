@@ -492,9 +492,18 @@ if (CFG.road.type === "incrocio") {
     const lot=mesh(scene,new T.PlaneGeometry(b-a+10,14),new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone(),3,3), roughness:.95 }),(a+b)/2,.005,-hl-3.2-7); lot.rotation.x=-PI/2; lot.material.map.needsUpdate=true;
     for(let i=-2;i<=2;i++) box(scene,paintMat,(a+b)/2+i*2.6,.012,-hl-3.2-9,.12,.01,4.6);
   } else walk(-L/2,L/2,-hl-3.2,-hl);
+  // semaforo pedonale con strisce (21/12): R.semaforo = x della linea di arresto della nostra corsia
+  if (R.semaforo !== undefined) { const xs=R.semaforo;
+    box(scene,paintMat,xs,.013,hr/2,.4,.01,hr); box(scene,paintMat,xs+6.0,.013,-hl/2,.4,.01,hl);
+    for (let z=-hl+.4; z<hr-.3; z+=1.0) box(scene,paintMat,xs+2.9,.013,z+.25,4.0,.01,.5);
+    const poleMat=surface(0x2b2f36,.5,.4), housing=surface(0x16181c,.6,.2);
+    for (const [px,pz,ry] of [[xs+.2,hr+.55,0],[xs+5.8,-hl-.55,PI]]) { const g=group(scene,px,0,pz); g.rotation.y=ry;
+      box(g,poleMat,0,1.6,0,.12,3.2,.12); box(g,housing,-.12,3.0,0,.14,.95,.36);
+      [[3.3,0x3a1010],[3.0,0x3a3010],[2.7,0x22ff66]].forEach(([y,c],i)=>{ const m=mesh(g,new T.SphereGeometry(.1,16,12),i===2?lit(c):surface(c,.5),-.2,y,0); }); }
+  }
   // mezzeria tratteggiata e strisce laterali
   for (let x=-L/2; x<L/2; x+=7.5) box(scene,paintMat,x,.012,0,4.5,.01,.15).receiveShadow=true;
-  if (R.parcheggi) for (let x=-L/2; x<L/2; x+=6) box(scene,paintMat,x,.012,hr-R.parcheggi,4,.01,.12);
+  if (R.parcheggi) { if (R.stalli) box(scene,paintMat,0,.012,hr-R.parcheggi,L,.01,.12); else for (let x=-L/2; x<L/2; x+=6) box(scene,paintMat,x,.012,hr-R.parcheggi,4,.01,.12); }
   for (let x=-60; x<=60; x+=11) { tree(x+3*treeRng(), hr+6+3*treeRng()); if(!R.passo || x<R.passo[0]-8 || x>R.passo[1]+8) tree(x+3*treeRng(), -hl-6-3*treeRng()); }
   [[-30,hr+15,9,7],[-12,hr+16,8,8],[8,hr+15,10,7],[28,hr+16,8,7],[-34,-hl-16,9,8],[30,-hl-15,9,7],[46,-hl-16,8,8]].forEach(([x,z,w,d],i)=>house(x,z,w,d,i));
   if (R.passo) { const sh=group(scene,(R.passo[0]+R.passo[1])/2,0,-hl-3.2-17); box(sh,surface(0xe8e4dc,.8),0,2.2,0,16,4.4,6).castShadow=true; box(sh,surface(0x1f5fd6,.6),0,4.6,3.05,16,.6,.1); }
@@ -522,7 +531,7 @@ function placeAll(t){
     k.lamps.forEach((l,i)=>{ l.material.opacity=.12*[.77,.416,1.079][i%3]; });
     const on = (Math.floor(t*3)%2===0) ? 1 : 0;
     // la sinistra dell'auto e' +x locale
-    bl.forEach(b=>{ b.m.material.opacity = (blink!==0 && Math.sign(blink)===-b.s) ? 1.3*on : 0; });
+    bl.forEach(b=>{ b.m.material.opacity = (blink!==0 && (Math.abs(blink)===2 || Math.sign(blink)===-b.s)) ? 1.3*on : 0; });
     rv.forEach(r=>{ r.material.opacity = rev>.5 ? .9 : 0; });
   }
 }

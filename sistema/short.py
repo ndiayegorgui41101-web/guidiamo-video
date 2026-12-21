@@ -98,6 +98,13 @@ def titolo_alto(d, b, u):
         testo_box(d, b['sotto'], (60, 418 + dy, W - 60, 520 + dy), 54, 34, 800, (255, 255, 255, a), max_righe=2)
 
 # ------------------------------------------------------------------ audio
+def clacson(d=0.38):
+    """colpo breve di clacson: due toni (circa 415 e 523 Hz) saturati, attacco 10 ms, coda 40 ms"""
+    t = np.arange(int(SR * d)) / SR
+    s = np.tanh(2.2 * (np.sin(2 * np.pi * 415 * t) + 0.8 * np.sin(2 * np.pi * 523 * t)))
+    env = np.minimum(1, np.minimum(t / 0.01, (d - t) / 0.04))
+    return (0.32 * s * env).astype(np.float32)
+
 def mix_audio(tl, voci, extra_sfx, fine, out_wav):
     a = np.zeros(int(SR * (fine + 0.5)), np.float32)
     def metti(t0, s, vol=1.0):
@@ -107,7 +114,7 @@ def mix_audio(tl, voci, extra_sfx, fine, out_wav):
         if wav: metti(seg['t0'], P.leggi_wav(wav))
         if i: metti(seg['t0'] - 0.2, P.whoosh(), 0.35)
     for t0, kind in extra_sfx:
-        metti(t0, {'tick': P.tono(1500, 0.06, 0.35, 40), 'ding': P.ding(), 'click': P.click(), 'buzz': P.tono(180, 0.35, 0.3, 6)}[kind], 0.7)
+        metti(t0, {'tick': P.tono(1500, 0.06, 0.35, 40), 'ding': P.ding(), 'click': P.click(), 'buzz': P.tono(180, 0.35, 0.3, 6), 'clacson': clacson()}[kind], 0.7)
     a = np.clip(a, -1, 1)
     with wave.open(out_wav, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())

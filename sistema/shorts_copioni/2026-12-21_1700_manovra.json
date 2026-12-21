@@ -1,0 +1,69 @@
+{
+ "formato": "parcheggio_s_errore_3d",
+ "ding": [
+  6
+ ],
+ "battute": [
+  {
+   "voce": "Parcheggio a S, e la ruota posteriore sale sul marciapiede. Perché?",
+   "chiave": [
+    "S,",
+    "marciapiede.",
+    "Perché?"
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "Sei andato troppo indietro prima di girare a sinistra. Riavvolgiamo.",
+   "chiave": [
+    "troppo",
+    "indietro",
+    "Riavvolgiamo."
+   ],
+   "min": 4.2
+  },
+  {
+   "voce": "Uno. Affiancati all'auto davanti, a circa un metro, e metti la freccia a destra.",
+   "chiave": [
+    "Uno.",
+    "metro,",
+    "freccia"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Due. Retromarcia, guarda negli specchietti, poi volante tutto a destra fino a circa quarantacinque gradi.",
+   "chiave": [
+    "Due.",
+    "tutto",
+    "destra"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Tre. Ruote dritte, finché il tuo angolo anteriore destro supera l'auto davanti.",
+   "chiave": [
+    "Tre.",
+    "dritte,"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Quattro. Ora tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.",
+   "chiave": [
+    "Quattro.",
+    "sinistra:",
+    "parallela"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Raddrizza e centrati nello spazio. Salva il video per il prossimo parcheggio.",
+   "chiave": [
+    "Raddrizza",
+    "Salva"
+   ],
+   "extra": 1.0
+  }
+ ]
+}
