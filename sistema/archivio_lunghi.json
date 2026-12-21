@@ -887,6 +887,47 @@
       },
       "views_oggi": 32,
       "views_aggiornate": "2026-12-21"
+    },
+    {
+      "data": "2026-12-22",
+      "ora": "07:00",
+      "formato": "Quiz / simulazione esame",
+      "durata": "7:49",
+      "titolo": "Piove: in autostrada vai ancora a 130? Quiz patente 2026",
+      "titoli_scartati": [
+        "Quiz patente 2026: pioggia e aquaplaning in 23 domande",
+        "Pioggia e aquaplaning: le 23 domande del quiz che fanno bocciare"
+      ],
+      "leva_titolo": "dilemma con numero vero in seconda persona",
+      "miniatura": "A (cartello 130 + ?)",
+      "esperimento": "stile della miniatura",
+      "uuid_metricool": "3305999047964904940",
+      "link": null,
+      "views_1g": null,
+      "views_3g": null,
+      "views_7g": null,
+      "views_30g": null,
+      "like": null,
+      "commenti": null
+    },
+    {
+      "data": "2026-12-23",
+      "ora": "07:00",
+      "formato": "Spiegato + quiz (stile 3D a tutto schermo)",
+      "durata": "8:31",
+      "titolo": "Se capisci questi 6 trucchi, non sbaglierai più i quiz della patente",
+      "titoli_scartati": [],
+      "leva_titolo": "richiesta di Khadim (titolo esatto)",
+      "miniatura": "A (SE CAPISCI QUESTI 6 TRUCCHI)",
+      "esperimento": "",
+      "uuid_metricool": "3442708956748791880",
+      "link": null,
+      "views_1g": null,
+      "views_3g": null,
+      "views_7g": null,
+      "views_30g": null,
+      "like": null,
+      "commenti": null
     }
   ],
   "cosa_funziona": {
@@ -1255,7 +1296,7 @@
       "esperimento": "stile della miniatura",
       "file": "video/2026-12-21_0700_lungo.mp4",
       "sorgenti": "sistema/lungo_pioggia/",
-      "stato": "pronto, in attesa del si di Khadim"
+      "stato": "programmato 22/12 07:00 (si di Khadim 21/12)"
     }
   ],
   "idee_prossime": [
