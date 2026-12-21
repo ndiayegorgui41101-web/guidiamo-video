@@ -2008,7 +2008,16 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-21 16:55 (~2,2 g)",
+     "views": {
+      "facebook": 4336,
+      "tiktok": 587
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-6109959859392527565",
    "vidiq_upload_id": "ab8cb7a2-eed1-4199-bd2e-38a235b93441",
    "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12); PROGRAMMATO il 18/12 17:22 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda | 19/12: YouTube ERROR quota Video Uploads per day (Metricool), uscito solo su FB e TikTok",
@@ -2048,6 +2057,15 @@
      "quando": "2026-12-19 16:55",
      "fonte": "feed RSS YouTube (~5 h)",
      "youtube": 1565
+    },
+    {
+     "quando": "2026-12-21 16:55 (~2,2 g)",
+     "views": {
+      "youtube": 9564,
+      "facebook": 1310,
+      "tiktok": 465
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1421506962109123844",
@@ -2084,7 +2102,17 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-21 16:55 (~2,2 g)",
+     "views": {
+      "youtube": 3195,
+      "facebook": 1129,
+      "tiktok": 1475
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "6227001091426633294",
    "vidiq_upload_id": "01edf33e-a479-4392-9981-e1de3206e201",
    "nota": "non uscito il 13/12 (nessun si' di Khadim alle 07:15); riproposto per il 16/12 dal giro del 15/12 (crediti Lumenon 4.382, nessuno Short nuovo; i 3 del 15/12 restano legati alla scheda del giro del 14/12); non uscito nemmeno il 16/12; riproposto per il 19/12 dal giro del 18/12 (crediti Lumenon ancora 4.382, URL vidIQ rinfrescati fino al 25/12); PROGRAMMATO il 18/12 17:22 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
@@ -2232,7 +2260,7 @@
    "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
   },
   {
    "data": "2026-12-20",
@@ -2271,7 +2299,7 @@
    "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
   },
   {
    "data": "2026-12-20",
@@ -2310,7 +2338,7 @@
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO: nessun si di Khadim al controllo del 20/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
   },
   {
    "data": "2026-12-21",
@@ -2349,7 +2377,8 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
-   "preparato_il": "2026-12-20"
+   "preparato_il": "2026-12-20",
+   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
   },
   {
    "data": "2026-12-21",
@@ -2387,7 +2416,8 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
-   "preparato_il": "2026-12-20"
+   "preparato_il": "2026-12-20",
+   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
   },
   {
    "data": "2026-12-21",
@@ -2424,7 +2454,8 @@
    "uuid_metricool": null,
    "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
-   "preparato_il": "2026-12-20"
+   "preparato_il": "2026-12-20",
+   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
   }
  ],
  "esperimenti": [
