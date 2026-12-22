@@ -1999,12 +1999,12 @@
     },
     "facebook": {
      "1g": 883,
-     "3g": null,
+     "3g": 8050,
      "7g": null
     },
     "tiktok": {
      "1g": 528,
-     "3g": null,
+     "3g": 602,
      "7g": null
     }
    },
@@ -2014,6 +2014,14 @@
      "views": {
       "facebook": 4336,
       "tiktok": 587
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-22 16:50 (~3,2 g)",
+     "views": {
+      "facebook": 8050,
+      "tiktok": 602
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2038,17 +2046,17 @@
    "views": {
     "youtube": {
      "1g": 7879,
-     "3g": null,
+     "3g": 10245,
      "7g": null
     },
     "facebook": {
      "1g": 1072,
-     "3g": null,
+     "3g": 1372,
      "7g": null
     },
     "tiktok": {
      "1g": 362,
-     "3g": null,
+     "3g": 511,
      "7g": null
     }
    },
@@ -2064,6 +2072,15 @@
       "youtube": 9564,
       "facebook": 1310,
       "tiktok": 465
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-22 16:50 (~3,2 g)",
+     "views": {
+      "youtube": 10245,
+      "facebook": 1372,
+      "tiktok": 511
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2088,17 +2105,17 @@
    "views": {
     "youtube": {
      "1g": 2378,
-     "3g": null,
+     "3g": 3430,
      "7g": null
     },
     "facebook": {
      "1g": 636,
-     "3g": null,
+     "3g": 1167,
      "7g": null
     },
     "tiktok": {
      "1g": 450,
-     "3g": null,
+     "3g": 1779,
      "7g": null
     }
    },
@@ -2109,6 +2126,15 @@
       "youtube": 3195,
       "facebook": 1129,
       "tiktok": 1475
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-22 16:50 (~3,2 g)",
+     "views": {
+      "youtube": 3430,
+      "facebook": 1167,
+      "tiktok": 1779
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2260,7 +2286,18 @@
    "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 23/12 stesso orario (scheda per il si')",
+   "descrizione": "Tre auto a un incrocio senza cartelli: passa per prima quella che non ha nessuno alla sua destra. È la regola generale, la precedenza a destra. Tu avevi indovinato l'ordine? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
+   "tag": [
+    "quiz patente",
+    "patente B",
+    "precedenza a destra",
+    "incrocio",
+    "chi passa per primo",
+    "quiz patente 2026",
+    "scuola guida",
+    "codice della strada"
+   ]
   },
   {
    "data": "2026-12-20",
@@ -2299,7 +2336,18 @@
    "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 23/12 stesso orario (scheda per il si')",
+   "descrizione": "Se chi ti precede ha segnalato la svolta a sinistra e si è già spostato verso il centro, il sorpasso si fa a destra, con lo spazio per passare. All'esame è falso dire che è sempre vietato. Tu lo sapevi? #patente #sorpasso #quizpatente #codicedellastrada #scuolaguida #shorts",
+   "tag": [
+    "sorpasso a destra",
+    "sorpasso",
+    "patente B",
+    "quiz patente",
+    "codice della strada",
+    "quiz patente 2026",
+    "scuola guida",
+    "guida"
+   ]
   },
   {
    "data": "2026-12-20",
@@ -2338,7 +2386,18 @@
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 20/12; RIPROPOSTO dal giro del 21/12 per il 22/12 stesso orario (scheda per il si')"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 23/12 stesso orario (scheda per il si')",
+   "descrizione": "Parcheggio a S: 1️⃣ affiancati a circa 1 m, freccia a destra 2️⃣ retromarcia, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a S",
+    "parcheggio",
+    "patente B",
+    "manovre",
+    "esame di guida",
+    "scuola guida",
+    "parcheggio in parallelo",
+    "guida"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -2378,7 +2437,18 @@
    "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "descrizione": "Arresto: ti fermi per il traffico. Fermata: pochissimo tempo, resti pronto a ripartire. Sosta: puoi allontanarti dall'auto. Quante ne hai indovinate? #patente #quizpatente #fermata #sosta #scuolaguida #shorts",
+   "tag": [
+    "quiz patente",
+    "patente B",
+    "arresto fermata sosta",
+    "fermata",
+    "sosta",
+    "quiz patente 2026",
+    "scuola guida",
+    "codice della strada"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -2417,7 +2487,18 @@
    "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "descrizione": "In città il clacson è vietato, tranne quando c'è un pericolo effettivo e immediato. Chi è lento a ripartire al verde non è un pericolo. Tu lo usi spesso? #patente #clacson #codicedellastrada #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "clacson",
+    "quiz patente",
+    "patente B",
+    "semaforo",
+    "codice della strada",
+    "quiz patente 2026",
+    "scuola guida",
+    "guida"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -2455,7 +2536,18 @@
    "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO: nessun si' di Khadim al controllo del 21/12 07:15 (pronto in vidIQ, riusabile)"
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "descrizione": "Troppo indietro prima di girare a sinistra e la ruota sale sul marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a S",
+    "parcheggio",
+    "errori parcheggio",
+    "patente B",
+    "manovre",
+    "esame di guida",
+    "scuola guida",
+    "parcheggio in parallelo"
+   ]
   }
  ],
  "esperimenti": [
@@ -2506,76 +2598,76 @@
    "variabile": "hook con situazione quotidiana ('devi far scendere un amico: puoi fermarti?') invece di 'cosa significa?'",
    "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400) e piu' commenti",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "VINCE: YT 2.318 a 7 g contro mediana 1.400; FB 34.091 (record), tempo medio FB 15 s"
   },
   {
    "video": "2026-12-10 12:00 strisce",
    "variabile": "durata corta (~30 s, il minimo permesso) in formato dilemma SI/NO",
    "ipotesi": "tempo medio e views sopra la mediana argomenti (YouTube 1.600)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "VINCE sulle views (YT 2.538 contro 1.600), ma tempo medio FB solo 7 s: 30 s non aiutano la durata vista"
   },
   {
    "video": "2026-12-10 17:00 manovra",
    "variabile": "l'errore mostrato nei primi 2 secondi (formula 'errore preciso') prima della manovra giusta",
    "ipotesi": "batte la mediana manovre YouTube (1.500) e tempo medio FB >= 10 s",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "VINCE: YT 1.981 contro 1.500, tempo medio FB 11 s, TT 19.334"
   },
   {
    "video": "2026-12-11 08:00 quiz",
    "variabile": "hook di curiosita' ('sembra vuoto, sembra che non dica niente')",
    "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400)",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "VINCE: YT 2.621 a 7 g contro 1.400 (uscito alle 14:00)"
   },
   {
    "video": "2026-12-11 12:00 sorpasso strisce",
    "variabile": "pericolo nascosto rivelato dopo la risposta (pedone che esce da davanti all'auto ferma)",
    "ipotesi": "piu' commenti e views del dilemma strisce del 10/12",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "PERDE: YT 1.835 contro 2.538 del dilemma strisce del 10/12 (commenti non confrontati); resta sopra la mediana argomenti"
   },
   {
    "video": "2026-12-11 17:00 spina",
    "variabile": "manovra mai fatta negli Shorts (spina di pesce) con entrata + uscita",
    "ipotesi": "tempo medio FB >= 10 s e views sopra la mediana manovre",
    "esito_il": "7 giorni dopo l'uscita",
-   "esito": null
+   "esito": "VINCE di poco: YT 1.679 contro 1.500, tempo medio FB 10 s; FB 2.282 e' pero' il piu' basso del giorno"
   },
   {
    "video": "2026-12-12 08:00 quiz",
    "variabile": "argomento di stagione nel quiz (cartello che si vede solo d'inverno, a dicembre)",
    "ipotesi": "views 7g sopra la mediana quiz YouTube (1.400) e sopra i quiz cartello su Facebook",
    "esito_il": "2026-12-19",
-   "esito": null
+   "esito": "NON VALUTABILE: Short mai uscito"
   },
   {
    "video": "2026-12-12 12:00 sorpasso moto",
    "variabile": "risposta SI (sorprendente) invece del NO dei dilemmi del 10 e 11/12",
    "ipotesi": "piu' commenti e views dei due dilemmi con risposta NO",
    "esito_il": "2026-12-19",
-   "esito": null
+   "esito": "NON VALUTABILE: Short mai uscito"
   },
   {
    "video": "2026-12-12 17:00 parcheggio S",
    "variabile": "serie numerata ('errore n°2') nel titolo e nell'hook",
    "ipotesi": "views 7g almeno pari all'errore n°1 del 10/12 (YT 1.440 a 1 g) e tempo medio FB >= 10 s",
    "esito_il": "2026-12-19",
-   "esito": null
+   "esito": "VINCE: YT 7.485 a 7 g contro 1.981 dell'errore n.1, tempo medio FB 15 s, FB 5.663, TT 12.218"
   },
   {
    "video": "2026-12-16 08:00 quiz",
    "variabile": "replica dell'hook a situazione quotidiana ('strada stretta, arriva un'auto di fronte') del quiz record del 10/12, con 2 cartelli che si confondono",
    "ipotesi": "Facebook a 3 g sopra 5.000 e tempo medio >= 10 s (2° caso della regola)",
    "esito_il": "2026-12-23",
-   "esito": null
+   "esito": "VINCE (uscito il 19/12): FB 8.050 a 3 g (soglia 5.000), tempo medio 15 s; su YouTube mai uscito"
   },
   {
    "video": "2026-12-16 12:00 uscita autostrada",
    "variabile": "errore del guidatore in seconda persona ('hai superato la tua uscita') + domanda 'ti e' mai successo?' nel finale",
    "ipotesi": "piu' commenti dei dilemmi del 10-12/12 e views YT 7g sopra la mediana argomenti",
-   "esito_il": "2026-12-23",
+   "esito_il": "2026-12-26 (uscito il 19/12; a 3 g YT 10.245, record)",
    "esito": null
   },
   {
@@ -2583,28 +2675,28 @@
    "variabile": "formula 'errore preciso' (che ha fatto il record TikTok col parcheggio a S) su una manovra diversa dal parcheggio a S",
    "ipotesi": "TikTok e Facebook a 3 g almeno la meta' del S errore n°1 (TT 13.175, FB 4.652)",
    "esito_il": "2026-12-23",
-   "esito": null
+   "esito": "PERDE (uscito il 19/12): a 3 g TT 1.779 e FB 1.167, meno di meta' del S errore n.1; YT 3.430 pero' sopra la mediana manovre"
   },
   {
    "video": "2026-12-15 08:00 quiz",
    "variabile": "terza replica della formula '2 cartelli che si confondono' con hook a situazione quotidiana (arrivi a un incrocio)",
    "ipotesi": "Facebook a 3 g sopra 5.000: con il 10/12 e il 13/12 farebbe 3 casi (regola confermata)",
    "esito_il": "2026-12-22",
-   "esito": null
+   "esito": "NON VALUTABILE: Short mai uscito"
   },
   {
    "video": "2026-12-15 12:00 semaforo giallo",
    "variabile": "tema SEMAFORI (mai fatto da noi; masterroadsigns 21x) nel formato dilemma SI/NO",
    "ipotesi": "views YT 7 g sopra la mediana argomenti (1.600) e piu' commenti dei dilemmi pedoni",
    "esito_il": "2026-12-22",
-   "esito": null
+   "esito": "NON VALUTABILE: Short mai uscito"
   },
   {
    "video": "2026-12-15 17:00 parcheggio S",
    "variabile": "serie numerata 'errore n°3' (terzo episodio di fila della formula errore preciso sul parcheggio a S)",
    "ipotesi": "TikTok a 1 g almeno 1.232 (pari al n°2) e FB a 3 g sopra 4.000",
    "esito_il": "2026-12-22",
-   "esito": null
+   "esito": "NON VALUTABILE: Short mai uscito"
   },
   {
    "video": "2026-12-20 08:00 quiz",
@@ -2650,7 +2742,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-22",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -2671,8 +2763,56 @@
    "12/12 17:00: Facebook quiz divieto di sosta 10/12 a 24.313 views (record assoluto, 13 s medi): hook a situazione quotidiana + 2 cartelli che si confondono. TikTok parcheggio a S errore 10/12 a 13.175 (primo TikTok sopra 1.000). Dilemmi pedoni su FB ~4.900-5.000 (10/12 e 11/12). 11/12 a 1 g: FB sorpasso strisce 4.965, quiz transito 1.511, spina 441; YT 1.232-1.679.",
    "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa.",
    "14/12 16:55 (feed RSS + Metricool): parcheggio a S errore n°2 (12/12) a 2 g = YT 5.440 (RECORD YouTube, 3,6x mediana manovre), FB 4.339, TT 3.193: la serie 'errore n°N' del parcheggio a S e' la formula piu' forte su tutte e 3 le reti. 3 g degli 11/12: FB quiz divieto di transito 5.529, sorpasso strisce 5.261, spina 2.257; TT quiz transito 1.496. FB quiz divieto di sosta 10/12 a 31.553, TT S errore n°1 a 16.922. Nessuno Short uscito dal 13/12: 8 pronti in attesa del si' di Khadim.",
-   "16/12 16:55 (feed RSS + Metricool): 7 g dei 9/12: YT quiz senso unico 1.545, pioggia 3.794, correzione pettine 2.267; FB 4.960 / 6.972 / 7.191; TT 171 / 186 / 339. Tutti e 6 gli esperimenti dell'8-9/12 valutabili battono la mediana YouTube del loro formato. A 6 g: FB quiz divieto di sosta 10/12 33.522 (record), TT S errore n°1 18.257, S errore n°2 a 4 g YT 7.003 / FB 5.366 / TT 6.024. Nessuno Short uscito dal 12/12 (4 giorni di fila)."
-  ]
+   "16/12 16:55 (feed RSS + Metricool): 7 g dei 9/12: YT quiz senso unico 1.545, pioggia 3.794, correzione pettine 2.267; FB 4.960 / 6.972 / 7.191; TT 171 / 186 / 339. Tutti e 6 gli esperimenti dell'8-9/12 valutabili battono la mediana YouTube del loro formato. A 6 g: FB quiz divieto di sosta 10/12 33.522 (record), TT S errore n°1 18.257, S errore n°2 a 4 g YT 7.003 / FB 5.366 / TT 6.024. Nessuno Short uscito dal 12/12 (4 giorni di fila).",
+   "22/12 16:50: quiz senso unico alternato (19/12) FB 8.050 a 3 g (883 a 1 g, 4.336 a 2 g), tempo medio 15 s: secondo caso della formula 'situazione di tutti i giorni + 2 cartelli che si confondono' (il primo, divieto di sosta 10/12, e' a 35.229). Uscita persa in autostrada YT 10.245 a 3 g (record a 3 g). L'errore preciso funziona sul parcheggio a S (TT 21.450 e 15.855), non sul pettine (TT 1.779)."
+  ],
+  "mediane_7g_dal_vivo": {
+   "calcolate_il": "2026-12-22",
+   "per_rete": {
+    "youtube": {
+     "quiz": {
+      "mediana": 1522.5,
+      "n": 6
+     },
+     "manovra": {
+      "mediana": 1600,
+      "n": 11
+     },
+     "argomento": {
+      "mediana": 2300,
+      "n": 5
+     }
+    },
+    "facebook": {
+     "quiz": {
+      "mediana": 346,
+      "n": 7
+     },
+     "manovra": {
+      "mediana": 1146.5,
+      "n": 12
+     },
+     "argomento": {
+      "mediana": 2879.0,
+      "n": 6
+     }
+    },
+    "tiktok": {
+     "quiz": {
+      "mediana": 756.5,
+      "n": 4
+     },
+     "manovra": {
+      "mediana": 1463,
+      "n": 5
+     },
+     "argomento": {
+      "mediana": 403.5,
+      "n": 4
+     }
+    }
+   }
+  }
  },
  "fonti_ispirazione": {
   "aggiornato": "2026-12-08",
