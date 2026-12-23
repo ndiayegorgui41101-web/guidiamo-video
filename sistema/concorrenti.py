@@ -133,6 +133,8 @@ def scopri(seg):
 
 def analizza(c):
     """Ultimi 30 per scheda, mediana degli ultimi 20, candidati outlier."""
+    if c['piattaforma'] == 'instagram':   # yt-dlp non legge i profili: si guardano con vidIQ
+        return {'canale': c, 'schede': {}, 'video': []}
     tabs = [('tiktok', c['link'])] if c['piattaforma'] == 'tiktok' else \
         [('lunghi', c['link'] + '/videos'), ('shorts', c['link'] + '/shorts')]
     ris = {'canale': c, 'schede': {}, 'video': []}
