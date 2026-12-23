@@ -1522,6 +1522,15 @@
      "youtube": 2318,
      "facebook": 34091,
      "tiktok": 605
+    },
+    {
+     "quando": "2026-12-23 16:50 (~13.4 g)",
+     "views": {
+      "youtube": null,
+      "facebook": 35362,
+      "tiktok": 625
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "912162940771451129",
@@ -1668,6 +1677,15 @@
      "youtube": 1981,
      "facebook": 4968,
      "tiktok": 19334
+    },
+    {
+     "quando": "2026-12-23 16:50 (~13.0 g)",
+     "views": {
+      "youtube": null,
+      "facebook": 5048,
+      "tiktok": 23820
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "7023766363320174099",
@@ -1846,6 +1864,15 @@
      "youtube": 1679,
      "facebook": 2282,
      "tiktok": 1463
+    },
+    {
+     "quando": "2026-12-23 16:50 (~12.0 g)",
+     "views": {
+      "youtube": 1708,
+      "facebook": 2303,
+      "tiktok": 3973
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-177543609811319241",
@@ -1973,6 +2000,15 @@
      "youtube": 7485,
      "facebook": 5663,
      "tiktok": 12218
+    },
+    {
+     "quando": "2026-12-23 16:50 (~11.0 g)",
+     "views": {
+      "youtube": 7796,
+      "facebook": 5822,
+      "tiktok": 16062
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6483526462357090801",
@@ -2022,6 +2058,15 @@
      "views": {
       "facebook": 8050,
       "tiktok": 602
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-23 16:50 (~4.4 g)",
+     "views": {
+      "youtube": null,
+      "facebook": 9486,
+      "tiktok": 619
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2083,6 +2128,15 @@
       "tiktok": 511
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-23 16:50 (~4.2 g)",
+     "views": {
+      "youtube": 10680,
+      "facebook": 1408,
+      "tiktok": 552
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1421506962109123844",
@@ -2135,6 +2189,15 @@
       "youtube": 3430,
       "facebook": 1167,
       "tiktok": 1779
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-23 16:50 (~4.0 g)",
+     "views": {
+      "youtube": 3588,
+      "facebook": 1183,
+      "tiktok": 2047
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2286,7 +2349,7 @@
    "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 23/12 alle 07:15: nessun si' di Khadim (scheda aperta nel giro del 22/12); pronto in vidIQ",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 24/12 stesso orario (scheda per il si')",
    "descrizione": "Tre auto a un incrocio senza cartelli: passa per prima quella che non ha nessuno alla sua destra. È la regola generale, la precedenza a destra. Tu avevi indovinato l'ordine? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -2336,7 +2399,7 @@
    "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 23/12 alle 07:15: nessun si' di Khadim (scheda aperta nel giro del 22/12); pronto in vidIQ",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 24/12 stesso orario (scheda per il si')",
    "descrizione": "Se chi ti precede ha segnalato la svolta a sinistra e si è già spostato verso il centro, il sorpasso si fa a destra, con lo spazio per passare. All'esame è falso dire che è sempre vietato. Tu lo sapevi? #patente #sorpasso #quizpatente #codicedellastrada #scuolaguida #shorts",
    "tag": [
     "sorpasso a destra",
@@ -2386,7 +2449,7 @@
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "NON USCITO il 23/12 alle 07:15: nessun si' di Khadim (scheda aperta nel giro del 22/12); pronto in vidIQ",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 24/12 stesso orario (scheda per il si')",
    "descrizione": "Parcheggio a S: 1️⃣ affiancati a circa 1 m, freccia a destra 2️⃣ retromarcia, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -2437,7 +2500,7 @@
    "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 25/12 stesso orario (scheda per il si')",
    "descrizione": "Arresto: ti fermi per il traffico. Fermata: pochissimo tempo, resti pronto a ripartire. Sosta: puoi allontanarti dall'auto. Quante ne hai indovinate? #patente #quizpatente #fermata #sosta #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -2487,7 +2550,7 @@
    "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 25/12 stesso orario (scheda per il si')",
    "descrizione": "In città il clacson è vietato, tranne quando c'è un pericolo effettivo e immediato. Chi è lento a ripartire al verde non è un pericolo. Tu lo usi spesso? #patente #clacson #codicedellastrada #quizpatente #scuolaguida #shorts",
    "tag": [
     "clacson",
@@ -2536,7 +2599,7 @@
    "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "NON USCITO; RIPROPOSTO dal giro del 22/12 per il 24/12 stesso orario (scheda per il si')",
+   "stato": "NON USCITO; RIPROPOSTO dal giro del 23/12 per il 25/12 stesso orario (scheda per il si')",
    "descrizione": "Troppo indietro prima di girare a sinistra e la ruota sale sul marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -2742,7 +2805,7 @@
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-22",
+  "aggiornato": "2026-12-23",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -2764,7 +2827,8 @@
    "13/12 16:50: a 3 g il quiz divieto di sosta 10/12 e' a 29.135 su Facebook (record) e il parcheggio a S errore n°1 a 15.875 su TikTok (record). S errore n°2 (12/12) a 1 g: YT 2.326, TT 1.232 (3,5x il n°1 a 1 g), FB 638. Nessuno Short del 13/12 e' uscito (manca il si' di Khadim alle 07:15) e nemmeno quelli delle 08:00 e 12:00 del 12/12: 5 Shorts pronti in attesa.",
    "14/12 16:55 (feed RSS + Metricool): parcheggio a S errore n°2 (12/12) a 2 g = YT 5.440 (RECORD YouTube, 3,6x mediana manovre), FB 4.339, TT 3.193: la serie 'errore n°N' del parcheggio a S e' la formula piu' forte su tutte e 3 le reti. 3 g degli 11/12: FB quiz divieto di transito 5.529, sorpasso strisce 5.261, spina 2.257; TT quiz transito 1.496. FB quiz divieto di sosta 10/12 a 31.553, TT S errore n°1 a 16.922. Nessuno Short uscito dal 13/12: 8 pronti in attesa del si' di Khadim.",
    "16/12 16:55 (feed RSS + Metricool): 7 g dei 9/12: YT quiz senso unico 1.545, pioggia 3.794, correzione pettine 2.267; FB 4.960 / 6.972 / 7.191; TT 171 / 186 / 339. Tutti e 6 gli esperimenti dell'8-9/12 valutabili battono la mediana YouTube del loro formato. A 6 g: FB quiz divieto di sosta 10/12 33.522 (record), TT S errore n°1 18.257, S errore n°2 a 4 g YT 7.003 / FB 5.366 / TT 6.024. Nessuno Short uscito dal 12/12 (4 giorni di fila).",
-   "22/12 16:50: quiz senso unico alternato (19/12) FB 8.050 a 3 g (883 a 1 g, 4.336 a 2 g), tempo medio 15 s: secondo caso della formula 'situazione di tutti i giorni + 2 cartelli che si confondono' (il primo, divieto di sosta 10/12, e' a 35.229). Uscita persa in autostrada YT 10.245 a 3 g (record a 3 g). L'errore preciso funziona sul parcheggio a S (TT 21.450 e 15.855), non sul pettine (TT 1.779)."
+   "22/12 16:50: quiz senso unico alternato (19/12) FB 8.050 a 3 g (883 a 1 g, 4.336 a 2 g), tempo medio 15 s: secondo caso della formula 'situazione di tutti i giorni + 2 cartelli che si confondono' (il primo, divieto di sosta 10/12, e' a 35.229). Uscita persa in autostrada YT 10.245 a 3 g (record a 3 g). L'errore preciso funziona sul parcheggio a S (TT 21.450 e 15.855), non sul pettine (TT 1.779).",
+   "23/12 16:50: TikTok, la serie 'errore n.N' del parcheggio a S cresce ancora dopo 11-13 giorni (n.1 23.820, n.2 16.062) e la spina di pesce passa da 1.463 a 7 g a 3.973 a 12 g: su TikTok le manovre vanno giudicate anche a 14 g. Facebook: quiz senso unico alternato 9.486 a 4,4 g. YouTube: uscita persa in autostrada 10.680 (rallenta: +435 in un giorno). Nessuno Short uscito dal 19/12."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",
