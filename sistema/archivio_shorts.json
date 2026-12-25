@@ -2654,9 +2654,9 @@
     "https://www.youtube.com/watch?v=l4LcfZeS4qw",
     "https://www.youtube.com/watch?v=pB_iFY2jIdI"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/eefeouzjUU4",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723272873149844758",
+   "link_facebook": "https://facebook.com/reel/4705021673152950",
    "views": {
     "youtube": {
      "1g": null,
@@ -2679,7 +2679,7 @@
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO",
    "descrizione": "Parcheggio a S: 1️⃣ affiancati a circa 1 m, freccia a destra 2️⃣ retromarcia, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -2854,7 +2854,7 @@
    "argomento": "Incrocio, due auto di fronte con lo stesso DARE PRECEDENZA: gialla (senza segnale), blu (dritto), tu (giri a sinistra). Figura ministeriale 633 ruotata",
    "titolo": "Avete lo stesso triangolo: chi passa prima, tu o lui? 🔻🤔",
    "hook": "Tu hai il triangolo. L'auto di fronte ha lo stesso triangolo. Chi passa per prima?",
-   "durata": null,
+   "durata": 38.5,
    "ispirato_da": [
     "https://www.tiktok.com/@viapatente/video/7720950345794325799 (viapatente, 538.500 views = 9,3x la mediana)"
    ],
@@ -2879,11 +2879,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-9145251568033445967",
+   "vidiq_upload_id": "850296b9-f8bb-481f-816c-5d24d713fdbf",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
    "preparato_il": "2026-12-25",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (Facebook + TikTok 08:00, YouTube 09:15 per la quota)",
    "descrizione": "Prima passa chi non ha il triangolo. Poi, tra due auto con lo stesso segnale, chi va dritto: chi gira a sinistra aspetta chi arriva di fronte. È una figura vera dell'esame. Tu avevi indovinato? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -2895,7 +2895,8 @@
     "scuola guida",
     "codice della strada"
    ],
-   "file": "0800_quiz"
+   "file": "0800_quiz",
+   "uuid_metricool_youtube": "-1305956795252718639"
   },
   {
    "data": "2026-12-27",
@@ -2904,7 +2905,7 @@
    "argomento": "Autostrada a tre corsie: vietato restare al centro con la destra libera; sorpasso del camion e rientro (CdS art. 143 c.5)",
    "titolo": "Autostrada, destra libera: puoi restare al centro? 🛣️🤔",
    "hook": "Autostrada a tre corsie, la destra è libera, ma tu resti in quella centrale. Si può?",
-   "durata": null,
+   "durata": 38.1,
    "ispirato_da": [
     "https://www.youtube.com/watch?v=bYAKzLtoPgQ (Gabrick Official, 128.269 views)",
     "https://www.youtube.com/watch?v=ZuRvmYi-wBU (Luca Piombino Coaching, 141.637 views)",
@@ -2931,11 +2932,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "3476744612145613098",
+   "vidiq_upload_id": "1f91ebf8-b633-4b83-9337-9d042894c72c",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
    "preparato_il": "2026-12-25",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (YouTube + Facebook + TikTok)",
    "descrizione": "In autostrada si viaggia, di norma, nella corsia più libera a destra. Centro e sinistra servono per sorpassare: freccia, superi e rientri. All'esame lo chiedono. Tu quanti ne vedi sempre al centro? #patente #autostrada #codicedellastrada #quizpatente #scuolaguida #shorts",
    "tag": [
     "autostrada",
@@ -2956,7 +2957,7 @@
    "argomento": "Pettine: entrare di muso o in retromarcia? Confronto delle due uscite, poi i 3 passi dell'entrata in retromarcia",
    "titolo": "Parcheggio a pettine: di muso o in retromarcia? 🚗🤔",
    "hook": "Parcheggio a pettine: meglio entrare di muso o in retromarcia?",
-   "durata": null,
+   "durata": 45.8,
    "ispirato_da": [
     "https://www.youtube.com/watch?v=e2_YNNtdke8 (Zed Driving School, 22.134.728 views)",
     "https://www.youtube.com/watch?v=QamPzj0Xzek"
@@ -2982,11 +2983,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-2821567958539153579",
+   "vidiq_upload_id": "d49f09d9-624a-4cc0-b663-30860758b33b",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
    "preparato_il": "2026-12-25",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (YouTube + Facebook + TikTok)",
    "descrizione": "Entri di muso? Esci in retromarcia, vedi meno e dai la precedenza a tutti. In retromarcia: 1️⃣ supera il posto, freccia a destra 2️⃣ indietro piano, tutto a destra 3️⃣ ruote dritte fino in fondo. Tu come entri, A o B? Salva il video! #patente #parcheggio #manovre #scuolaguida #guida #shorts",
    "tag": [
     "parcheggio a pettine",
