@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-25",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -102,9 +102,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 37000.0,
-    "shorts": 1915
+    "shorts": 1921
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -118,9 +118,10 @@
    "stile": "quiz a schede con voce, istruttore",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 17500.0
+    "lunghi": 18000.0,
+    "shorts": 247
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -136,7 +137,7 @@
    "mediana_views": {
     "lunghi": 94500.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -150,10 +151,10 @@
    "stile": "avvocato, notizie CdS/multe (molti temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 21500.0,
-    "shorts": 56504
+    "lunghi": 25000.0,
+    "shorts": 38274.5
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -168,9 +169,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 1500.0,
-    "shorts": 23488.0
+    "shorts": 23616.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -185,9 +186,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 711.0,
-    "shorts": 9506.5
+    "shorts": 9536.5
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -203,7 +204,7 @@
    "mediana_views": {
     "lunghi": 30000.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -219,7 +220,7 @@
    "mediana_views": {
     "lunghi": 72000
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -234,9 +235,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 83000.0,
-    "shorts": 16172.0
+    "shorts": 16198.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -252,7 +253,7 @@
    "mediana_views": {
     "lunghi": 47500.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -267,9 +268,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 68500.0,
-    "shorts": 3279
+    "shorts": 3281
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -284,9 +285,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 22500.0,
-    "shorts": 4508
+    "shorts": 4523
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -301,9 +302,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 15500.0,
-    "shorts": 13131
+    "shorts": 13134
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -318,9 +319,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 12500.0,
-    "shorts": 1430
+    "shorts": 1097.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -335,9 +336,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 37000.0,
-    "shorts": 1559795.0
+    "shorts": 1562011.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": ""
   },
   {
@@ -351,9 +352,9 @@
    "stile": "notizie CdS/multe con titoli MAIUSCOLI allarmistici (anche temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 29500.0
+    "lunghi": 24500.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "trovato 8/12: notizie CdS/multe, \"nuovo Codice e Telepass\" 86.000 = 6,9x"
   },
   {
@@ -368,9 +369,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 28500.0,
-    "shorts": 12408.0
+    "shorts": 13090.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "trovato 8/12: mediana 30.000 sui lunghi, \"12 regole sul parcheggio che infrangi senza saperlo\""
   },
   {
@@ -385,9 +386,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 26500.0,
-    "shorts": 7791
+    "shorts": 8179.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "trovato 8/12: Short \"This would fail your driving test instantly\" 161.000 = 8,7x"
   },
   {
@@ -402,9 +403,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 56500.0,
-    "shorts": 86823.0
+    "shorts": 81466.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "trovato 8/12: Shorts POV con mediana 69.500"
   },
   {
@@ -418,7 +419,7 @@
    "mediana_views": {
     "lunghi": 11500.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-12"
   },
@@ -431,9 +432,9 @@
    "stile": "slide con i cartelli uno per uno, voce fuori campo, 15-33 min; quiz Vero/Falso",
    "nota": "Trovato 13/12: mediana 5.200, 8 outlier nel mese (fino a 22,5x: 'segnaletica UK spiegata 2026' 117.000, 'semafori spiegati' 111.000, 'Vero o Falso: riesci a fare 30/30?' 6,2x). Guide complete ai segnali per paese.",
    "mediana_views": {
-    "lunghi": 10250.0
+    "lunghi": 11300.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -447,9 +448,9 @@
    "nota": "Trovato 13/12: mediana lunghi 7.800, Shorts 2.206. Shorts sopra media: 'smetti di esitare agli incroci' 3,3x, 'corsia sbagliata? non forzare la svolta' 2,6x. Lunghi: '6 cose che ti rendono invisibile agli esaminatori'.",
    "mediana_views": {
     "lunghi": 7950.0,
-    "shorts": 1854.0
+    "shorts": 1856.5
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -462,9 +463,9 @@
    "stile": "teoria spiegata a voce, metodo di studio, simulazioni da 50 domande",
    "nota": "Trovato 13/12: mediana 19.000 (la piu' alta tra i canali di teoria). Titoli sul METODO di studio ('smetti di fare simulazioni in continuazione', 'perche' quasi tutti sbagliano questa domanda').",
    "mediana_views": {
-    "lunghi": 19000.0
+    "lunghi": 19500.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -477,10 +478,10 @@
    "stile": "reale (lezioni e simulazioni d'esame UK)",
    "nota": "Trovato 14/12 (query driving test tips, roundabout rules; un video a 1,55 mln). Simulazione d'esame con 6 errori gravi 2,9x; 'Rotatorie facili: come scegliere sempre la corsia giusta'.",
    "mediana_views": {
-    "lunghi": 10400.0,
-    "shorts": 1861.0
+    "lunghi": 10450.0,
+    "shorts": 1911
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-14"
   },
@@ -494,9 +495,9 @@
    "nota": "Trovato 15/12. Serie 'errori da bocciatura IMMEDIATA' (simulazione d'esame). Mediana lunghi 12.500, shorts 3.049.",
    "mediana_views": {
     "lunghi": 13000.0,
-    "shorts": 1935
+    "shorts": 1478
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-15"
   },
@@ -510,9 +511,9 @@
    "nota": "Trovato 16/12. Serie 'REAL Driving Test Fails' (vol 4: 35.000), 'Useful Mirror Tips' 243.000 (~23x), Shorts a domanda 'X = bocciato all'esame?'. Mediana lunghi ~10.500.",
    "mediana_views": {
     "lunghi": 10500.0,
-    "shorts": 3494
+    "shorts": 3513
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "iscritti": null,
    "trovato": "2026-12-16"
   },
@@ -525,9 +526,9 @@
    "stile": "reale, domande d'esame lette in auto",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 7950.0
+    "lunghi": 8000.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "Aggiunto 18/12: 'Patente B domande d'esame Prima fase' 70.000 con 4 soli video (prima fase = formula evergreen)."
   },
   {
@@ -541,7 +542,7 @@
    "mediana_views": {
     "lunghi": 10600.0
    },
-   "mediana_aggiornata": "2026-12-23",
+   "mediana_aggiornata": "2026-12-25",
    "nota": "Aggiunto 21/12: mediana 10.600 con lezioni per capitolo del libro (categorie di patenti 28.000, spie 13.000, sanzioni 9.100, primo soccorso 8.800, assicurazione 7.800). Conferma la formula 'un capitolo in un video'."
   },
   {
@@ -3890,6 +3891,193 @@
    "commenti": null,
    "data": null,
    "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni)"
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "ChrisFix",
+   "titolo": "How to Stop Car Windows from Steaming Up",
+   "link": "https://www.youtube.com/watch?v=8Vj9avZxuwI",
+   "views": 18318510,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 299,
+   "formato": "lunghi",
+   "formula": "Fastidio di tutti i giorni + soluzione, 5 minuti.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Mark Rober",
+   "titolo": "Defog your windows TWICE as fast using SCIENCE- 4 easy steps",
+   "link": "https://www.youtube.com/watch?v=qCmgWiEEZwA",
+   "views": 13754482,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 316,
+   "formato": "lunghi",
+   "formula": "Promessa misurabile (il doppio piu' veloce) + numero di passi.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Auto Senza Segreti",
+   "titolo": "Foggy Windows. How to NEVER let your car windows fog up again (titolo tradotto)",
+   "link": "https://www.youtube.com/watch?v=lJ4qIGRS7Ns",
+   "views": 199000,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 545,
+   "formato": "lunghi",
+   "formula": "Canale italiano con mediana di circa 2.500 sugli ultimi 30 video: questo fa circa 80 volte tanto (uscito a marzo 2026).",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Stan Cravens",
+   "titolo": "Avviare in sicurezza un veicolo con la batteria scarica (titolo tradotto)",
+   "link": "https://www.youtube.com/watch?v=sTkwMUEqQHk",
+   "views": 3232548,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 403,
+   "formato": "lunghi",
+   "formula": "Ordine dei cavi passo per passo.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Emanuele Sabatino",
+   "titolo": "NON TI PARTE LA MACCHINA? ECCO COME FARE",
+   "link": "https://www.youtube.com/watch?v=LzPMLu8zR7I",
+   "views": 2681366,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 626,
+   "formato": "lunghi",
+   "formula": "Problema in domanda, in maiuscolo + soluzione.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Motor1 Italia",
+   "titolo": "Come ricaricare la batteria dell'auto",
+   "link": "https://www.youtube.com/watch?v=DitVPklzsz0",
+   "views": 937572,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 170,
+   "formato": "lunghi",
+   "formula": "Una sola cosa, meno di 3 minuti.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Sabin Civil Engineering",
+   "titolo": "Airbags | How do they work?",
+   "link": "https://www.youtube.com/watch?v=qCIes_xJdGo",
+   "views": 26550856,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 433,
+   "formato": "lunghi",
+   "formula": "Animazione 3D dell'interno di un oggetto di tutti i giorni, 7 minuti.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Sabin Civil Engineering",
+   "titolo": "Seatbelt | How does it work?",
+   "link": "https://www.youtube.com/watch?v=uRaU1HMJyCo",
+   "views": 7687192,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 461,
+   "formato": "lunghi",
+   "formula": "Animazione 3D dell'interno di un oggetto di tutti i giorni, 7 minuti.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Zed Driving School",
+   "titolo": "Reverse Parking with Cones // Reverse Park Step by Step",
+   "link": "https://www.youtube.com/watch?v=e2_YNNtdke8",
+   "views": 22134728,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 99,
+   "formato": "lunghi",
+   "formula": "Una manovra, passo per passo, 99 secondi.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Conduite Facile",
+   "titolo": "90 degrees Parking - How to Correct Yourself",
+   "link": "https://www.youtube.com/watch?v=MYBkS8PBgjQ",
+   "views": 9628554,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 183,
+   "formato": "lunghi",
+   "formula": "Non la manovra perfetta ma come CORREGGERSI, 3 minuti.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-25",
+   "piattaforma": "youtube",
+   "canale": "Guidare Oggi - Andrea Brusadin",
+   "titolo": "Parcheggio a L in retromarcia: riferimenti e trucchi (titolo tradotto)",
+   "link": "https://www.youtube.com/watch?v=gsikVJD18OU",
+   "views": 1047951,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 522,
+   "formato": "lunghi",
+   "formula": "Riferimenti precisi per l'esame italiano.",
+   "usato_da_noi": false,
+   "commenti": null,
+   "data": null,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti."
   }
  ],
  "formule": [
@@ -4086,7 +4274,7 @@
     "https://www.youtube.com/watch?v=h_P41XBHa3o"
    ],
    "stato": "provata",
-   "risultato_nostro": "21/12: 'Segnali di precedenza: tutti e 14' (19/12) 6 views, 'Tutti i cartelli di obbligo in 8 minuti' (20/12) 32 views a 1 g. | 22/12: Obbligo (20/12) 51 views a 2 g, Precedenza (19/12) 10 a 3 g. | 23/12: Obbligo (20/12) 97 a 3 g; Precedenza (19/12) 35 a 4 g.",
+   "risultato_nostro": "21/12: 'Segnali di precedenza: tutti e 14' (19/12) 6 views, 'Tutti i cartelli di obbligo in 8 minuti' (20/12) 32 views a 1 g. | 22/12: Obbligo (20/12) 51 views a 2 g, Precedenza (19/12) 10 a 3 g. | 23/12: Obbligo (20/12) 97 a 3 g; Precedenza (19/12) 35 a 4 g. | 25/12: lungo 'Tutti i cartelli di obbligo' 213 views YT a 5 g",
    "trovata": "2026-12-14"
   },
   {
@@ -4243,7 +4431,7 @@
     "https://www.youtube.com/watch?v=5u5c5bbVc8k"
    ],
    "stato": "provata",
-   "risultato_nostro": "21/12: lungo 'Le parole del quiz che ti fanno sbagliare' uscito 19/12: 20 views a ~2 g (yt-dlp). | 22/12: Lungo del 19/12: 43 views a ~3 g. | 23/12: 67 a 4 g; il lungo sui 6 trucchi e' uscito oggi alle 07:00.",
+   "risultato_nostro": "21/12: lungo 'Le parole del quiz che ti fanno sbagliare' uscito 19/12: 20 views a ~2 g (yt-dlp). | 22/12: Lungo del 19/12: 43 views a ~3 g. | 23/12: 67 a 4 g; il lungo sui 6 trucchi e' uscito oggi alle 07:00. | 25/12: lungo 'Le parole del quiz' 96 views YT a 6 g",
    "trovata": "2026-12-19"
   },
   {
@@ -4281,7 +4469,7 @@
     "https://www.youtube.com/watch?v=9XNG8GagOZE"
    ],
    "stato": "provata",
-   "risultato_nostro": "Short pioggia 9/12: YT 3.550, FB 5.859 in 1-2 g (sopra mediana); lungo inverno 11/12 (neve/ghiaccio/nebbia) gia' fatto, la pioggia in un lungo no. | 22/12: Lungo pioggia uscito il 22/12 alle 07:00: 4 views dopo mezza giornata, troppo presto. | 23/12: Lungo pioggia (22/12): 74 views a 1 g, partenza migliore degli ultimi lunghi (Scheda n.1 era a 47 a 1 g).",
+   "risultato_nostro": "Short pioggia 9/12: YT 3.550, FB 5.859 in 1-2 g (sopra mediana); lungo inverno 11/12 (neve/ghiaccio/nebbia) gia' fatto, la pioggia in un lungo no. | 22/12: Lungo pioggia uscito il 22/12 alle 07:00: 4 views dopo mezza giornata, troppo presto. | 23/12: Lungo pioggia (22/12): 74 views a 1 g, partenza migliore degli ultimi lunghi (Scheda n.1 era a 47 a 1 g). | 25/12: lungo 'Piove: in autostrada vai ancora a 130?' 224 views YT a 3 g (sopra la mediana dei nostri lunghi, 176)",
    "trovata": "2026-12-20"
   },
   {
@@ -4500,6 +4688,60 @@
    "stato": "da provare",
    "risultato_nostro": null,
    "trovata": "2026-12-24"
+  },
+  {
+   "nome": "Batteria scarica: i cavi nell'ordine giusto",
+   "descrizione": "Evergreen in 5 canali diversi (619.000-3,2 mln), due italiani sopra 900.000. Titolo = problema in seconda persona, poi i passi.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=sTkwMUEqQHk",
+    "https://www.youtube.com/watch?v=LzPMLu8zR7I",
+    "https://www.youtube.com/watch?v=DitVPklzsz0",
+    "https://www.youtube.com/watch?v=ixbWThKIh3c",
+    "https://www.youtube.com/watch?v=uW9taTgu7HY"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-25"
+  },
+  {
+   "nome": "Vetri appannati: la soluzione in N passi",
+   "descrizione": "Evergreen invernale in 4 canali diversi (199.000-18,3 mln). In italiano pochi video sopra 100.000: spazio libero.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=8Vj9avZxuwI",
+    "https://www.youtube.com/watch?v=qCmgWiEEZwA",
+    "https://www.youtube.com/watch?v=m68nBPYA9lU",
+    "https://www.youtube.com/watch?v=lJ4qIGRS7Ns"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-25"
+  },
+  {
+   "nome": "Dentro la sicurezza: come funziona airbag e cintura (3D)",
+   "descrizione": "Evergreen in 3 canali diversi (1 mln-26,5 mln): taglio 3D e rallentatore. Adatto al nostro stile 3D.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=qCIes_xJdGo",
+    "https://www.youtube.com/watch?v=uRaU1HMJyCo",
+    "https://www.youtube.com/watch?v=n3ncfcGMo50",
+    "https://www.youtube.com/watch?v=pYuqLZxcz3A"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": null,
+   "trovata": "2026-12-25"
+  },
+  {
+   "nome": "Pettine in retromarcia e come correggersi se entri storto",
+   "descrizione": "Evergreen in 5 canali diversi (1-22 mln); il video sulla CORREZIONE da solo fa 9,6 mln.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=e2_YNNtdke8",
+    "https://www.youtube.com/watch?v=MYBkS8PBgjQ",
+    "https://www.youtube.com/watch?v=wBibYMNMatI",
+    "https://www.youtube.com/watch?v=NuDPbDkknRM",
+    "https://www.youtube.com/watch?v=gsikVJD18OU"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Solo parti: Short correzione pettine 9/12 (YT 2.267, FB 7.191 a 7 g) e una sezione in 'Tutti i parcheggi' (319 al 25/12, il nostro lungo piu' visto). Mai un lungo dedicato.",
+   "trovata": "2026-12-25"
   }
  ],
  "idee_lunghi": [
@@ -5194,6 +5436,58 @@
    "da_verificare": "Definizioni solo dall'art. 3 CdS e dalla banca dati dei quiz.",
    "stato": "nuova",
    "trovata": "2026-12-24"
+  },
+  {
+   "titolo_lavoro": "L'auto non parte? Batteria scarica: i cavi nell'ordine giusto (in 3D)",
+   "formato": "3D: due auto muso a muso, cofani aperti, un cavo alla volta con numero 1-2-3-4, l'errore che fa scintille, poi come si staccano; 4-5 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=LzPMLu8zR7I",
+    "https://www.youtube.com/watch?v=sTkwMUEqQHk",
+    "https://www.youtube.com/watch?v=DitVPklzsz0"
+   ],
+   "perche_funziona": "2,7 mln e 938.000 in italiano, 3,2 mln in inglese; col freddo le batterie cedono di piu'.",
+   "da_verificare": "Ordine dei cavi e punto di massa: libretto di un costruttore e prova TCS sui cavi di avviamento (PDF tcs.ch), non i blog. Dire che ibride ed elettriche seguono il proprio libretto. Eventuali domande sulla batteria: solo dalla banca dati dei quiz.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Airbag e cintura: cosa succede in un decimo di secondo (in 3D, + quiz 2026)",
+   "formato": "rallentatore 3D: urto, cintura che blocca, airbag che si gonfia, stessa scena senza cintura (manichino, niente ferite), poi Vero/Falso; 5-7 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=qCIes_xJdGo",
+    "https://www.youtube.com/watch?v=uRaU1HMJyCo",
+    "https://www.youtube.com/watch?v=pYuqLZxcz3A"
+   ],
+   "perche_funziona": "26,5 mln e 7,7 mln con sola animazione 3D: e' lo stile che abbiamo gia'. Argomento d'esame.",
+   "da_verificare": "Tempi di gonfiaggio da una fonte tecnica (IIHS, Euro NCAP); obblighi dall'art. 172 CdS; domande dal capitolo cinture, airbag e casco della banca dati.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Parcheggio a pettine in retromarcia: i riferimenti e come correggerti se entri storto",
+   "formato": "3D dall'alto + specchietti; manovra giusta, poi 3 errori con la correzione; sotto i 4 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=e2_YNNtdke8",
+    "https://www.youtube.com/watch?v=MYBkS8PBgjQ",
+    "https://www.youtube.com/watch?v=gsikVJD18OU"
+   ],
+   "perche_funziona": "22 mln, 9,6 mln e 1 mln. I nostri video sui parcheggi sono i piu' visti tra i lunghi e i piu' forti su TikTok.",
+   "da_verificare": "Traiettorie calcolate con il nostro risolutore, senza urti; art. 154 CdS per la retromarcia.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Vetri appannati e ghiaccio: cosa fare prima di partire (e cosa rischi se non lo fai)",
+   "formato": "3D dall'interno: perche' il vetro si appanna, i comandi giusti, il ghiaccio, il buco nel parabrezza; 4-5 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=8Vj9avZxuwI",
+    "https://www.youtube.com/watch?v=qCmgWiEEZwA",
+    "https://www.youtube.com/watch?v=lJ4qIGRS7Ns"
+   ],
+   "perche_funziona": "18,3 e 13,8 mln in inglese, 199.000 in un canale italiano che di solito ne fa 2.500. Va usata entro febbraio.",
+   "da_verificare": "Campo di visibilita': testo vigente dell'art. 141 CdS. Niente cifre di multe prese dalla stampa e niente regole svizzere (AXA.ch).",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
   }
  ],
  "idee_shorts": [
@@ -6256,6 +6550,77 @@
    "da_verificare": "Consigli della Polizia di Stato sulla truffa dello specchietto; dire solo quelli.",
    "stato": "nuova",
    "trovata": "2026-12-24"
+  },
+  {
+   "titolo_lavoro": "Batteria scarica: quale cavo attacchi per primo? ROSSO o NERO",
+   "formato": "scelta tra 2 + ordine 1-2-3-4 in 3D (30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=sTkwMUEqQHk",
+    "https://www.youtube.com/watch?v=LzPMLu8zR7I"
+   ],
+   "perche_funziona": "2,7-3,2 mln; domanda a due risposte facile da commentare.",
+   "da_verificare": "Libretto di un costruttore e TCS: rosso sul + della scarica, ultimo nero su una massa metallica.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Vetri appannati: aria calda, fredda o climatizzatore?",
+   "formato": "scelta A/B/C, vista dal posto guida (30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=qCmgWiEEZwA",
+    "https://www.youtube.com/watch?v=8Vj9avZxuwI"
+   ],
+   "perche_funziona": "13,8 e 18,3 mln; situazione di tutti i giorni in inverno.",
+   "da_verificare": "Spiegazione fisica (aria deumidificata) da una fonte tecnica o dal libretto di un costruttore.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Seggiolino rivolto all'indietro sul sedile davanti: si puo'? SI/NO",
+   "formato": "dilemma SI/NO, il pulsante che disattiva l'airbag come svolta (30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=fSGNDE7ovqQ",
+    "https://www.youtube.com/watch?v=Uv02UYu87u8"
+   ],
+   "perche_funziona": "215.000 e 236.000; regola che pochi sanno spiegare. Manichino, mai un bambino ferito.",
+   "da_verificare": "Art. 172 c. 5 CdS: vietato con airbag frontale attivo, ammesso se disattivato. Rileggere il testo vigente.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Posto a pettine: entri di muso o in retromarcia? (guarda cosa vedi quando esci)",
+   "formato": "due auto a confronto in 3D: l'uscita con la vista libera e quella alla cieca (30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=QamPzj0Xzek",
+    "https://www.youtube.com/watch?v=e2_YNNtdke8"
+   ],
+   "perche_funziona": "4,4 mln sull'uscita dal parcheggio e 22,1 mln sull'entrata in retromarcia; scelta A/B che fa commentare.",
+   "da_verificare": "Art. 154 CdS (chi esce o fa retromarcia da' la precedenza). Diverso dalla correzione in 3 mosse gia' pubblicata il 9/12.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Parabrezza ghiacciato: pulisci solo un buco e parti? SI/NO",
+   "formato": "prima persona 3D: dal buco non si vede il pedone (25-30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=g13Y-_XDgGI",
+    "https://www.youtube.com/watch?v=GUR_6ph45CU"
+   ],
+   "perche_funziona": "613.000 e 86.000; stagionale, formato dilemma SI/NO gia' forte da noi.",
+   "da_verificare": "Art. 141 CdS sul campo di visibilita', testo vigente; nessuna cifra senza fonte ufficiale.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
+  },
+  {
+   "titolo_lavoro": "Fermo in sosta col motore acceso per il climatizzatore: e' multa? SI/NO",
+   "formato": "dilemma SI/NO con la differenza tra sosta e fermata (30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=V8TLR7xjHIs"
+   ],
+   "perche_funziona": "507.000 sugli errori con l'aria condizionata; regola piccola e fraintesa, formula che da noi funziona.",
+   "da_verificare": "Art. 157 c. 7-bis CdS: sul sito ACI (letto tramite ricerca) sanzione 223-444 euro; rileggere testo e importo il giorno della produzione.",
+   "stato": "nuova",
+   "trovata": "2026-12-25"
   }
  ],
  "esclusi": [
@@ -6392,6 +6757,11 @@
    "data": "2026-12-24",
    "esito": "completo (YouTube con yt-dlp; Instagram e TikTok tramite vidIQ)",
    "nota": "YouTube: 18 outlier nel mese dai canali seguiti, nessuno nuovo. Le novita' vengono da Instagram/TikTok: 700cavallii.spiega (47x), autospiega pedaggio (49x), controllamulte (16,7x), Polizia Locale Terre di Castelli (48x). Evergreen nuovi: coda dal nulla (5 canali), strada stretta (4 canali), definizioni della strada. Canali: dentro 700cavallii.spiega, autospiega, controllamulte; fuori obiettivopatente, patenteitaliana, roadsignsfordrivingtest. 6 formule, 4 idee lunghi + 6 Shorts. Una sola trascrizione letta (gomma), nessun commento letto. vidIQ: 20 crediti usati, 55 rimasti fino al 22/01. Nuovo Codice: ancora schema, approvazione definitiva attesa entro il 13/03/2027 secondo la stampa."
+  },
+  {
+   "data": "2026-12-25",
+   "esito": "completo su YouTube; Instagram, TikTok, miniature e commenti non letti",
+   "nota": "YouTube: 21 outlier nel mese, nessuno nuovo di nicchia (i 3 nuovi sono quiz di geografia e letteratura di latuasceltaquiz, scartati). Le novita' vengono dalla ricerca per views: 11 evergreen, 4 formule, 4 idee lunghi + 6 Shorts. Nessun canale nuovo aggiunto: Auto Senza Segreti (199.000 e 644.000 su singoli video) non pubblica da luglio 2026, Roberto Menotti e' meccanica. vidIQ non usato oggi (55 crediti fino al 22/01, una chiamata ogni 2-3 giorni). Nuovo Codice: ancora schema preliminare (Consiglio dei ministri 13/10/2026), per la stampa in vigore non prima del 2028."
   }
  ]
 }
