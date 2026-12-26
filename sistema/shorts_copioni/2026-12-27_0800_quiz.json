@@ -1,0 +1,63 @@
+{
+ "formato": "incrocio_triangoli",
+ "ding": [
+  3
+ ],
+ "battute": [
+  {
+   "voce": "Tu hai il triangolo. L'auto di fronte ha lo stesso triangolo. Chi passa per prima?",
+   "chiave": [
+    "triangolo.",
+    "stesso",
+    "prima?"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Tu giri a sinistra, la blu va dritto, la gialla gira a sinistra e non ha nessun segnale.",
+   "chiave": [
+    "sinistra,",
+    "dritto,",
+    "nessun"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Prima la gialla: chi ha il triangolo la deve far passare.",
+   "chiave": [
+    "gialla:",
+    "passare."
+   ],
+   "min": 4.4
+  },
+  {
+   "voce": "Poi la blu. Avete lo stesso segnale, ma lei va dritto e tu le tagli la strada.",
+   "chiave": [
+    "blu.",
+    "dritto",
+    "strada."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Per ultimo passi tu.",
+   "chiave": [
+    "ultimo"
+   ],
+   "min": 4.4
+  },
+  {
+   "voce": "È una figura vera dell'esame: a parità di triangolo, chi gira a sinistra aspetta chi arriva di fronte. Avevi indovinato?",
+   "chiave": [
+    "dell'esame:",
+    "aspetta",
+    "indovinato?"
+   ],
+   "extra": 1.0
+  }
+ ]
+}

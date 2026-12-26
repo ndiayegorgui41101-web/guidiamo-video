@@ -426,6 +426,9 @@ const occlusion=texture(128,256,c=>{
 // fotogramma per fotogramma, camera, sottotitoli, adesivi).
 // =====================================================================
 const RW = CFG.road.rw || 7, HALF = RW / 2;
+const IMG = {};                           // CFG.img = {nome: url}: segnali usati nella scena e negli overlay (28/12)
+for (const [k,u] of Object.entries(CFG.img || {})) { const im = new Image(); im.src = u; await im.decode(); IMG[k] = im; }
+function imgTex(k){ const x=new T.Texture(IMG[k]); x.colorSpace=T.SRGBColorSpace; x.anisotropy=8; x.needsUpdate=true; return x; }
 function tiled(tex,u=1,v=1){ tex.wrapS=tex.wrapT=T.RepeatWrapping; tex.repeat.set(u,v); tex.anisotropy=8; return tex; }
 const asphaltTex = texture(512,512,(c,w,h)=>{
   const img=c.createImageData(w,h);
@@ -445,11 +448,14 @@ const walkMat = surface(0xc4beb4,.9), paintMat = surface(0xf2f2ee,.55), curbMat 
 const ground = mesh(scene,new T.PlaneGeometry(260,260),grassMat,0,-.01,0); ground.rotation.x=-PI/2;
 const leafMat = surface(0x4c8a3c,.9), leafMat2 = surface(0x3f7a33,.9), barkMat = surface(0x6b4a2e,.95);
 const treeRng = createRng(77);
-function tree(x,z){ const tr = group(scene,x,0,z), k=.85+.4*treeRng();
+let PARENT = scene;                       // gruppo in cui finiscono alberi e case (autostrada: tessera che scorre)
+let CORSIA = null;                        // autostrada: corsia di accelerazione, fissa sul terreno (x assoluta)
+let SCORRE = null;                        // autostrada: gruppo della strada che scorre sotto le auto
+function tree(x,z){ const tr = group(PARENT,x,0,z), k=.85+.4*treeRng();
   mesh(tr,new T.CylinderGeometry(.14*k,.2*k,1.6*k,10),barkMat,0,.8*k,0).castShadow=true;
   for (let i=0;i<4;i++){ const b=mesh(tr,new T.IcosahedronGeometry(.9*k,2),i%2?leafMat:leafMat2,(treeRng()-.5)*1.1*k,(1.9+treeRng()*.8)*k,(treeRng()-.5)*1.1*k); b.castShadow=true; } }
 const wallMats=[surface(0xf1e7d6,.85),surface(0xe9d2b4,.85),surface(0xdfe3e6,.85)], roofMat=surface(0xb4553b,.7);
-function house(x,z,w,d,i=0){ const h=group(scene,x,0,z);
+function house(x,z,w,d,i=0){ const h=group(PARENT,x,0,z);
   box(h,wallMats[i%3],0,1.6,0,w,3.2,d).castShadow=true;
   const roof=mesh(h,new T.ConeGeometry(Math.hypot(w,d)/2,1.8,4),roofMat,0,4.1,0); roof.rotation.y=PI/4; roof.scale.set(w/Math.hypot(w,d)*1.42,1,d/Math.hypot(w,d)*1.42); roof.castShadow=true; }
 
@@ -476,8 +482,63 @@ if (CFG.road.type === "incrocio") {
     box(scene,paintMat,s*(HALF+36),.011,s*(HALF-.25),68,.01,.12);
     box(scene,paintMat,s*(HALF+36),.011,-s*(HALF-.25),68,.01,.12);
   }
+  // segnale "dare precedenza" + linea di triangoli (27/12): R.dare_precedenza = lista di bracci ("sud", "nord", "est", "ovest")
+  for (const lato of CFG.road.dare_precedenza || []) {
+    const g = group(scene,0,0,0); g.rotation.y = {sud:0, est:PI/2, nord:PI, ovest:-PI/2}[lato];     // nel gruppo: chi arriva viaggia verso -z, la sua destra e' +x
+    const pz = HALF+1.9, px = HALF+.75;
+    const palo = mesh(g,new T.CylinderGeometry(.04,.04,2.75,12),surface(0x9aa0a5,.4,.6),px,1.375,pz-.05); palo.castShadow=true;
+    const tri = (r,mat,z)=>{ const h=new T.Shape(); for(let i=0;i<3;i++){ const a=-PI/2+TAU*i/3; i?h.lineTo(r*cos(a),r*sin(a)):h.moveTo(r*cos(a),r*sin(a)); } h.closePath();
+      const m=mesh(g,new T.ExtrudeGeometry(h,{depth:.012,bevelEnabled:true,bevelSize:.045,bevelThickness:.004,bevelSegments:2}),mat,px,2.55,z); return m; };
+    tri(.62,lit(0xffffff),pz).castShadow=true; tri(.57,lit(0xd01219),pz+.018); tri(.32,lit(0xffffff),pz+.036);
+    for (let x=.35; x<HALF-.3; x+=.62) { const h=new T.Shape(); h.moveTo(x,0); h.lineTo(x+.46,0); h.lineTo(x+.23,-.62); h.closePath();   // punta verso chi arriva
+      const m=mesh(g,new T.ShapeGeometry(h),paintMat,0,.014,HALF+.75); m.rotation.x=-PI/2; }
+  }
   for (const [x,z] of [[-9,-9],[-14,-8],[-9,10],[-15,13],[10,9],[15,11],[10,-10],[16,-14],[-21,-16],[22,4],[-22,3],[4,-20],[-5,22],[-10,30],[10,34]]) tree(x*(1+(HALF-3.5)/9),z*(1+(HALF-3.5)/9));
   [[-16,-26,8,6],[-4,-30,7,6],[13,-27,9,7],[26,-18,7,8],[-27,-20,7,9]].forEach(([x,z,w,d],i)=>house(x,z,w,d,i));
+} else if (CFG.road.type === "autostrada") {
+  // 3 corsie da 3,75 m + emergenza (27/12). Le auto stanno quasi ferme nel riferimento della telecamera, la strada scorre:
+  // CFG.scroll[i] = metri percorsi; tutto e' fatto di tessere uguali da 60 m, cosi' lo scorrimento non si vede.
+  // Corsie (z): destra +3,75, centrale 0, sinistra -3,75; carreggiata opposta centrata su z=-15,4.
+  ground.visible = false; SCORRE = group(scene,0,0,0);
+  const tile = new T.Group(), M = 60, zo = -15.4;
+  const a1 = new T.MeshStandardMaterial({ map: tiled(asphaltTex,6,1.5), roughness:.92 });
+  const piano=(w,z,mat,y)=>{ const m=mesh(tile,new T.PlaneGeometry(M,w),mat,0,y,z); m.rotation.x=-PI/2; return m; };
+  const g2 = new T.MeshStandardMaterial({ map: tiled(grassTex,8,14), roughness:1 });
+  const ACC = CFG.road.accel;             // {x1, cono}: la corsia di accelerazione (z 5,625..9,375) finisce a x1 e si chiude in 'cono' metri
+  piano(110,60,g2,-.02); piano(110,-75,g2,-.02); piano(14.9,1.45,a1,0); piano(14.9,zo-1.45,a1,0); piano(2.4,-7.2,g2,.0);
+  const inst=(mat,items,ombra)=>{ const m=new T.InstancedMesh(cube,mat,items.length), o=new T.Object3D(); items.forEach(([x,y,z,w,h,l],i)=>{ o.position.set(x,y,z); o.scale.set(w,h,l); o.updateMatrix(); m.setMatrixAt(i,o.matrix); }); m.receiveShadow=true; m.castShadow=!!ombra; m.frustumCulled=false; tile.add(m); };
+  const righe=[]; for (const c of [0,zo]) { for (const z of [-1.875,1.875]) for (let i=0;i<5;i++) righe.push([-M/2+2.25+12*i,.012,c+z,4.5,.01,.15]); for (const z of [-5.625,5.625]) if (!(ACC && c===0 && z>0)) righe.push([0,.012,c+z,M+.02,.01,.25]); }
+  inst(paintMat,righe);
+  const zinco=surface(0xaeb4b8,.4,.6), rail=[], pali=[];
+  for (const z of (ACC ? [-6.4,-8.0,zo-9.1] : [9.1,-6.4,-8.0,zo-9.1])) { rail.push([0,.62,z,M+.02,.3,.07]); for (let i=0;i<15;i++) pali.push([-M/2+2+4*i,.38,z+(z>0||z===-8?.09:-.09),.1,.76,.1]); }
+  inst(zinco,rail,true); inst(zinco,pali,true);
+  PARENT = tile;
+  for (const [x,z] of [[-26,15],[-14,19],[-3,14.5],[9,21],[20,16],[27,24],[-20,-31],[-6,-34],[8,-30],[22,-35]]) tree(x,z);
+  house(-8,38,11,8,0); house(19,-52,10,8,1); PARENT = scene;
+  for (let k=-5;k<=6;k++) { const c=tile.clone(); c.position.x=k*M; SCORRE.add(c); }
+  if (ACC) {
+    CORSIA = group(scene,0,0,0); const A=-240, B=ACC.x1, C=B+ACC.cono, E=C+500;
+    const forma=(pts,mat,y)=>{ const h=new T.Shape(); pts.forEach(([x,z],i)=>i?h.lineTo(x,-z):h.moveTo(x,-z)); h.closePath(); const g=new T.ShapeGeometry(h), uv=g.attributes.uv; for(let i=0;i<uv.count;i++) uv.setXY(i,uv.getX(i)/10,uv.getY(i)/10); const m=mesh(CORSIA,g,mat,0,y,0); m.rotation.x=-PI/2; m.frustumCulled=false; return m; };
+    const a3=new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone()), roughness:.92 }); a3.map.needsUpdate=true;
+    forma([[A,8.5],[E,8.5],[E,9.0],[C,9.0],[B,11.9],[A,11.9]],a3,.004);
+    const seg=(mat,x0,z0,x1,z1,w,h,y)=>{ const m=box(CORSIA,mat,(x0+x1)/2,y,(z0+z1)/2,Math.hypot(x1-x0,z1-z0),h,w); m.rotation.y=-Math.atan2(z1-z0,x1-x0); return m; };
+    seg(paintMat,A,9.375,B,9.375,.25,.01,.012); seg(paintMat,B,9.375,C,5.625,.25,.01,.012); seg(paintMat,C,5.625,E,5.625,.25,.01,.012);
+    const tr=[]; for (let x=A;x<C-8;x+=6) tr.push(x+1.5);                                 // striscia discontinua 3 m + 3 m tra corsia di marcia e accelerazione
+    const im=new T.InstancedMesh(cube,paintMat,tr.length), o=new T.Object3D(); tr.forEach((x,i)=>{ o.position.set(x,.012,5.625); o.scale.set(3,.01,.3); o.updateMatrix(); im.setMatrixAt(i,o.matrix); }); im.frustumCulled=false; CORSIA.add(im);
+    const gr=(x0,z0,x1,z1)=>{ seg(zinco,x0,z0,x1,z1,.07,.3,.62).castShadow=true; const L=Math.hypot(x1-x0,z1-z0), n=Math.floor(L/4); const q=new T.InstancedMesh(cube,zinco,n); for(let i=0;i<n;i++){ const u=(i+.5)/n; o.position.set(x0+(x1-x0)*u,.38,z0+(z1-z0)*u+.09); o.scale.set(.1,.76,.1); o.updateMatrix(); q.setMatrixAt(i,o.matrix); } q.frustumCulled=false; CORSIA.add(q); };
+    gr(A,12.1,B,12.1); gr(B,12.1,C,9.1); gr(C,9.1,E,9.1);
+  }
+} else if (CFG.road.type === "pettine") {
+  // parcheggio con posti a pettine (27/12): posti da 2,5 x 5 m a destra (z 0..5), corsia a senso unico verso +x (z -6,5..0)
+  const L=120, roadMat = new T.MeshStandardMaterial({ map: tiled(asphaltTex,12,1.2), roughness:.92 });
+  const rd = mesh(scene,new T.PlaneGeometry(L,11.5),roadMat,0,0,-.75); rd.rotation.x=-PI/2;
+  for (const [z,w] of [[5+1.6,3.2],[-6.5-1.6,3.2]]) { const m=box(scene,walkMat,0,.075,z,L,.15,w); m.castShadow=true; }
+  box(scene,curbMat,0,.08,5.08,L,.16,.16); box(scene,curbMat,0,.08,-6.58,L,.16,.16);
+  for (let k=-13;k<=13;k++) box(scene,paintMat,(k+.5)*2.5,.012,2.5,.12,.01,5);
+  for (const x of [-14,14]) { const h=new T.Shape(); [[-1.9,-.09],[.3,-.09],[.3,-.42],[1.9,0],[.3,.42],[.3,.09],[-1.9,.09]].forEach(([a,b],i)=>i?h.lineTo(a,b):h.moveTo(a,b));
+    const m=mesh(scene,new T.ShapeGeometry(h),paintMat,x,.013,-3.4); m.rotation.x=-PI/2; }
+  for (let x=-44; x<=44; x+=9) { tree(x+3*treeRng(),11+3*treeRng()); tree(x+3*treeRng(),-13-3*treeRng()); }
+  [[-26,21,9,7],[-6,22,10,8],[16,21,9,7],[-20,-23,9,8],[6,-24,10,8],[28,-22,8,7]].forEach(([x,z,w,d],i)=>house(x,z,w,d,i));
 } else {
   // rettilineo lungo X; i veicoli "nostri" vanno verso +X e la loro destra e' +Z
   const R = CFG.road, hr = R.half_r, hl = R.half_l, L = 160;
@@ -485,8 +546,23 @@ if (CFG.road.type === "incrocio") {
   const rd = mesh(scene,new T.PlaneGeometry(L,hr+hl),roadMat,0,0,(hr-hl)/2); rd.rotation.x=-PI/2;
   // marciapiedi (cordolo alto 15 cm) con eventuale passo carrabile a sinistra
   const walk=(x0,x1,z0,z1)=>{ const m=box(scene,walkMat,(x0+x1)/2,.075,(z0+z1)/2,x1-x0,.15,z1-z0); m.castShadow=true; return m; };
+  if (R.passo_destra) {                   // passo carrabile sul marciapiede di destra, con cancello aperto, cortile e segnale ufficiale (28/12)
+    const [a,b]=R.passo_destra, zc=hr+3.2, m=(a+b)/2; walk(-L/2,a,hr,zc); walk(b,L/2,hr,zc);
+    box(scene,curbMat,(a-L/2)/2,.08,hr+.08,a+L/2,.16,.16); box(scene,curbMat,(b+L/2)/2,.08,hr+.08,L/2-b,.16,.16);
+    box(scene,surface(0xa8a297,.95),m,.02,hr+1.6,b-a,.04,3.2);
+    const lot=mesh(scene,new T.PlaneGeometry(b-a+8,20),new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone(),2,4), roughness:.95 }),m,.006,zc+10); lot.rotation.x=-PI/2; lot.material.map.needsUpdate=true;
+    const muro=surface(0xe6d8c0,.9), coppo=surface(0xb4553b,.7), ferro=surface(0x2c3a33,.5,.5);
+    for (const [x0,x1] of [[a-16,a-.3],[b+.3,b+16]]) { box(scene,muro,(x0+x1)/2,.9,zc+.2,x1-x0,1.8,.3).castShadow=true; box(scene,coppo,(x0+x1)/2,1.85,zc+.2,x1-x0+.1,.12,.46); }
+    for (const x of [a-.3,b+.3]) { box(scene,muro,x,1.15,zc+.2,.55,2.3,.55).castShadow=true; box(scene,coppo,x,2.36,zc+.2,.72,.14,.72); }
+    for (const x of [a+.05,b-.05]) { for (let i=0;i<9;i++) box(scene,ferro,x,.95,zc+.6+i*.28,.05,1.7,.05).castShadow=true; for (const y of [.25,1.75]) box(scene,ferro,x,y,zc+1.72,.06,.07,2.4); }
+    // segnale sul palo, subito dopo il cancello, rivolto verso chi arriva (-x) e leggermente verso la strada
+    const sg=group(scene,b+.75,0,hr+.75); sg.rotation.y=-PI/2-.45; mesh(sg,new T.CylinderGeometry(.04,.04,2.95,12),surface(0x9aa0a5,.4,.6),0,1.47,-.05).castShadow=true;
+    box(sg,surface(0x9aa0a5,.5,.4),0,2.35,-.012,.84,1.24,.02).castShadow=true;
+    mesh(sg,new T.PlaneGeometry(.8,1.2),new T.MeshBasicMaterial({ map: imgTex("passo_carrabile"), toneMapped:false }),0,2.35,.004);
+  } else {
   walk(-L/2,L/2,hr,hr+3.2);
   box(scene,curbMat,0,.08,hr+.08,L,.16,.16);
+  }
   if (R.passo) { const [a,b]=R.passo; walk(-L/2,a,-hl-3.2,-hl); walk(b,L/2,-hl-3.2,-hl);
     const ramp=box(scene,surface(0x9c9890,.95),(a+b)/2,.02,-hl-1.6,b-a,.04,3.2);
     const lot=mesh(scene,new T.PlaneGeometry(b-a+10,14),new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone(),3,3), roughness:.95 }),(a+b)/2,.005,-hl-3.2-7); lot.rotation.x=-PI/2; lot.material.map.needsUpdate=true;
@@ -504,21 +580,55 @@ if (CFG.road.type === "incrocio") {
   // mezzeria tratteggiata e strisce laterali
   for (let x=-L/2; x<L/2; x+=7.5) box(scene,paintMat,x,.012,0,4.5,.01,.15).receiveShadow=true;
   if (R.parcheggi) { if (R.stalli) box(scene,paintMat,0,.012,hr-R.parcheggi,L,.01,.12); else for (let x=-L/2; x<L/2; x+=6) box(scene,paintMat,x,.012,hr-R.parcheggi,4,.01,.12); }
-  for (let x=-60; x<=60; x+=11) { tree(x+3*treeRng(), hr+6+3*treeRng()); if(!R.passo || x<R.passo[0]-8 || x>R.passo[1]+8) tree(x+3*treeRng(), -hl-6-3*treeRng()); }
-  [[-30,hr+15,9,7],[-12,hr+16,8,8],[8,hr+15,10,7],[28,hr+16,8,7],[-34,-hl-16,9,8],[30,-hl-15,9,7],[46,-hl-16,8,8]].forEach(([x,z,w,d],i)=>house(x,z,w,d,i));
+  for (let x=-60; x<=60; x+=11) { const Q=R.passo_destra; if(!Q || x<Q[0]-9 || x>Q[1]+6) tree(x+3*treeRng(), hr+6+3*treeRng()); if(!R.passo || x<R.passo[0]-8 || x>R.passo[1]+8) tree(x+3*treeRng(), -hl-6-3*treeRng()); }
+  [[-30,hr+15,9,7],[-12,hr+16,8,8],[8,hr+15,10,7],[28,hr+16,8,7],[-34,-hl-16,9,8],[30,-hl-15,9,7],[46,-hl-16,8,8]].forEach(([x,z,w,d],i)=>{ const Q=R.passo_destra; if(Q && z>0 && x+w/2>Q[0]-5 && x-w/2<Q[1]+5) z=hr+30; house(x,z,w,d,i); });
   if (R.passo) { const sh=group(scene,(R.passo[0]+R.passo[1])/2,0,-hl-3.2-17); box(sh,surface(0xe8e4dc,.8),0,2.2,0,16,4.4,6).castShadow=true; box(sh,surface(0x1f5fd6,.6),0,4.6,3.05,16,.6,.1); }
 }
 
 // ---------- Auto ----------
+// pezzi della carrozzeria uniti per materiale (stessa immagine, molte meno chiamate di disegno); dal lungo sull'autostrada
+function fondi(c){ c.root.updateMatrixWorld(true); const inv=c.body.matrixWorld.clone().invert(), per=new Map(), via=[];
+  c.body.traverse(o=>{ if(!o.isMesh||o.isInstancedMesh||o.material.transparent) return; let k=o.material; if(!per.has(k)) per.set(k,[]); per.get(k).push(o); via.push(o); });
+  for(const [mat,os] of per){ const P=[],N=[],I=[]; let base=0; for(const o of os){ const g=o.geometry, m=inv.clone().multiply(o.matrixWorld), nm=new T.Matrix3().getNormalMatrix(m), v=V(); const p=g.attributes.position,n=g.attributes.normal;
+      for(let i=0;i<p.count;i++){ v.fromBufferAttribute(p,i).applyMatrix4(m); P.push(v.x,v.y,v.z); v.fromBufferAttribute(n,i).applyMatrix3(nm).normalize(); N.push(v.x,v.y,v.z); }
+      const flip=m.determinant()<0, ix=g.index?g.index.array:[...Array(p.count).keys()]; for(let i=0;i<ix.length;i+=3) flip?I.push(base+ix[i],base+ix[i+2],base+ix[i+1]):I.push(base+ix[i],base+ix[i+1],base+ix[i+2]); base+=p.count; }
+    const G=new T.BufferGeometry(); G.setAttribute("position",new T.Float32BufferAttribute(P,3)); G.setAttribute("normal",new T.Float32BufferAttribute(N,3)); G.setIndex(I); const mm=new T.Mesh(G,mat); mm.receiveShadow=true; mm.castShadow=true; c.body.add(mm); }
+  for(const o of via) o.parent.remove(o); }
+// camion con telone lungo 14 m (centro nell'origine, muso verso +z); dal lungo sull'autostrada
+function camion(col){ const root=group(scene), body=group(root), cab=enamel(col), telo=surface(0xf0efe9,.7), scuro=surface(0x22262b,.7), wheels=[];
+  box(body,telo,0,2.45,-1.6,2.5,2.75,10.2); box(body,scuro,0,.95,-1.6,2.2,.3,10.4); box(body,surface(col,.6),0,1.5,-1.6,2.53,.28,10.22);
+  const pr=new T.Shape(); pr.moveTo(0,.55); pr.lineTo(2.15,.55); pr.lineTo(2.2,1.75); pr.lineTo(1.95,3.05); pr.quadraticCurveTo(1.85,3.3,1.5,3.32); pr.lineTo(0,3.32); pr.closePath();
+  const cg=new T.ExtrudeGeometry(pr,{depth:2.36,bevelEnabled:true,bevelSize:.06,bevelThickness:.06,bevelSegments:2}); cg.rotateY(-PI/2); cg.translate(1.18,0,4.72); mesh(body,cg,cab);
+  const vg=box(body,glass,0,2.38,6.86,2.1,.95,.08); vg.rotation.x=-.2; for(const s of sides){ box(body,glass,s*1.25,2.35,6.05,.04,.8,1.0); box(body,scuro,s*1.42,2.3,6.75,.14,.7,.22); disk(body,scuro,s*1.05,.75,3.6,.34,.5); }
+  box(body,scuro,0,.62,6.92,2.3,.5,.16); box(body,trim,0,1.32,6.96,1.5,.45,.05); for(const s of sides){ box(body,whiteLight,s*.92,.82,7.0,.36,.18,.05); box(body,tail,s*1.0,.95,-6.74,.4,.2,.05); }
+  box(body,scuro,0,.6,-6.68,2.3,.25,.1); box(body,ivory,0,.95,-6.74,.5,.14,.04);
+  for(const z of [5.7,2.6,-3.4,-4.7,-6]) for(const s of sides){ const h=group(root,s*1.05,.5,z), r=group(h); r.rotation.y=s<0?PI:0; const roll=group(r); mesh(roll,tyre,rubber).scale.set(1.35,1.36,1.36); disk(roll,alloy,.05,0,0,.29,.2); for(let i=0;i<6;i++){ const q=TAU*i/6; disk(roll,graphite,.16,.19*cos(q),.19*sin(q),.035,.03);} wheels.push({roll,flip:s<0?-1:1}); }
+  const stopLights=[]; for(const s of sides){ stopLights.push(flare(root,0xff200a,s*1.0,.95,-6.85,2.6,1)); stopLights.push(flare(root,0xff3512,s*1.0,.95,-6.86,4.2,1.2)); }
+  const shade=mesh(root,new T.PlaneGeometry(3.3,15.4),new T.MeshBasicMaterial({color:0x070506,map:occlusion,transparent:true,depthWrite:false,opacity:.8}),0,.016,0); shade.rotation.x=-PI/2;
+  body.traverse(o=>{ if(o.isMesh) o.castShadow=true; });
+  return {root,body,wheels,lamps:[],stopLights,R:.5,camion:true}; }
+
 const SCALE = CFG.car_scale || 1;
 const CARS = {};
 for (const c of CFG.cars) {
-  const k = car(false, parseInt(c.color.replace("#",""),16));
-  k.root.scale.setScalar(SCALE);
+  const camio = c.tipo === "camion", hex = parseInt(c.color.replace("#",""),16);
+  const k = camio ? camion(hex) : car(false, hex); fondi(k);
+  if (!camio) k.root.scale.setScalar(SCALE);
   const bl = [], rv = [];
-  for (const sx of sides) for (const [z,y] of [[2.2,.66],[-2.34,.66]]) bl.push({m:flare(k.body,0xffa21a,sx*.8,y,z,.9,.9,0), s:sx});
-  for (const sx of sides) rv.push(flare(k.body,0xffffff,sx*.35,.62,-2.36,.7,.5,0));
+  for (const sx of sides) for (const [z,y] of (camio ? [[7.05,.95],[-6.9,.95]] : [[2.2,.66],[-2.34,.66]])) bl.push({m:flare(k.body,0xffa21a,sx*(camio?1.15:.8),y,z,.9,.9,0), s:sx});
+  for (const sx of sides) rv.push(flare(k.body,0xffffff,sx*.35,.62,camio?-6.9:-2.36,.7,.5,0));
   CARS[c.id] = {k, f:c.frames, bl, rv};
+}
+// persona semplice (28/12): CFG.persone = [{id, maglia, pantaloni, frames:[x, z, yaw, passi in metri, visibile]}]; yaw 0 = guarda verso +z
+const PERSONE=[];
+for (const p of CFG.persone || []) {
+  const g=group(scene), pelle=surface(0xe0ac84,.7), mg=surface(parseInt(p.maglia.slice(1),16),.8), pt=surface(parseInt(p.pantaloni.slice(1),16),.8), sc=surface(0x26262a,.6), cp=surface(0x3a2618,.9), arti=[];
+  mesh(g,new T.CapsuleGeometry(.175,.36,8,18),mg,0,1.18,0).scale.set(1.12,1,.78);
+  mesh(g,new T.CylinderGeometry(.06,.07,.12,14),pelle,0,1.5,0); mesh(g,new T.SphereGeometry(.125,24,18),pelle,0,1.65,.01).scale.set(.92,1.12,1);
+  mesh(g,new T.SphereGeometry(.137,24,14,0,TAU,0,PI*.55),cp,0,1.675,-.018);
+  for (const s of sides) { const l=group(g,s*.095,.92,0); mesh(l,new T.CapsuleGeometry(.082,.68,6,14),pt,0,-.42,0); box(l,sc,0,-.875,.05,.1,.09,.27); arti.push([l,s,.5]);
+    const b=group(g,s*.245,1.4,0); mesh(b,new T.CapsuleGeometry(.052,.46,6,12),mg,0,-.25,0); mesh(b,new T.SphereGeometry(.055,12,10),pelle,0,-.56,0); arti.push([b,-s,.42]); }
+  g.traverse(o=>{ if(o.isMesh) o.castShadow=true; }); PERSONE.push({g,arti,f:p.frames});
 }
 function frameAt(f,t){ const i=clamp(t*30,0,f.length-1), a=Math.floor(i), b=Math.min(a+1,f.length-1), u=i-a;
   return f[a].map((v,j)=> j===2 ? v + (((f[b][2]-v+PI)%(TAU)+TAU)%TAU-PI)*u : (j===5 ? f[a][5] : v+(f[b][j]-v)*u)); }
@@ -526,7 +636,7 @@ function placeAll(t){
   for (const id in CARS) { const {k,f,bl,rv}=CARS[id]; const [x,z,yaw,steer,brake,blink,dist,rev]=frameAt(f,t);
     k.root.position.set(x,0,z); k.root.rotation.y=yaw;
     k.body.rotation.x = -0.035*brake; k.body.position.y = 0.004*Math.sin(dist*2.1);
-    for (const w of k.wheels) { w.roll.rotation.x = dist/.365; if (w.z>0) w.hub.rotation.y = steer; }
+    for (const w of k.wheels) { w.roll.rotation.x = (w.flip||1)*dist/(k.R||.365); if (w.z>0) w.hub.rotation.y = steer; }
     k.stopLights.forEach((s,i)=>{ s.material.opacity=(.25+1.4*brake)*(i%2?.62:1); });
     k.lamps.forEach((l,i)=>{ l.material.opacity=.12*[.77,.416,1.079][i%3]; });
     const on = (Math.floor(t*3)%2===0) ? 1 : 0;
@@ -534,6 +644,8 @@ function placeAll(t){
     bl.forEach(b=>{ b.m.material.opacity = (blink!==0 && (Math.abs(blink)===2 || Math.sign(blink)===-b.s)) ? 1.3*on : 0; });
     rv.forEach(r=>{ r.material.opacity = rev>.5 ? .9 : 0; });
   }
+  for (const {g,arti,f} of PERSONE) { const [x,z,yaw,passi,vis,anda]=f[clamp(Math.round(t*30),0,f.length-1)]; g.visible=!!vis; g.position.set(x,.15,z); g.rotation.y=yaw;
+    for (const [a,s,k] of arti) a.rotation.x = s*k*(anda||0)*Math.sin(passi*TAU/1.4); }
 }
 
 // frecce e percorsi a terra
@@ -607,6 +719,10 @@ function sticker(label,x,y,rot,bg,fg,a,pop,size=44){
   ctx.fillStyle=bg; rrect(ctx,-w/2,-h/2,w,h,20); ctx.fill(); ctx.shadowColor="transparent"; ctx.strokeStyle="#fff"; ctx.lineWidth=5; ctx.stroke();
   ctx.fillStyle=fg; ctx.textAlign="center"; ctx.textBaseline="middle"; ctx.fillText(label,0,size*.06); ctx.restore();
 }
+function cartello(im,x,y,h,rot,a,pop){
+  if(a<=.01) return; const ctx=st.ctx, w=h*im.width/im.height; ctx.save(); ctx.translate(x,y); ctx.rotate(rot); ctx.scale(pop,pop); ctx.globalAlpha=a;
+  ctx.shadowColor="rgba(0,0,0,.45)"; ctx.shadowBlur=26; ctx.shadowOffsetY=10; ctx.drawImage(im,-w/2,-h/2,w,h); ctx.restore();
+}
 function countdown(n,frac,a){
   const ctx=st.ctx, x=540, y=270, r=110; ctx.save(); ctx.globalAlpha=a;
   ctx.shadowColor="rgba(0,0,0,.35)"; ctx.shadowBlur=18; ctx.fillStyle=YEL; ctx.beginPath(); ctx.arc(x,y,r,0,TAU); ctx.fill();
@@ -628,6 +744,7 @@ const pop=(t,t0)=>1+.3*(1-smooth(0,.25,t-t0))*(t>=t0?1:0);
 const fade=(t,t0,t1)=>smooth(t0,t0+.25,t)*(1-smooth(t1-.25,t1,t));
 st.start(t=>{
   placeAll(t);
+  if (SCORRE) { const s=CFG.scroll[Math.min(CFG.scroll.length-1,Math.round(t*30))]; SCORRE.position.x = -(s % 60); if (CORSIA) CORSIA.position.x = -s; }
   for (const {o,mat} of GROUND) mat.opacity=(o.op||.85)*fade(t,o.t0,o.t1);
   const c=frameAt(CFG.cam,t);
   camera.position.set(c[0],c[1],c[2]); camera.lookAt(V(c[3],c[4],c[5])); camera.fov=c[6]; camera.updateProjectionMatrix();
@@ -638,6 +755,7 @@ st.start(t=>{
   for (const o of CFG.ov) { if (t<o.t0-.01 || t>o.t1+.01) continue; const a=fade(t,o.t0,o.t1);
     if (o.type==="badge") badge3(CARS[o.car].k,o.label,o.color,a);
     else if (o.type==="sticker") sticker(o.text,o.x,o.y,(o.rot||0)*PI/180,o.bg||YEL,o.fg||INK,a,pop(t,o.t0),o.size||44);
+    else if (o.type==="img") cartello(IMG[o.img],o.x,o.y,o.h,(o.rot||0)*PI/180,a,pop(t,o.t0));
     else if (o.type==="count") { const left=o.t1-t; countdown(Math.max(1,Math.ceil(left)),1-(left%1),a); }
     else if (o.type==="volante") { const f=frameAt(CARS[o.car].f,t); let lab=""; for(const [ta,tb,l] of (o.labels||[])) if(t>=ta&&t<tb) lab=l; volante(f[3],o.max,lab,a); }
   }

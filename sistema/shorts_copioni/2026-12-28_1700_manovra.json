@@ -1,0 +1,72 @@
+{
+ "formato": "parcheggio_s_errore_3d",
+ "errore": "vicino",
+ "dy_vicino": 0.5,
+ "ding": [
+  6
+ ],
+ "battute": [
+  {
+   "voce": "Parcheggio a S: giri al momento giusto, ma la ruota sale lo stesso sul marciapiede. Perché?",
+   "chiave": [
+    "S:",
+    "marciapiede.",
+    "Perché?"
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "Ti sei affiancato troppo vicino, a mezzo metro. Così tutta la manovra si sposta verso il marciapiede. Riavvolgiamo.",
+   "chiave": [
+    "troppo",
+    "vicino,",
+    "Riavvolgiamo."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "Uno. Affiancati all'auto davanti a circa un metro, non mezzo. Freccia a destra.",
+   "chiave": [
+    "Uno.",
+    "metro,",
+    "Freccia"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Due. Retromarcia, guarda negli specchietti, poi volante tutto a destra fino a circa quarantacinque gradi.",
+   "chiave": [
+    "Due.",
+    "tutto",
+    "destra"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Tre. Ruote dritte, finché il tuo angolo anteriore destro supera l'auto davanti.",
+   "chiave": [
+    "Tre.",
+    "dritte,"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Quattro. Ora tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.",
+   "chiave": [
+    "Quattro.",
+    "sinistra:",
+    "parallela"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Raddrizza e centrati nello spazio. Tu quanto spazio lasci di lato? Salva il video.",
+   "chiave": [
+    "Raddrizza",
+    "Tu",
+    "Salva"
+   ],
+   "extra": 1.0
+  }
+ ]
+}

@@ -327,6 +327,89 @@
    "ispirato_da": [
     "https://www.youtube.com/shorts/UhFYpFZ_oc4"
    ]
+  },
+  {
+   "data": "2026-12-25",
+   "per": "2026-12-27 08:00",
+   "formato": "quiz",
+   "argomento": "Incrocio, due auto di fronte con lo stesso DARE PRECEDENZA: gialla (senza segnale), blu (dritto), tu (giri a sinistra). Figura ministeriale 633 ruotata",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7720950345794325799 (viapatente, 538.500 views = 9,3x la mediana)"
+   ],
+   "fonti": [
+    "Quiz ministeriali precedenza-incroci figura 633: ordine N, A, R VERO; N, R, A FALSO; 'il veicolo A puo' transitare prima del veicolo R, ma dopo il veicolo N' VERO"
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "per": "2026-12-27 12:00",
+   "formato": "argomento",
+   "argomento": "Autostrada a tre corsie: vietato restare al centro con la destra libera; sorpasso del camion e rientro (CdS art. 143 c.5)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=bYAKzLtoPgQ (Gabrick Official, 128.269 views)",
+    "https://www.youtube.com/watch?v=ZuRvmYi-wBU (Luca Piombino Coaching, 141.637 views)",
+    "nostro Short uscita persa in autostrada: 10.969 su YouTube (record)"
+   ],
+   "fonti": [
+    "Quiz ministeriali norme-di-circolazione/utilizzo-corsie-file-parallele fig. 552: 'su carreggiate a tre corsie per senso di marcia i veicoli a motore devono, di norma, percorrere la corsia piu' libera a destra' VERO",
+    "CdS art. 143 c.5 (contenuto letto su lautomobile.aci.it)"
+   ]
+  },
+  {
+   "data": "2026-12-25",
+   "per": "2026-12-27 17:00",
+   "formato": "manovra",
+   "argomento": "Pettine: entrare di muso o in retromarcia? Confronto delle due uscite, poi i 3 passi dell'entrata in retromarcia",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=e2_YNNtdke8 (Zed Driving School, 22.134.728 views)",
+    "https://www.youtube.com/watch?v=QamPzj0Xzek"
+   ],
+   "fonti": [
+    "Quiz ministeriali: obbligo di dare la precedenza a tutti i veicoli in retromarcia VERO; indicatori necessari in retromarcia VERO; fig. 676",
+    "manovra simulata (T.manovra_pettine_retro + T.manovra_uscita_pettine, margine 15 cm)"
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "per": "2026-12-28 08:00",
+   "formato": "quiz",
+   "argomento": "Fermarsi davanti a un passo carrabile: fermata consentita (senza intralcio), sosta vietata; confronto con il divieto di fermata; trappola 'la fermata e' vietata allo sbocco dei passi carrabili' = FALSO",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=wUwHIkILg6s (202.000 views)",
+    "https://www.youtube.com/watch?v=56wHWJoigRI (103.000 views)",
+    "nostro quiz divieto di sosta: 35.655 su Facebook (record)"
+   ],
+   "fonti": [
+    "Quiz ministeriali: 'In corrispondenza del passo carrabile e' consentita la fermata' VERO; '... la sosta' FALSO; fig. 90 'consente la fermata, purche' il veicolo non sia di intralcio' VERO; 'La fermata e' vietata allo sbocco dei passi carrabili' FALSO",
+    "CdS art. 158 c.2 (letto tramite ricerca, pagina ACI)"
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "per": "2026-12-28 12:00",
+   "formato": "argomento",
+   "argomento": "Corsia di accelerazione: sorpasso vietato anche con attenzione; lasci spazio, acceleri con la freccia, precedenza a chi e' gia' in autostrada",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=-KQQtYxAP9s (Guidare Oggi, 228.575 views)",
+    "https://www.youtube.com/watch?v=R92I5emzdZs (Conduite Facile, 868.972 views)",
+    "nostro Short uscita persa in autostrada: 11.047 su YouTube (record)"
+   ],
+   "fonti": [
+    "Quiz ministeriali: 'E' vietato sorpassare sulle corsie di accelerazione o di decelerazione' VERO; 'consentito ... purche' con attenzione' FALSO; '... deve dare la precedenza ai veicoli in circolazione sulle corsie di marcia' VERO",
+    "Reg. CdS art. 347 c.1 (letto tramite ricerca, sicurauto.it)"
+   ]
+  },
+  {
+   "data": "2026-12-26",
+   "per": "2026-12-28 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.3 (affiancato a mezzo metro invece di un metro: la ruota sale sul marciapiede), poi i 4 passi, in 3D",
+   "ispirato_da": [
+    "nostra serie S: errore n.1 26.425 e errore n.2 16.452 su TikTok, S in 3D 5.637 su TikTok in 1 giorno (record a 1 g)"
+   ],
+   "fonti": [
+    "Manovra simulata (modello a bicicletta): stesse mosse giuste partendo da 0,50 m invece di 1,00 m; controllo 15 cm da auto e cordolo sulla manovra giusta"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -1531,6 +1614,15 @@
       "tiktok": 625
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 35604,
+      "tiktok": 627
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "912162940771451129",
@@ -1607,6 +1699,15 @@
     },
     {
      "quando": "2026-12-24 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 5045,
+      "tiktok": 665
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
      "views": {
       "youtube": null,
       "facebook": 5045,
@@ -1704,6 +1805,15 @@
       "tiktok": 25049
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 5071,
+      "tiktok": 25643
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "7023766363320174099",
@@ -1775,6 +1885,15 @@
       "tiktok": 1999
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": 2895,
+      "facebook": 5650,
+      "tiktok": 2009
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "8854909605958600637",
@@ -1842,6 +1961,15 @@
       "youtube": 1858,
       "facebook": 5539,
       "tiktok": 649
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 5544,
+      "tiktok": 651
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -1916,6 +2044,15 @@
       "youtube": 1714,
       "facebook": 2308,
       "tiktok": 4269
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": 1714,
+      "facebook": 2309,
+      "tiktok": 4382
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2063,6 +2200,15 @@
       "tiktok": 16180
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": 7816,
+      "facebook": 5857,
+      "tiktok": 16309
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6483526462357090801",
@@ -2090,12 +2236,12 @@
     "facebook": {
      "1g": 883,
      "3g": 8050,
-     "7g": null
+     "7g": 10477
     },
     "tiktok": {
      "1g": 528,
      "3g": 602,
-     "7g": null
+     "7g": 652
     }
    },
    "letture": [
@@ -2132,6 +2278,23 @@
       "tiktok": 629
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 10176,
+      "tiktok": 632
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "facebook": 10477,
+      "tiktok": 652
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6109959859392527565",
@@ -2155,17 +2318,17 @@
     "youtube": {
      "1g": 7879,
      "3g": 10245,
-     "7g": null
+     "7g": 11047
     },
     "facebook": {
      "1g": 1072,
      "3g": 1372,
-     "7g": null
+     "7g": 1572
     },
     "tiktok": {
      "1g": 362,
      "3g": 511,
-     "7g": null
+     "7g": 637
     }
    },
    "letture": [
@@ -2209,6 +2372,24 @@
       "tiktok": 590
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": 10969,
+      "facebook": 1548,
+      "tiktok": 611
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "youtube": 11047,
+      "facebook": 1572,
+      "tiktok": 637
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1421506962109123844",
@@ -2232,17 +2413,17 @@
     "youtube": {
      "1g": 2378,
      "3g": 3430,
-     "7g": null
+     "7g": 3675
     },
     "facebook": {
      "1g": 636,
      "3g": 1167,
-     "7g": null
+     "7g": 1204
     },
     "tiktok": {
      "1g": 450,
      "3g": 1779,
-     "7g": null
+     "7g": 2771
     }
    },
    "letture": [
@@ -2279,6 +2460,24 @@
       "youtube": 3653,
       "facebook": 1190,
       "tiktok": 2319
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-25 16:50",
+     "views": {
+      "youtube": 3668,
+      "facebook": 1195,
+      "tiktok": 2502
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "youtube": 3675,
+      "facebook": 1204,
+      "tiktok": 2771
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2405,32 +2604,49 @@
     "https://www.youtube.com/shorts/-8ouKzfxOLQ",
     "https://www.youtube.com/@AMABPatente"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/TYbDP2dJdBM",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723211243137420566",
+   "link_facebook": "https://facebook.com/reel/1756803052830140",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1822,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 451,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 274,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-25 16:50 (~3,7 h)",
+     "views": {
+      "youtube": 1155
+     },
+     "fonte": "feed RSS YouTube"
+    },
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "youtube": 1822,
+      "facebook": 451,
+      "tiktok": 274
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "6464914094548339702",
    "vidiq_upload_id": "6064c7a2-5d4c-4943-93b5-5fa27e15ad81",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO il 25/12 (YouTube, Facebook, TikTok)",
    "descrizione": "Tre auto a un incrocio senza cartelli: passa per prima quella che non ha nessuno alla sua destra. È la regola generale, la precedenza a destra. Tu avevi indovinato l'ordine? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -2456,32 +2672,49 @@
     "https://www.youtube.com/watch?v=pljk0fhMKjc",
     "https://www.youtube.com/watch?v=TYYktpfWicc"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/3xLnwLkj19I",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723226718282075414",
+   "link_facebook": "https://facebook.com/reel/1025204790175092",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2391,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1103,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 525,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-25 16:50 (~2,7 h)",
+     "views": {
+      "youtube": 841
+     },
+     "fonte": "feed RSS YouTube"
+    },
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "youtube": 2391,
+      "facebook": 1103,
+      "tiktok": 525
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "1667395768622271485",
    "vidiq_upload_id": "cc7494c8-8e00-4609-aeac-d25d9a5079c9",
    "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
    "preparato_il": "2026-12-19",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO il 25/12 (YouTube, Facebook, TikTok)",
    "descrizione": "Se chi ti precede ha segnalato la svolta a sinistra e si è già spostato verso il centro, il sorpasso si fa a destra, con lo spazio per passare. All'esame è falso dire che è sempre vietato. Tu lo sapevi? #patente #sorpasso #quizpatente #codicedellastrada #scuolaguida #shorts",
    "tag": [
     "sorpasso a destra",
@@ -2507,9 +2740,9 @@
     "https://www.youtube.com/watch?v=l4LcfZeS4qw",
     "https://www.youtube.com/watch?v=pB_iFY2jIdI"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/eefeouzjUU4",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723272873149844758",
+   "link_facebook": "https://facebook.com/reel/4705021673152950",
    "views": {
     "youtube": {
      "1g": null,
@@ -2517,22 +2750,31 @@
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 408,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 5637,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-26 16:55",
+     "views": {
+      "facebook": 408,
+      "tiktok": 5637
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "3212733111543677459",
    "vidiq_upload_id": "6e7f9ace-a5d3-431b-be67-fa4e8bb3644f",
-   "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py",
+   "nota": "primo giorno in STILE 3D (scelta di Khadim 18/12): scena 3D a tutto schermo + sottotitoli a ritagli, motore short3d.py | 26/12: su YouTube il video eefeouzjUU4 risulta PRIVATO (Metricool: PUBLISHED con privacy public). Da rimettere pubblico in YouTube Studio.",
    "preparato_il": "2026-12-19",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO",
    "descrizione": "Parcheggio a S: 1️⃣ affiancati a circa 1 m, freccia a destra 2️⃣ retromarcia, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -2559,9 +2801,9 @@
     "https://www.youtube.com/watch?v=TBZVeIJRJz0",
     "https://www.youtube.com/watch?v=00vgxisBS6Q"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/1OkIeYHT9Sc",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723504608282184982",
+   "link_facebook": "https://facebook.com/reel/1988195622145740",
    "views": {
     "youtube": {
      "1g": null,
@@ -2584,7 +2826,7 @@
    "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda; YouTube a parte alle 09:15",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Arresto: ti fermi per il traffico. Fermata: pochissimo tempo, resti pronto a ripartire. Sosta: puoi allontanarti dall'auto. Quante ne hai indovinate? #patente #quizpatente #fermata #sosta #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -2611,9 +2853,9 @@
     "https://www.youtube.com/watch?v=QoxBBjRENe4",
     "https://www.youtube.com/watch?v=Ir7_qG0U3xE"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/lV042my5fl0",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723566839254535446",
+   "link_facebook": "https://facebook.com/reel/2421215781960301",
    "views": {
     "youtube": {
      "1g": null,
@@ -2636,7 +2878,7 @@
    "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In città il clacson è vietato, tranne quando c'è un pericolo effettivo e immediato. Chi è lento a ripartire al verde non è un pericolo. Tu lo usi spesso? #patente #clacson #codicedellastrada #quizpatente #scuolaguida #shorts",
    "tag": [
     "clacson",
@@ -2661,9 +2903,9 @@
    "ispirato_da": [
     "https://www.youtube.com/shorts/UhFYpFZ_oc4"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/W53DFkOC58s",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723645242896878870",
+   "link_facebook": "https://facebook.com/reel/1044626358044254",
    "views": {
     "youtube": {
      "1g": null,
@@ -2686,7 +2928,7 @@
    "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
    "preparato_il": "2026-12-20",
-   "stato": "PROGRAMMATO il 25/12 12:00 in Metricool (YouTube + Facebook + TikTok) dopo il si' di Khadim sulla scheda",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Troppo indietro prima di girare a sinistra e la ruota sale sul marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -2699,6 +2941,317 @@
     "parcheggio in parallelo"
    ],
    "slot_previsto": "17:00"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Incrocio, due auto di fronte con lo stesso DARE PRECEDENZA: gialla (senza segnale), blu (dritto), tu (giri a sinistra). Figura ministeriale 633 ruotata",
+   "titolo": "Avete lo stesso triangolo: chi passa prima, tu o lui? 🔻🤔",
+   "hook": "Tu hai il triangolo. L'auto di fronte ha lo stesso triangolo. Chi passa per prima?",
+   "durata": 38.5,
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7720950345794325799 (viapatente, 538.500 views = 9,3x la mediana)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-9145251568033445967",
+   "vidiq_upload_id": "850296b9-f8bb-481f-816c-5d24d713fdbf",
+   "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
+   "preparato_il": "2026-12-25",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (Facebook + TikTok 08:00, YouTube 09:15 per la quota)",
+   "descrizione": "Prima passa chi non ha il triangolo. Poi, tra due auto con lo stesso segnale, chi va dritto: chi gira a sinistra aspetta chi arriva di fronte. È una figura vera dell'esame. Tu avevi indovinato? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
+   "tag": [
+    "quiz patente",
+    "patente B",
+    "dare precedenza",
+    "precedenza incroci",
+    "svolta a sinistra",
+    "quiz patente 2026",
+    "scuola guida",
+    "codice della strada"
+   ],
+   "file": "0800_quiz",
+   "uuid_metricool_youtube": "-1305956795252718639"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Autostrada a tre corsie: vietato restare al centro con la destra libera; sorpasso del camion e rientro (CdS art. 143 c.5)",
+   "titolo": "Autostrada, destra libera: puoi restare al centro? 🛣️🤔",
+   "hook": "Autostrada a tre corsie, la destra è libera, ma tu resti in quella centrale. Si può?",
+   "durata": 38.1,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=bYAKzLtoPgQ (Gabrick Official, 128.269 views)",
+    "https://www.youtube.com/watch?v=ZuRvmYi-wBU (Luca Piombino Coaching, 141.637 views)",
+    "nostro Short uscita persa in autostrada: 10.969 su YouTube (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "3476744612145613098",
+   "vidiq_upload_id": "1f91ebf8-b633-4b83-9337-9d042894c72c",
+   "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
+   "preparato_il": "2026-12-25",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (YouTube + Facebook + TikTok)",
+   "descrizione": "In autostrada si viaggia, di norma, nella corsia più libera a destra. Centro e sinistra servono per sorpassare: freccia, superi e rientri. All'esame lo chiedono. Tu quanti ne vedi sempre al centro? #patente #autostrada #codicedellastrada #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "autostrada",
+    "corsia centrale",
+    "tre corsie",
+    "patente B",
+    "quiz patente",
+    "codice della strada",
+    "quiz patente 2026",
+    "scuola guida"
+   ],
+   "file": "1200_corsia_centrale"
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Pettine: entrare di muso o in retromarcia? Confronto delle due uscite, poi i 3 passi dell'entrata in retromarcia",
+   "titolo": "Parcheggio a pettine: di muso o in retromarcia? 🚗🤔",
+   "hook": "Parcheggio a pettine: meglio entrare di muso o in retromarcia?",
+   "durata": 45.8,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=e2_YNNtdke8 (Zed Driving School, 22.134.728 views)",
+    "https://www.youtube.com/watch?v=QamPzj0Xzek"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-2821567958539153579",
+   "vidiq_upload_id": "d49f09d9-624a-4cc0-b663-30860758b33b",
+   "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
+   "preparato_il": "2026-12-25",
+   "stato": "PROGRAMMATO il 25/12 in Metricool (YouTube + Facebook + TikTok)",
+   "descrizione": "Entri di muso? Esci in retromarcia, vedi meno e dai la precedenza a tutti. In retromarcia: 1️⃣ supera il posto, freccia a destra 2️⃣ indietro piano, tutto a destra 3️⃣ ruote dritte fino in fondo. Tu come entri, A o B? Salva il video! #patente #parcheggio #manovre #scuolaguida #guida #shorts",
+   "tag": [
+    "parcheggio a pettine",
+    "parcheggio in retromarcia",
+    "parcheggio",
+    "patente B",
+    "manovre",
+    "esame di guida",
+    "scuola guida",
+    "guida"
+   ],
+   "file": "1700_manovra"
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Fermarsi davanti a un passo carrabile: fermata consentita (senza intralcio), sosta vietata; confronto con il divieto di fermata; trappola 'la fermata e' vietata allo sbocco dei passi carrabili' = FALSO",
+   "titolo": "Ti fermi un attimo davanti a un passo carrabile: si può? 🚗🤔",
+   "hook": "Ti fermi un minuto davanti a un passo carrabile, per far scendere un amico. Si può?",
+   "durata": 39.1,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=wUwHIkILg6s (202.000 views)",
+    "https://www.youtube.com/watch?v=56wHWJoigRI (103.000 views)",
+    "nostro quiz divieto di sosta: 35.655 su Facebook (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": [
+    "4308413669071538785",
+    "-5981397974616291323"
+   ],
+   "vidiq_upload_id": "ce08969b-64ad-492c-a454-97407b7b282e",
+   "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
+   "preparato_il": "2026-12-26",
+   "stato": "PROGRAMMATO il 26/12 in Metricool (FB e TikTok 08:00, YouTube 09:15)",
+   "descrizione": "Davanti al passo carrabile puoi fermarti per pochissimo, se non intralci e resti pronto a ripartire. Parcheggiare invece è vietato. Con la croce del divieto di fermata non puoi nemmeno far scendere qualcuno. Tu avevi detto sì o no? #patente #quizpatente #passocarrabile #segnalistradali #scuolaguida #shorts",
+   "tag": [
+    "passo carrabile",
+    "quiz patente",
+    "patente B",
+    "fermata e sosta",
+    "divieto di fermata",
+    "segnali stradali",
+    "quiz patente 2026",
+    "scuola guida"
+   ],
+   "file": "0800_quiz"
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Corsia di accelerazione: sorpasso vietato anche con attenzione; lasci spazio, acceleri con la freccia, precedenza a chi e' gia' in autostrada",
+   "titolo": "Entri in autostrada dietro uno a 60: lo superi subito? 🛣️🤔",
+   "hook": "Entri in autostrada, ma quello davanti va a sessanta. Lo superi sulla corsia di accelerazione?",
+   "durata": 38.5,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=-KQQtYxAP9s (Guidare Oggi, 228.575 views)",
+    "https://www.youtube.com/watch?v=R92I5emzdZs (Conduite Facile, 868.972 views)",
+    "nostro Short uscita persa in autostrada: 11.047 su YouTube (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-6680415528885008942",
+   "vidiq_upload_id": "b3448045-2455-4302-bbb6-1026affc9bb2",
+   "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
+   "preparato_il": "2026-12-26",
+   "stato": "PROGRAMMATO il 26/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "descrizione": "Sulla corsia di accelerazione il sorpasso è vietato, anche se lo fai con attenzione. Resta dietro, lascia spazio, poi acceleri con la freccia a sinistra e dai la precedenza a chi è già in autostrada. Tu quanti ne vedi farlo? #patente #autostrada #sorpasso #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "corsia di accelerazione",
+    "autostrada",
+    "entrare in autostrada",
+    "sorpasso",
+    "patente B",
+    "quiz patente",
+    "quiz patente 2026",
+    "scuola guida"
+   ],
+   "file": "1200_accelerazione"
+  },
+  {
+   "data": "2026-12-28",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.3 (affiancato a mezzo metro invece di un metro: la ruota sale sul marciapiede), poi i 4 passi, in 3D",
+   "titolo": "Parcheggio a S: giri bene ma sali sul marciapiede? (errore n°3) 🚗❌",
+   "hook": "Parcheggio a S: giri al momento giusto, ma la ruota sale lo stesso sul marciapiede. Perché?",
+   "durata": 45.4,
+   "ispirato_da": [
+    "nostra serie S: errore n.1 26.425 e errore n.2 16.452 su TikTok, S in 3D 5.637 su TikTok in 1 giorno (record a 1 g)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-7678956587198103302",
+   "vidiq_upload_id": "2f57183a-a4e0-4e39-b59a-601f19df2290",
+   "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
+   "preparato_il": "2026-12-26",
+   "stato": "PROGRAMMATO il 26/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "descrizione": "Ti sei affiancato troppo vicino: con mezzo metro tutta la manovra si sposta verso il marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a S",
+    "parcheggio",
+    "errori parcheggio",
+    "patente B",
+    "manovre",
+    "esame di guida",
+    "scuola guida",
+    "parcheggio in parallelo"
+   ],
+   "file": "1700_manovra"
   }
  ],
  "esperimenti": [
@@ -2819,7 +3372,7 @@
    "variabile": "errore del guidatore in seconda persona ('hai superato la tua uscita') + domanda 'ti e' mai successo?' nel finale",
    "ipotesi": "piu' commenti dei dilemmi del 10-12/12 e views YT 7g sopra la mediana argomenti",
    "esito_il": "2026-12-26 (uscito il 19/12; a 3 g YT 10.245, record)",
-   "esito": null
+   "esito": "VINCE sulle views (uscito il 19/12): YT 11.047 a 7 g contro mediana argomenti 1.600 (6,9x, record YouTube); FB 1.572, TT 637. Commenti non misurati."
   },
   {
    "video": "2026-12-16 17:00 pettine avanti",
@@ -2890,10 +3443,52 @@
    "ipotesi": "confronto pulito 2D contro 3D a parita' di argomento: 3D sopra il 2D su almeno 2 reti su 3 a 7 g",
    "esito_il": "2027-01-02",
    "esito": null
+  },
+  {
+   "video": "2026-12-27 08:00 quiz",
+   "variabile": "hook 'stesso segnale per tutti e due' (parita' apparente) al posto della domanda aperta sull'incrocio",
+   "ipotesi": "YouTube a 3 g sopra il quiz dell'incrocio del 25/12 e Facebook a 3 g sopra 346 (mediana quiz)",
+   "esito_il": "2027-01-03",
+   "esito": null
+  },
+  {
+   "video": "2026-12-27 12:00 argomento",
+   "variabile": "argomento autostrada nello stile 3D (prima volta), stesso formato SI/NO",
+   "ipotesi": "YouTube a 3 g sopra 2.300 (mediana argomenti a 7 g)",
+   "esito_il": "2027-01-03",
+   "esito": null
+  },
+  {
+   "video": "2026-12-27 17:00 manovra",
+   "variabile": "scelta A/B da commentare in apertura di una manovra (di solito: errore preciso)",
+   "ipotesi": "piu' commenti delle altre manovre e TikTok a 7 g sopra 1.463 (mediana manovre)",
+   "esito_il": "2027-01-03",
+   "esito": null
+  },
+  {
+   "video": "2026-12-28 08:00 quiz",
+   "variabile": "terza replica della formula 'situazione di tutti i giorni + 2 cartelli che si confondono', per la prima volta in 3D",
+   "ipotesi": "Facebook a 3 g sopra 5.000: sarebbe il 3° caso su 3 e la regola diventa confermata",
+   "esito_il": "2027-01-04",
+   "esito": null
+  },
+  {
+   "video": "2026-12-28 12:00 argomento",
+   "variabile": "errore grave in autostrada in seconda persona con il tempo rallentato sulla domanda (prima volta)",
+   "ipotesi": "YouTube a 3 g sopra 2.300 e sopra lo Short della corsia centrale del 27/12",
+   "esito_il": "2027-01-04",
+   "esito": null
+  },
+  {
+   "video": "2026-12-28 17:00 manovra",
+   "variabile": "serie numerata 'errore n.3' in 3D, con la distanza misurata a terra (50 cm rosso, 1 m verde)",
+   "ipotesi": "TikTok a 1 g sopra 1.232 (S errore n.2) e a 3 g sopra 4.080",
+   "esito_il": "2027-01-04",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-26",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -2917,7 +3512,9 @@
    "16/12 16:55 (feed RSS + Metricool): 7 g dei 9/12: YT quiz senso unico 1.545, pioggia 3.794, correzione pettine 2.267; FB 4.960 / 6.972 / 7.191; TT 171 / 186 / 339. Tutti e 6 gli esperimenti dell'8-9/12 valutabili battono la mediana YouTube del loro formato. A 6 g: FB quiz divieto di sosta 10/12 33.522 (record), TT S errore n°1 18.257, S errore n°2 a 4 g YT 7.003 / FB 5.366 / TT 6.024. Nessuno Short uscito dal 12/12 (4 giorni di fila).",
    "22/12 16:50: quiz senso unico alternato (19/12) FB 8.050 a 3 g (883 a 1 g, 4.336 a 2 g), tempo medio 15 s: secondo caso della formula 'situazione di tutti i giorni + 2 cartelli che si confondono' (il primo, divieto di sosta 10/12, e' a 35.229). Uscita persa in autostrada YT 10.245 a 3 g (record a 3 g). L'errore preciso funziona sul parcheggio a S (TT 21.450 e 15.855), non sul pettine (TT 1.779).",
    "23/12 16:50: TikTok, la serie 'errore n.N' del parcheggio a S cresce ancora dopo 11-13 giorni (n.1 23.820, n.2 16.062) e la spina di pesce passa da 1.463 a 7 g a 3.973 a 12 g: su TikTok le manovre vanno giudicate anche a 14 g. Facebook: quiz senso unico alternato 9.486 a 4,4 g. YouTube: uscita persa in autostrada 10.680 (rallenta: +435 in un giorno). Nessuno Short uscito dal 19/12.",
-   "24/12 16:50 (feed RSS + Metricool): i parcheggi continuano a crescere su TikTok: S errore n.1 a 25.049 (14 g, +1.229 in 1 g), S errore n.2 16.180, pettine in avanti 2.319 a 5 g. FB: quiz divieto di sosta 35.494 (record), strada stretta 9.863 a 5 g (15 s medi). YT: uscita persa 10.859, pettine in avanti 3.653. Nessuno Short uscito dal 19/12 (6 pronti in 3D, manca il si' di Khadim)."
+   "24/12 16:50 (feed RSS + Metricool): i parcheggi continuano a crescere su TikTok: S errore n.1 a 25.049 (14 g, +1.229 in 1 g), S errore n.2 16.180, pettine in avanti 2.319 a 5 g. FB: quiz divieto di sosta 35.494 (record), strada stretta 9.863 a 5 g (15 s medi). YT: uscita persa 10.859, pettine in avanti 3.653. Nessuno Short uscito dal 19/12 (6 pronti in 3D, manca il si' di Khadim).",
+   "25/12 16:50: i primi due Shorts in 3D sono usciti su tutte e 3 le reti: incrocio a 3 auto 1.155 views YouTube in ~3,7 h, sorpasso a destra 841 in ~2,7 h (per confronto, uscita persa in autostrada 1.565 in ~5 h, poi record a 10.969). FB: strada stretta 10.176 a 6 g, divieto di sosta 35.604. TikTok: i parcheggi crescono ancora (S errore n.1 25.643, n.2 16.309, spina 4.382, pettine in avanti 2.502). Nessun esperimento a 7 g oggi (19/12: esito il 26/12).",
+   "26/12 16:55: parcheggio a S in 4 mosse in 3D = TikTok 5.637 in 1 giorno (record a 1 g, 4,6x il S errore n.2); la serie S resta la formula piu' forte su TikTok (errore n.1 a 26.425). 7 g dei 19/12: uscita persa in autostrada YT 11.047 (record), quiz senso unico alternato FB 10.477, pettine in avanti YT 3.675 / TT 2.771. 1 g dei 25/12: sorpasso a destra YT 2.391 / FB 1.103, incrocio 3 auto YT 1.822 / FB 451. ATTENZIONE: lo Short S del 25/12 su YouTube risulta privato."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",
