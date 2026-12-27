@@ -426,6 +426,7 @@ const occlusion=texture(128,256,c=>{
 // fotogramma per fotogramma, camera, sottotitoli, adesivi).
 // =====================================================================
 const RW = CFG.road.rw || 7, HALF = RW / 2;
+const SERA = !!CFG.sera;                  // scena di sera (29/12): cielo scuro, lampioni, finestre accese, fari piu' visibili
 const IMG = {};                           // CFG.img = {nome: url}: segnali usati nella scena e negli overlay (28/12)
 for (const [k,u] of Object.entries(CFG.img || {})) { const im = new Image(); im.src = u; await im.decode(); IMG[k] = im; }
 function imgTex(k){ const x=new T.Texture(IMG[k]); x.colorSpace=T.SRGBColorSpace; x.anisotropy=8; x.needsUpdate=true; return x; }
@@ -457,7 +458,8 @@ function tree(x,z){ const tr = group(PARENT,x,0,z), k=.85+.4*treeRng();
 const wallMats=[surface(0xf1e7d6,.85),surface(0xe9d2b4,.85),surface(0xdfe3e6,.85)], roofMat=surface(0xb4553b,.7);
 function house(x,z,w,d,i=0){ const h=group(PARENT,x,0,z);
   box(h,wallMats[i%3],0,1.6,0,w,3.2,d).castShadow=true;
-  const roof=mesh(h,new T.ConeGeometry(Math.hypot(w,d)/2,1.8,4),roofMat,0,4.1,0); roof.rotation.y=PI/4; roof.scale.set(w/Math.hypot(w,d)*1.42,1,d/Math.hypot(w,d)*1.42); roof.castShadow=true; }
+  const roof=mesh(h,new T.ConeGeometry(Math.hypot(w,d)/2,1.8,4),roofMat,0,4.1,0); roof.rotation.y=PI/4; roof.scale.set(w/Math.hypot(w,d)*1.42,1,d/Math.hypot(w,d)*1.42); roof.castShadow=true;
+  if (SERA) for (const s of sides) for (const q of [-.27,.27]) box(h,lit((i+(q>0?1:0))%3?0xffd48a:0x3a3f4c),q*w,1.75,s*(d/2+.02),1.1,1.2,.04); }
 
 if (CFG.road.type === "incrocio") {
   const roadMat = new T.MeshStandardMaterial({ map: tiled(asphaltTex,1,8), roughness:.92, metalness:0 });
@@ -516,8 +518,13 @@ if (CFG.road.type === "incrocio") {
   for (const [x,z] of [[-26,15],[-14,19],[-3,14.5],[9,21],[20,16],[27,24],[-20,-31],[-6,-34],[8,-30],[22,-35]]) tree(x,z);
   house(-8,38,11,8,0); house(19,-52,10,8,1); PARENT = scene;
   for (let k=-5;k<=6;k++) { const c=tile.clone(); c.position.x=k*M; SCORRE.add(c); }
-  if (ACC) {
-    CORSIA = group(scene,0,0,0); const A=-240, B=ACC.x1, C=B+ACC.cono, E=C+500;
+  if (CFG.road.cartello || ACC) CORSIA = group(scene,0,0,0);
+  if (CFG.road.cartello) {                // cartello grande oltre il guardrail di destra, fermo sul terreno (29/12): {x, img, w}
+    const q=CFG.road.cartello, w=q.w||3.6, hh=w*IMG[q.img].height/IMG[q.img].width, g=group(CORSIA,q.x,0,9.9+w/2), zn=surface(0x9aa0a5,.4,.6); g.rotation.y=-PI/2-.12;
+    for (const s of sides) mesh(g,new T.CylinderGeometry(.08,.08,2.2+hh,12),zn,s*w*.33,(2.2+hh)/2,-.12).castShadow=true;
+    box(g,zn,0,2.2+hh/2,-.03,w+.04,hh+.04,.05).castShadow=true; mesh(g,new T.PlaneGeometry(w,hh),new T.MeshBasicMaterial({ map: imgTex(q.img), toneMapped:false }),0,2.2+hh/2,.01);
+  }
+  if (ACC) { const A=-240, B=ACC.x1, C=B+ACC.cono, E=C+500;
     const forma=(pts,mat,y)=>{ const h=new T.Shape(); pts.forEach(([x,z],i)=>i?h.lineTo(x,-z):h.moveTo(x,-z)); h.closePath(); const g=new T.ShapeGeometry(h), uv=g.attributes.uv; for(let i=0;i<uv.count;i++) uv.setXY(i,uv.getX(i)/10,uv.getY(i)/10); const m=mesh(CORSIA,g,mat,0,y,0); m.rotation.x=-PI/2; m.frustumCulled=false; return m; };
     const a3=new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone()), roughness:.92 }); a3.map.needsUpdate=true;
     forma([[A,8.5],[E,8.5],[E,9.0],[C,9.0],[B,11.9],[A,11.9]],a3,.004);
@@ -577,6 +584,14 @@ if (CFG.road.type === "incrocio") {
       box(g,poleMat,0,1.6,0,.12,3.2,.12); box(g,housing,-.12,3.0,0,.14,.95,.36);
       [[3.3,0x3a1010],[3.0,0x3a3010],[2.7,0x22ff66]].forEach(([y,c],i)=>{ const m=mesh(g,new T.SphereGeometry(.1,16,12),i===2?lit(c):surface(c,.5),-.2,y,0); }); }
   }
+  // segnali su palo sul marciapiede di destra, rivolti verso chi arriva (29/12): R.segnali = [{x, img, d}] (dischi con sfondo trasparente)
+  for (const g of R.segnali || []) { const sg=group(scene,g.x,0,hr+.55), d=g.d||.75; sg.rotation.y=-PI/2-.3; const zn=surface(0x9aa0a5,.4,.6);
+    mesh(sg,new T.CylinderGeometry(.035,.035,2.9,12),zn,0,1.45,-.05).castShadow=true;
+    const bk=mesh(sg,new T.CylinderGeometry(d*.44,d*.44,.02,48),zn,0,2.5,-.014); bk.rotation.x=PI/2; bk.castShadow=true;
+    mesh(sg,new T.PlaneGeometry(d,d),new T.MeshBasicMaterial({ map: imgTex(g.img), transparent:true, toneMapped:false }),0,2.5,.006); }
+  if (SERA) for (const x of [-26,-4,18,40]) { const g=group(scene,x,0,hr+.8), pm=surface(0x3a4048,.5,.5);        // lampioni
+    mesh(g,new T.CylinderGeometry(.06,.09,6.2,12),pm,0,3.1,0).castShadow=true; box(g,pm,0,6.15,-.75,.1,.1,1.6); box(g,lit(0xffe2ac),0,6.07,-1.4,.24,.07,.6);
+    flare(g,0xffd08a,0,6.0,-1.4,2.6,2.6,.75); const pl=add(g,new T.PointLight(0xffc987,75,24,1.9),0,5.8,-1.5); pl.castShadow=false; }
   // mezzeria tratteggiata e strisce laterali
   for (let x=-L/2; x<L/2; x+=7.5) box(scene,paintMat,x,.012,0,4.5,.01,.15).receiveShadow=true;
   if (R.parcheggi) { if (R.stalli) box(scene,paintMat,0,.012,hr-R.parcheggi,L,.01,.12); else for (let x=-L/2; x<L/2; x+=6) box(scene,paintMat,x,.012,hr-R.parcheggi,4,.01,.12); }
@@ -638,7 +653,7 @@ function placeAll(t){
     k.body.rotation.x = -0.035*brake; k.body.position.y = 0.004*Math.sin(dist*2.1);
     for (const w of k.wheels) { w.roll.rotation.x = (w.flip||1)*dist/(k.R||.365); if (w.z>0) w.hub.rotation.y = steer; }
     k.stopLights.forEach((s,i)=>{ s.material.opacity=(.25+1.4*brake)*(i%2?.62:1); });
-    k.lamps.forEach((l,i)=>{ l.material.opacity=.12*[.77,.416,1.079][i%3]; });
+    k.lamps.forEach((l,i)=>{ l.material.opacity=(SERA && CFG.spente && CFG.spente[id]!==undefined && t>=CFG.spente[id] ? 0 : SERA?.5:.12)*[.77,.416,1.079][i%3]; });
     const on = (Math.floor(t*3)%2===0) ? 1 : 0;
     // la sinistra dell'auto e' +x locale
     bl.forEach(b=>{ b.m.material.opacity = (blink!==0 && (Math.abs(blink)===2 || Math.sign(blink)===-b.s)) ? 1.3*on : 0; });
@@ -657,7 +672,7 @@ for (const o of CFG.ov.filter(o=>o.type==="path")) {
     const m=mesh(g,new T.PlaneGeometry(Math.hypot(x1-x0,z1-z0)+.02,o.w||.35),mat,(x0+x1)/2,.03+(o.y||0),(z0+z1)/2); m.rotation.x=-PI/2; m.rotation.z=-Math.atan2(z1-z0,x1-x0); }
   const [xa,za]=o.pts.at(-2),[xb,zb]=o.pts.at(-1), ang=Math.atan2(zb-za,xb-xa);
   const sh=new T.Shape(); const W=(o.w||.35)*2.6; sh.moveTo(0,-W/2); sh.lineTo(W*1.1,0); sh.lineTo(0,W/2);
-  const head=mesh(g,new T.ShapeGeometry(sh),mat,xb,.031+(o.y||0),zb); head.rotation.x=-PI/2; head.rotation.z=-ang;
+  if (!o.senza_punta) { const head=mesh(g,new T.ShapeGeometry(sh),mat,xb,.031+(o.y||0),zb); head.rotation.x=-PI/2; head.rotation.z=-ang; }
   GROUND.push({o,mat});
 }
 
@@ -669,6 +684,12 @@ scene.fog = new T.FogExp2(0xcfe0e8,.008);
 key.intensity = 2.6; key.shadow.mapSize.set(2048,2048);
 Object.assign(key.shadow.camera,{left:-20,right:20,top:20,bottom:-20,near:1,far:70}); key.shadow.camera.updateProjectionMatrix();
 edge.position.set(8,6,-10); edge.intensity = .7;
+
+if (SERA) {
+  scene.background = texture(8,256,(c,w,h)=>{ const g=c.createLinearGradient(0,0,0,h); g.addColorStop(0,"#0d1730"); g.addColorStop(.55,"#22335a"); g.addColorStop(1,"#4a4f6b"); c.fillStyle=g; c.fillRect(0,0,w,h); });
+  scene.fog = new T.FogExp2(0x2a3556,.009); scene.environment = nightMap; scene.environmentIntensity = .55;
+  sky.color.set(0x8fa6d8); sky.groundColor.set(0x2c2c3a); sky.intensity = .75; key.color.set(0xa9bdf0); key.intensity = .7; edge.intensity = .25;
+}
 
 // ---------- Stile "ritagli" ----------
 const CORAL="#C9553D", YEL="#F2C14E", INK="#1B1A18";
@@ -723,6 +744,15 @@ function cartello(im,x,y,h,rot,a,pop){
   if(a<=.01) return; const ctx=st.ctx, w=h*im.width/im.height; ctx.save(); ctx.translate(x,y); ctx.rotate(rot); ctx.scale(pop,pop); ctx.globalAlpha=a;
   ctx.shadowColor="rgba(0,0,0,.45)"; ctx.shadowBlur=26; ctx.shadowOffsetY=10; ctx.drawImage(im,-w/2,-h/2,w,h); ctx.restore();
 }
+// barra delle 24 ore (29/12): o.da..o.a in rosso = divieto attivo, il resto verde; o.ora = lancetta con l'orario
+function orario(o,a,t){
+  if(a<=.01) return; const ctx=st.ctx, x0=110, w=860, y=o.y||400, h=64, X=q=>x0+w*q/24, k=smooth(0,.8,t-o.t0);
+  ctx.save(); ctx.globalAlpha=a; ctx.shadowColor="rgba(0,0,0,.4)"; ctx.shadowBlur=18; ctx.fillStyle="#fff"; rrect(ctx,x0-26,y-h/2-20,w+52,h+92,24); ctx.fill(); ctx.shadowColor="transparent";
+  ctx.fillStyle="#1e8a46"; rrect(ctx,x0,y-h/2,w,h,14); ctx.fill(); ctx.fillStyle="#c8102e"; ctx.fillRect(X(o.da),y-h/2,(X(o.a)-X(o.da))*k,h); ctx.restore();
+  if(o.a-o.da>4 && k>.9) txt(o.testo||"DIVIETO",(X(o.da)+X(o.a))/2,y+3,{size:38,weight:900,color:"#fff",alpha:a,role:"label"});
+  for(const q of o.tacche||[0,8,20,24]) txt(String(q),X(q),y+h/2+32,{size:36,weight:900,color:INK,alpha:a,role:"label"});
+  if(o.ora!==undefined){ const x=X(o.ora); ctx.save(); ctx.globalAlpha=a; ctx.fillStyle=INK; ctx.fillRect(x-5,y-h/2-14,10,h+28); ctx.restore(); sticker(o.ora_testo||String(o.ora),Math.min(x,930),y-h/2-58,0,YEL,INK,a,1,38); }
+}
 function countdown(n,frac,a){
   const ctx=st.ctx, x=540, y=270, r=110; ctx.save(); ctx.globalAlpha=a;
   ctx.shadowColor="rgba(0,0,0,.35)"; ctx.shadowBlur=18; ctx.fillStyle=YEL; ctx.beginPath(); ctx.arc(x,y,r,0,TAU); ctx.fill();
@@ -756,6 +786,7 @@ st.start(t=>{
     if (o.type==="badge") badge3(CARS[o.car].k,o.label,o.color,a);
     else if (o.type==="sticker") sticker(o.text,o.x,o.y,(o.rot||0)*PI/180,o.bg||YEL,o.fg||INK,a,pop(t,o.t0),o.size||44);
     else if (o.type==="img") cartello(IMG[o.img],o.x,o.y,o.h,(o.rot||0)*PI/180,a,pop(t,o.t0));
+    else if (o.type==="orario") orario(o,a,t);
     else if (o.type==="count") { const left=o.t1-t; countdown(Math.max(1,Math.ceil(left)),1-(left%1),a); }
     else if (o.type==="volante") { const f=frameAt(CARS[o.car].f,t); let lab=""; for(const [ta,tb,l] of (o.labels||[])) if(t>=ta&&t<tb) lab=l; volante(f[3],o.max,lab,a); }
   }
