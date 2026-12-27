@@ -1,0 +1,13 @@
+{
+ "formato": "coda_emergenza",
+ "ding": [2],
+ "battute": [
+  {"voce": "Sei in coda in autostrada e devi uscire. Puoi passare sulla corsia di emergenza?", "chiave": ["coda", "uscire.", "emergenza?"], "min": 5.2},
+  {"voce": "", "pausa": 3},
+  {"voce": "Sì, ma solo in un caso: c'è un ingorgo, e ti serve per uscire dall'autostrada.", "chiave": ["Sì,", "ingorgo,", "uscire"], "min": 4.8},
+  {"voce": "E solo da qui in poi: dal cartello che annuncia l'uscita a cinquecento metri.", "chiave": ["qui", "cinquecento", "metri."], "min": 4.6},
+  {"voce": "Prima di quel cartello, come fa lui, è vietato: perdi punti e rischi la sospensione della patente.", "chiave": ["Prima", "vietato:", "sospensione"], "min": 5.4},
+  {"voce": "Quindi resti in coda finché superi il cartello. Poi freccia a destra, specchietto, e vai piano fino all'uscita.", "chiave": ["superi", "freccia", "piano"], "min": 8.5},
+  {"voce": "All'esame ti scrivono: puoi usarla se il traffico è intenso. È falso. Tu lo sapevi?", "chiave": ["intenso.", "falso.", "sapevi?"], "min": 5.0, "extra": 0.9}
+ ]
+}
