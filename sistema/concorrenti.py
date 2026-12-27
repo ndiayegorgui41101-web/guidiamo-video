@@ -22,7 +22,7 @@ NICCHIA = re.compile(r'patent|quiz|guid|esame|parchegg|rotator|incroc|preceden|s
                      r'scuola guida|driv|parking|roundabout|traffic|road sign|highway code|permit|dmv|learner|conduite|'
                      r'permis|code de la route|auto|car\b', re.I)
 FUORI = re.compile(r'gta|minecraft|roblox|forza|euro truck|simulator|beamng|f1\b|formula 1|rally|drift', re.I)
-TEMA = re.compile(r'patent|guid|strad|auto\b|macchin|parchegg|rotator|rotond|incroc|preceden|segnal|cartell|multa|multe|sorpass|corsia|semafor|pedon|freno|frena|frizion|spi[ae]\b|benzina|gomm|pneumat|retromarcia|volante|specchiett|fari\b|sosta|autostrad|limit|velocit|esame|quiz|driv|park|road|\bcar\b|lane|junction|roundabout|mph|permis|conduite|rond-point|examen|inspecteur|feu\b|voiture|code de la route', re.I)
+TEMA = re.compile(r'patent|guid|strad|auto\b|macchin|parchegg|rotator|rotond|incroc|preceden|segnal|cartell|multa|multe|sorpass|corsia|semafor|pedon|freno|frena|frizion|spi[ae]\b|benzina|gomm|pneumat|retromarcia|volante|specchiett|fari\b|sosta|autostrad|limit|velocit|esame|quiz|autovelox|tutor\b|cintur|assicuraz|bollo|revisione|scooter|monopattin|bicicl|ciclist|driv|park|road|\bcar\b|lane|junction|roundabout|mph|permis|conduite|rond-point|examen|inspecteur|feu\b|voiture|code de la route', re.I)
 ESCLUSI = set()   # handle tolti dalla lista (canali deboli o fuori nicchia), da ricerca_concorrenti.json
 LANG = ['--extractor-args', 'youtube:lang=it', '--extractor-args', 'youtubetab:approximate_date']
 
