@@ -410,6 +410,45 @@
    "fonti": [
     "Manovra simulata (modello a bicicletta): stesse mosse giuste partendo da 0,50 m invece di 1,00 m; controllo 15 cm da auto e cordolo sulla manovra giusta"
    ]
+  },
+  {
+   "data": "2026-12-27",
+   "per": "2026-12-29 08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di sosta alle 21 in citta': si puo' parcheggiare (vale 8-20 senza pannelli); fuori citta' e con '0-24' vale sempre; confronto con il divieto di fermata; trappola 'dalle 20 alle 8' = FALSO",
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/U-TyIYQqQnI (solo il tema)",
+    "nostro Short divieto di sosta 10/12: 35.766 su Facebook (record)"
+   ],
+   "fonti": [
+    "Quiz ministeriali fig. 84: 'nei centri abitati, vieta, di norma, la sosta dalle ore 8.00 alle 20.00' VERO; 'lungo strade extraurbane, indica divieto permanente' VERO; 'opportunamente integrato, puo' vietare la sosta nei centri abitati dalle ore 0,00 alle 24,00' VERO; 'dalle ore 20.00 alle ore 8.00' FALSO; fig. 85 'in assenza di iscrizioni integrative, vige per tutto l'arco delle ventiquattro ore' VERO",
+    "Reg. CdS art. 120 (letto tramite ricerca, leggeinchiaro.it)"
+   ]
+  },
+  {
+   "data": "2026-12-27",
+   "per": "2026-12-29 12:00",
+   "formato": "argomento",
+   "argomento": "Coda in autostrada: corsia di emergenza consentita solo per uscire, dal cartello di preavviso a 500 m (CdS art. 176 c.4); prima e' vietata (punti e rischio sospensione); trappola 'se il traffico e' intenso' = FALSO",
+   "ispirato_da": [
+    "nostro Short uscita persa in autostrada (19/12): 11.153 su YouTube (record del canale)"
+   ],
+   "fonti": [
+    "Quiz ministeriali: 'In caso di ingorgo il conducente puo' transitare sulla corsia per la sosta di emergenza solo per uscire dall'autostrada, a partire dal cartello di preavviso di uscita posto a 500 metri dallo svincolo' VERO; 'puo' utilizzare la corsia di emergenza se il traffico e' intenso' FALSO; 'al di fuori dei casi previsti, comporta una perdita di punti' VERO; 'La sospensione della patente puo' essere disposta ...' VERO",
+    "CdS art. 176 c.4 (letto tramite ricerca, avvocatoandreani.it, sicurauto.it)"
+   ]
+  },
+  {
+   "data": "2026-12-27",
+   "per": "2026-12-29 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.4 (volante tutto a destra troppo presto, con la coda ancora di fianco all'altra auto: tocchi l'auto accanto), poi i 4 passi, in 3D",
+   "ispirato_da": [
+    "nostra serie S: S in 3D 23.538 su TikTok in 2 giorni, errore n.1 27.105, errore n.2 16.645"
+   ],
+   "fonti": [
+    "Manovra simulata (modello a bicicletta): coda 1,5 m prima di quella dell'altra auto = urto; punto giusto 0,6 m dopo; controllo 15 cm da auto e cordolo sulla manovra giusta"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -2640,6 +2679,15 @@
       "tiktok": 274
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "youtube": 2410,
+      "facebook": 725,
+      "tiktok": 411
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6464914094548339702",
@@ -2708,6 +2756,15 @@
       "tiktok": 525
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "youtube": 3570,
+      "facebook": 1361,
+      "tiktok": 1713
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1667395768622271485",
@@ -2768,6 +2825,14 @@
       "tiktok": 5637
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "facebook": 1170,
+      "tiktok": 23538
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3212733111543677459",
@@ -2806,22 +2871,32 @@
    "link_facebook": "https://facebook.com/reel/1988195622145740",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1503,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 661,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 886,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "youtube": 1503,
+      "facebook": 661,
+      "tiktok": 886
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "9214670075392380522",
    "vidiq_upload_id": "9124e324-f3f6-4132-8c5e-59c2e48d6d0d",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
@@ -2858,22 +2933,32 @@
    "link_facebook": "https://facebook.com/reel/2421215781960301",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 4120,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 799,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 419,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "youtube": 4120,
+      "facebook": 799,
+      "tiktok": 419
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "2996064434428857011",
    "vidiq_upload_id": "f47ebcb2-e97d-4304-a2e4-6c1958f919f3",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
@@ -2908,22 +2993,32 @@
    "link_facebook": "https://facebook.com/reel/1044626358044254",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1867,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 334,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 5556,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-27 16:50",
+     "views": {
+      "youtube": 1867,
+      "facebook": 334,
+      "tiktok": 5556
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-2142507370822810150",
    "vidiq_upload_id": "9421e25a-976f-477d-96cf-358d91304e2e",
    "nota": "stile 3D, motore short3d.py (formati nuovi 21/12)",
@@ -2953,9 +3048,9 @@
    "ispirato_da": [
     "https://www.tiktok.com/@viapatente/video/7720950345794325799 (viapatente, 538.500 views = 9,3x la mediana)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/m6DuKHxrd6g",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723875578281053462",
+   "link_facebook": "https://facebook.com/reel/1632220058707838",
    "views": {
     "youtube": {
      "1g": null,
@@ -2978,7 +3073,7 @@
    "vidiq_upload_id": "850296b9-f8bb-481f-816c-5d24d713fdbf",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
    "preparato_il": "2026-12-25",
-   "stato": "PROGRAMMATO il 25/12 in Metricool (Facebook + TikTok 08:00, YouTube 09:15 per la quota)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Prima passa chi non ha il triangolo. Poi, tra due auto con lo stesso segnale, chi va dritto: chi gira a sinistra aspetta chi arriva di fronte. È una figura vera dell'esame. Tu avevi indovinato? #patente #quizpatente #precedenza #incrocio #scuolaguida #shorts",
    "tag": [
     "quiz patente",
@@ -3006,9 +3101,9 @@
     "https://www.youtube.com/watch?v=ZuRvmYi-wBU (Luca Piombino Coaching, 141.637 views)",
     "nostro Short uscita persa in autostrada: 10.969 su YouTube (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/mywLMzfn3E8",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7723937723869875478",
+   "link_facebook": "https://facebook.com/reel/1191780563352637",
    "views": {
     "youtube": {
      "1g": null,
@@ -3031,7 +3126,7 @@
    "vidiq_upload_id": "1f91ebf8-b633-4b83-9337-9d042894c72c",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
    "preparato_il": "2026-12-25",
-   "stato": "PROGRAMMATO il 25/12 in Metricool (YouTube + Facebook + TikTok)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In autostrada si viaggia, di norma, nella corsia più libera a destra. Centro e sinistra servono per sorpassare: freccia, superi e rientri. All'esame lo chiedono. Tu quanti ne vedi sempre al centro? #patente #autostrada #codicedellastrada #quizpatente #scuolaguida #shorts",
    "tag": [
     "autostrada",
@@ -3241,6 +3336,160 @@
    "preparato_il": "2026-12-26",
    "stato": "PROGRAMMATO il 26/12 in Metricool (YouTube, FB e TikTok 17:00)",
    "descrizione": "Ti sei affiancato troppo vicino: con mezzo metro tutta la manovra si sposta verso il marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a S",
+    "parcheggio",
+    "errori parcheggio",
+    "patente B",
+    "manovre",
+    "esame di guida",
+    "scuola guida",
+    "parcheggio in parallelo"
+   ],
+   "file": "1700_manovra"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Divieto di sosta alle 21 in citta': si puo' parcheggiare (vale 8-20 senza pannelli); fuori citta' e con '0-24' vale sempre; confronto con il divieto di fermata; trappola 'dalle 20 alle 8' = FALSO",
+   "titolo": "Divieto di sosta alle 21: puoi parcheggiare? 🌙🤔",
+   "hook": "Sono le nove di sera, sei in città, e c'è il divieto di sosta. Puoi parcheggiare?",
+   "durata": 38.8,
+   "ispirato_da": [
+    "https://www.youtube.com/shorts/U-TyIYQqQnI (solo il tema)",
+    "nostro Short divieto di sosta 10/12: 35.766 su Facebook (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": [
+    "-826665956747754092",
+    "269771059623317488"
+   ],
+   "vidiq_upload_id": "d52c5ac9-3e00-4cc6-b399-18c67d07f784",
+   "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
+   "preparato_il": "2026-12-27",
+   "stato": "PROGRAMMATO il 27/12 in Metricool (FB e TikTok 08:00, YouTube 09:15)",
+   "descrizione": "In città, senza altre indicazioni sotto il cartello, il divieto di sosta vale dalle 8 alle 20. Fuori città, o con il pannello 0-24, vale sempre. Prima di lasciare l'auto controlla che non ci siano altri divieti. Tu avresti parcheggiato? #patente #quizpatente #divietodisosta #segnalistradali #scuolaguida #shorts",
+   "tag": [
+    "divieto di sosta",
+    "quiz patente",
+    "patente B",
+    "segnali stradali",
+    "divieto di sosta orari",
+    "quiz patente 2026",
+    "scuola guida",
+    "codice della strada"
+   ],
+   "file": "0800_quiz"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Coda in autostrada: corsia di emergenza consentita solo per uscire, dal cartello di preavviso a 500 m (CdS art. 176 c.4); prima e' vietata (punti e rischio sospensione); trappola 'se il traffico e' intenso' = FALSO",
+   "titolo": "Coda in autostrada: puoi usare la corsia di emergenza? 🛣️🤔",
+   "hook": "Sei in coda in autostrada e devi uscire. Puoi passare sulla corsia di emergenza?",
+   "durata": 40.8,
+   "ispirato_da": [
+    "nostro Short uscita persa in autostrada (19/12): 11.153 su YouTube (record del canale)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "6687391507753879085",
+   "vidiq_upload_id": "b7f75da7-7038-4382-ab1c-cd2b43bca92f",
+   "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
+   "preparato_il": "2026-12-27",
+   "stato": "PROGRAMMATO il 27/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "descrizione": "In caso di ingorgo puoi usare la corsia di emergenza solo per uscire dall'autostrada, e solo dal cartello di preavviso di uscita a 500 metri. Prima è vietato: perdi punti e rischi la sospensione della patente. Tu lo sapevi? #patente #autostrada #corsiadiemergenza #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "corsia di emergenza",
+    "autostrada",
+    "coda in autostrada",
+    "uscita autostrada",
+    "patente B",
+    "quiz patente",
+    "quiz patente 2026",
+    "codice della strada"
+   ],
+   "file": "1200_coda_emergenza"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S errore n.4 (volante tutto a destra troppo presto, con la coda ancora di fianco all'altra auto: tocchi l'auto accanto), poi i 4 passi, in 3D",
+   "titolo": "Parcheggio a S: perché tocchi l'auto accanto? (errore n°4) 🚗❌",
+   "hook": "Parcheggio a S: giri il volante e tocchi l'auto accanto. Perché?",
+   "durata": 44.8,
+   "ispirato_da": [
+    "nostra serie S: S in 3D 23.538 su TikTok in 2 giorni, errore n.1 27.105, errore n.2 16.645"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "4030023284946454389",
+   "vidiq_upload_id": "080d97ba-9c76-4a49-866b-b726e524c2a7",
+   "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
+   "preparato_il": "2026-12-27",
+   "stato": "PROGRAMMATO il 27/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "descrizione": "Hai girato troppo presto. 1️⃣ affiancati a circa 1 m, paraurti posteriori allineati 2️⃣ indietro dritto finché la tua coda supera la sua di circa mezzo metro, poi tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
     "parcheggio",
@@ -3485,10 +3734,31 @@
    "ipotesi": "TikTok a 1 g sopra 1.232 (S errore n.2) e a 3 g sopra 4.080",
    "esito_il": "2027-01-04",
    "esito": null
+  },
+  {
+   "video": "2026-12-29 08:00 quiz",
+   "variabile": "prima scena di sera, con la barra delle 24 ore (formula 'situazione di tutti i giorni + 2 cartelli che si confondono')",
+   "ipotesi": "Facebook a 3 g sopra 5.000",
+   "esito_il": "2027-01-05",
+   "esito": null
+  },
+  {
+   "video": "2026-12-29 12:00 argomento",
+   "variabile": "risposta SI' controintuitiva (gli altri dilemmi in autostrada finiscono con NO) e un'auto che sbaglia nel primo secondo",
+   "ipotesi": "YouTube a 3 g sopra 2.300 e sopra lo Short della corsia centrale del 27/12",
+   "esito_il": "2027-01-05",
+   "esito": null
+  },
+  {
+   "video": "2026-12-29 17:00 manovra",
+   "variabile": "serie numerata 'errore n.4' con la linea a terra che mostra QUANDO girare",
+   "ipotesi": "TikTok a 1 g sopra 5.556 (S errore n.1 in 3D)",
+   "esito_il": "2027-01-05",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-26",
+  "aggiornato": "2026-12-27",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -3514,7 +3784,8 @@
    "23/12 16:50: TikTok, la serie 'errore n.N' del parcheggio a S cresce ancora dopo 11-13 giorni (n.1 23.820, n.2 16.062) e la spina di pesce passa da 1.463 a 7 g a 3.973 a 12 g: su TikTok le manovre vanno giudicate anche a 14 g. Facebook: quiz senso unico alternato 9.486 a 4,4 g. YouTube: uscita persa in autostrada 10.680 (rallenta: +435 in un giorno). Nessuno Short uscito dal 19/12.",
    "24/12 16:50 (feed RSS + Metricool): i parcheggi continuano a crescere su TikTok: S errore n.1 a 25.049 (14 g, +1.229 in 1 g), S errore n.2 16.180, pettine in avanti 2.319 a 5 g. FB: quiz divieto di sosta 35.494 (record), strada stretta 9.863 a 5 g (15 s medi). YT: uscita persa 10.859, pettine in avanti 3.653. Nessuno Short uscito dal 19/12 (6 pronti in 3D, manca il si' di Khadim).",
    "25/12 16:50: i primi due Shorts in 3D sono usciti su tutte e 3 le reti: incrocio a 3 auto 1.155 views YouTube in ~3,7 h, sorpasso a destra 841 in ~2,7 h (per confronto, uscita persa in autostrada 1.565 in ~5 h, poi record a 10.969). FB: strada stretta 10.176 a 6 g, divieto di sosta 35.604. TikTok: i parcheggi crescono ancora (S errore n.1 25.643, n.2 16.309, spina 4.382, pettine in avanti 2.502). Nessun esperimento a 7 g oggi (19/12: esito il 26/12).",
-   "26/12 16:55: parcheggio a S in 4 mosse in 3D = TikTok 5.637 in 1 giorno (record a 1 g, 4,6x il S errore n.2); la serie S resta la formula piu' forte su TikTok (errore n.1 a 26.425). 7 g dei 19/12: uscita persa in autostrada YT 11.047 (record), quiz senso unico alternato FB 10.477, pettine in avanti YT 3.675 / TT 2.771. 1 g dei 25/12: sorpasso a destra YT 2.391 / FB 1.103, incrocio 3 auto YT 1.822 / FB 451. ATTENZIONE: lo Short S del 25/12 su YouTube risulta privato."
+   "26/12 16:55: parcheggio a S in 4 mosse in 3D = TikTok 5.637 in 1 giorno (record a 1 g, 4,6x il S errore n.2); la serie S resta la formula piu' forte su TikTok (errore n.1 a 26.425). 7 g dei 19/12: uscita persa in autostrada YT 11.047 (record), quiz senso unico alternato FB 10.477, pettine in avanti YT 3.675 / TT 2.771. 1 g dei 25/12: sorpasso a destra YT 2.391 / FB 1.103, incrocio 3 auto YT 1.822 / FB 451. ATTENZIONE: lo Short S del 25/12 su YouTube risulta privato.",
+   "27/12 16:50 (feed RSS + Metricool): S in 4 mosse in 3D TikTok 23.538 in 2 giorni (la versione 2D dell'errore n.1 ci ha messo 13 giorni), S errore n.1 in 3D TikTok 5.556 e YouTube 1.867 a 1 g. Clacson YouTube 4.120 a 1 g: il migliore a 1 g degli Shorts dal 25/12 (dilemma di tutti i giorni in citta'). Sorpasso a destra YT 3.570. I quiz di precedenza e fermata/sosta partono piano (FB 661-725). FB record divieto di sosta 35.766. Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403)."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",
