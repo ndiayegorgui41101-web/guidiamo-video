@@ -449,6 +449,50 @@
    "fonti": [
     "Manovra simulata (modello a bicicletta): coda 1,5 m prima di quella dell'altra auto = urto; punto giusto 0,6 m dopo; controllo 15 cm da auto e cordolo sulla manovra giusta"
    ]
+  },
+  {
+   "data": "2026-12-28",
+   "per": "2026-12-30 08:00",
+   "formato": "quiz",
+   "argomento": "Vigile contro semaforo: braccia aperte verso di te = rosso anche col semaforo verde (nemmeno a destra); braccio alzato = giallo; di profilo = verde anche col semaforo rosso (CdS art. 43 + quiz fig. 383-385)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=z99GGaBuaqk (349.000 views)",
+    "https://www.youtube.com/watch?v=PvJYS74DWYo (189.000 views)"
+   ],
+   "fonti": [
+    "CdS art. 43 (gli agenti annullano ogni altra prescrizione)",
+    "Quiz ministeriali vigile-luce-rossa, vigile-luce-gialla, vigile-verde (fig. 383, 384, 385)"
+   ]
+  },
+  {
+   "data": "2026-12-28",
+   "per": "2026-12-30 12:00",
+   "formato": "argomento",
+   "argomento": "20 km in autostrada a 150 invece che a 130: guadagni 1 min 14 s (9:14 contro 8:00); +33% di spazio di frenatura, oltre il limite, piu' consumi",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZoXWFdHImxw (2,8 mln di views)",
+    "nostro Short corsia centrale: 9.274 su Facebook in 1 giorno (record a 1 g)"
+   ],
+   "fonti": [
+    "Calcolo in Python: 553,8 s contro 480,0 s",
+    "CdS art. 142 c.1 (130 km/h)",
+    "Quiz ministeriale: 'Lo spazio di frenatura si quadruplica se la velocita' si raddoppia' V",
+    "Quiz ministeriale: 'Diminuendo opportunamente la velocita' diminuisce il consumo di carburante' V"
+   ]
+  },
+  {
+   "data": "2026-12-28",
+   "per": "2026-12-30 17:00",
+   "formato": "manovra",
+   "argomento": "Uscire da un parcheggio a S strettissimo (70 cm davanti e dietro) in 4 mosse: indietro dritto, avanti tutto a sinistra, indietro tutto a destra, esci; errore: girare subito",
+   "ispirato_da": [
+    "nostro lungo Uscita da un parcheggio stretto (miglior manovra lunga a 3 g)",
+    "nostra S in 3D: 32.628 su TikTok in 3 giorni (record)"
+   ],
+   "fonti": [
+    "Manovra simulata (modello a bicicletta), controllo 15 cm da auto e cordolo",
+    "Quiz ministeriali: precedenza a chi e gia in marcia e freccia quando si esce dal parcheggio"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -2649,17 +2693,17 @@
    "views": {
     "youtube": {
      "1g": 1822,
-     "3g": null,
+     "3g": 2848,
      "7g": null
     },
     "facebook": {
      "1g": 451,
-     "3g": null,
+     "3g": 787,
      "7g": null
     },
     "tiktok": {
      "1g": 274,
-     "3g": null,
+     "3g": 464,
      "7g": null
     }
    },
@@ -2686,6 +2730,15 @@
       "youtube": 2410,
       "facebook": 725,
       "tiktok": 411
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 2848,
+      "facebook": 787,
+      "tiktok": 464
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2726,17 +2779,17 @@
    "views": {
     "youtube": {
      "1g": 2391,
-     "3g": null,
+     "3g": 4390,
      "7g": null
     },
     "facebook": {
      "1g": 1103,
-     "3g": null,
+     "3g": 1453,
      "7g": null
     },
     "tiktok": {
      "1g": 525,
-     "3g": null,
+     "3g": 2164,
      "7g": null
     }
    },
@@ -2763,6 +2816,15 @@
       "youtube": 3570,
       "facebook": 1361,
       "tiktok": 1713
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 4390,
+      "facebook": 1453,
+      "tiktok": 2164
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2808,12 +2870,12 @@
     },
     "facebook": {
      "1g": 408,
-     "3g": null,
+     "3g": 1263,
      "7g": null
     },
     "tiktok": {
      "1g": 5637,
-     "3g": null,
+     "3g": 32628,
      "7g": null
     }
    },
@@ -2831,6 +2893,14 @@
      "views": {
       "facebook": 1170,
       "tiktok": 23538
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "facebook": 1263,
+      "tiktok": 32628
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2895,6 +2965,15 @@
       "tiktok": 886
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 1711,
+      "facebook": 715,
+      "tiktok": 984
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "9214670075392380522",
@@ -2957,6 +3036,15 @@
       "tiktok": 419
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 6326,
+      "facebook": 970,
+      "tiktok": 566
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "2996064434428857011",
@@ -3017,6 +3105,15 @@
       "tiktok": 5556
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 2496,
+      "facebook": 591,
+      "tiktok": 9553
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2142507370822810150",
@@ -3053,22 +3150,32 @@
    "link_facebook": "https://facebook.com/reel/1632220058707838",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1687,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1253,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 7728,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 1687,
+      "facebook": 1253,
+      "tiktok": 7728
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-9145251568033445967",
    "vidiq_upload_id": "850296b9-f8bb-481f-816c-5d24d713fdbf",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
@@ -3106,22 +3213,32 @@
    "link_facebook": "https://facebook.com/reel/1191780563352637",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2294,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 9274,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 950,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 2294,
+      "facebook": 9274,
+      "tiktok": 950
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "3476744612145613098",
    "vidiq_upload_id": "1f91ebf8-b633-4b83-9337-9d042894c72c",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
@@ -3152,27 +3269,37 @@
     "https://www.youtube.com/watch?v=e2_YNNtdke8 (Zed Driving School, 22.134.728 views)",
     "https://www.youtube.com/watch?v=QamPzj0Xzek"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/RrYnh6q0qh8",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724016338154343702",
+   "link_facebook": "https://facebook.com/reel/2608092869699682",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 3367,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1745,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 4821,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 3367,
+      "facebook": 1745,
+      "tiktok": 4821
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-2821567958539153579",
    "vidiq_upload_id": "d49f09d9-624a-4cc0-b663-30860758b33b",
    "nota": "stile 3D, short3d.py (formati nuovi 25/12)",
@@ -3204,9 +3331,9 @@
     "https://www.youtube.com/watch?v=56wHWJoigRI (103.000 views)",
     "nostro quiz divieto di sosta: 35.655 su Facebook (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/kv3_CG5AoQg",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724246722926464259",
+   "link_facebook": "https://facebook.com/reel/2081252165854622",
    "views": {
     "youtube": {
      "1g": null,
@@ -3224,7 +3351,15 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 3175
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": [
     "4308413669071538785",
     "-5981397974616291323"
@@ -3259,9 +3394,9 @@
     "https://www.youtube.com/watch?v=R92I5emzdZs (Conduite Facile, 868.972 views)",
     "nostro Short uscita persa in autostrada: 11.047 su YouTube (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/mxokLfEhdZY",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724309392815918359",
+   "link_facebook": "https://facebook.com/reel/1003743282558693",
    "views": {
     "youtube": {
      "1g": null,
@@ -3279,7 +3414,15 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-28 16:55",
+     "views": {
+      "youtube": 1332
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-6680415528885008942",
    "vidiq_upload_id": "b3448045-2455-4302-bbb6-1026affc9bb2",
    "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
@@ -3499,6 +3642,159 @@
     "esame di guida",
     "scuola guida",
     "parcheggio in parallelo"
+   ],
+   "file": "1700_manovra"
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Vigile contro semaforo: braccia aperte verso di te = rosso anche col semaforo verde (nemmeno a destra); braccio alzato = giallo; di profilo = verde anche col semaforo rosso (CdS art. 43 + quiz fig. 383-385)",
+   "titolo": "Semaforo verde, ma il vigile ti ferma: passi? 🚦👮",
+   "hook": "Il semaforo è verde, ma il vigile ha le braccia aperte verso di te. Passi?",
+   "durata": 38.6,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=z99GGaBuaqk (349.000 views)",
+    "https://www.youtube.com/watch?v=PvJYS74DWYo (189.000 views)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "-3073694913412511946 (FB+TT 08:00), -5942276937226172427 (YT 09:15)",
+   "vidiq_upload_id": "4a7ca3ea-a888-4295-96e2-a404511d4512",
+   "nota": "stile 3D, short3d.py (formati nuovi 28/12)",
+   "preparato_il": "2026-12-28",
+   "stato": "PROGRAMMATO il 28/12 in Metricool",
+   "descrizione": "Tra vigile e semaforo comanda sempre il vigile. Braccia aperte verso di te: rosso. Un braccio alzato: giallo. Di profilo, con le braccia lungo la tua strada: verde, con prudenza. Tu ti saresti fermato? #patente #quizpatente #vigile #semaforo #scuolaguida #shorts",
+   "tag": [
+    "vigile urbano",
+    "semaforo",
+    "segnali del vigile",
+    "quiz patente",
+    "patente B",
+    "agente del traffico",
+    "quiz patente 2026",
+    "scuola guida"
+   ],
+   "file": "0800_quiz"
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "20 km in autostrada a 150 invece che a 130: guadagni 1 min 14 s (9:14 contro 8:00); +33% di spazio di frenatura, oltre il limite, piu' consumi",
+   "titolo": "20 km a 150 invece che a 130: quanto tempo guadagni? ⏱️🤔",
+   "hook": "Venti chilometri di autostrada, a centocinquanta invece che a centotrenta. Quanto tempo guadagni?",
+   "durata": 38.7,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZoXWFdHImxw (2,8 mln di views)",
+    "nostro Short corsia centrale: 9.274 su Facebook in 1 giorno (record a 1 g)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "6687131955090181263",
+   "vidiq_upload_id": "2c4482ec-9dda-451f-ba68-e0000e7204c6",
+   "nota": "stile 3D, short3d.py (formati nuovi 28/12)",
+   "preparato_il": "2026-12-28",
+   "stato": "PROGRAMMATO il 28/12 in Metricool",
+   "descrizione": "20 km a 130 km/h: 9 minuti e 14 secondi. A 150: 8 minuti. Guadagni poco più di un minuto, ma per frenare serve circa un terzo di strada in più e sei oltre il limite. Tu cosa avevi risposto: A, B o C? #patente #autostrada #velocità #sicurezzastradale #quizpatente #shorts",
+   "tag": [
+    "autostrada",
+    "limite di velocità",
+    "130 km/h",
+    "eccesso di velocità",
+    "spazio di frenata",
+    "patente B",
+    "quiz patente",
+    "sicurezza stradale"
+   ],
+   "file": "1200_correre_conviene"
+  },
+  {
+   "data": "2026-12-30",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Uscire da un parcheggio a S strettissimo (70 cm davanti e dietro) in 4 mosse: indietro dritto, avanti tutto a sinistra, indietro tutto a destra, esci; errore: girare subito",
+   "titolo": "70 cm davanti e 70 dietro: riesci a uscire dal parcheggio? 🚗🤔",
+   "hook": "Settanta centimetri davanti, settanta dietro. Riesci a uscire dal parcheggio?",
+   "durata": 45.9,
+   "ispirato_da": [
+    "nostro lungo Uscita da un parcheggio stretto (miglior manovra lunga a 3 g)",
+    "nostra S in 3D: 32.628 su TikTok in 3 giorni (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "1066797766544805330",
+   "vidiq_upload_id": "868d4d6f-c6a7-43ff-a734-d0aef3673516",
+   "nota": "stile 3D, short3d.py (formati nuovi 28/12)",
+   "preparato_il": "2026-12-28",
+   "stato": "PROGRAMMATO il 28/12 in Metricool",
+   "descrizione": "Fuori in 4 mosse: 1️⃣ indietro dritto, piano 2️⃣ tutto a sinistra e avanti 3️⃣ tutto a destra e indietro 4️⃣ freccia, precedenza a chi passa, tutto a sinistra ed esci. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "uscire dal parcheggio",
+    "parcheggio stretto",
+    "parcheggio a S",
+    "parcheggio",
+    "manovre",
+    "patente B",
+    "esame di guida",
+    "scuola guida"
    ],
    "file": "1700_manovra"
   }
@@ -3755,10 +4051,31 @@
    "ipotesi": "TikTok a 1 g sopra 5.556 (S errore n.1 in 3D)",
    "esito_il": "2027-01-05",
    "esito": null
+  },
+  {
+   "video": "2026-12-30 08:00 quiz",
+   "variabile": "due segnali in contrasto (semaforo verde contro vigile) e prima persona in 3D al centro della scena",
+   "ipotesi": "TikTok a 1 g sopra 886 (quiz del 26/12) e Facebook a 3 g sopra 5.000",
+   "esito_il": "2027-01-06",
+   "esito": null
+  },
+  {
+   "video": "2026-12-30 12:00 argomento",
+   "variabile": "quiz a 3 numeri (A, B, C) con cronometro a schermo al posto del dilemma SI/NO",
+   "ipotesi": "YouTube a 3 g sopra 2.300 e Facebook a 3 g sopra 5.000",
+   "esito_il": "2027-01-06",
+   "esito": null
+  },
+  {
+   "video": "2026-12-30 17:00 manovra",
+   "variabile": "uscita invece di entrata, con sfida SI/NO e misure a terra in apertura",
+   "ipotesi": "TikTok a 1 g sopra 4.821 (pettine A/B del 27/12)",
+   "esito_il": "2027-01-06",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-27",
+  "aggiornato": "2026-12-28",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -3785,7 +4102,8 @@
    "24/12 16:50 (feed RSS + Metricool): i parcheggi continuano a crescere su TikTok: S errore n.1 a 25.049 (14 g, +1.229 in 1 g), S errore n.2 16.180, pettine in avanti 2.319 a 5 g. FB: quiz divieto di sosta 35.494 (record), strada stretta 9.863 a 5 g (15 s medi). YT: uscita persa 10.859, pettine in avanti 3.653. Nessuno Short uscito dal 19/12 (6 pronti in 3D, manca il si' di Khadim).",
    "25/12 16:50: i primi due Shorts in 3D sono usciti su tutte e 3 le reti: incrocio a 3 auto 1.155 views YouTube in ~3,7 h, sorpasso a destra 841 in ~2,7 h (per confronto, uscita persa in autostrada 1.565 in ~5 h, poi record a 10.969). FB: strada stretta 10.176 a 6 g, divieto di sosta 35.604. TikTok: i parcheggi crescono ancora (S errore n.1 25.643, n.2 16.309, spina 4.382, pettine in avanti 2.502). Nessun esperimento a 7 g oggi (19/12: esito il 26/12).",
    "26/12 16:55: parcheggio a S in 4 mosse in 3D = TikTok 5.637 in 1 giorno (record a 1 g, 4,6x il S errore n.2); la serie S resta la formula piu' forte su TikTok (errore n.1 a 26.425). 7 g dei 19/12: uscita persa in autostrada YT 11.047 (record), quiz senso unico alternato FB 10.477, pettine in avanti YT 3.675 / TT 2.771. 1 g dei 25/12: sorpasso a destra YT 2.391 / FB 1.103, incrocio 3 auto YT 1.822 / FB 451. ATTENZIONE: lo Short S del 25/12 su YouTube risulta privato.",
-   "27/12 16:50 (feed RSS + Metricool): S in 4 mosse in 3D TikTok 23.538 in 2 giorni (la versione 2D dell'errore n.1 ci ha messo 13 giorni), S errore n.1 in 3D TikTok 5.556 e YouTube 1.867 a 1 g. Clacson YouTube 4.120 a 1 g: il migliore a 1 g degli Shorts dal 25/12 (dilemma di tutti i giorni in citta'). Sorpasso a destra YT 3.570. I quiz di precedenza e fermata/sosta partono piano (FB 661-725). FB record divieto di sosta 35.766. Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403)."
+   "27/12 16:50 (feed RSS + Metricool): S in 4 mosse in 3D TikTok 23.538 in 2 giorni (la versione 2D dell'errore n.1 ci ha messo 13 giorni), S errore n.1 in 3D TikTok 5.556 e YouTube 1.867 a 1 g. Clacson YouTube 4.120 a 1 g: il migliore a 1 g degli Shorts dal 25/12 (dilemma di tutti i giorni in citta'). Sorpasso a destra YT 3.570. I quiz di precedenza e fermata/sosta partono piano (FB 661-725). FB record divieto di sosta 35.766. Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403).",
+   "28/12 16:55: S in 4 mosse in 3D TikTok 32.628 a 3 g (RECORD TikTok di sempre). Corsia centrale in autostrada FB 9.274 a 1 g (record FB a 1 g). Stesso triangolo TikTok 7.728 a 1 g (record TikTok a 1 g, primo quiz sopra 1.000 dal 11/12). Clacson YT 6.326 a 2 g. Passo carrabile YT 3.175 in ~8 h. Commenti TikTok quasi zero: solo emoji."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",

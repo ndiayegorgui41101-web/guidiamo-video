@@ -69,6 +69,11 @@ def auto_su_retta(cid, col, n, tk, sk, x0, z0, dirx, dirz, lat=None, blink=None,
         fr.append([round(x, 4), round(z, 4), round(yaw, 5), 0, round(br[i], 3), bl, round(float(s[i]), 3), 0])
     return {'id': cid, 'color': col, 'frames': fr}, s
 
+def auto_costante(cid, col, n, x_a, t_a, z, d, v):
+    """auto lungo X a velocita' davvero costante v (m/s), verso d = +1/-1, che passa in x_a all'istante t_a
+    (auto_su_retta con pchip parte e arriva da ferma: ai capi la velocita' non e' costante)"""
+    return {'id': cid, 'color': col, 'frames': [[round(x_a + d * v * (i / FPS - t_a), 4), z, d * math.pi / 2, 0, 0, 0, round(v * i / FPS + 300, 3), 0] for i in range(n)]}
+
 def cam_da_chiavi(keys, n):
     """camera: chiavi (t, pos(t)->xyz, look(t)->xyz, fov); tra due chiavi passaggio morbido (smoothstep)"""
     out = []
@@ -923,7 +928,167 @@ def coda_emergenza(cp, tl, n):
             'img': {'uscita500': os.path.join(QUI, 'img_segnali', 'uscita_500m_autostrada_quiz182.png')},
             'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
 
-FORMATI = {'divieto_orari': divieto_orari, 'coda_emergenza': coda_emergenza, 'passo_carrabile': passo_carrabile, 'corsia_accelerazione': corsia_accelerazione,
+# ------------------------------------------------------------------ FORMATO: quiz, vigile contro semaforo (30/12)
+def vigile_semaforo(cp, tl, n):
+    """CdS art. 43 (le segnalazioni degli agenti annullano ogni altra prescrizione) e quiz ministeriali fig. 383-385: braccia aperte verso di noi =
+    luce rossa V, 'non si puo' svoltare a destra' V; un braccio alzato = luce gialla fissa V, 'bisogna in ogni caso arrestarsi' F; di profilo con le braccia
+    aperte = luce verde per chi viaggia parallelo alle braccia V, 'usando prudenza' V. TU = rossa, da sud. Il vigile sta al centro.
+    Fasi: 0 domanda (semaforo verde, braccia aperte), 1 pausa, 2 no, 3 nemmeno a destra, 4 braccio alzato, 5 di profilo: passi col rosso, 6 finale."""
+    HALF, ln = 4.0, 2.0; T0 = [s['t0'] for s in tl]; D = n / FPS; fermo = HALF + 3.35 + L3 / 2; q0 = 24.0; tp = T0[5] + 3.2
+    red, _ = auto_su_retta('rossa', ROSSA, n, [-2, 0, 3.4, tp, tp + 4.2, max(D, tp + 4.3)], [-13, 0, q0, q0, q0 + 17, q0 + 17 + 7 * max(.1, D - tp - 4.2)], ln, fermo + q0, 0, -1)
+    cars = [red]; v = 8.0; fine = T0[4] + .3                       # ultimo passaggio al centro della corrente trasversale
+    cols = [BLU, BIANCA, VERDE, GRIGIA, '#d9a514']
+    for k in range(12):                                            # corrente trasversale: il vigile la fa passare (le sue braccia le sono parallele)
+        tc = .6 + k * 1.55
+        if tc > fine: break
+        d = 1 if k % 2 else -1
+        cars.append(auto_costante(f'tr{k}', cols[k % 5], n, 0, tc, ln * d, d, v))
+    for k, d in enumerate((1, -1)):                                # chi arriva dopo si ferma alla linea: braccio alzato, poi braccia non piu' parallele
+        ta = T0[4] + 2.6 + .5 * k; s0 = v * ta - 9
+        c, _ = auto_su_retta(f'fe{k}', cols[3 - k], n, [-1, 0, ta - 2.6, ta, D + 1], [-v, 0, s0 - 9.5, s0, s0 + .001], -d * (fermo + s0), ln * d, d, 0); cars.append(c)
+    nessun_urto(cars, n)
+    for i in range(n):
+        for c in cars:
+            pz = poligono(*c['frames'][i][:3])
+            assert all(min(abs(x), abs(z)) < HALF - .1 for x, z in pz), f"{c['id']} fuori corsia"
+            assert min(math.hypot(x, z) for x, z in pz) > 1.0 or min(abs(x) + abs(z) for x, z in pz) > .95, f"{c['id']} troppo vicina al vigile"
+    k = int((tp - .1) * FPS); assert red['frames'][k][1] - L3 / 2 > HALF + 3.1, 'rossa oltre la linea di arresto'
+    for c in cars[1:]:
+        for i in range(int(tp * FPS), n): assert min(max(abs(x), abs(z)) for x, z in poligono(*c['frames'][i][:3])) > HALF, 'incrocio non libero quando la rossa parte'
+    A = math.pi / 2; t4, t5 = T0[4] + .3, T0[5] + .4; fr = []
+    for i in range(n):                                             # braccia: aperte, alzata la destra (sinistra giu'), poi di profilo e di nuovo aperte
+        t = i / FPS; u, w = smooth(t4, t4 + .7, t), smooth(t5, t5 + .9, t); osc = .03 * math.sin(t * 1.7)
+        fr.append([0, 0, round(A * w, 4), 0, 1, 0, round(A * (1 - u) + .12 * u * (1 - w) + A * w * u + osc, 4), round(A + (math.pi - .12 - A) * u * (1 - w) - osc, 4)])
+    persone = [{'id': 'vigile', 'vigile': True, 'scala': 1.15, 'maglia': '#d8ef2c', 'pantaloni': '#1a2340', 'frames': fr}]
+    V_, C_, R_ = '#1e8a46', CORALLO, '#d01219'
+    ov = [{'type': 'sticker', 'text': 'SEMAFORO VERDE', 'x': 540, 'y': 230, 'rot': -3, 't0': .3, 't1': T0[1], 'bg': V_, 'fg': '#fff', 'size': 56},
+          {'type': 'sticker', 'text': 'SCRIVI SÌ O NO', 'x': 540, 'y': 455, 'rot': 2, 't0': T0[1], 't1': T0[2], 'bg': C_, 'fg': '#FFF6E8', 'size': 56},
+          {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'sticker', 'text': 'NO: È COME IL ROSSO', 'x': 540, 'y': 230, 'rot': -3, 't0': T0[2] + .1, 't1': T0[3], 'bg': R_, 'fg': '#fff', 'size': 58},
+          {'type': 'sticker', 'text': 'COMANDA IL VIGILE', 'x': 540, 'y': 365, 'rot': 2, 't0': T0[2] + .9, 't1': T0[3], 'bg': GIALLO, 'size': 48},
+          {'type': 'sticker', 'text': 'NEMMENO A DESTRA', 'x': 540, 'y': 230, 'rot': 3, 't0': T0[3] + .1, 't1': T0[4], 'bg': R_, 'fg': '#fff', 'size': 58},
+          {'type': 'path', 'pts': [[ln, HALF + 2.6], [ln, HALF + .6], [ln + .35, HALF - .7], [ln + 1.1, HALF - 1.6], [HALF, ln], [HALF + 4, ln]], 'color': '#ff3b3b', 't0': T0[3] + .1, 't1': T0[4], 'w': .4},
+          {'type': 'sticker', 'text': 'BRACCIO ALZATO = GIALLO', 'x': 540, 'y': 230, 'rot': -2, 't0': t4 + .3, 't1': T0[5], 'bg': GIALLO, 'size': 52},
+          {'type': 'sticker', 'text': 'DI PROFILO = VERDE', 'x': 540, 'y': 230, 'rot': 2, 't0': t5 + .3, 't1': T0[6], 'bg': V_, 'fg': '#fff', 'size': 58},
+          {'type': 'path', 'pts': [[ln, HALF + 2.4], [ln, -HALF - 4]], 'color': '#10d48e', 't0': t5 + .8, 't1': tp + 2.6, 'w': .5},
+          {'type': 'sticker', 'text': 'BRACCIA VERSO DI TE = ROSSO', 'x': 540, 'y': 210, 'rot': -2, 't0': T0[6] + .1, 't1': D, 'bg': R_, 'fg': '#fff', 'size': 42},
+          {'type': 'sticker', 'text': 'BRACCIO ALZATO = GIALLO', 'x': 540, 'y': 315, 'rot': 2, 't0': T0[6] + .4, 't1': D, 'bg': GIALLO, 'size': 42},
+          {'type': 'sticker', 'text': 'DI PROFILO = VERDE', 'x': 540, 'y': 420, 'rot': -2, 't0': T0[6] + .7, 't1': D, 'bg': V_, 'fg': '#fff', 'size': 42}]
+    rp = lambda t: red['frames'][min(n - 1, int(t * FPS))]
+    k_ = lambda *v: (lambda t: v)
+    dietro = lambda t: (rp(min(t, tp))[0] + 1.6, 3.3, rp(min(t, tp))[1] + 7.6); avanti = k_(1.7, 1.3, 0)
+    keys = [(0, dietro, avanti, 50), (T0[2] - .2, dietro, avanti, 50), (T0[2] + 1.0, k_(1.9, 2.3, 9.2), k_(.75, 1.35, 0), 46), (T0[3] - .1, k_(1.7, 2.3, 8.8), k_(.75, 1.35, 0), 46),
+            (T0[3] + .9, k_(-3.5, 9.5, 17.5), k_(2.0, .3, 1.8), 48), (T0[4] - .2, k_(-3.5, 9.5, 17.5), k_(2.0, .3, 1.8), 48),
+            (T0[4] + .8, k_(1.6, 2.2, 8.2), k_(.75, 1.5, 0), 46), (T0[5] - .1, k_(1.5, 2.2, 7.9), k_(.75, 1.5, 0), 46),
+            (T0[5] + .9, k_(8.0, 2.9, 8.2), k_(.6, 1.15, .6), 46), (tp - .5, k_(7.6, 3.0, 8.8), k_(.7, 1.15, .6), 46), (tp + .9, k_(5.2, 5.0, 17.8), k_(1.2, 1.2, 0), 50), (T0[6] - .2, k_(5.0, 5.2, 17.0), k_(1.0, 1.1, 0), 50),
+            (T0[6] + 1.0, k_(4.2, 2.6, 7.2), k_(0, 1.5, 0), 46), (D, k_(3.6, 2.5, 7.0), k_(0, 1.5, 0), 46)]
+    tg = T0[4] + .5
+    return {'road': {'type': 'incrocio', 'rw': 2 * HALF, 'semafori': {'ns': [[0, 'verde'], [tg, 'giallo'], [tg + 3, 'rosso']], 'eo': [[0, 'rosso'], [tg + 4.5, 'verde']]}},
+            'cars': cars, 'persone': persone, 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
+
+# ------------------------------------------------------------------ FORMATO: 150 invece di 130, quanto tempo guadagni? (30/12)
+def tempo_guadagnato(cp, tl, n):
+    """Conto puro: 20 km a 130 km/h = 9 min 14 s, a 150 = 8 min 00 s, differenza 1 min 14 s. Limite in autostrada 130 (CdS art. 142 c.1). Spazio di frenatura
+    proporzionale al quadrato della velocita' (quiz: 'si quadruplica se la velocita' si raddoppia' V): (150/130)^2 = 1,33. 'Diminuendo opportunamente la
+    velocita' diminuisce il consumo di carburante' V. Riferimento che viaggia a 130 km/h con la rossa (corsia di destra); la blu a 150 la supera al centro.
+    Fasi: 0 domanda, 1 pausa (A, B, C), 2 risposta, 3 cronometri, 4 frenata, 5 limite e consumi, 6 finale."""
+    DX, CE, SX, V0 = 3.75, 0.0, -3.75, 130 / 3.6; KM = cp.get('km', 20); T0 = [s['t0'] for s in tl]; T1 = [s['t1'] for s in tl]; D = n / FPS; t = np.arange(n) / FPS
+    d130, d150 = KM / 130 * 3600, KM / 150 * 3600; diff = d130 - d150; print(f'{KM} km: a 130 {d130:.1f} s, a 150 {d150:.1f} s, differenza {diff:.1f} s; frenata x{(150 / 130) ** 2:.3f}')
+    assert KM == 20 and round(diff) == 74 and round(d130) == 554 and round(d150) == 480
+    dv = 20 / 3.6
+    def auto(cid, col, xs, z, vel=V0, tipo=None, yaw=math.pi / 2):
+        fr = [[round(float(xs[i]), 3), z, yaw, 0, 0, 0, round(float((vel * t[i]) % (2 * math.pi * .365 * 1000)), 3), 0] for i in range(n)]
+        return {'id': cid, 'color': col, 'frames': fr, **({'tipo': tipo} if tipo else {})}
+    xb = np.where(t < T0[4], -7 + dv * t, -16 + dv * (t - T0[4]))         # dietro la telecamera quando ricomincia (cambio di inquadratura)
+    red = auto('rossa', ROSSA, np.zeros(n), DX); blu = auto('blu', BLU, xb, CE, 150 / 3.6)
+    opp = [auto(f'opp{k}', c, 170 - ((V0 * 2 * t + k * 75) % 300), -15.4 + z, -V0, yaw=-math.pi / 2) for k, (c, z) in enumerate([(GRIGIA, -3.75), (VERDE, 0), (BIANCA, -3.75), ('#d9a514', 0)])]
+    nessun_urto([red, blu], n)
+    V_ = '#1e8a46'; R1, B1 = {'label': '130 km/h', 'color': ROSSA}, {'label': '150 km/h', 'color': BLU}
+    ov = [{'type': 'badge', 'car': 'rossa', 'label': '130', 'color': ROSSA, 't0': .4, 't1': T0[2]}, {'type': 'badge', 'car': 'blu', 'label': '150', 'color': BLU, 't0': .4, 't1': T0[1] + 1},
+          {'type': 'sticker', 'text': '20 KM IN AUTOSTRADA', 'x': 540, 'y': 230, 'rot': -3, 't0': .2, 't1': T0[1], 'bg': GIALLO, 'size': 54},
+          {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'sticker', 'text': 'A · 1 MINUTO', 'x': 540, 'y': 470, 'rot': -2, 't0': T0[1] - 1.6, 't1': T0[2], 'bg': GIALLO, 'size': 50},
+          {'type': 'sticker', 'text': 'B · 5 MINUTI', 'x': 540, 'y': 590, 'rot': 2, 't0': T0[1] - 1.1, 't1': T0[2], 'bg': GIALLO, 'size': 50},
+          {'type': 'sticker', 'text': 'C · 10 MINUTI', 'x': 540, 'y': 710, 'rot': -1, 't0': T0[1] - .6, 't1': T0[2], 'bg': GIALLO, 'size': 50},
+          {'type': 'sticker', 'text': 'A · 1 MINUTO E 14 SECONDI', 'x': 540, 'y': 240, 'rot': -2, 't0': T0[2] + .1, 't1': T0[3], 'bg': V_, 'fg': '#fff', 'size': 50},
+          {'type': 'gara', 'titolo': 'GLI STESSI 20 KM', 'y': 170, 't0': T0[3], 't1': T0[4], 'ta': T0[3] + .4, 'tb': T0[3] + (T1[3] - T0[3]) * .72, 'righe': [{**B1, 'dur': d150}, {**R1, 'dur': d130}]},
+          {'type': 'barre', 'titolo': 'SPAZIO PER FRENARE', 'y': 170, 't0': T0[4], 't1': T0[5], 'righe': [{**R1, 'val': 1 / (150 / 130) ** 2, 'testo': ''}, {**B1, 'val': 1.0, 'testo': '+33%'}]},
+          {'type': 'sticker', 'text': 'LIMITE: 130', 'x': 540, 'y': 230, 'rot': -3, 't0': T0[5] + .1, 't1': T0[6], 'bg': CORALLO, 'fg': '#FFF6E8', 'size': 62},
+          {'type': 'sticker', 'text': 'E CONSUMI DI PIÙ', 'x': 540, 'y': 365, 'rot': 2, 't0': quando(cp, tl, 5, 'consumi'), 't1': T0[6], 'bg': GIALLO, 'size': 50},
+          {'type': 'sticker', 'text': 'PARTI 1 MINUTO PRIMA', 'x': 540, 'y': 230, 'rot': -2, 't0': T0[6] + .1, 't1': D, 'bg': V_, 'fg': '#fff', 'size': 54}]
+    k = lambda *v: (lambda q: v); e = 1 / FPS
+    keys = [(0, k(-11.5, 4.6, 1.6), k(7, .4, 1.6), 54), (T0[1], k(-11.0, 6.4, 1.4), k(9, .3, 1.5), 54), (T0[2], k(-11.0, 6.4, 1.4), k(9, .3, 1.5), 54),
+            (T0[3], k(-9.5, 3.2, 6.6), k(5, .7, 2.0), 52), (T0[4] - e, k(-8.0, 2.6, 6.4), k(5, .9, 2.2), 52),
+            (T0[4], k(-13.0, 7.5, 1.6), k(8, .2, 1.8), 54), (T0[5], k(-12.0, 6.5, 1.4), k(9, .3, 1.6), 54), (T0[6], k(-7.5, 2.4, 7.0), k(4, .8, 2.6), 52), (D, k(-6.8, 2.2, 6.8), k(4, .8, 2.8), 52)]
+    return {'road': {'type': 'autostrada'}, 'scroll': [round(V0 * i / FPS, 3) for i in range(n)], 'cars': [red, blu] + opp, 'cam': cam_da_chiavi(keys, n), 'ov': ov,
+            'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
+
+# ------------------------------------------------------------------ FORMATO: uscire da un parcheggio a S strettissimo (30/12)
+def uscita_stretta_3d(cp, tl, n):
+    """Traiettorie di manovre_uscita.uscita_s_stretta (modello a bicicletta, controllo 15 cm): indietro dritto, avanti tutto a sinistra, indietro tutto a destra, esci.
+    Quiz ministeriali: chi si immette nella circolazione da' la precedenza ai veicoli in transito e segnala con la freccia. Mondo: z = 5,8 - y del modello.
+    Fasi: 0 domanda (misure a terra), 1 pausa, 2 errore (subito a sinistra), 3..5 mosse 1-3, 6 freccia e chi passa, 7 mossa 4: esci, 8 finale."""
+    import manovre_uscita as U
+    gap = cp.get('gap', .7); mosse, st = U.uscita_s_stretta(gap); g = U.segs_s(mosse); HR = U.MEZZERIA
+    ok, msg = TT.controlla(g, st, 0.15, bordo_alto=HR - .05, bordo_basso=0.15)
+    if not ok: raise SystemExit('USCITA S: ' + msg)
+    assert [q[0] for q in mosse] == ['indietro_dritto', 'avanti_sx', 'indietro_dx', 'esci'], 'il copione racconta 4 mosse'
+    err, punto = U.errore_s_subito(st)
+    T0 = [s['t0'] for s in tl]; T1 = [s['t1'] for s in tl]; D = n / FPS; esci = g[4] + g[5]
+    fasi = {2: (err, T0[2] + .3, T0[2] + 2.4), 3: (g[1], T0[3] + .7, T1[3] - .6), 4: (g[2], T0[4] + .2, T1[4] - .5), 5: (g[3], T0[5] + .2, T1[5] - .8), 7: (esci, T0[7] + .4, T1[7] - .1)}
+    def posa(q):
+        prec = None
+        for k in sorted(fasi):
+            if k == 3 and q >= T0[3]: prec = None                         # riavvolgimento: si riparte dal posto iniziale
+            segs, ta, tb = fasi[k]
+            if q < ta: return S.posa_segs(prec, 999, 1) if prec else S.posa_segs(segs, 0, 1)
+            if q <= tb: return S.posa_segs(segs, q - ta, tb - ta)
+            prec = segs
+        return S.posa_segs(prec, 999, 1)
+    fr, dist, prev = [], 0.0, None
+    for i in range(n):
+        q = i / FPS; x, y, th, sz, retro = posa(q); cx, cy = x + P.C_OFF * math.cos(th), y + P.C_OFF * math.sin(th)
+        mv = bool(prev) and 1e-4 < math.dist(prev, (x, y)) < .5
+        if mv: dist += (-1 if retro else 1) * math.dist(prev, (x, y))
+        prev = (x, y)
+        fr.append([round(cx, 4), round(HR - cy, 4), round(math.pi / 2 + th, 5), round(sz, 4), 0.0 if mv else .55, -1 if q > T0[6] and q < T1[7] - .6 else 0, round(dist, 3),
+                   1 if retro and any(a - .2 <= q < b for j, (_, a, b) in fasi.items() if j in (3, 5)) else 0])
+    red = {'id': 'rossa', 'color': ROSSA, 'frames': fr}
+    ferme = [auto_ferma(f'p{k}', [BLU, GRIGIA][k], x, HR - y, math.pi / 2, n) for k, (x, y, th, _) in enumerate(st)]
+    ferme += [auto_ferma(f'q{k}', c, x, HR - U.Y_S, math.pi / 2, n) for k, (c, x) in enumerate([(BIANCA, st[0][0] + 5.6), (VERDE, st[1][0] - 5.6)])]
+    tp = (T0[6] + T1[6]) / 2 + .3; zp = HR - 4.62                          # l'auto che passa nella nostra corsia: aspetti
+    passa = auto_costante('passa', '#e0a91c', n, 0, tp, zp, 1, 7)
+    cars = [red, passa] + ferme
+    dl = min(math.dist(a, b) for i in range(int((tp - 2) * FPS), int((tp + 2) * FPS), 2) for a in poligono(*fr[i][:3]) for b in poligono(*passa['frames'][i][:3]))
+    for i in range(0, n, 2):
+        assert not P.sat(poligono(*fr[i][:3], .12), poligono(*passa['frames'][i][:3], .12)), f'urto con chi passa a {i / FPS:.2f}s'
+        assert min(q[1] for q in poligono(*passa['frames'][i][:3])) > .15
+    assert passa['frames'][int((T0[7] + .4) * FPS)][0] > 9, 'chi passa e ancora vicino quando si esce'
+    print(f'uscita S: spazio {gap * 100:.0f} cm, contatto errore {punto[0]:.2f},{punto[1]:.2f}; spigoli da chi passa ~{dl:.2f} m')
+    px, pz = punto[0], HR - punto[1]; r = .5; zl = HR - U.Y_S; h = L3 / 2; V_, C_ = '#1e8a46', CORALLO
+    ov = [{'type': 'badge', 'car': 'rossa', 'label': 'TU', 'color': ROSSA, 't0': .5, 't1': T0[2]},
+          {'type': 'sticker', 'text': '70 CM DAVANTI · 70 DIETRO', 'x': 540, 'y': 230, 'rot': -2, 't0': .2, 't1': T0[1], 'bg': GIALLO, 'size': 48},
+          {'type': 'path', 'pts': [[h + .04, zl], [h + gap - .04, zl]], 'color': '#ff3b3b', 't0': .2, 't1': T0[2], 'w': 1.5, 'senza_punta': 1},
+          {'type': 'path', 'pts': [[-h - gap + .04, zl], [-h - .04, zl]], 'color': '#ff3b3b', 't0': .2, 't1': T0[2], 'w': 1.5, 'senza_punta': 1},
+          {'type': 'sticker', 'text': 'SCRIVI SÌ O NO', 'x': 540, 'y': 455, 'rot': 2, 't0': T0[1], 't1': T0[2], 'bg': C_, 'fg': '#FFF6E8', 'size': 56},
+          {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'sticker', 'text': 'SÌ, MA NON COSÌ', 'x': 540, 'y': 230, 'rot': -3, 't0': T0[2] + .1, 't1': T0[3], 'bg': C_, 'fg': '#FFF6E8', 'size': 60},
+          {'type': 'path', 'pts': [[px - r, pz - r], [px + r, pz + r]], 'color': '#ff3b3b', 't0': T0[2] + 2.3, 't1': T0[3], 'w': .2, 'y': 1.0, 'senza_punta': 1},
+          {'type': 'path', 'pts': [[px - r, pz + r], [px + r, pz - r]], 'color': '#ff3b3b', 't0': T0[2] + 2.3, 't1': T0[3], 'w': .2, 'y': 1.0, 'senza_punta': 1}]
+    for txt_, a, b, rot in (('1 · INDIETRO DRITTO', T0[3], T0[4], -2), ('2 · TUTTO A SINISTRA', T0[4], T0[5], 2), ('3 · TUTTO A DESTRA', T0[5], T0[6], -2), ('FRECCIA E PRECEDENZA', T0[6], T0[7], 2), ('4 · ESCI PIANO', T0[7], T0[8], -2)):
+        ov.append({'type': 'sticker', 'text': txt_, 'x': 400, 'y': 230, 'rot': rot, 't0': a + .1, 't1': b, 'bg': GIALLO, 'size': 44})
+    ov += [{'type': 'sticker', 'text': 'FUORI IN 4 MOSSE!', 'x': 540, 'y': 230, 'rot': 2, 't0': T0[8] + .1, 't1': D, 'bg': V_, 'fg': '#fff', 'size': 58},
+           {'type': 'volante', 'car': 'rossa', 'max': P.DELTA_MAX, 't0': T0[3], 't1': T1[7], 'labels': [[T0[3], T0[4], 'DRITTO'], [T0[4], T0[5], 'TUTTO A SINISTRA'], [T0[5], T0[6], 'TUTTO A DESTRA'], [T0[7], quando(cp, tl, 7, 'poi'), 'A SINISTRA'], [quando(cp, tl, 7, 'poi'), T1[7], 'RADDRIZZA']]}]
+    for j in (3, 5): ov.append({'type': 'sticker', 'text': 'R', 'x': 900, 'y': 560, 'rot': 0, 't0': T0[j], 't1': T1[j], 'bg': C_, 'fg': '#fff', 'size': 48})
+    k = lambda *v: (lambda q: v); rx = lambda q: fr[min(n - 1, int(q * FPS))]
+    alto, giu = k(-6.2, 11.8, -5.6), k(.4, 0, zl - .7)
+    keys = [(0, k(-7.6, 6.0, -5.2), k(.2, .2, zl - .2), 50), (T0[2] - .3, k(-6.6, 7.0, -5.0), k(.2, .2, zl - .2), 50), (T0[2] + .6, k(-3.2, 9.0, -4.8), k(1.2, 0, zl - .8), 48), (T0[3] - .1, k(-3.2, 9.0, -4.8), k(1.2, 0, zl - .8), 48),
+            (T0[3] + .8, alto, giu, 46), (T0[6] - .1, alto, giu, 46), (T0[6] + .9, k(-9.5, 13.5, -6.5), k(.6, 0, zl - 1.8), 50), (T0[7], k(-9.5, 13.5, -6.5), k(.6, 0, zl - 1.8), 50),
+            (T1[7], k(-6.0, 13.0, -6.5), k(5.0, 0, zl - 2.4), 52), (D, k(-3.0, 8.0, -5.5), k(7.5, 0, zl - 2.6), 52)]
+    return {'road': {'type': 'rettilineo', 'half_r': HR, 'half_l': 3.5}, 'cars': cars, 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
+
+FORMATI = {'vigile_semaforo': vigile_semaforo, 'tempo_guadagnato': tempo_guadagnato, 'uscita_stretta_3d': uscita_stretta_3d,
+           'divieto_orari': divieto_orari, 'coda_emergenza': coda_emergenza, 'passo_carrabile': passo_carrabile, 'corsia_accelerazione': corsia_accelerazione,
            'incrocio_triangoli': incrocio_triangoli, 'corsia_centrale': corsia_centrale, 'pettine_ab': pettine_ab,
            'incrocio_ordine': incrocio_ordine, 'sorpasso_destra': sorpasso_destra, 'parcheggio_s_3d': parcheggio_s_3d,
            'fermata_sosta': fermata_sosta, 'clacson_citta': clacson_citta, 'parcheggio_s_errore_3d': parcheggio_s_errore_3d}
