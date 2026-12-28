@@ -1,0 +1,57 @@
+{
+ "formato": "passo_carrabile",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Ti fermi un minuto davanti a un passo carrabile, per far scendere un amico. Si può?",
+   "chiave": [
+    "passo",
+    "carrabile,",
+    "può?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "Sì. Davanti al passo carrabile la fermata è consentita. Ma solo per pochissimo, senza intralciare, e pronto a ripartire.",
+   "chiave": [
+    "Sì.",
+    "fermata",
+    "consentita."
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Se invece parcheggi e te ne vai, quella è sosta. E lì la sosta è vietata.",
+   "chiave": [
+    "sosta.",
+    "vietata."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Occhio a non confonderlo con questo. La croce è il divieto di fermata: qui non puoi fermarti nemmeno per far scendere qualcuno.",
+   "chiave": [
+    "croce",
+    "divieto",
+    "nemmeno"
+   ],
+   "min": 6.5
+  },
+  {
+   "voce": "All'esame ti scrivono: la fermata è vietata allo sbocco dei passi carrabili. È falso. Tu avevi detto sì o no?",
+   "chiave": [
+    "vietata",
+    "falso.",
+    "no?"
+   ],
+   "min": 6.0,
+   "extra": 0.9
+  }
+ ]
+}
