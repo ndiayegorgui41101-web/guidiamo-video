@@ -1,0 +1,66 @@
+{
+ "formato": "corsia_accelerazione",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Entri in autostrada, ma quello davanti va a sessanta. Lo superi sulla corsia di accelerazione?",
+   "chiave": [
+    "sessanta.",
+    "superi",
+    "accelerazione?"
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "No. Sulla corsia di accelerazione il sorpasso è vietato, anche se lo fai con attenzione.",
+   "chiave": [
+    "No.",
+    "vietato,"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Resta dietro e lasciagli spazio. Così, quando lui entra, hai strada per prendere velocità.",
+   "chiave": [
+    "dietro",
+    "spazio.",
+    "velocità."
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Adesso acceleri. Freccia a sinistra, specchietti, e guardi anche di lato.",
+   "chiave": [
+    "acceleri.",
+    "Freccia",
+    "lato."
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Chi è già in autostrada ha la precedenza. Lo lasci passare, poi entri.",
+   "chiave": [
+    "precedenza.",
+    "poi",
+    "entri."
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Quella corsia serve per prendere velocità, non per sorpassare. Tu quanti ne vedi farlo?",
+   "chiave": [
+    "velocità,",
+    "sorpassare.",
+    "farlo?"
+   ],
+   "min": 4.8,
+   "extra": 0.9
+  }
+ ]
+}
