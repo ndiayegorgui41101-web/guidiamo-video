@@ -161,10 +161,10 @@
       "esperimento": "primo video di prova (1 minuto): misura di base per il canale",
       "views_note": "5/12 6 g: 6 views; 7g letto a 8 giorni (7/12): 12",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 78
+        "data": "2026-12-29 15:35",
+        "views": 83
       },
-      "durata_media_s": 44,
+      "durata_media_s": 39,
       "views_ultimo": {
         "data": "2026-12-20",
         "views": 55
@@ -193,10 +193,10 @@
       "esperimento": "hook 'sfida d'esame' (vedi esperimenti); uscito alle 16 invece delle 12 per il ritardo della voce",
       "views_note": "5/12 5 g: 11 views; 6/12 6 g: 13 views",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 207
+        "data": "2026-12-29 15:35",
+        "views": 233
       },
-      "durata_media_s": 321,
+      "durata_media_s": 278,
       "views_ultimo": {
         "data": "2026-12-20",
         "views": 148
@@ -229,10 +229,10 @@
       "nota_titolo": "Su YouTube il titolo e' diverso da quello programmato: cambiato a mano (dal 1/12 risulta 'Tutti i limiti e le multe in 9 minuti').",
       "views_note": "5/12 5 g: 4 views; 6/12 6 g: 9 views",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 149
+        "data": "2026-12-29 15:35",
+        "views": 153
       },
-      "durata_media_s": 260,
+      "durata_media_s": 231,
       "views_ultimo": {
         "data": "2026-12-20",
         "views": 112
@@ -265,10 +265,10 @@
       "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
       "views_note": "5/12 ~2 g: 11 views; 6/12 ~3 g: 12 views",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 81
+        "data": "2026-12-29 15:35",
+        "views": 85
       },
-      "durata_media_s": 254,
+      "durata_media_s": 253,
       "views_ultimo": {
         "data": "2026-12-20",
         "views": 66
@@ -298,10 +298,10 @@
       "nota": "preparato per il 4/12, pubblicato in anticipo il 3/12 sera su richiesta di Khadim (\"pubblica un video oggi\"). NON ripubblicare.",
       "views_note": "5/12 ~2 g: 23 views, 1 like (commenti non leggibili); 6/12 ~3 g: 45 views",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 424
+        "data": "2026-12-29 15:35",
+        "views": 443
       },
-      "durata_media_s": 133,
+      "durata_media_s": 139,
       "views_ultimo": {
         "data": "2026-12-20",
         "views": 242
@@ -349,12 +349,12 @@
       "metricool_uuid": "8539767347384239779",
       "link": "https://www.youtube.com/watch?v=qpF6zQLL41E",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 212
+        "data": "2026-12-29 15:35",
+        "views": 213
       },
       "views_1g": 12,
       "views_3g": 13,
-      "durata_media_s": 159,
+      "durata_media_s": 156,
       "views_7g": 84,
       "views_ultimo": {
         "data": "2026-12-20",
@@ -405,14 +405,14 @@
       "metricool_uuid": "4353226226673273137",
       "link": "https://www.youtube.com/watch?v=WEqOwI6Lhz4",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 191
+        "data": "2026-12-29 15:35",
+        "views": 196
       },
       "views_1g": 19,
       "views_note": " 8/12 ~1,4 g: 19 views",
       "views_3g": 54,
       "like": 8,
-      "durata_media_s": 134,
+      "durata_media_s": 142,
       "views_7g": 121,
       "views_ultimo": {
         "data": "2026-12-20",
@@ -468,8 +468,8 @@
       "commenti": 0,
       "views_note": "11/12 15:30 (~2,4 g): 58 views (views_1g letto in ritardo, a ~2,4 g); 7g letto a ~7,35 g (16/12 15:30): 155",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 265
+        "data": "2026-12-29 15:35",
+        "views": 266
       },
       "views_ultimo": {
         "data": "2026-12-20",
@@ -477,7 +477,7 @@
       },
       "views_oggi": 215,
       "views_aggiornate": "2026-12-21",
-      "durata_media_s": 72
+      "durata_media_s": 66
     },
     {
       "data": "2026-12-10",
@@ -527,7 +527,7 @@
       "views_note": "11/12 15:30 (~1,4 g): 34 views; 7g letto a ~7,35 g (17/12 15:30): 146",
       "views_3g": 119,
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
+        "data": "2026-12-29 15:35",
         "views": 209
       },
       "views_7g": 146,
@@ -539,7 +539,7 @@
       "views_aggiornate": "2026-12-21",
       "like": 1,
       "commenti": 0,
-      "durata_media_s": 72
+      "durata_media_s": 98
     },
     {
       "data": "2026-12-11",
@@ -589,7 +589,7 @@
       "views_1g": 26,
       "views_3g": 54,
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
+        "data": "2026-12-29 15:35",
         "views": 188
       },
       "views_7g": 104,
@@ -601,7 +601,7 @@
       "views_aggiornate": "2026-12-21",
       "like": 5,
       "commenti": 0,
-      "durata_media_s": 191
+      "durata_media_s": 206
     },
     {
       "data": "2026-12-13",
@@ -643,8 +643,8 @@
       ],
       "nota": "programmato il 13/12 alle 02:23 dopo il si di Khadim sulla scheda (non uscito il 12/12)",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 167
+        "data": "2026-12-29 15:35",
+        "views": 169
       },
       "views_note": "3g letto a ~3,35 g (16/12 15:30): 45",
       "views_ultimo": {
@@ -653,7 +653,7 @@
       },
       "views_oggi": 101,
       "views_aggiornate": "2026-12-21",
-      "durata_media_s": 285
+      "durata_media_s": 248
     },
     {
       "data": "2026-12-15",
@@ -699,8 +699,8 @@
       "like": 8,
       "commenti": 0,
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 334
+        "data": "2026-12-29 15:35",
+        "views": 339
       },
       "views_note": "1g letto a ~1,35 g (16/12 15:30): 78, il miglior inizio di un lungo; 3g letto a ~2,35 g (17/12 15:30): 135; 7g letto a ~7,35 g (22/12 15:25): 274",
       "views_ultimo": {
@@ -709,7 +709,7 @@
       },
       "views_oggi": 261,
       "views_aggiornate": "2026-12-21",
-      "durata_media_s": 48
+      "durata_media_s": 69
     },
     {
       "data": "2026-12-19",
@@ -764,10 +764,11 @@
       "views_oggi": 6,
       "views_aggiornate": "2026-12-21",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 73
+        "data": "2026-12-29 15:35",
+        "views": 87
       },
-      "views_note": " 3g letto a ~2,95 g (22/12 15:25): 10; 7g letto a ~6,9 g (26/12 15:25): 51"
+      "views_note": " 3g letto a ~2,95 g (22/12 15:25): 10; 7g letto a ~6,9 g (26/12 15:25): 51",
+      "durata_media_s": 264
     },
     {
       "data": "2026-12-20",
@@ -824,10 +825,11 @@
       "views_oggi": 47,
       "views_aggiornate": "2026-12-21",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 162
+        "data": "2026-12-29 15:35",
+        "views": 167
       },
-      "views_note": " 7g letto a ~7,35 g (27/12 15:27): 152"
+      "views_note": " 7g letto a ~7,35 g (27/12 15:27): 152",
+      "durata_media_s": 173
     },
     {
       "data": "2026-12-19",
@@ -864,12 +866,13 @@
       "views_oggi": 20,
       "views_aggiornate": "2026-12-21",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 112
+        "data": "2026-12-29 15:35",
+        "views": 123
       },
       "views_note": " 3g letto a ~2,95 g (22/12 15:25): 48; 7g letto a ~6,9 g (26/12 15:25): 99",
       "titolo_online": "Le parole del quiz che ti fanno sbagliare",
-      "nota_titolo": "22/12: su YouTube il titolo ora e' diverso da quello programmato (cambiato dopo l'uscita)"
+      "nota_titolo": "22/12: su YouTube il titolo ora e' diverso da quello programmato (cambiato dopo l'uscita)",
+      "durata_media_s": 85
     },
     {
       "data": "2026-12-20",
@@ -922,10 +925,11 @@
       "views_oggi": 32,
       "views_aggiornate": "2026-12-21",
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 339
+        "data": "2026-12-29 15:35",
+        "views": 375
       },
-      "views_note": " 7g letto a ~7,2 g (27/12 15:27): 315"
+      "views_note": " 7g letto a ~7,2 g (27/12 15:27): 315",
+      "durata_media_s": 152
     },
     {
       "data": "2026-12-22",
@@ -944,16 +948,17 @@
       "link": "https://www.youtube.com/watch?v=VML26drj2Z0",
       "views_1g": 74,
       "views_3g": 233,
-      "views_7g": null,
+      "views_7g": 262,
       "views_30g": null,
-      "like": 2,
+      "like": 3,
       "commenti": 0,
       "uscito": true,
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 254
+        "data": "2026-12-29 15:35",
+        "views": 262
       },
-      "views_note": " 3g letto a ~3,35 g (25/12 15:30): 233"
+      "views_note": " 3g letto a ~3,35 g (25/12 15:30): 233; 7g letto a ~7,35 g (29/12): 262",
+      "durata_media_s": 34
     },
     {
       "data": "2026-12-23",
@@ -971,18 +976,19 @@
       "views_3g": 108,
       "views_7g": null,
       "views_30g": null,
-      "like": 6,
+      "like": 10,
       "commenti": 0,
       "uscito": true,
       "views_ultima_lettura": {
-        "data": "2026-12-28 15:35",
-        "views": 160
+        "data": "2026-12-29 15:35",
+        "views": 186
       },
-      "views_note": " 3g letto a ~3,35 g (26/12 15:25): 108"
+      "views_note": " 3g letto a ~3,35 g (26/12 15:25): 108",
+      "durata_media_s": 89
     }
   ],
   "cosa_funziona": {
-    "aggiornato": "2026-12-28",
+    "aggiornato": "2026-12-29",
     "formati": {},
     "note": [
       "30/11: 1 solo video online (Parcheggio a S, 1 min, 1 view a 1 giorno); i 2 lunghi del 30/11 escono alle 16 e alle 18. Nessun formato con 2 video a 7 giorni: pesi neutri. yt-dlp ancora bloccato da YouTube per like/commenti.",
@@ -1012,33 +1018,34 @@
       "25/12 15:30: Tutti i parcheggi 319, Inversione 316, Uscita stretto 254, Pioggia 233 (3 g), Cartelli di obbligo 215 (~5,2 g, 14 like), Rotatoria 207, Sorpasso 197, Distanza 188, Segnali precedenza (quiz) 187, Neve 166, Auto in panne 144, Limiti 136, Scheda n.1 129 (~5,35 g), Le parole del quiz 97 (~6 g), 6 trucchi 80 (~2,35 g), Precedenza 14 segnali 46 (~6 g). Durate medie Metricool identiche al 24/12 (non ancora aggiornate). Nessun video a 7 g: pesi invariati.",
       "26/12 15:25: Inversione 321, Tutti i parcheggi 335 (~23 g), Uscita stretto 261, Pioggia 242 (~4,35 g, era 233 ieri: si sta fermando), Cartelli di obbligo 237 (~6,2 g, 15 like), Rotatoria 208, Sorpasso 202, Segnali precedenza (quiz) 193, Distanza 191, Neve 176, Auto in panne 156, Scheda n.1 145 (~6,35 g), Limiti 138, 6 trucchi 108 (3 g), Le parole del quiz 99 (~6,9 g), Precedenza 14 segnali 51 (~6,9 g). Durate medie Metricool invariate. Pesi ricalcolati (mediana 7 g di tutti 96,5): manovre 1,31, quiz 1,04, invariati.",
       "27/12 15:27: Tutti i parcheggi spiegati in 10 374, Inversione di marcia senza tocca 328, Tutti i cartelli di obbligo spie 315, Uscire da un parcheggio stretto: 263, Piove: in autostrada vai ancora  251, Rotatoria spiegata dall'alto: pr 212, Sorpasso: le 30 domande del quiz 203, Segnali di precedenza: le 30 dom 202, Distanza di sicurezza: quanta st 191, Quiz patente 2026: neve, ghiacci 176, Auto in panne fuori città: cosa  164, Quiz patente 2026: riesci a fare 152, Limiti di velocità 2026: tutti i 144, Se capisci questi 6 trucchi, non 131, SEMPRE, MAI, SOLO: le parole del 108, Fermata e sosta: tutto il quiz p 79, Parcheggio a S in 5 passaggi: l' 75, Segnali di precedenza: tutti e 1 59",
-      "28/12 15:35: Tutti i parcheggi spiegati in 10 m 424, Tutti i cartelli di obbligo spiega 339, Inversione di marcia senza toccare 334, Uscire da un parcheggio stretto: 3 265, Piove: in autostrada vai ancora a  254, Rotatoria spiegata dall'alto: prec 212, Sorpasso: le 30 domande del quiz p 209, Segnali di precedenza: le 30 doman 207, Distanza di sicurezza: quanta stra 191, Quiz patente 2026: neve, ghiaccio  188, Auto in panne fuori città: cosa fa 167, Quiz patente 2026: riesci a fare m 162, Se capisci questi 6 trucchi, non s 160, Tutti i limiti e le multe in 9 min 149, Le parole del quiz che ti fanno sb 112, Fermata e sosta: tutto il quiz pat 81, Parcheggio a S in 5 passaggi: l'un 78, Segnali di precedenza: tutti e 14  73. Nessun video a 7 g oggi: pesi invariati."
+      "28/12 15:35: Tutti i parcheggi spiegati in 10 m 424, Tutti i cartelli di obbligo spiega 339, Inversione di marcia senza toccare 334, Uscire da un parcheggio stretto: 3 265, Piove: in autostrada vai ancora a  254, Rotatoria spiegata dall'alto: prec 212, Sorpasso: le 30 domande del quiz p 209, Segnali di precedenza: le 30 doman 207, Distanza di sicurezza: quanta stra 191, Quiz patente 2026: neve, ghiaccio  188, Auto in panne fuori città: cosa fa 167, Quiz patente 2026: riesci a fare m 162, Se capisci questi 6 trucchi, non s 160, Tutti i limiti e le multe in 9 min 149, Le parole del quiz che ti fanno sb 112, Fermata e sosta: tutto il quiz pat 81, Parcheggio a S in 5 passaggi: l'un 78, Segnali di precedenza: tutti e 14  73. Nessun video a 7 g oggi: pesi invariati.",
+      "29/12 15:35: Tutti i parcheggi spiegati in 10 mi 443, Tutti i cartelli di obbligo spiegat 375, Inversione di marcia senza toccare  339, Uscire da un parcheggio stretto: 3  266, Piove: in autostrada vai ancora a 1 262, Segnali di precedenza: le 30 domand 233, Rotatoria spiegata dall'alto: prece 213, Sorpasso: le 30 domande del quiz pa 209, Distanza di sicurezza: quanta strad 196, Quiz patente 2026: neve, ghiaccio e 188, Se capisci questi 6 trucchi, non sb 186, Auto in panne fuori città: cosa fai 169, Quiz patente 2026: riesci a fare ma 167, Limiti di velocità 2026: tutti i li 153, SEMPRE, MAI, SOLO: le parole del qu 123, Segnali di precedenza: tutti e 14 s 87, Fermata e sosta: tutto il quiz pate 85, Parcheggio a S in 5 passaggi: l'uni 83"
     ],
     "pesi_formati": {
-      "Manovre / parcheggio": 1.29,
-      "Quiz / simulazione esame": 1.06,
-      "Segnali spiegati": 1.87
+      "Manovre / parcheggio": 1.27,
+      "Quiz / simulazione esame": 1.14,
+      "Segnali spiegati": 1.85
     },
     "durata_media_s": {
-      "nota": "Metricool YTVP08, riletto il 28/12: valori identici al 27/12",
-      "Parcheggio a S in 5 passaggi: l'unico metodo che ti serve": 40,
-      "Segnali di precedenza: le 30 domande che fanno bocciare all'esame": 289,
-      "Limiti di velocità 2026: tutti i limiti e le multe in un video": 232,
-      "Fermata e sosta: tutto il quiz patente 2026 in 11 minuti": 254,
-      "Tutti i parcheggi spiegati in 10 minuti": 153,
-      "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti": 158,
+      "nota": "Metricool YTVP08, riletto il 29/12 (dati aggiornati)",
+      "Parcheggio a S in 5 passaggi: l'unico metodo che ti serve": 39,
+      "Segnali di precedenza: le 30 domande che fanno bocciare all'esame": 278,
+      "Limiti di velocità 2026: tutti i limiti e le multe in un video": 231,
+      "Fermata e sosta: tutto il quiz patente 2026 in 11 minuti": 253,
+      "Tutti i parcheggi spiegati in 10 minuti": 139,
+      "Rotatoria spiegata dall'alto: precedenza e uscite in 9 minuti": 156,
       "Distanza di sicurezza: quanta strada fai in 1 secondo? Quiz 2026": 142,
-      "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno": 67,
-      "Sorpasso: le 30 domande del quiz patente 2026 che fanno bocciare": 93,
-      "Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande": 203,
-      "Auto in panne fuori città: cosa fai? Quiz patente 2026": 260,
-      "Inversione di marcia senza toccare il marciapiede (+ quiz 2026)": 64,
-      "Segnali di precedenza: tutti e 14 spiegati in 13 minuti": 207,
-      "Quiz patente 2026: riesci a fare massimo 3 errori su 30?": 169,
-      "SEMPRE, MAI, SOLO: le parole del quiz che ti fanno sbagliare": 78,
-      "Tutti i cartelli di obbligo spiegati in 8 minuti": 160,
-      "Piove: in autostrada vai ancora a 130? Quiz patente 2026": 31,
-      "Se capisci questi 6 trucchi, non sbaglierai più i quiz della patente": 51
+      "Uscire da un parcheggio stretto: 3 mosse senza toccare nessuno": 66,
+      "Sorpasso: le 30 domande del quiz patente 2026 che fanno bocciare": 98,
+      "Quiz patente 2026: neve, ghiaccio e nebbia in 23 domande": 206,
+      "Auto in panne fuori città: cosa fai? Quiz patente 2026": 248,
+      "Inversione di marcia senza toccare il marciapiede (+ quiz 2026)": 69,
+      "Segnali di precedenza: tutti e 14 spiegati in 13 minuti": 264,
+      "Quiz patente 2026: riesci a fare massimo 3 errori su 30?": 173,
+      "SEMPRE, MAI, SOLO: le parole del quiz che ti fanno sbagliare": 85,
+      "Tutti i cartelli di obbligo spiegati in 8 minuti": 152,
+      "Piove: in autostrada vai ancora a 130? Quiz patente 2026": 34,
+      "Se capisci questi 6 trucchi, non sbaglierai più i quiz della patente": 89
     },
     "pesi_nota": "27/12: mediana 7 g di tutti i lunghi 98.0; Manovre / parcheggio 126.0, Quiz / simulazione esame 104, Segnali spiegati 183.0"
   },
@@ -1194,8 +1201,8 @@
       "base": "miniatura su sfondo blu con cartelli e testo (quiz) o fotogramma 3D con parole a ritagli (19-20/12)",
       "prova": "cartello di limite 130 grande sul fotogramma 3D con la pioggia + punto di domanda + 'CON LA PIOGGIA' (la domanda dell'hook in forma di cartello)",
       "ipotesi": "un cartello reale riconoscibile con un ? (la domanda del titolo vista) porta piu' click: views 7 g sopra la mediana dei quiz (100)",
-      "esito": null,
-      "views_7g": null,
+      "esito": "VINCE sulle views: 262 a ~7,35 g = 2.52x la mediana 7 g degli altri quiz (104), record per un quiz. Ma 34 s guardati in media su 469 (7%), la tenuta peggiore dei lunghi: la miniatura/titolo fa aprire, il video non trattiene. Non si puo' separare la miniatura dal titolo-dilemma e dal tema. Deciso il 29/12.",
+      "views_7g": 262,
       "esito_il": "2026-12-29",
       "nota_intermedia": "24/12: 175 views a ~2,35 g (record per un quiz a questa eta'), ma solo 34 s guardati in media (7%). Uscito il 22/12: esito a 7 g il 29/12. 25/12: 233 a 3 g, 2,3x la mediana a 7 g dei quiz (100)."
     },
@@ -1405,7 +1412,7 @@
       "esperimento": "struttura e durata degli animati",
       "file": "video/2026-12-24_0700_lungo.mp4",
       "sorgenti": "sistema/lungo_autostrada/",
-      "stato": "non uscito dal 24 al 29/12 alle 07:00 (nessuna risposta di Khadim); scheda aperta nel thread del giro del 28/12"
+      "stato": "non uscito dal 24 al 29/12 (nessuna risposta di Khadim); riproposto per il 30/12 07:00, scheda aperta nel thread del giro del 29/12"
     }
   ],
   "idee_prossime": [
