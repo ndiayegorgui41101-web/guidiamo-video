@@ -3762,9 +3762,9 @@
    "ispirato_da": [
     "nostra serie S: S in 3D 23.538 su TikTok in 2 giorni, errore n.1 27.105, errore n.2 16.645"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/lr9WQtY-ov8",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724757628789771542",
+   "link_facebook": "https://facebook.com/reel/1967228540909930",
    "views": {
     "youtube": {
      "1g": null,
@@ -3787,7 +3787,7 @@
    "vidiq_upload_id": "080d97ba-9c76-4a49-866b-b726e524c2a7",
    "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
    "preparato_il": "2026-12-27",
-   "stato": "PROGRAMMATO il 27/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Hai girato troppo presto. 1️⃣ affiancati a circa 1 m, paraurti posteriori allineati 2️⃣ indietro dritto finché la tua coda supera la sua di circa mezzo metro, poi tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -3987,11 +3987,14 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": [
+    "-2928906252318128612",
+    "-3712836039765570363"
+   ],
+   "vidiq_upload_id": "aa2f89a2-f016-49bc-8e8a-39b2abc7e068",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 29/12 in Metricool (FB+TT 08:00, YouTube 09:15)",
    "descrizione": "Il caffè ti tiene sveglio, ma l'alcol resta nel sangue. Non lo smaltiscono nemmeno la doccia fredda o il cibo salato: serve tempo, ore. Stasera se bevi non guidare, fatti portare a casa. Buon anno! 🎆 A chi lo mandi? #patente #capodanno #alcoleguida #sicurezzastradale #quizpatente #shorts",
    "tag": [
     "capodanno",
@@ -4012,7 +4015,7 @@
    "argomento": "Autostrada: due auto entrano insieme nella corsia centrale, una da destra e una da sinistra; sbagliano tutte e due (CdS art. 154 c.1 + quiz); replay corretto; trappola 'per la corsia di destra non serve attenzione' = FALSO",
    "titolo": "Entrate insieme nella corsia centrale: chi ha sbagliato? 🛣️🤔",
    "hook": "Autostrada. Tu da destra, lui da sinistra: entrate insieme nella corsia centrale. Chi sbaglia?",
-   "durata": 0,
+   "durata": 43.2,
    "ispirato_da": [
     "https://www.youtube.com/watch?v=RLWX0GKnZ9I (formato moviola)",
     "nostro Short corsia di accelerazione: 65.342 su Facebook in 1 giorno (record)"
@@ -4038,11 +4041,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-1519537737425992560",
+   "vidiq_upload_id": "cd8d10d8-c049-4bc1-84f2-ab6cf0a8c701",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 29/12 in Metricool (YouTube, FB e TikTok 12:00)",
    "descrizione": "Tutti e due: chi cambia corsia deve controllare che sia libera, davanti e dietro, e non creare pericolo. In autostrada guarda anche la terza corsia: qualcuno può rientrare proprio mentre entri tu. Tu avevi detto A, B o C? #patente #autostrada #cambiocorsia #sicurezzastradale #quizpatente #shorts",
    "tag": [
     "autostrada",
@@ -4089,11 +4092,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "691070460716666254",
+   "vidiq_upload_id": "2633978f-c567-46a4-a133-1680707d852f",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO il 29/12 in Metricool (YouTube, FB e TikTok 17:00)",
    "descrizione": "In 3 mosse: 1️⃣ freccia, precedenza a chi arriva, tutto a sinistra e avanti piano 2️⃣ tutto a destra e indietro piano 3️⃣ tutto a sinistra, poi raddrizza. Vietata vicino a incroci, curve e dossi. Salva il video! #patente #inversionedimarcia #manovre #esamediguida #scuolaguida #shorts",
    "tag": [
     "inversione di marcia",
