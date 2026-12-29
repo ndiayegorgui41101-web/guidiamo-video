@@ -1,0 +1,80 @@
+{
+ "formato": "inversione_3d",
+ "gap": 0.7,
+ "larghezza": 7.5,
+ "ding": [
+  7
+ ],
+ "battute": [
+  {
+   "voce": "Strada stretta, devi tornare indietro. Riesci a girarti in un colpo solo?",
+   "chiave": [
+    "stretta,",
+    "indietro.",
+    "solo?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "chiave": [],
+   "pausa": 3
+  },
+  {
+   "voce": "No. Anche con il volante tutto a sinistra, arrivi con il muso sul marciapiede.",
+   "chiave": [
+    "No.",
+    "sinistra,",
+    "marciapiede."
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Si fa in tre mosse. Prima però freccia a sinistra, e precedenza a chi arriva.",
+   "chiave": [
+    "tre",
+    "freccia",
+    "precedenza"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Uno. Tutto a sinistra, avanti piano, e fermati prima del marciapiede.",
+   "chiave": [
+    "Uno.",
+    "sinistra,",
+    "fermati"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Due. Tutto a destra, e indietro piano, guardando dietro.",
+   "chiave": [
+    "Due.",
+    "destra,",
+    "indietro"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Tre. Di nuovo tutto a sinistra, e completi il giro. Poi raddrizza nella tua corsia.",
+   "chiave": [
+    "Tre.",
+    "sinistra,",
+    "raddrizza"
+   ],
+   "min": 6.8
+  },
+  {
+   "voce": "Mai vicino a incroci, curve o dossi. Tu in quante mosse la fai? Salva il video.",
+   "chiave": [
+    "incroci,",
+    "curve",
+    "dossi.",
+    "Salva"
+   ],
+   "min": 5.6,
+   "extra": 0.9
+  }
+ ]
+}

@@ -2378,6 +2378,15 @@
       "tiktok": 652
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 10728,
+      "tiktok": 739
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6109959859392527565",
@@ -2473,6 +2482,15 @@
       "tiktok": 637
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1668,
+      "tiktok": 749
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1421506962109123844",
@@ -2561,6 +2579,15 @@
       "youtube": 3675,
       "facebook": 1204,
       "tiktok": 2771
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1275,
+      "tiktok": 3384
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -2741,6 +2768,15 @@
       "tiktok": 464
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 3293,
+      "facebook": 847,
+      "tiktok": 474
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6464914094548339702",
@@ -2827,6 +2863,15 @@
       "tiktok": 2164
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 4988,
+      "facebook": 1644,
+      "tiktok": 2249
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1667395768622271485",
@@ -2903,6 +2948,15 @@
       "tiktok": 32628
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1423,
+      "tiktok": 39109
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3212733111543677459",
@@ -2942,17 +2996,17 @@
    "views": {
     "youtube": {
      "1g": 1503,
-     "3g": null,
+     "3g": 1783,
      "7g": null
     },
     "facebook": {
      "1g": 661,
-     "3g": null,
+     "3g": 813,
      "7g": null
     },
     "tiktok": {
      "1g": 886,
-     "3g": null,
+     "3g": 1009,
      "7g": null
     }
    },
@@ -2972,6 +3026,15 @@
       "youtube": 1711,
       "facebook": 715,
       "tiktok": 984
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 1783,
+      "facebook": 813,
+      "tiktok": 1009
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3013,17 +3076,17 @@
    "views": {
     "youtube": {
      "1g": 4120,
-     "3g": null,
+     "3g": 7219,
      "7g": null
     },
     "facebook": {
      "1g": 799,
-     "3g": null,
+     "3g": 1080,
      "7g": null
     },
     "tiktok": {
      "1g": 419,
-     "3g": null,
+     "3g": 586,
      "7g": null
     }
    },
@@ -3043,6 +3106,15 @@
       "youtube": 6326,
       "facebook": 970,
       "tiktok": 566
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 7219,
+      "facebook": 1080,
+      "tiktok": 586
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3082,17 +3154,17 @@
    "views": {
     "youtube": {
      "1g": 1867,
-     "3g": null,
+     "3g": 2985,
      "7g": null
     },
     "facebook": {
      "1g": 334,
-     "3g": null,
+     "3g": 846,
      "7g": null
     },
     "tiktok": {
      "1g": 5556,
-     "3g": null,
+     "3g": 11163,
      "7g": null
     }
    },
@@ -3112,6 +3184,15 @@
       "youtube": 2496,
       "facebook": 591,
       "tiktok": 9553
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 2985,
+      "facebook": 846,
+      "tiktok": 11163
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3172,6 +3253,15 @@
       "youtube": 1687,
       "facebook": 1253,
       "tiktok": 7728
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 2046,
+      "facebook": 7470,
+      "tiktok": 8073
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3237,6 +3327,15 @@
       "tiktok": 950
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 3367,
+      "facebook": 41161,
+      "tiktok": 1236
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3476744612145613098",
@@ -3298,6 +3397,15 @@
       "tiktok": 4821
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 4867,
+      "facebook": 4498,
+      "tiktok": 4950
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2821567958539153579",
@@ -3336,17 +3444,17 @@
    "link_facebook": "https://facebook.com/reel/2081252165854622",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 15494,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1674,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 335,
      "3g": null,
      "7g": null
     }
@@ -3358,6 +3466,15 @@
       "youtube": 3175
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 15494,
+      "facebook": 1674,
+      "tiktok": 335
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": [
@@ -3367,7 +3484,7 @@
    "vidiq_upload_id": "ce08969b-64ad-492c-a454-97407b7b282e",
    "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
    "preparato_il": "2026-12-26",
-   "stato": "PROGRAMMATO il 26/12 in Metricool (FB e TikTok 08:00, YouTube 09:15)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Davanti al passo carrabile puoi fermarti per pochissimo, se non intralci e resti pronto a ripartire. Parcheggiare invece è vietato. Con la croce del divieto di fermata non puoi nemmeno far scendere qualcuno. Tu avevi detto sì o no? #patente #quizpatente #passocarrabile #segnalistradali #scuolaguida #shorts",
    "tag": [
     "passo carrabile",
@@ -3399,17 +3516,17 @@
    "link_facebook": "https://facebook.com/reel/1003743282558693",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 5674,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 65342,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 382,
      "3g": null,
      "7g": null
     }
@@ -3421,13 +3538,22 @@
       "youtube": 1332
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 5674,
+      "facebook": 65342,
+      "tiktok": 382
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6680415528885008942",
    "vidiq_upload_id": "b3448045-2455-4302-bbb6-1026affc9bb2",
    "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
    "preparato_il": "2026-12-26",
-   "stato": "PROGRAMMATO il 26/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Sulla corsia di accelerazione il sorpasso è vietato, anche se lo fai con attenzione. Resta dietro, lascia spazio, poi acceleri con la freccia a sinistra e dai la precedenza a chi è già in autostrada. Tu quanti ne vedi farlo? #patente #autostrada #sorpasso #quizpatente #scuolaguida #shorts",
    "tag": [
     "corsia di accelerazione",
@@ -3452,32 +3578,42 @@
    "ispirato_da": [
     "nostra serie S: errore n.1 26.425 e errore n.2 16.452 su TikTok, S in 3D 5.637 su TikTok in 1 giorno (record a 1 g)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/Hejm3dCeg_E",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724386485897612566",
+   "link_facebook": "https://facebook.com/reel/1623428843163418",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2982,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 2022,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 433,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 2982,
+      "facebook": 2022,
+      "tiktok": 433
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-7678956587198103302",
    "vidiq_upload_id": "2f57183a-a4e0-4e39-b59a-601f19df2290",
    "nota": "stile 3D, short3d.py (formati nuovi 26/12)",
    "preparato_il": "2026-12-26",
-   "stato": "PROGRAMMATO il 26/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Ti sei affiancato troppo vicino: con mezzo metro tutta la manovra si sposta verso il marciapiede. 1️⃣ affiancati a circa 1 m 2️⃣ tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
@@ -3503,9 +3639,9 @@
     "https://www.youtube.com/shorts/U-TyIYQqQnI (solo il tema)",
     "nostro Short divieto di sosta 10/12: 35.766 su Facebook (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/K68NQUle5o0",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724617914736758038",
+   "link_facebook": "https://facebook.com/reel/1880134643236163",
    "views": {
     "youtube": {
      "1g": null,
@@ -3523,7 +3659,17 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 1567,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": [
     "-826665956747754092",
     "269771059623317488"
@@ -3531,7 +3677,7 @@
    "vidiq_upload_id": "d52c5ac9-3e00-4cc6-b399-18c67d07f784",
    "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
    "preparato_il": "2026-12-27",
-   "stato": "PROGRAMMATO il 27/12 in Metricool (FB e TikTok 08:00, YouTube 09:15)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In città, senza altre indicazioni sotto il cartello, il divieto di sosta vale dalle 8 alle 20. Fuori città, o con il pannello 0-24, vale sempre. Prima di lasciare l'auto controlla che non ci siano altri divieti. Tu avresti parcheggiato? #patente #quizpatente #divietodisosta #segnalistradali #scuolaguida #shorts",
    "tag": [
     "divieto di sosta",
@@ -3556,9 +3702,9 @@
    "ispirato_da": [
     "nostro Short uscita persa in autostrada (19/12): 11.153 su YouTube (record del canale)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/hivFbXrpgd4",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7724679858680384790",
+   "link_facebook": "https://facebook.com/reel/1744469227456508",
    "views": {
     "youtube": {
      "1g": null,
@@ -3576,12 +3722,22 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-29 16:50",
+     "views": {
+      "youtube": 3479,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "6687391507753879085",
    "vidiq_upload_id": "b7f75da7-7038-4382-ab1c-cd2b43bca92f",
    "nota": "stile 3D, short3d.py (formati nuovi 27/12)",
    "preparato_il": "2026-12-27",
-   "stato": "PROGRAMMATO il 27/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In caso di ingorgo puoi usare la corsia di emergenza solo per uscire dall'autostrada, e solo dal cartello di preavviso di uscita a 500 metri. Prima è vietato: perdi punti e rischi la sospensione della patente. Tu lo sapevi? #patente #autostrada #corsiadiemergenza #quizpatente #scuolaguida #shorts",
    "tag": [
     "corsia di emergenza",
@@ -3795,6 +3951,159 @@
     "patente B",
     "esame di guida",
     "scuola guida"
+   ],
+   "file": "1700_manovra"
+  },
+  {
+   "data": "2026-12-31",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Hai bevuto troppo e prendi un caffe': non puoi guidare. Caffe', doccia fredda e cibo salato non smaltiscono l'alcol, solo il tempo (quiz ministeriali + ISS); finale: fatti portare a casa, Buon anno",
+   "titolo": "Hai bevuto e poi un caffè forte: adesso puoi guidare? ☕🚗",
+   "hook": "Hai bevuto troppo, poi ti fai un caffè forte. Adesso puoi guidare?",
+   "durata": 34.9,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=iEM_OvUoolY (1,45 mln)",
+    "https://www.youtube.com/watch?v=yvxCGqMZ_6A (605.000)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
+   "preparato_il": "2026-12-29",
+   "stato": "PRONTO",
+   "descrizione": "Il caffè ti tiene sveglio, ma l'alcol resta nel sangue. Non lo smaltiscono nemmeno la doccia fredda o il cibo salato: serve tempo, ore. Stasera se bevi non guidare, fatti portare a casa. Buon anno! 🎆 A chi lo mandi? #patente #capodanno #alcoleguida #sicurezzastradale #quizpatente #shorts",
+   "tag": [
+    "capodanno",
+    "alcol e guida",
+    "guida in stato di ebbrezza",
+    "caffè e alcol",
+    "quiz patente",
+    "patente B",
+    "sicurezza stradale",
+    "quiz patente 2026"
+   ],
+   "file": "0800_quiz"
+  },
+  {
+   "data": "2026-12-31",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Autostrada: due auto entrano insieme nella corsia centrale, una da destra e una da sinistra; sbagliano tutte e due (CdS art. 154 c.1 + quiz); replay corretto; trappola 'per la corsia di destra non serve attenzione' = FALSO",
+   "titolo": "Entrate insieme nella corsia centrale: chi ha sbagliato? 🛣️🤔",
+   "hook": "Autostrada. Tu da destra, lui da sinistra: entrate insieme nella corsia centrale. Chi sbaglia?",
+   "durata": 0,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=RLWX0GKnZ9I (formato moviola)",
+    "nostro Short corsia di accelerazione: 65.342 su Facebook in 1 giorno (record)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
+   "preparato_il": "2026-12-29",
+   "stato": "PRONTO",
+   "descrizione": "Tutti e due: chi cambia corsia deve controllare che sia libera, davanti e dietro, e non creare pericolo. In autostrada guarda anche la terza corsia: qualcuno può rientrare proprio mentre entri tu. Tu avevi detto A, B o C? #patente #autostrada #cambiocorsia #sicurezzastradale #quizpatente #shorts",
+   "tag": [
+    "autostrada",
+    "cambio corsia",
+    "corsia centrale",
+    "angolo cieco",
+    "patente B",
+    "quiz patente",
+    "sicurezza stradale",
+    "codice della strada"
+   ],
+   "file": "1200_stessa_corsia"
+  },
+  {
+   "data": "2026-12-31",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Inversione di marcia su strada stretta (7,5 m) in 3 mosse, in 3D: errore del colpo solo (muso sul marciapiede), freccia e precedenza, sinistra-destra-sinistra; vietata vicino a incroci, curve e dossi",
+   "titolo": "Strada stretta: riesci a girarti in un colpo solo? 🚗↩️",
+   "hook": "Strada stretta, devi tornare indietro. Riesci a girarti in un colpo solo?",
+   "durata": 42.0,
+   "ispirato_da": [
+    "nostra uscita stretta in 4 mosse e S in 3D (39.109 su TikTok)",
+    "nostro Short 2D del 29/11 (YT 1.500, FB 331 a 7 g): confronto 2D/3D"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
+   "preparato_il": "2026-12-29",
+   "stato": "PRONTO",
+   "descrizione": "In 3 mosse: 1️⃣ freccia, precedenza a chi arriva, tutto a sinistra e avanti piano 2️⃣ tutto a destra e indietro piano 3️⃣ tutto a sinistra, poi raddrizza. Vietata vicino a incroci, curve e dossi. Salva il video! #patente #inversionedimarcia #manovre #esamediguida #scuolaguida #shorts",
+   "tag": [
+    "inversione di marcia",
+    "inversione in tre manovre",
+    "strada stretta",
+    "manovre",
+    "patente B",
+    "esame di guida",
+    "scuola guida",
+    "guida"
    ],
    "file": "1700_manovra"
   }
@@ -4072,10 +4381,31 @@
    "ipotesi": "TikTok a 1 g sopra 4.821 (pettine A/B del 27/12)",
    "esito_il": "2027-01-06",
    "esito": null
+  },
+  {
+   "video": "2026-12-31 08:00 quiz",
+   "variabile": "tema di stagione (Capodanno) con una persona protagonista invece delle auto",
+   "ipotesi": "Facebook a 1 g sopra 1.674 (quiz del 28/12) e condivisioni: finale 'a chi lo mandi?'",
+   "esito_il": "2027-01-07",
+   "esito": null
+  },
+  {
+   "video": "2026-12-31 12:00 argomento",
+   "variabile": "moviola: A/B/C su chi sbaglia, rallentatore e poi la stessa scena rifatta bene",
+   "ipotesi": "Facebook a 1 g sopra 9.274 (corsia centrale): sarebbe il 3° caso su 3 per l'autostrada in 3D",
+   "esito_il": "2027-01-07",
+   "esito": null
+  },
+  {
+   "video": "2026-12-31 17:00 manovra",
+   "variabile": "inversione al posto della serie S, in 3D (stesso argomento dello Short 2D del 29/11)",
+   "ipotesi": "TikTok a 1 g sopra 433 (S errore n.3) e YouTube a 7 g sopra 1.500 (versione 2D)",
+   "esito_il": "2027-01-07",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-28",
+  "aggiornato": "2026-12-29",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -4103,7 +4433,8 @@
    "25/12 16:50: i primi due Shorts in 3D sono usciti su tutte e 3 le reti: incrocio a 3 auto 1.155 views YouTube in ~3,7 h, sorpasso a destra 841 in ~2,7 h (per confronto, uscita persa in autostrada 1.565 in ~5 h, poi record a 10.969). FB: strada stretta 10.176 a 6 g, divieto di sosta 35.604. TikTok: i parcheggi crescono ancora (S errore n.1 25.643, n.2 16.309, spina 4.382, pettine in avanti 2.502). Nessun esperimento a 7 g oggi (19/12: esito il 26/12).",
    "26/12 16:55: parcheggio a S in 4 mosse in 3D = TikTok 5.637 in 1 giorno (record a 1 g, 4,6x il S errore n.2); la serie S resta la formula piu' forte su TikTok (errore n.1 a 26.425). 7 g dei 19/12: uscita persa in autostrada YT 11.047 (record), quiz senso unico alternato FB 10.477, pettine in avanti YT 3.675 / TT 2.771. 1 g dei 25/12: sorpasso a destra YT 2.391 / FB 1.103, incrocio 3 auto YT 1.822 / FB 451. ATTENZIONE: lo Short S del 25/12 su YouTube risulta privato.",
    "27/12 16:50 (feed RSS + Metricool): S in 4 mosse in 3D TikTok 23.538 in 2 giorni (la versione 2D dell'errore n.1 ci ha messo 13 giorni), S errore n.1 in 3D TikTok 5.556 e YouTube 1.867 a 1 g. Clacson YouTube 4.120 a 1 g: il migliore a 1 g degli Shorts dal 25/12 (dilemma di tutti i giorni in citta'). Sorpasso a destra YT 3.570. I quiz di precedenza e fermata/sosta partono piano (FB 661-725). FB record divieto di sosta 35.766. Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403).",
-   "28/12 16:55: S in 4 mosse in 3D TikTok 32.628 a 3 g (RECORD TikTok di sempre). Corsia centrale in autostrada FB 9.274 a 1 g (record FB a 1 g). Stesso triangolo TikTok 7.728 a 1 g (record TikTok a 1 g, primo quiz sopra 1.000 dal 11/12). Clacson YT 6.326 a 2 g. Passo carrabile YT 3.175 in ~8 h. Commenti TikTok quasi zero: solo emoji."
+   "28/12 16:55: S in 4 mosse in 3D TikTok 32.628 a 3 g (RECORD TikTok di sempre). Corsia centrale in autostrada FB 9.274 a 1 g (record FB a 1 g). Stesso triangolo TikTok 7.728 a 1 g (record TikTok a 1 g, primo quiz sopra 1.000 dal 11/12). Clacson YT 6.326 a 2 g. Passo carrabile YT 3.175 in ~8 h. Commenti TikTok quasi zero: solo emoji.",
+   "29/12 16:50: AUTOSTRADA su Facebook: corsia di accelerazione 65.342 a 1 g (RECORD Facebook di sempre, 21 s medi, il tempo medio piu' alto), corsia centrale 41.161 a 2 g (era 9.274 a 1 g). Passo carrabile YouTube 15.494 a 1 g (RECORD YouTube). TikTok: S in 3D 39.109 a 4 g (record), S errore n.1 in 3D 11.163 a 3 g, ma S errore n.3 solo 433 a 1 g: la serie degli errori della S si sta stancando, alternare con altre manovre. Coda in autostrada YT 3.479 in ~5 h."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",

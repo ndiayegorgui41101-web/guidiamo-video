@@ -1,0 +1,61 @@
+{
+ "formato": "alcol_caffe",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Hai bevuto troppo, poi ti fai un caffè forte. Adesso puoi guidare?",
+   "chiave": [
+    "troppo,",
+    "caffè",
+    "guidare?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "chiave": [],
+   "pausa": 3
+  },
+  {
+   "voce": "No. Il caffè ti tiene sveglio, ma l'alcol resta nel sangue.",
+   "chiave": [
+    "No.",
+    "sveglio,",
+    "sangue."
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "Non funzionano nemmeno la doccia fredda e il cibo salato. L'alcol lo smaltisce solo il tempo, e servono ore.",
+   "chiave": [
+    "doccia",
+    "cibo",
+    "tempo,",
+    "ore."
+   ],
+   "min": 6.5
+  },
+  {
+   "voce": "All'esame lo trovi scritto così: con un caffè amaro recuperi in fretta. È falso.",
+   "chiave": [
+    "caffè",
+    "fretta.",
+    "falso."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "Stasera, se bevi, lascia lì la macchina e fatti portare a casa. Buon anno! A chi lo mandi, questo video?",
+   "chiave": [
+    "lascia",
+    "casa.",
+    "Buon",
+    "anno!"
+   ],
+   "min": 8.5,
+   "extra": 0.9
+  }
+ ]
+}
