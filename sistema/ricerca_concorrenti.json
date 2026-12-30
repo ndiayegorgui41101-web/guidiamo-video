@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-30",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -639,15 +639,15 @@
    "canale": "DrivingSchoolTV",
    "titolo": "Can A Drift Champion Pass A Driving Test With ZERO Lessons?",
    "link": "https://www.youtube.com/watch?v=nK43bGvuWD8",
-   "views": 95000,
+   "views": 97000,
    "mediana": 26500.0,
-   "punteggio": 3.58,
+   "punteggio": 3.66,
    "durata": 1616,
    "commenti": null,
    "formato": "sfida_esame",
    "formula": "Sfida con personaggio insolito ('un campione di drift supera l'esame senza lezioni?'), 27 min di simulazione con verdetto finale. Non replicabile da noi (serve persona reale), ma conferma che il verdetto dell'esame tiene fino alla fine.",
    "usato_da_noi": false,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -882,15 +882,15 @@
    "canale": "lorenzo.balboni-driving.school",
    "titolo": "SIMULAZIONE d'ESAME - TEST SOTTO STRESS 😤",
    "link": "https://www.youtube.com/watch?v=HlYS7Z73owg",
-   "views": 88000,
+   "views": 90000,
    "mediana": 28000.0,
-   "punteggio": 3.14,
+   "punteggio": 3.21,
    "durata": 4470,
    "commenti": null,
    "formato": "simulazione_esame",
    "formula": "Simulazione d'esame \"sotto stress\", 74 min: tutto in uno. 2,6x.",
    "usato_da_noi": false,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1528,15 +1528,15 @@
    "canale": "@DrivingTV",
    "titolo": "She Failed Her Mock Driving Test With 6 Serious Faults | Full UK Mock Test",
    "link": "https://www.youtube.com/watch?v=zH97fVFIhmU",
-   "views": 44000,
+   "views": 45000,
    "mediana": 9750.0,
-   "punteggio": 4.51,
+   "punteggio": 4.76,
    "durata": 2574,
    "commenti": 56,
    "formato": "lunghi",
    "formula": null,
    "usato_da_noi": false,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1546,16 +1546,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Segnaletica stradale nel Regno Unito spiegata 2026 | Ogni guidatore deve conoscerla!",
    "link": "https://www.youtube.com/watch?v=JQe2rXv3FN4",
-   "views": 144000,
+   "views": 150000,
    "mediana": 12500.0,
-   "punteggio": 11.52,
+   "punteggio": 20.55,
    "durata": 918,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Guida completa 'tutta la segnaletica spiegata 2026' (15 min): titolo 'X spiegata + anno | ogni guidatore deve conoscerla', cartelli uno per uno con spiegazione breve. Tutto-in-uno.",
    "usato_da_noi": false,
    "nota": null,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1565,16 +1565,16 @@
    "canale": "@masterroadsigns",
    "titolo": "SEGNALI SEMAFORICI NEL REGNO UNITO SPIEGATI 2026 | Come i conducenti devono reagire a ogni segnale",
    "link": "https://www.youtube.com/watch?v=st_5PERKOmA",
-   "views": 126000,
+   "views": 128000,
    "mediana": 12500.0,
-   "punteggio": 10.08,
+   "punteggio": 17.53,
    "durata": 1296,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Guida completa ai semafori (22 min): ogni luce, freccia e lampeggiante con 'come reagire'. Titolo in maiuscolo 'SEMAFORI SPIEGATI 2026'.",
    "usato_da_noi": "tema semafori nello Short 14/12 12:00 (semaforo giallo)",
    "nota": null,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1584,16 +1584,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Esame di teoria per la patente nel Regno Unito 2026 | 30 domande d'esame cruciali e spiegazioni!",
    "link": "https://www.youtube.com/watch?v=ZRlzf4F1F2E",
-   "views": 84000,
+   "views": 88000,
    "mediana": 12500.0,
-   "punteggio": 6.72,
+   "punteggio": 12.05,
    "durata": 1803,
    "commenti": null,
    "formato": "lunghi",
    "formula": "30 domande d'esame 'cruciali' con spiegazione dopo ogni risposta (30 min). Numero + anno + 'spiegazioni' nel titolo.",
    "usato_da_noi": false,
    "nota": null,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1640,16 +1640,16 @@
    "canale": "@masterroadsigns",
    "titolo": "100 segnali stradali del Regno Unito e il loro significato | Esame di guida britannico",
    "link": "https://www.youtube.com/watch?v=zlZSd7l_Tos",
-   "views": 43000,
+   "views": 45000,
    "mediana": 12500.0,
-   "punteggio": 3.44,
+   "punteggio": 6.16,
    "durata": 1991,
    "commenti": null,
    "formato": "lunghi",
    "formula": "100 segnali e il loro significato (33 min): lista enorme, tutto-in-uno.",
    "usato_da_noi": false,
    "nota": null,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1659,16 +1659,16 @@
    "canale": "@masterroadsigns",
    "titolo": "Regole dei semafori negli USA 2026 spiegate | Cosa ogni guidatore deve sapere sui segnali stradali",
    "link": "https://www.youtube.com/watch?v=hMW9fT6-n1E",
-   "views": 25000,
+   "views": 27000,
    "mediana": 9950.0,
-   "punteggio": 2.51,
+   "punteggio": 3.7,
    "durata": 912,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Semafori spiegati (altro paese): conferma che il tema semafori tira.",
    "usato_da_noi": "tema semafori nello Short 14/12 12:00 (semaforo giallo)",
    "nota": null,
-   "aggiornato": "2026-12-15"
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1677,15 +1677,16 @@
    "canale": "@masterroadsigns",
    "titolo": "SEGNALETICA STRADALE USA SPIEGATA! Tutto ciò che ogni conducente deve sapere su linee e simboli s...",
    "link": "https://www.youtube.com/watch?v=eIAjWd571X8",
-   "views": 15000,
+   "views": 24000,
    "mediana": 5200.0,
-   "punteggio": 2.88,
+   "punteggio": 3.29,
    "durata": 665,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Linee e strisce sulla strada spiegate (11 min): segnaletica orizzontale tutto-in-uno.",
    "usato_da_noi": false,
-   "nota": null
+   "nota": null,
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-13",
@@ -1694,16 +1695,16 @@
    "canale": "@pagaremenotasse",
    "titolo": "AUTO FERMA IN GARAGE SENZA ASSICURAZIONE: ECCO CHI RISCHIA DI PIÙ! AL VIA AI CONTROLLI TELEMATICI!",
    "link": "https://www.youtube.com/watch?v=RQ_nwageqqs",
-   "views": 72000,
+   "views": 73000,
    "mediana": 16000.0,
-   "punteggio": 4.5,
+   "punteggio": 4.42,
    "durata": 374,
    "commenti": null,
    "formato": "lunghi",
    "formula": "Soldi/controlli: 'auto ferma in garage senza assicurazione, chi rischia' (6 min), titolo in maiuscolo con paura della multa.",
    "usato_da_noi": false,
    "nota": null,
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1769,16 +1770,16 @@
    "canale": "@DGNDriving",
    "titolo": "RIESCI A INDIVIDUARE L'ERRORE? #esamediguida #guida",
    "link": "https://www.youtube.com/shorts/Zp-lWZr__O4",
-   "views": 32341,
+   "views": 32925,
    "mediana": 13561.5,
-   "punteggio": 2.38,
+   "punteggio": 2.39,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "Short 'riesci a individuare l'errore?': clip di guida, lo spettatore cerca lo sbaglio prima della risposta.",
    "usato_da_noi": false,
    "nota": "sotto soglia views (Short YouTube 1,5-3x), tenuto per la formula",
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -1788,16 +1789,16 @@
    "canale": "@ClearviewDriving",
    "titolo": "SERIAMENTE? 😅😭 #guida #auto #pov #omg #divertente #londra #insegnante",
    "link": "https://www.youtube.com/shorts/dI2VtBg3EA8",
-   "views": 518855,
+   "views": 536924,
    "mediana": 61915,
-   "punteggio": 8.38,
+   "punteggio": 7.4,
    "durata": null,
    "commenti": null,
    "formato": "shorts",
    "formula": "POV dal posto dell'istruttore: l'allievo fa un errore, il titolo e' solo la reazione ('SERIAMENTE?' + emoji), niente spiegazione nel titolo: si guarda per capire cosa e' successo.",
    "usato_da_noi": false,
    "nota": "2 giorni di vita: il miglior Short nuovo della settimana nella nicchia",
-   "aggiornato": "2026-12-15",
+   "aggiornato": "2026-12-30",
    "views_aggiornate": "2026-12-28"
   },
   {
@@ -2067,9 +2068,9 @@
    "canale": "@ClearviewDriving",
    "titolo": "Was it safe to turn right?",
    "link": "https://www.youtube.com/shorts/m1B14LyPvqM",
-   "views": 175884,
+   "views": 179092,
    "mediana": 61915,
-   "punteggio": 2.84,
+   "punteggio": 2.47,
    "durata": null,
    "formato": "shorts",
    "formula": "Domanda di giudizio ('era sicuro svoltare?') su una scena reale: i commenti si dividono.",
@@ -2077,7 +2078,8 @@
    "data_trovato": "2026-12-17",
    "commenti": null,
    "usato_da_noi": false,
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "piattaforma": "youtube",
@@ -2209,7 +2211,7 @@
   },
   {
    "piattaforma": "youtube",
-   "punteggio": 2.56,
+   "punteggio": 4.93,
    "mediana": 12500.0,
    "commenti": null,
    "usato_da_noi": false,
@@ -2217,15 +2219,16 @@
    "canale": "@masterroadsigns",
    "titolo": "100 USA Road Signs Every Driver Must Know",
    "link": "https://www.youtube.com/watch?v=K0seB75s0v8",
-   "views": 32000,
+   "views": 36000,
    "durata": 2684,
    "formato": "lunghi",
    "formula": "'Tutti i 100 segnali' (quarto video del genere sopra media nello stesso canale).",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "piattaforma": "youtube",
-   "punteggio": 3.48,
+   "punteggio": 3.18,
    "mediana": 61915,
    "commenti": null,
    "usato_da_noi": false,
@@ -2233,11 +2236,12 @@
    "canale": "@ClearviewDriving",
    "titolo": "Roundabouts in Spain",
    "link": "https://www.youtube.com/shorts/JztDhWwGJao",
-   "views": 215252,
+   "views": 230615,
    "durata": null,
    "formato": "shorts",
    "formula": "POV in rotatoria con la regola di un paese: rotatoria = tema che tiene anche negli Shorts.",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "piattaforma": "youtube",
@@ -2596,15 +2600,16 @@
    "canale": "@ClearviewDriving",
    "titolo": "SILLY FAULT 😭😂😬 #driving #car #pov #london #funny #test #learner #driver #teacher #clutch",
    "link": "https://www.youtube.com/shorts/cjZ0VP9uFYc",
-   "views": 391148,
+   "views": 417709,
    "mediana": 61915,
-   "punteggio": 6.32,
+   "punteggio": 5.76,
    "durata": null,
    "formato": "shorts",
    "formula": "POV dal vero di un errore 'sciocco' all'esame, reazione dell'istruttore, titolo in maiuscolo + emoji (1,7x).",
    "usato_da_noi": false,
    "commenti": null,
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-20",
@@ -2949,16 +2954,17 @@
    "canale": "@ConquerDriving",
    "titolo": "Auto elettrica minuscola in un viaggio di 400 miglia: autonomia reale, tempi e costi",
    "link": "https://www.youtube.com/watch?v=0ASQxHItPbA",
-   "views": 384000,
+   "views": 403000,
    "mediana": 83500.0,
-   "punteggio": 4.6,
+   "punteggio": 4.8,
    "durata": 2039,
    "formato": "lunghi",
    "formula": "Prova reale lunga (viaggio di 400 miglia in auto elettrica): fuori dalla nicchia patente, non da copiare.",
    "usato_da_noi": false,
    "commenti": null,
    "nota": "fuori nicchia",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-22",
@@ -2982,16 +2988,17 @@
    "canale": "@PuntodiRiferimento69",
    "titolo": "Parcheggio a S: i 3 riferimenti e gli errori da evitare",
    "link": "https://www.youtube.com/watch?v=1-y-KRJ6p8M",
-   "views": 11000,
+   "views": 12000,
    "mediana": 1252.5,
-   "punteggio": 8.78,
+   "punteggio": 8.57,
    "durata": 730,
    "formato": "lunghi",
    "formula": "Titolo = numero di riferimenti + errori da evitare. 6 volte gli altri 2 lunghi del canale (rotatorie 1.300, pettine 1.600).",
    "usato_da_noi": false,
    "commenti": null,
    "nota": "sotto la soglia di 10.000 e mediana su soli 3 video: indicativo",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-22",
@@ -3434,9 +3441,9 @@
    "canale": "@pagaremenotasse",
    "titolo": "ATTENZIONE A QUESTA STRANEZZA NEI PARCHEGGI DEI SUPERMERCATI",
    "link": "https://www.youtube.com/watch?v=gdxTzlNowMI",
-   "views": 145000,
+   "views": 147000,
    "mediana": 16000.0,
-   "punteggio": 9.06,
+   "punteggio": 8.91,
    "durata": 497,
    "formato": "lunghi",
    "formula": "Segreto taciuto nel titolo, il nome del trucco (truffa della tanica) arriva solo a 1:08, domanda per i commenti a 0:52, poi varianti e regola unica finale. Due commenti lo criticano perche' troppo lento: da noi piu' corto.",
@@ -3444,7 +3451,8 @@
    "commenti": null,
    "data": "2026-12-22",
    "nota": "",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-23",
@@ -3661,16 +3669,17 @@
    "canale": "Zio Franco Auto",
    "titolo": "I trucchi SEGRETI della chiave auto che il 99% degli automobilisti ignora",
    "link": "https://www.youtube.com/watch?v=oyZIBBuNPks",
-   "views": 604400,
+   "views": 657000,
    "mediana": null,
-   "punteggio": 118,
+   "punteggio": 141.29,
    "durata": 1453,
    "formato": "lunghi",
    "formula": "Oggetto di tutti i giorni + segreto + 99%. Titolo gonfiato: per noi solo l'idea 'oggetto comune, funzione che non conosci'.",
    "usato_da_noi": false,
    "commenti": null,
    "data": "2026-12-06",
-   "nota": "punteggio vidIQ; contenuto non guardato, canale NON seguito (titoli allarmistici) [29/12: 650000 views, 162 volte la mediana del canale (4.000)]"
+   "nota": "punteggio vidIQ; contenuto non guardato, canale NON seguito (titoli allarmistici) [29/12: 650000 views, 162 volte la mediana del canale (4.000)]",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-24",
@@ -4188,9 +4197,9 @@
    "canale": "@PuntodiRiferimento69",
    "titolo": "STOP con strada vuota: devi fermarti lo stesso?",
    "link": "https://www.youtube.com/shorts/sM6vMcvIePw",
-   "views": 7259,
+   "views": 8026,
    "mediana": 2644.0,
-   "punteggio": 2.75,
+   "punteggio": 2.64,
    "durata": null,
    "formato": "shorts",
    "formula": "Dilemma SI/NO su una regola che tutti infrangono. Sotto le 20.000 views: segnalato perche' canale gemello del nostro.",
@@ -4198,7 +4207,8 @@
    "commenti": null,
    "data": "2026-12-24",
    "nota": "formula ricavata dal titolo; video, miniatura e commenti non letti",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-26",
@@ -4206,9 +4216,9 @@
    "canale": "@PuntodiRiferimento69",
    "titolo": "Semaforo verde ma c'e' coda: puoi entrare?",
    "link": "https://www.youtube.com/shorts/l6Vt9DH7ha8",
-   "views": 6432,
+   "views": 6858,
    "mediana": 2644.0,
-   "punteggio": 2.43,
+   "punteggio": 2.25,
    "durata": null,
    "formato": "shorts",
    "formula": "Dilemma SI/NO: hai il verde, eppure no. Sotto le 20.000 views.",
@@ -4216,7 +4226,8 @@
    "commenti": null,
    "data": "2026-12-24",
    "nota": "formula ricavata dal titolo; video, miniatura e commenti non letti",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-26",
@@ -4497,9 +4508,9 @@
    "canale": "@hypermix_id",
    "titolo": "Use Your A, B & C Pillars to Avoid Car Scratches!",
    "link": "https://www.youtube.com/watch?v=MBJV-vVe1oA",
-   "views": 59000,
+   "views": 71000,
    "mediana": 7450.0,
-   "punteggio": 7.92,
+   "punteggio": 10.29,
    "durata": 172,
    "formato": "lunghi",
    "formula": "Riferimenti fisici dell'auto (montanti A, B, C) + danno da evitare (i graffi), meno di 3 minuti.",
@@ -4507,7 +4518,8 @@
    "commenti": null,
    "data": "2026-12-22",
    "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-27",
@@ -4515,9 +4527,9 @@
    "canale": "@DrivingTV",
    "titolo": "Impara come superare l'esame di guida in meno di 40 minuti!",
    "link": "https://www.youtube.com/watch?v=9D2BEm-t978",
-   "views": 27000,
+   "views": 29000,
    "mediana": 9750.0,
-   "punteggio": 2.77,
+   "punteggio": 3.07,
    "durata": 1611,
    "formato": "lunghi",
    "formula": "Promessa con tempo massimo nel titolo (tutto l'esame in meno di 40 minuti).",
@@ -4525,7 +4537,8 @@
    "commenti": null,
    "data": "2026-12-07",
    "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-27",
@@ -4533,9 +4546,9 @@
    "canale": "@ClearviewDriving",
    "titolo": "Dangerous fault! 👀 🚛 #driving #car #pov #london #lorry #truck #blindspot #fail",
    "link": "https://www.youtube.com/shorts/juFxysMvZHE",
-   "views": 112566,
+   "views": 116250,
    "mediana": 61915,
-   "punteggio": 1.82,
+   "punteggio": 1.6,
    "durata": null,
    "formato": "shorts",
    "formula": "Errore reale accanto a un camion, emozione nel titolo.",
@@ -4543,7 +4556,8 @@
    "commenti": null,
    "data": "2026-12-14",
    "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca). Sotto soglia (1,9x), tenuto perche' conferma il tema camion.",
-   "views_aggiornate": "2026-12-28"
+   "views_aggiornate": "2026-12-28",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-27",
@@ -4874,16 +4888,17 @@
    "canale": "@GrayJaysDriving",
    "titolo": "Devi davvero rallentare?",
    "link": "https://www.youtube.com/shorts/nCrYZfV8nKM",
-   "views": 8253,
+   "views": 8323,
    "mediana": 1947,
-   "punteggio": 4.24,
+   "punteggio": 4.17,
    "durata": null,
    "formato": "shorts",
    "formula": "Domanda di 3 parole che mette in dubbio una regola data per scontata.",
    "usato_da_noi": false,
    "commenti": null,
    "data": "2026-12-22",
-   "nota": "Sotto le 20.000 views: segnale, non outlier pieno. Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+   "nota": "Sotto le 20.000 views: segnale, non outlier pieno. Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-28",
@@ -5146,16 +5161,17 @@
    "canale": "Zio Franco Auto",
    "titolo": "Meccanico italiano svela la VERITA' sui 2,2 bar: gonfia bene le gomme",
    "link": "https://www.youtube.com/watch?v=Q7yLVqDkwvU",
-   "views": 137720,
+   "views": 138000,
    "mediana": 4000,
-   "punteggio": 34.43,
+   "punteggio": 29.68,
    "durata": 1598,
    "formato": "lunghi",
    "formula": "Numero che tutti credono giusto, smontato.",
    "usato_da_noi": false,
    "commenti": null,
    "data": "2026-12-09",
-   "nota": "Data approssimata. Contenuto non verificato: prendere solo la formula.  Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+   "nota": "Data approssimata. Contenuto non verificato: prendere solo la formula.  Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-29",
@@ -5180,16 +5196,17 @@
    "canale": "DGNDriving",
    "titolo": "10 Things Driving Examiners HATE (Don't Do These)",
    "link": "https://www.youtube.com/watch?v=50wJhhNvcKg",
-   "views": 72000,
+   "views": 73000,
    "mediana": 28500,
-   "punteggio": 2.53,
+   "punteggio": 2.56,
    "durata": 1088,
    "formato": "lunghi",
    "formula": "Lista numerata dal punto di vista dell'esaminatore.",
    "usato_da_noi": false,
    "commenti": null,
    "data": "2026-11-30",
-   "nota": " Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+   "nota": " Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-29",
@@ -5197,16 +5214,17 @@
    "canale": "AngeloGreco",
    "titolo": "ADDIO MULTA SE TUA MADRE E' VICINO",
    "link": "https://www.youtube.com/shorts/fe3fmOqNC3I",
-   "views": 88884,
+   "views": 92126,
    "mediana": 23792,
-   "punteggio": 3.74,
+   "punteggio": 3.12,
    "durata": null,
    "formato": "shorts",
    "formula": "Situazione assurda ma quotidiana + multa cancellata; il titolo non spiega.",
    "usato_da_noi": false,
    "commenti": null,
    "data": "2026-12-25",
-   "nota": "Regola non verificata.  Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+   "nota": "Regola non verificata.  Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca).",
+   "aggiornato": "2026-12-30"
   },
   {
    "data_trovato": "2026-12-29",
@@ -5445,6 +5463,278 @@
    "commenti": null,
    "data": null,
    "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni).  Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": "2026-12-24",
+   "piattaforma": "youtube",
+   "canale": "@AvvGiuseppeDiPalo",
+   "titolo": "Se la macchina è ferma in garage devi assicurarla lo stesso...",
+   "link": "https://www.youtube.com/shorts/r_q6RJPZARQ",
+   "views": 281316,
+   "mediana": 35628.5,
+   "punteggio": 7.9,
+   "durata": null,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Regola che sorprende sull'auto ferma, detta in una frase. Canale di diritto, non di guida.",
+   "usato_da_noi": false,
+   "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": "2026-12-20",
+   "piattaforma": "youtube",
+   "canale": "@davidulivelli",
+   "titolo": "AUTO, DAL 14 DICEMBRE CAMBIA TUTTO: CONTROLLA SE SEI A RISCHIO MULTA",
+   "link": "https://www.youtube.com/watch?v=HF6crmfVvKc",
+   "views": 104000,
+   "mediana": 23000.0,
+   "punteggio": 4.52,
+   "durata": 809,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Data precisa + 'controlla se sei a rischio multa'. Canale di attualita'; la notizia non e' stata verificata: non riprenderla.",
+   "usato_da_noi": false,
+   "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": "2026-12-17",
+   "piattaforma": "youtube",
+   "canale": "@ZioFrancoAuto",
+   "titolo": "8 oggetti VIETATI in auto in Italia — Il n°1 potrebbe essere nel tuo vano portaoggetti!",
+   "link": "https://www.youtube.com/watch?v=FZ1KisZy8i0",
+   "views": 12000,
+   "mediana": 4650.0,
+   "punteggio": 2.58,
+   "durata": 1386,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Lista di oggetti 'vietati' con il n.1 tenuto nascosto. Titolo acchiappaclic: ogni oggetto andrebbe verificato.",
+   "usato_da_noi": false,
+   "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": "2026-12-27",
+   "piattaforma": "youtube",
+   "canale": "@ZioFrancoAuto",
+   "titolo": "Basta fare QUESTO per raddoppiare la durata della batteria della tua auto!",
+   "link": "https://www.youtube.com/watch?v=baBIH3CQsVc",
+   "views": 14000,
+   "mediana": 4650.0,
+   "punteggio": 3.01,
+   "durata": 1412,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Un gesto solo per far durare la batteria.",
+   "usato_da_noi": false,
+   "nota": "Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Geopop",
+   "titolo": "Dove portano le uscite di emergenza delle gallerie autostradali? Quelle con le luci verdi",
+   "link": "https://www.youtube.com/watch?v=ZH5nAfBRtjQ",
+   "views": 1043679,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 477,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Domanda su una cosa che tutti vedono e nessuno conosce.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Antonio Fanto'",
+   "titolo": "polizia corsia di emergenza",
+   "link": "https://www.youtube.com/watch?v=bkFE_I3llD8",
+   "views": 196272,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 37,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Scena reale in corsia di emergenza.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "ViralVideo Italia",
+   "titolo": "Vuole fare il furbo sulla corsia di emergenza! Ma non si aspettava che",
+   "link": "https://www.youtube.com/watch?v=8mQAQjozxVo",
+   "views": 102544,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 53,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Il furbo in corsia di emergenza, finale sospeso.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Pupia News",
+   "titolo": "Polizia di Stato - Corretto utilizzo della corsia di emergenza",
+   "link": "https://www.youtube.com/watch?v=RM9jc-JQWp4",
+   "views": 73798,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 231,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Spiegazione ufficiale della corsia di emergenza.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conquer Driving",
+   "titolo": "How to Judge when to Change Lanes using the Mirrors - Blind Spots also",
+   "link": "https://www.youtube.com/watch?v=L59Bl3rQTA4",
+   "views": 2868238,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 781,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Come capire dallo specchietto se c'e' spazio per cambiare corsia.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conquer Driving",
+   "titolo": "Motorway Driving - Judging if There is Space, Joining, Changing Lane, Speed and Staying Safe",
+   "link": "https://www.youtube.com/watch?v=IivXMW8sFqw",
+   "views": 344949,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 2133,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Autostrada: capire se c'e' spazio.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conduite Facile",
+   "titolo": "5 Tips for the Driving Exam - Highways",
+   "link": "https://www.youtube.com/watch?v=6kZDNTbULAs",
+   "views": 1190742,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 236,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "5 consigli per l'autostrada in meno di 4 minuti.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Guidoio",
+   "titolo": "STAVO TREMANDO IN AUTOSTRADA! Come guidare in autostrada",
+   "link": "https://www.youtube.com/watch?v=cSMRVRe6gVo",
+   "views": 66339,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 882,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Paura dell'autostrada in prima persona (circa 18 volte la mediana degli ultimi 10 video).",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Edoardo Jannone",
+   "titolo": "POLICE ACCUSE ME OF RUNNING A RED LIGHT... HOW DID IT REALLY HAPPEN?",
+   "link": "https://www.youtube.com/watch?v=S7TuqcvXS8w",
+   "views": 458267,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 524,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Sono passato col rosso? Ricostruzione della scena.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Angelo Greco",
+   "titolo": "SEMAFORO ROSSO: multa con telecamera T-Red",
+   "link": "https://www.youtube.com/watch?v=21jyCdFjg4I",
+   "views": 87097,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 281,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Multa del T-Red spiegata.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Guidare Oggi - Andrea Brusadin",
+   "titolo": "RUNNING A RED LIGHT? TO AVOID THE RISK, DO THIS.",
+   "link": "https://www.youtube.com/watch?v=NBA2DrXtW-k",
+   "views": 47600,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 396,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Come non passare col rosso, all'esame e fuori.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-30",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "AutostradeAltoAdriatico",
+   "titolo": "Quando posso utilizzare le piazzole di sosta?",
+   "link": "https://www.youtube.com/watch?v=A4rhbvd9p9g",
+   "views": 20050,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 60,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Una domanda, una risposta in 60 secondi.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
   }
  ],
  "formule": [
@@ -5873,10 +6163,12 @@
     "https://www.youtube.com/watch?v=FhwklOZq8Qw",
     "https://www.youtube.com/watch?v=enBI_nJ8xqE",
     "https://www.youtube.com/watch?v=eVAk8sP1lCM",
-    "https://www.youtube.com/watch?v=1cxjLz6XcHk"
+    "https://www.youtube.com/watch?v=1cxjLz6XcHk",
+    "https://www.youtube.com/watch?v=6kZDNTbULAs",
+    "https://www.youtube.com/watch?v=cSMRVRe6gVo"
    ],
    "stato": "da provare",
-   "risultato_nostro": "Short 19/12 uscita persa in autostrada 7.879 YT a 1 g: il tema autostrada tira anche da noi. | 22/12: Short uscita persa (19/12): 10.100 YT a 3 g, il migliore del periodo. | 23/12: Short uscita persa: 10.661 YT a 4 g, si sta fermando. | 28/12: Short corsia di accelerazione uscito alle 12:00 (446 dopo circa 1,5 ore).",
+   "risultato_nostro": "Short 19/12 uscita persa in autostrada 7.879 YT a 1 g: il tema autostrada tira anche da noi. | 22/12: Short uscita persa (19/12): 10.100 YT a 3 g, il migliore del periodo. | 23/12: Short uscita persa: 10.661 YT a 4 g, si sta fermando. | 28/12: Short corsia di accelerazione uscito alle 12:00 (446 dopo circa 1,5 ore). | 30/12: Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234).",
    "trovata": "2026-12-21"
   },
   {
@@ -6160,7 +6452,7 @@
     "https://www.youtube.com/watch?v=1nP94lpkARc"
    ],
    "stato": "provata",
-   "risultato_nostro": "Short 28/12 08:00: 1.413 views YouTube dopo circa 4,5 ore. Troppo presto per giudicare. | 29/12: Short del 28/12 08:00 a 15.020 views YouTube (feed RSS, 29/12), 4,5 volte la mediana dei nostri 11 Short dal 25 al 28/12: il migliore del periodo.",
+   "risultato_nostro": "Short 28/12 08:00: 1.413 views YouTube dopo circa 4,5 ore. Troppo presto per giudicare. | 29/12: Short del 28/12 08:00 a 15.020 views YouTube (feed RSS, 29/12), 4,5 volte la mediana dei nostri 11 Short dal 25 al 28/12: il migliore del periodo. | 30/12: 16.234 views YouTube in circa 2 giorni.",
    "trovata": "2026-12-26"
   },
   {
@@ -6329,6 +6621,51 @@
    "stato": "da provare",
    "risultato_nostro": "Vicino: Short 28/12 'passo carrabile' 15.020 views YouTube in poco piu' di 1 giorno, 4,5 volte la mediana (3.367) dei nostri 11 Short dal 25 al 28/12.",
    "trovata": "2026-12-29"
+  },
+  {
+   "nome": "Corsia di emergenza: puoi usarla o no?",
+   "descrizione": "Situazione vera in autostrada + SI/NO sulla corsia di emergenza. 3 canali italiani, 73.000-196.000.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=bkFE_I3llD8",
+    "https://www.youtube.com/watch?v=8mQAQjozxVo",
+    "https://www.youtube.com/watch?v=RM9jc-JQWp4"
+   ],
+   "stato": "provata",
+   "risultato_nostro": "Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234).",
+   "trovata": "2026-12-30"
+  },
+  {
+   "nome": "Una cosa che vedi sempre e non sai cos'e' (galleria)",
+   "descrizione": "Domanda su un oggetto della strada visto da tutti: porte verdi in galleria. Un solo canale (1,04 mln).",
+   "esempi": [
+    "https://www.youtube.com/watch?v=ZH5nAfBRtjQ"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Mai provata.",
+   "trovata": "2026-12-30"
+  },
+  {
+   "nome": "C'e' spazio per cambiare corsia? (letto nello specchietto)",
+   "descrizione": "Far decidere allo spettatore guardando lo specchietto. Un solo canale, due video (2,87 mln e 345.000).",
+   "esempi": [
+    "https://www.youtube.com/watch?v=L59Bl3rQTA4",
+    "https://www.youtube.com/watch?v=IivXMW8sFqw"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Mai provata. Il 3D permette la vista dal posto guida.",
+   "trovata": "2026-12-30"
+  },
+  {
+   "nome": "Rosso: sono passato o no? (linea e T-Red)",
+   "descrizione": "Ricostruire la scena al semaforo al rallentatore. 3 canali italiani, 47.600-458.000.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=S7TuqcvXS8w",
+    "https://www.youtube.com/watch?v=21jyCdFjg4I",
+    "https://www.youtube.com/watch?v=NBA2DrXtW-k"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Mai provata. Vicino: semaforo giallo fisso (Short 18/12).",
+   "trovata": "2026-12-30"
   }
  ],
  "idee_lunghi": [
@@ -7244,6 +7581,55 @@
    "da_verificare": "Ogni funzione su un manuale di casa automobilistica; dire 'dipende dal modello'. Niente 'segreto' o '99%' se non e' vero. Meno vicina alla patente: usarla come prova, non come serie.",
    "stato": "nuova",
    "trovata": "2026-12-29"
+  },
+  {
+   "titolo_lavoro": "Corsia di emergenza: puoi usarla? 7 casi, SI o NO (in 3D, con le domande del quiz)",
+   "formato": "7 scene in autostrada 3D con SI/NO e punteggio: coda, uscita vicina, malore, guasto, telefonata, sonno, ambulanza; 6-8 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=bkFE_I3llD8",
+    "https://www.youtube.com/watch?v=8mQAQjozxVo",
+    "https://www.youtube.com/watch?v=RM9jc-JQWp4"
+   ],
+   "perche_funziona": "3 canali italiani tra 73.000 e 196.000, e il nostro Short sullo stesso tema e' a 39.522 in un giorno.",
+   "da_verificare": "Testo vigente degli artt. 176 e 177 CdS (qui letti solo riassunti via ricerca web); riforma del Codice: ricontrollare se e' in vigore. Uscita: dal cartello dei 500 m (art. 176 c.4). Limite di 3 ore: rileggere il comma.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Fumo in galleria: cosa fai? E dove portano le porte verdi (in 3D, con le domande del quiz)",
+   "formato": "dal posto guida in galleria 3D: fumo, dove fermarsi, motore, porta verde, cosa c'e' dietro; 5-7 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZH5nAfBRtjQ"
+   ],
+   "perche_funziona": "1,04 mln a Geopop sulla domanda 'dove portano le porte verdi'.",
+   "da_verificare": "Guida Anas 'Guidare sicuri in galleria', art. 182-bis/regolamento se citati, banca dati MIT vigente (la scheda trovata e' del 2013). Dire 'nelle gallerie che le hanno'. Niente immagini crude.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "C'e' spazio per cambiare corsia? Impara a leggerlo nello specchietto (10 prove dal posto guida, in 3D)",
+   "formato": "vista dal posto guida: 10 prove, 3 secondi per decidere, poi la scena dall'alto; 6-8 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=L59Bl3rQTA4",
+    "https://www.youtube.com/watch?v=IivXMW8sFqw"
+   ],
+   "perche_funziona": "2,87 mln e 345.000 a Conquer Driving. Il doppio punto di vista e' quello che il nostro 3D fa bene.",
+   "da_verificare": "Art. 154 CdS. In Italia si guida a destra: rifare tutte le scene. Distanze e velocita' calcolate, mai una distanza 'magica'.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Sei passato col rosso? 6 casi alla linea di arresto, rivisti al rallentatore (in 3D)",
+   "formato": "moviola: la scena, 'multa SI/NO', replay con la linea evidenziata; 5-7 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=S7TuqcvXS8w",
+    "https://www.youtube.com/watch?v=21jyCdFjg4I",
+    "https://www.youtube.com/watch?v=NBA2DrXtW-k"
+   ],
+   "perche_funziona": "3 canali italiani, da 47.600 a 458.000.",
+   "da_verificare": "Artt. 41 e 146 CdS vigenti. Chi si ferma oltre la linea senza attraversare: le fonti NON concordano (2 punti o 6), quindi non dare punti ne' cifre finche' non e' chiarito.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
   }
  ],
  "idee_shorts": [
@@ -8441,9 +8827,10 @@
    "formato": "dilemma in 3D, verdetto con eccezioni (30 s)",
    "ispirato_da": [
     "https://www.youtube.com/shorts/7HEb3097a_Q",
-    "https://www.youtube.com/watch?v=RQ_nwageqqs"
+    "https://www.youtube.com/watch?v=RQ_nwageqqs",
+    "https://www.youtube.com/shorts/r_q6RJPZARQ"
    ],
-   "perche_funziona": "6,5x e 3x negli ultimi 30 giorni in due canali italiani.",
+   "perche_funziona": "6,5x e 3x negli ultimi 30 giorni in due canali italiani. 30/12: Avv. Di Palo 281.316 (7,9 volte la mediana), Short del 24/12.",
    "da_verificare": "Testo vigente dell'art. 122 Codice delle assicurazioni private (dopo il d.lgs. 184/2023), eccezioni e sospensione volontaria. Niente cifre dalla stampa.",
    "stato": "nuova",
    "trovata": "2026-12-26"
@@ -8533,7 +8920,7 @@
    ],
    "perche_funziona": "Alcol e guida: 4 canali italiani tra 106.000 e 1,45 mln, e arriva Capodanno. Diverso da 'Neopatentato: un solo bicchiere'.",
    "da_verificare": "Domanda sul caffe' trovata solo in una scheda vecchia (falso che si recuperi in fretta): cercarla nella banca dati vigente o su fonte sanitaria ufficiale. Non dare numeri di bicchieri 'permessi'.",
-   "stato": "nuova",
+   "stato": "usata 2026-12-29 (Short del 31/12 08:00, programmato)",
    "trovata": "2026-12-28"
   },
   {
@@ -8578,7 +8965,7 @@
    ],
    "perche_funziona": "Formato moviola di Sicuri Sulla Strada (7.500-11.000 a puntata, costante) + autostrada. Il 3D permette il replay da un altro punto di vista.",
    "da_verificare": "Art. 154 CdS: chi cambia corsia deve assicurarsi di non creare pericolo; vale per tutti e due. Non assegnare percentuali di colpa.",
-   "stato": "nuova",
+   "stato": "usata 2026-12-29 (Short del 31/12 12:00, programmato)",
    "trovata": "2026-12-28"
   },
   {
@@ -8662,6 +9049,85 @@
    "da_verificare": "Manuale di almeno due case automobilistiche; dire 'su molte auto'. Non mostrare modi per aprire un'auto senza chiave.",
    "stato": "nuova",
    "trovata": "2026-12-29"
+  },
+  {
+   "titolo_lavoro": "Coda in autostrada: in moto puoi passare sulla corsia di emergenza? SI/NO",
+   "formato": "coda 3D, la moto arriva da dietro; seguito diretto dello Short del 29/12 (25-35 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=8mQAQjozxVo",
+    "https://www.youtube.com/watch?v=bkFE_I3llD8"
+   ],
+   "perche_funziona": "Seguito del nostro Short migliore su YouTube (39.522 in circa 25 ore).",
+   "da_verificare": "Testo vigente degli artt. 176 e 177 CdS (qui letti solo riassunti via ricerca web); riforma del Codice: ricontrollare se e' in vigore. La lettera c) del comma 1 vale per tutti i veicoli; resta l'eccezione dell'uscita dai 500 m.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Squilla il telefono in autostrada: ti fermi in corsia di emergenza per rispondere? SI/NO",
+   "formato": "dal posto guida, poi dall'alto con un camion che passa accanto (25-30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=RM9jc-JQWp4"
+   ],
+   "perche_funziona": "Stesso tema, situazione di tutti i giorni.",
+   "da_verificare": "Testo vigente degli artt. 176 e 177 CdS (qui letti solo riassunti via ricerca web); riforma del Codice: ricontrollare se e' in vigore. Emergenza = malessere o guasto (c.5).",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Hai sonno in autostrada: puoi dormire nella piazzola di sosta? SI/NO",
+   "formato": "piazzola SOS di notte, poi il cartello dell'area di servizio (25-30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=A4rhbvd9p9g"
+   ],
+   "perche_funziona": "20.050 a un gestore autostradale: domanda vera, risposta che sorprende.",
+   "da_verificare": "Testo vigente degli artt. 176 e 177 CdS (qui letti solo riassunti via ricerca web); riforma del Codice: ricontrollare se e' in vigore. Distinguere piazzola di emergenza, area di parcheggio e area di servizio (volantino Autostrade per l'Italia).",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Fumo in galleria davanti a te: ROSSA fa inversione, BLU si ferma a destra, GIALLA accelera. Chi fa bene?",
+   "formato": "tre auto a colori in galleria 3D, risposta nel video (30-35 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZH5nAfBRtjQ"
+   ],
+   "perche_funziona": "La domanda sulle gallerie ha fatto 1,04 mln; il formato a tre colori non l'abbiamo ancora provato.",
+   "da_verificare": "Guida Anas sulle gallerie e quiz MIT vigenti: niente inversione ne' retromarcia, motore spento.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Porta verde in galleria: cosa c'e' dietro?",
+   "formato": "si apre la porta in 3D e la camera entra (20-25 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=ZH5nAfBRtjQ"
+   ],
+   "perche_funziona": "1,04 mln sulla stessa domanda.",
+   "da_verificare": "Fonte Anas o del gestore; cambia da galleria a galleria (altra canna, cunicolo): dire 'dipende'.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Scatta il rosso e le ruote davanti sono gia' oltre la linea: vai avanti o resti fermo?",
+   "formato": "rallentatore sulla linea di arresto, due finali a confronto (25-35 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=21jyCdFjg4I",
+    "https://www.youtube.com/watch?v=NBA2DrXtW-k"
+   ],
+   "perche_funziona": "3 canali italiani sul rosso, 47.600-458.000.",
+   "da_verificare": "Artt. 41 e 146 CdS vigenti. Niente punti ne' importi: le fonti non concordano su chi si ferma oltre la linea.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Guarda lo specchietto: hai spazio per cambiare corsia? 3 secondi per rispondere",
+   "formato": "vista dal posto guida, conto alla rovescia, poi dall'alto (25-30 s)",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=L59Bl3rQTA4"
+   ],
+   "perche_funziona": "2,87 mln a Conquer Driving; gioco adatto ai commenti.",
+   "da_verificare": "Art. 154 CdS; ricordare anche il controllo dell'angolo cieco.",
+   "stato": "nuova",
+   "trovata": "2026-12-30"
   }
  ],
  "esclusi": [
@@ -8827,6 +9293,11 @@
    "data": "2026-12-29",
    "esito": "completo su YouTube; TikTok e Instagram non letti",
    "nota": "32 outlier dai canali seguiti, quasi tutti gia' noti; nuovi di nicchia: DGN 'examiners hate', Angelo Greco Short. Entra tra i seguiti Zio Franco Auto, gia' visto il 24/12 (4 video sopra 130.000, mediana 4.000). Fuori DRIVINGTHEORYUK (mai un outlier). Evergreen nuovi: 2,2 bar, funzioni nascoste e chiave, cambio ruota, patente a punti, contromano. Scartati: quiz geografia/letteratura di latuasceltaquiz, supercar, bollo e '1 gennaio 2027' (nuovo Codice non in vigore). 5 formule, 4 idee lunghi + 6 Shorts. Nessuna trascrizione, miniatura o commento letto. vidIQ a 0 crediti fino al 22/01. Testi di legge letti solo tramite ricerca web. Il nostro Short 'passo carrabile' (28/12) e' a 15.020 views YouTube, il migliore dal 25/12."
+  },
+  {
+   "data": "2026-12-30",
+   "esito": "completo su YouTube; TikTok e Instagram non letti",
+   "nota": "41 outlier dai canali seguiti, 9 dei 13 nuovi fuori tema (auto d'epoca, Euro 7, bollo, politica). Nessun canale nuovo valido: Guidoio (mediana circa 3.700) ed Edoardo Jannone (auto sportive) controllati e non aggiunti. Evergreen nuovi: corsia di emergenza, porte verdi in galleria, cambio corsia allo specchietto, rosso e T-Red. Scartati: Rettungsgasse (4,6 mln, regola tedesca), oggetti vietati, Euro 7. 4 formule, 4 idee lunghi + 7 Shorts. Nessuna trascrizione, miniatura o commento letto; vidIQ a 0 crediti fino al 22/01. Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234)."
   }
  ]
 }
