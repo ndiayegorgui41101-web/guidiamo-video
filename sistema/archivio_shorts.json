@@ -4314,7 +4314,7 @@
    "argomento": "Parcheggiare contromano dall'altra parte della strada: vietato a doppio senso (margine destro, secondo il senso di marcia); in citta' a senso unico anche a sinistra con almeno 3 m liberi; trappola 'sempre consentita' = FALSO (CdS art. 157 c.2 e c.4)",
    "titolo": "Posto libero dall'altra parte: parcheggi contromano? 🚗🤔",
    "hook": "Trovi posto dall'altra parte della strada. Puoi parcheggiare contromano?",
-   "durata": null,
+   "durata": 38.0,
    "ispirato_da": [
     "https://www.youtube.com/watch?v=A5noYLSuje8 (68.000 views)",
     "nostro passo carrabile del 28/12: 16.310 su YouTube in 2 giorni"
@@ -4340,11 +4340,14 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": [
+    "6528629963630333697",
+    "5131659803946994499"
+   ],
+   "vidiq_upload_id": "7279f68d-4891-4f00-ba43-80dee834eabe",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PREPARATO",
+   "stato": "PROGRAMMATO il 30/12 in Metricool (FB+TT 08:00, YouTube 09:15)",
    "descrizione": "Se la strada è a doppio senso no: si parcheggia a destra, nel senso di marcia. In città, a senso unico, puoi sostare anche a sinistra, se restano liberi almeno 3 metri. Tu avevi detto sì o no? #patente #parcheggio #quizpatente #codicedellastrada #scuolaguida #shorts",
    "tag": [
     "parcheggio contromano",
@@ -4365,7 +4368,7 @@
    "argomento": "Coda in autostrada, in moto sulla corsia di emergenza: vietato come per le auto; serve a guasto, malessere e soccorsi; unica eccezione uscire dal cartello dei 500 m; trappola quiz 'i motocicli possono' = FALSO (CdS art. 176; riforma non ancora in vigore)",
    "titolo": "Coda in autostrada: in moto puoi passare in emergenza? 🏍️🤔",
    "hook": "Autostrada bloccata, e tu sei in moto. Puoi passare sulla corsia di emergenza?",
-   "durata": null,
+   "durata": 41.6,
    "ispirato_da": [
     "nostro Short coda in autostrada del 29/12: 46.420 su YouTube e 68.882 su Facebook in 1 giorno",
     "https://www.youtube.com/watch?v=bkFE_I3llD8 (196.000 views)"
@@ -4391,11 +4394,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-853339086609562498",
+   "vidiq_upload_id": "3dbd537c-17a2-47b9-ac67-8bd375348d48",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PREPARATO",
+   "stato": "PROGRAMMATO il 30/12 in Metricool (YouTube, FB e TikTok 12:00)",
    "descrizione": "No: per le moto vale la stessa regola delle auto. La corsia di emergenza resta libera per i soccorsi. In caso di ingorgo la usi solo per uscire, dal cartello dei 500 metri. La riforma di cui si parla oggi non è in vigore. Tu lo sapevi? #patente #moto #autostrada #corsiadiemergenza #quizpatente #shorts",
    "tag": [
     "corsia di emergenza",
@@ -4416,7 +4419,7 @@
    "argomento": "Pettine in retromarcia entrato storto, in 3D: avanti tutto a sinistra, indietro tutto a destra, dritto in fondo; replay dell'errore (ruote raddrizzate troppo presto)",
    "titolo": "Entrato storto nel parcheggio: da che parte giri? 🚗🤔",
    "hook": "Entri in retromarcia nel posto a destra e resti storto. Ora vai avanti: da che parte giri il volante?",
-   "durata": null,
+   "durata": 39.1,
    "ispirato_da": [
     "nostro Short 2D del 9/12: 7.191 su Facebook a 7 giorni",
     "https://www.youtube.com/watch?v=MYBkS8PBgjQ (9,6 mln di views)"
@@ -4442,11 +4445,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-8593427226408170586",
+   "vidiq_upload_id": "8b8dd957-5cee-476c-84ac-4070fac5b023",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PREPARATO",
+   "stato": "PROGRAMMATO il 30/12 in Metricool (YouTube, FB e TikTok 17:00)",
    "descrizione": "Posto a destra, entrato storto: 1️⃣ avanti piano, tutto a sinistra, poco più di un metro 2️⃣ indietro, tutto a destra, finché sei parallelo alle linee 3️⃣ ruote dritte fino in fondo. Salva il video! #patente #parcheggio #manovre #retromarcia #scuolaguida #shorts",
    "tag": [
     "parcheggio in retromarcia",
