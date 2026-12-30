@@ -1,0 +1,70 @@
+{
+ "formato": "pettine_ab",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Parcheggio a pettine: meglio entrare di muso o in retromarcia?",
+   "chiave": [
+    "muso",
+    "retromarcia?"
+   ],
+   "min": 4.4
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "A è entrata di muso, quindi esce in retromarcia. Deve girarsi, vede meno, e deve dare la precedenza a tutti.",
+   "chiave": [
+    "muso,",
+    "retromarcia.",
+    "tutti."
+   ],
+   "min": 7.0
+  },
+  {
+   "voce": "B è entrata in retromarcia, quindi esce di muso. Guarda avanti, aspetta chi passa e parte.",
+   "chiave": [
+    "retromarcia,",
+    "muso.",
+    "avanti,"
+   ],
+   "min": 7.6
+  },
+  {
+   "voce": "Ecco come si entra. Uno: supera il posto, con la freccia a destra.",
+   "chiave": [
+    "Uno:",
+    "destra."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Due: controlla dietro e vai indietro piano, volante tutto a destra.",
+   "chiave": [
+    "Due:",
+    "destra."
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Tre: quando sei dritto, raddrizza le ruote e arriva in fondo.",
+   "chiave": [
+    "Tre:",
+    "dritto,"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Ricorda: chi esce dal posto dà sempre la precedenza a chi passa. Tu come entri, A o B?",
+   "chiave": [
+    "precedenza",
+    "B?"
+   ],
+   "extra": 1.0
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "formato": "uscita_stretta_3d",
+ "gap": 0.7,
+ "ding": [
+  8
+ ],
+ "battute": [
+  {
+   "voce": "Settanta centimetri davanti, settanta dietro. Riesci a uscire dal parcheggio?",
+   "chiave": [
+    "davanti,",
+    "dietro.",
+    "uscire"
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "Sì, ma non così. Se giri subito e vai avanti, tocchi l'auto davanti.",
+   "chiave": [
+    "Sì,",
+    "subito",
+    "tocchi"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Uno. Ruote dritte, e indietro piano, fino a una spanna dall'auto dietro.",
+   "chiave": [
+    "Uno.",
+    "dritte,",
+    "indietro"
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "Due. Volante tutto a sinistra, avanti piano, e fermati prima di toccare.",
+   "chiave": [
+    "Due.",
+    "sinistra,",
+    "fermati"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Tre. Volante tutto a destra, e indietro ancora un po'. Il muso ora punta fuori.",
+   "chiave": [
+    "Tre.",
+    "destra,",
+    "fuori."
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Freccia a sinistra, specchietto e angolo cieco. Passa qualcuno? Aspetti.",
+   "chiave": [
+    "Freccia",
+    "Passa",
+    "Aspetti."
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Quattro. Tutto a sinistra, esci piano, poi raddrizza nella tua corsia.",
+   "chiave": [
+    "Quattro.",
+    "sinistra,",
+    "raddrizza"
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "Fuori in quattro mosse. Tu ci saresti riuscito? Salva il video.",
+   "chiave": [
+    "quattro",
+    "Salva"
+   ],
+   "min": 3.6,
+   "extra": 0.9
+  }
+ ]
+}
