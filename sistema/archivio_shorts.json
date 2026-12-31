@@ -4494,9 +4494,9 @@
     "nostra uscita stretta in 4 mosse e S in 3D (39.109 su TikTok)",
     "nostro Short 2D del 29/11 (YT 1.500, FB 331 a 7 g): confronto 2D/3D"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/7zmPmFZw01w",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7725501505540869398",
+   "link_facebook": "https://facebook.com/reel/1067287859757672",
    "views": {
     "youtube": {
      "1g": null,
@@ -4519,7 +4519,7 @@
    "vidiq_upload_id": "2633978f-c567-46a4-a133-1680707d852f",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PROGRAMMATO il 29/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In 3 mosse: 1️⃣ freccia, precedenza a chi arriva, tutto a sinistra e avanti piano 2️⃣ tutto a destra e indietro piano 3️⃣ tutto a sinistra, poi raddrizza. Vietata vicino a incroci, curve e dossi. Salva il video! #patente #inversionedimarcia #manovre #esamediguida #scuolaguida #shorts",
    "tag": [
     "inversione di marcia",
@@ -4696,7 +4696,7 @@
    "argomento": "Sosta e fermata vicino all'incrocio: 5 metri dal bordo della strada trasversale (CdS art. 158 c.1 f), salvo diversa segnalazione; replay a 2 metri dagli occhi di chi esce dalla strada laterale",
    "titolo": "Parcheggi vicino all'incrocio: quanti metri lasci? 🚗📏",
    "hook": "Trovi posto vicino all'incrocio. Quanti metri devi lasciare liberi: due, cinque o dieci?",
-   "durata": null,
+   "durata": 37.8,
    "ispirato_da": [
     "https://www.youtube.com/watch?v=A5noYLSuje8",
     "nostri Shorts sul parcheggio in citta': divieto di sosta alle 21 (39.562 su Facebook a 2 g) e passo carrabile (16.634 su YouTube a 3 g)"
@@ -4722,11 +4722,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-4625260769328738627 (FB+TT 08:00), -1128760404029126769 (YouTube 09:15)",
+   "vidiq_upload_id": "6d31c543-d508-4fa1-a38c-5160ef72e54e",
    "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
    "preparato_il": "2026-12-31",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO in Metricool (31/12)",
    "descrizione": "In città, vicino a un incrocio, devi lasciare almeno 5 metri, salvo diversa segnalazione. Si contano dal bordo della strada che incroci e vale anche per la fermata. Tu quanti ne lasciavi: 2, 5 o 10? #patente #parcheggio #quizpatente #incrocio #scuolaguida #shorts",
    "tag": [
     "parcheggio incrocio",
@@ -4747,7 +4747,7 @@
    "argomento": "Coda in autostrada senza corsia di emergenza, ambulanza dietro: chi e' nella prima corsia di destra si mette vicino alla striscia di sinistra (CdS art. 176 c.3); vietato sorpassare accodandosi all'ambulanza",
    "titolo": "Ambulanza dietro, coda in autostrada: da che parte vai? 🚑🤔",
    "hook": "Coda in autostrada, sirena dietro di te, e la corsia di emergenza non c'è. Da che parte ti sposti?",
-   "durata": null,
+   "durata": 36.4,
    "ispirato_da": [
     "nostro Short coda in emergenza (29/12): 56.135 su YouTube e 82.379 su Facebook a 2 giorni",
     "https://www.youtube.com/watch?v=uWZTShuNtT4 (89.700 views)"
@@ -4773,12 +4773,12 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-1281896719856154342",
+   "vidiq_upload_id": "265df297-fca6-490b-88b5-8d761d99f7db",
    "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
    "preparato_il": "2026-12-31",
-   "stato": "PRONTO",
-   "descrizione": "Se la corsia di emergenza manca o non basta, chi è nella prima corsia di destra si mette il più vicino possibile alla striscia di sinistra: i soccorsi passano a destra. E non accodarti all'ambulanza: è vietato. Tu dove andavi? #patente #autostrada #ambulanza #quizpatente #sicurezzastradale #shorts",
+   "stato": "PROGRAMMATO in Metricool (31/12)",
+   "descrizione": "Se la corsia di emergenza manca o non basta, chi è nella prima corsia di destra si mette il più vicino possibile alla striscia di sinistra: i soccorsi passano a destra. E sorpassare accodandosi all'ambulanza è vietato. Tu dove andavi? #patente #autostrada #ambulanza #quizpatente #sicurezzastradale #shorts",
    "tag": [
     "ambulanza",
     "corsia di emergenza",
@@ -4798,7 +4798,7 @@
    "argomento": "Parcheggio a S, errore n.5: raddrizzato a 30 gradi invece di circa 45, l'auto resta a 1 metro dal marciapiede; poi i 4 passi giusti",
    "titolo": "Parcheggio a S: perché resti lontano dal marciapiede? (errore n°5) 🚗❌",
    "hook": "Parcheggio a S: sei dritto, ma troppo lontano dal marciapiede. Perché?",
-   "durata": null,
+   "durata": 43.8,
    "ispirato_da": [
     "nostro S errore n.4 (29/12): 48.744 su TikTok a 2 giorni",
     "https://www.youtube.com/watch?v=dJk2zTaHjIs (642.800 views)"
@@ -4824,11 +4824,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "2363566771770836484",
+   "vidiq_upload_id": "e4fe7cf4-ea2a-4ba8-a535-d6413c0455d4",
    "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
    "preparato_il": "2026-12-31",
-   "stato": "PRONTO",
+   "stato": "PROGRAMMATO in Metricool (31/12)",
    "descrizione": "Hai raddrizzato troppo presto. 1️⃣ affiancati a circa 1 m, paraurti posteriori allineati 2️⃣ indietro, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "parcheggio a S",
