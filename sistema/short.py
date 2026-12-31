@@ -105,6 +105,11 @@ def clacson(d=0.38):
     env = np.minimum(1, np.minimum(t / 0.01, (d - t) / 0.04))
     return (0.32 * s * env).astype(np.float32)
 
+def sirena(dur=3.2):
+    """sirena bitonale lontana (due note alternate), volume basso con dissolvenza: resta sotto la voce"""
+    t = np.arange(int(SR * dur)) / SR; f = np.where((t / .55).astype(int) % 2 == 0, 392.0, 660.0); ph = 2 * np.pi * np.cumsum(f) / SR
+    s = np.sin(ph) + .35 * np.sin(2 * ph) + .15 * np.sin(3 * ph); return (.10 * s * np.minimum(1, t / .08) * np.minimum(1, (dur - t) / .9)).astype(np.float32)
+
 def mix_audio(tl, voci, extra_sfx, fine, out_wav):
     a = np.zeros(int(SR * (fine + 0.5)), np.float32)
     def metti(t0, s, vol=1.0):
@@ -114,7 +119,7 @@ def mix_audio(tl, voci, extra_sfx, fine, out_wav):
         if wav: metti(seg['t0'], P.leggi_wav(wav))
         if i: metti(seg['t0'] - 0.2, P.whoosh(), 0.35)
     for t0, kind in extra_sfx:
-        metti(t0, {'tick': P.tono(1500, 0.06, 0.35, 40), 'ding': P.ding(), 'click': P.click(), 'buzz': P.tono(180, 0.35, 0.3, 6), 'clacson': clacson()}[kind], 0.7)
+        metti(t0, {'tick': P.tono(1500, 0.06, 0.35, 40), 'ding': P.ding(), 'click': P.click(), 'buzz': P.tono(180, 0.35, 0.3, 6), 'clacson': clacson(), 'sirena': sirena()}[kind], 0.7)
     a = np.clip(a, -1, 1)
     with wave.open(out_wav, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
@@ -572,6 +577,16 @@ def errore_s_vicino(gS, statS, dy=0.5):
     tutta la manovra si sposta verso il marciapiede e la ruota posteriore destra ci sale (tronca con margine 15 cm e cordolo)."""
     segs = [([(x, y - dy, th, st) for x, y, th, st in pts], k, r) for p in (2, 3, 4) for pts, k, r in gS[p]]
     return T.tronca(segs, statS, curb=0.0)
+
+def errore_s_lontano(gS, statS, phi=30, dritto=2.2):
+    """parcheggio a S, errore n.5: volante raddrizzato a phi gradi invece di 45: l'auto finisce parallela ma a circa 1 m dal marciapiede.
+    Nessun urto (controllo 15 cm su tutta la traiettoria). Ritorna (segs, punto = meta' della fiancata destra alla fine)."""
+    DM = P.DELTA_MAX; a = math.radians(phi); p1 = gS[2][0][0][-1]
+    q2 = P.integra(*p1[:3], -a * P.R, -1 / P.R, 120); q3 = P.integra(*q2[-1], -dritto, 0, 80); q4 = P.integra(*q3[-1], -a * P.R, 1 / P.R, 120)
+    segs = [gS[2][0], T.f(p1, 0, -DM, True), T.m(q2, -DM, True), T.f(q2[-1], -DM, 0, True), T.m(q3, 0.0, True), T.f(q3[-1], 0, DM, True), T.m(q4, DM, True), T.f(q4[-1], DM, 0, True)]
+    ok, msg = T.controlla({1: segs}, statS, 0.15, bordo_basso=0.1)
+    if not ok: raise SystemExit('ERRORE S LONTANO: ' + msg)
+    x, y, _ = q4[-1]; return segs, (x + P.C_OFF, y - P.LAR / 2)
 
 def errore_s_destra_presto(gS, statS, anticipo=2.1):
     """parcheggio a S, errore n.4: volante tutto a destra troppo presto (anticipo m prima del punto giusto), con la coda ancora di fianco

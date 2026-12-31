@@ -469,6 +469,7 @@ if (CFG.road.type === "incrocio") {
   const ns = mesh(scene,new T.PlaneGeometry(RW,140),roadMat,0,0,0); ns.rotation.x=-PI/2;
   const ew = mesh(scene,new T.PlaneGeometry(140,RW),roadMat2,0,.002,0); ew.rotation.x=-PI/2;
   for (const sx of sides) for (const sz of sides) {
+    const ang = mesh(scene,new T.PlaneGeometry(1.7,1.7),roadMat,sx*(HALF+.85),.001,sz*(HALF+.85)); ang.rotation.x=-PI/2;   // asfalto sotto l'angolo arrotondato (2/1/2027: prima si vedeva l'erba)
     const blk = group(scene, sx*HALF, 0, sz*HALF);
     const shape = new T.Shape(); const r=1.6, L=70;
     shape.moveTo(r,0); shape.lineTo(L,0); shape.lineTo(L,2.4); shape.lineTo(2.4,2.4); shape.lineTo(2.4,L); shape.lineTo(0,L); shape.lineTo(0,r);
@@ -519,13 +520,14 @@ if (CFG.road.type === "incrocio") {
   const a1 = new T.MeshStandardMaterial({ map: tiled(asphaltTex,6,1.5), roughness:.92 });
   const piano=(w,z,mat,y)=>{ const m=mesh(tile,new T.PlaneGeometry(M,w),mat,0,y,z); m.rotation.x=-PI/2; return m; };
   const g2 = new T.MeshStandardMaterial({ map: tiled(grassTex,8,14), roughness:1 });
+  const SE = !!CFG.road.senza_emergenza;  // 2/1/2027: niente corsia di emergenza a destra (asfalto fino a z 7, guardrail a 7,2)
   const ACC = CFG.road.accel;             // {x1, cono}: la corsia di accelerazione (z 5,625..9,375) finisce a x1 e si chiude in 'cono' metri
-  piano(110,60,g2,-.02); piano(110,-75,g2,-.02); piano(14.9,1.45,a1,0); piano(14.9,zo-1.45,a1,0); piano(2.4,-7.2,g2,.0);
+  piano(110,60,g2,-.02); piano(110,-75,g2,-.02); SE ? piano(13,.5,a1,0) : piano(14.9,1.45,a1,0); piano(14.9,zo-1.45,a1,0); piano(2.4,-7.2,g2,.0);
   const inst=(mat,items,ombra)=>{ const m=new T.InstancedMesh(cube,mat,items.length), o=new T.Object3D(); items.forEach(([x,y,z,w,h,l],i)=>{ o.position.set(x,y,z); o.scale.set(w,h,l); o.updateMatrix(); m.setMatrixAt(i,o.matrix); }); m.receiveShadow=true; m.castShadow=!!ombra; m.frustumCulled=false; tile.add(m); };
   const righe=[]; for (const c of [0,zo]) { for (const z of [-1.875,1.875]) for (let i=0;i<5;i++) righe.push([-M/2+2.25+12*i,.012,c+z,4.5,.01,.15]); for (const z of [-5.625,5.625]) if (!(ACC && c===0 && z>0)) righe.push([0,.012,c+z,M+.02,.01,.25]); }
   inst(paintMat,righe);
   const zinco=surface(0xaeb4b8,.4,.6), rail=[], pali=[];
-  for (const z of (ACC ? [-6.4,-8.0,zo-9.1] : [9.1,-6.4,-8.0,zo-9.1])) { rail.push([0,.62,z,M+.02,.3,.07]); for (let i=0;i<15;i++) pali.push([-M/2+2+4*i,.38,z+(z>0||z===-8?.09:-.09),.1,.76,.1]); }
+  for (const z of (ACC ? [-6.4,-8.0,zo-9.1] : [SE?7.2:9.1,-6.4,-8.0,zo-9.1])) { rail.push([0,.62,z,M+.02,.3,.07]); for (let i=0;i<15;i++) pali.push([-M/2+2+4*i,.38,z+(z>0||z===-8?.09:-.09),.1,.76,.1]); }
   inst(zinco,rail,true); inst(zinco,pali,true);
   PARENT = tile;
   for (const [x,z] of [[-26,15],[-14,19],[-3,14.5],[9,21],[20,16],[27,24],[-20,-31],[-6,-34],[8,-30],[22,-35]]) tree(x,z);

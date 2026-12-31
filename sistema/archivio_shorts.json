@@ -534,6 +534,49 @@
    "fonti": [
     "Manovra simulata (modello a bicicletta), controllo 15 cm da auto e bordi"
    ]
+  },
+  {
+   "data": "2026-12-31",
+   "per": "2027-01-02 08:00",
+   "formato": "quiz",
+   "argomento": "Sosta e fermata vicino all'incrocio: 5 metri dal bordo della strada trasversale (CdS art. 158 c.1 f), salvo diversa segnalazione; replay a 2 metri dagli occhi di chi esce dalla strada laterale",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=A5noYLSuje8",
+    "nostri Shorts sul parcheggio in citta': divieto di sosta alle 21 (39.562 su Facebook a 2 g) e passo carrabile (16.634 su YouTube a 3 g)"
+   ],
+   "fonti": [
+    "CdS art. 158 c.1 lett. f)",
+    "Quiz ministeriale V: 'Nei centri abitati, la fermata e la sosta sono vietate in corrispondenza delle aree di intersezione e in prossimita' di esse a meno di 5 metri, salvo diversa segnalazione'"
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "per": "2027-01-02 12:00",
+   "formato": "argomento",
+   "argomento": "Coda in autostrada senza corsia di emergenza, ambulanza dietro: chi e' nella prima corsia di destra si mette vicino alla striscia di sinistra (CdS art. 176 c.3); vietato sorpassare accodandosi all'ambulanza",
+   "ispirato_da": [
+    "nostro Short coda in emergenza (29/12): 56.135 su YouTube e 82.379 su Facebook a 2 giorni",
+    "https://www.youtube.com/watch?v=uWZTShuNtT4 (89.700 views)"
+   ],
+   "fonti": [
+    "CdS art. 176 c.3",
+    "Quiz ministeriale V: 'se la corsia di emergenza manca o non e' sufficiente ... il conducente del veicolo che occupa la prima corsia di destra deve disporsi il piu' vicino possibile alla striscia di sinistra'",
+    "Quiz ministeriale V: 'E' vietato sorpassare accodandosi ad un'ambulanza in servizio di emergenza'"
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "per": "2027-01-02 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S, errore n.5: raddrizzato a 30 gradi invece di circa 45, l'auto resta a 1 metro dal marciapiede; poi i 4 passi giusti",
+   "ispirato_da": [
+    "nostro S errore n.4 (29/12): 48.744 su TikTok a 2 giorni",
+    "https://www.youtube.com/watch?v=dJk2zTaHjIs (642.800 views)"
+   ],
+   "fonti": [
+    "Manovra simulata (modello a bicicletta), controllo 15 cm da auto e cordolo",
+    "Quiz ministeriale V: sosta 'il piu' vicino possibile al margine destro della carreggiata, parallelamente ad esso'"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -2827,6 +2870,15 @@
       "tiktok": 487
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1001,
+      "tiktok": 516
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6464914094548339702",
@@ -2931,6 +2983,15 @@
       "tiktok": 2310
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 6077,
+      "tiktok": 2469
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1667395768622271485",
@@ -3025,6 +3086,15 @@
       "tiktok": 42217
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1716,
+      "tiktok": 44428
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3212733111543677459",
@@ -3112,6 +3182,15 @@
       "youtube": 1849,
       "facebook": 932,
       "tiktok": 1032
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 999,
+      "tiktok": 1063
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3203,6 +3282,15 @@
       "tiktok": 600
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": null,
+      "facebook": 1295,
+      "tiktok": 644
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "2996064434428857011",
@@ -3290,6 +3378,15 @@
       "tiktok": 11791
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 3192,
+      "facebook": 1083,
+      "tiktok": 12303
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2142507370822810150",
@@ -3366,6 +3463,15 @@
       "youtube": 2315,
       "facebook": 14138,
       "tiktok": 8227
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 2444,
+      "facebook": 18200,
+      "tiktok": 8366
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3449,6 +3555,15 @@
       "tiktok": 1336
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 3766,
+      "facebook": 60046,
+      "tiktok": 1497
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3476744612145613098",
@@ -3528,6 +3643,15 @@
       "tiktok": 5019
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 6290,
+      "facebook": 5186,
+      "tiktok": 5111
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2821567958539153579",
@@ -3567,17 +3691,17 @@
    "views": {
     "youtube": {
      "1g": 15494,
-     "3g": null,
+     "3g": 16634,
      "7g": null
     },
     "facebook": {
      "1g": 1674,
-     "3g": null,
+     "3g": 13629,
      "7g": null
     },
     "tiktok": {
      "1g": 335,
-     "3g": null,
+     "3g": 431,
      "7g": null
     }
    },
@@ -3604,6 +3728,15 @@
       "youtube": 16310,
       "facebook": 9396,
       "tiktok": 378
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 16634,
+      "facebook": 13629,
+      "tiktok": 431
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3648,17 +3781,17 @@
    "views": {
     "youtube": {
      "1g": 5674,
-     "3g": null,
+     "3g": 8489,
      "7g": null
     },
     "facebook": {
      "1g": 65342,
-     "3g": null,
+     "3g": 181385,
      "7g": null
     },
     "tiktok": {
      "1g": 382,
-     "3g": null,
+     "3g": 579,
      "7g": null
     }
    },
@@ -3685,6 +3818,15 @@
       "youtube": 7047,
       "facebook": 153042,
       "tiktok": 489
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 8489,
+      "facebook": 181385,
+      "tiktok": 579
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3724,17 +3866,17 @@
    "views": {
     "youtube": {
      "1g": 2982,
-     "3g": null,
+     "3g": 4825,
      "7g": null
     },
     "facebook": {
      "1g": 2022,
-     "3g": null,
+     "3g": 77300,
      "7g": null
     },
     "tiktok": {
      "1g": 433,
-     "3g": null,
+     "3g": 891,
      "7g": null
     }
    },
@@ -3754,6 +3896,15 @@
       "youtube": 4236,
       "facebook": 48817,
       "tiktok": 746
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 4825,
+      "facebook": 77300,
+      "tiktok": 891
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3824,6 +3975,15 @@
       "youtube": 4130,
       "facebook": 17223,
       "tiktok": 339
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 5954,
+      "facebook": 39562,
+      "tiktok": 604
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -3898,6 +4058,15 @@
       "tiktok": 2184
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 56135,
+      "facebook": 82379,
+      "tiktok": 10529
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6687391507753879085",
@@ -3958,6 +4127,15 @@
       "tiktok": 11038
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 7393,
+      "facebook": 1373,
+      "tiktok": 48744
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "4030023284946454389",
@@ -3995,17 +4173,17 @@
    "link_facebook": "https://facebook.com/reel/1720496372779071",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 16384,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 14066,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 12615,
      "3g": null,
      "7g": null
     }
@@ -4019,13 +4197,22 @@
       "tiktok": null
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 16384,
+      "facebook": 14066,
+      "tiktok": 12615
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-3073694913412511946 (FB+TT 08:00), -5942276937226172427 (YT 09:15)",
    "vidiq_upload_id": "4a7ca3ea-a888-4295-96e2-a404511d4512",
    "nota": "stile 3D, short3d.py (formati nuovi 28/12)",
    "preparato_il": "2026-12-28",
-   "stato": "PUBBLICATO (YouTube 09:15, Facebook, TikTok)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Tra vigile e semaforo comanda sempre il vigile. Braccia aperte verso di te: rosso. Un braccio alzato: giallo. Di profilo, con le braccia lungo la tua strada: verde, con prudenza. Tu ti saresti fermato? #patente #quizpatente #vigile #semaforo #scuolaguida #shorts",
    "tag": [
     "vigile urbano",
@@ -4056,17 +4243,17 @@
    "link_facebook": "https://facebook.com/reel/1492641882391206",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2012,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 5805,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 442,
      "3g": null,
      "7g": null
     }
@@ -4078,6 +4265,15 @@
       "youtube": 1310,
       "facebook": null,
       "tiktok": null
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 2012,
+      "facebook": 5805,
+      "tiktok": 442
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
     }
@@ -4112,32 +4308,42 @@
     "nostro lungo Uscita da un parcheggio stretto (miglior manovra lunga a 3 g)",
     "nostra S in 3D: 32.628 su TikTok in 3 giorni (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/xcH0HzICRMY",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7725129909420543254",
+   "link_facebook": "https://facebook.com/reel/1167362676172848",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 3351,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1208,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 1383,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 3351,
+      "facebook": 1208,
+      "tiktok": 1383
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "1066797766544805330",
    "vidiq_upload_id": "868d4d6f-c6a7-43ff-a734-d0aef3673516",
    "nota": "stile 3D, short3d.py (formati nuovi 28/12)",
    "preparato_il": "2026-12-28",
-   "stato": "PROGRAMMATO il 28/12 in Metricool",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Fuori in 4 mosse: 1️⃣ indietro dritto, piano 2️⃣ tutto a sinistra e avanti 3️⃣ tutto a destra e indietro 4️⃣ freccia, precedenza a chi passa, tutto a sinistra ed esci. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
    "tag": [
     "uscire dal parcheggio",
@@ -4163,9 +4369,9 @@
     "https://www.youtube.com/watch?v=iEM_OvUoolY (1,45 mln)",
     "https://www.youtube.com/watch?v=yvxCGqMZ_6A (605.000)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/3I6jQA21k54",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7725360029389311254",
+   "link_facebook": "https://facebook.com/reel/1189442370375143",
    "views": {
     "youtube": {
      "1g": null,
@@ -4183,7 +4389,17 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 1029,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": [
     "-2928906252318128612",
     "-3712836039765570363"
@@ -4191,7 +4407,7 @@
    "vidiq_upload_id": "aa2f89a2-f016-49bc-8e8a-39b2abc7e068",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PROGRAMMATO il 29/12 in Metricool (FB+TT 08:00, YouTube 09:15)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Il caffè ti tiene sveglio, ma l'alcol resta nel sangue. Non lo smaltiscono nemmeno la doccia fredda o il cibo salato: serve tempo, ore. Stasera se bevi non guidare, fatti portare a casa. Buon anno! 🎆 A chi lo mandi? #patente #capodanno #alcoleguida #sicurezzastradale #quizpatente #shorts",
    "tag": [
     "capodanno",
@@ -4217,9 +4433,9 @@
     "https://www.youtube.com/watch?v=RLWX0GKnZ9I (formato moviola)",
     "nostro Short corsia di accelerazione: 65.342 su Facebook in 1 giorno (record)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/Nj_pBB5Hlkk",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7725422330003934486",
+   "link_facebook": "https://facebook.com/reel/1635947228560689",
    "views": {
     "youtube": {
      "1g": null,
@@ -4237,12 +4453,22 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2026-12-31 16:50",
+     "views": {
+      "youtube": 1020,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-1519537737425992560",
    "vidiq_upload_id": "cd8d10d8-c049-4bc1-84f2-ab6cf0a8c701",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
    "preparato_il": "2026-12-29",
-   "stato": "PROGRAMMATO il 29/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Tutti e due: chi cambia corsia deve controllare che sia libera, davanti e dietro, e non creare pericolo. In autostrada guarda anche la terza corsia: qualcuno può rientrare proprio mentre entri tu. Tu avevi detto A, B o C? #patente #autostrada #cambiocorsia #sicurezzastradale #quizpatente #shorts",
    "tag": [
     "autostrada",
@@ -4460,6 +4686,159 @@
     "esame di guida",
     "scuola guida",
     "parcheggio"
+   ],
+   "file": "1700_manovra"
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "08:00",
+   "formato": "quiz",
+   "argomento": "Sosta e fermata vicino all'incrocio: 5 metri dal bordo della strada trasversale (CdS art. 158 c.1 f), salvo diversa segnalazione; replay a 2 metri dagli occhi di chi esce dalla strada laterale",
+   "titolo": "Parcheggi vicino all'incrocio: quanti metri lasci? 🚗📏",
+   "hook": "Trovi posto vicino all'incrocio. Quanti metri devi lasciare liberi: due, cinque o dieci?",
+   "durata": null,
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=A5noYLSuje8",
+    "nostri Shorts sul parcheggio in citta': divieto di sosta alle 21 (39.562 su Facebook a 2 g) e passo carrabile (16.634 su YouTube a 3 g)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
+   "preparato_il": "2026-12-31",
+   "stato": "PRONTO",
+   "descrizione": "In città, vicino a un incrocio, devi lasciare almeno 5 metri, salvo diversa segnalazione. Si contano dal bordo della strada che incroci e vale anche per la fermata. Tu quanti ne lasciavi: 2, 5 o 10? #patente #parcheggio #quizpatente #incrocio #scuolaguida #shorts",
+   "tag": [
+    "parcheggio incrocio",
+    "5 metri incrocio",
+    "divieto di sosta",
+    "fermata e sosta",
+    "quiz patente",
+    "patente B",
+    "codice della strada",
+    "scuola guida"
+   ],
+   "file": "0800_quiz"
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "12:00",
+   "formato": "argomento",
+   "argomento": "Coda in autostrada senza corsia di emergenza, ambulanza dietro: chi e' nella prima corsia di destra si mette vicino alla striscia di sinistra (CdS art. 176 c.3); vietato sorpassare accodandosi all'ambulanza",
+   "titolo": "Ambulanza dietro, coda in autostrada: da che parte vai? 🚑🤔",
+   "hook": "Coda in autostrada, sirena dietro di te, e la corsia di emergenza non c'è. Da che parte ti sposti?",
+   "durata": null,
+   "ispirato_da": [
+    "nostro Short coda in emergenza (29/12): 56.135 su YouTube e 82.379 su Facebook a 2 giorni",
+    "https://www.youtube.com/watch?v=uWZTShuNtT4 (89.700 views)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
+   "preparato_il": "2026-12-31",
+   "stato": "PRONTO",
+   "descrizione": "Se la corsia di emergenza manca o non basta, chi è nella prima corsia di destra si mette il più vicino possibile alla striscia di sinistra: i soccorsi passano a destra. E non accodarti all'ambulanza: è vietato. Tu dove andavi? #patente #autostrada #ambulanza #quizpatente #sicurezzastradale #shorts",
+   "tag": [
+    "ambulanza",
+    "corsia di emergenza",
+    "coda in autostrada",
+    "autostrada",
+    "quiz patente",
+    "patente B",
+    "codice della strada",
+    "sicurezza stradale"
+   ],
+   "file": "1200_ambulanza"
+  },
+  {
+   "data": "2027-01-02",
+   "ora": "17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a S, errore n.5: raddrizzato a 30 gradi invece di circa 45, l'auto resta a 1 metro dal marciapiede; poi i 4 passi giusti",
+   "titolo": "Parcheggio a S: perché resti lontano dal marciapiede? (errore n°5) 🚗❌",
+   "hook": "Parcheggio a S: sei dritto, ma troppo lontano dal marciapiede. Perché?",
+   "durata": null,
+   "ispirato_da": [
+    "nostro S errore n.4 (29/12): 48.744 su TikTok a 2 giorni",
+    "https://www.youtube.com/watch?v=dJk2zTaHjIs (642.800 views)"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
+   "preparato_il": "2026-12-31",
+   "stato": "PRONTO",
+   "descrizione": "Hai raddrizzato troppo presto. 1️⃣ affiancati a circa 1 m, paraurti posteriori allineati 2️⃣ indietro, tutto a destra fino a circa 45° 3️⃣ ruote dritte finché superi l'auto davanti 4️⃣ tutto a sinistra. Salva il video! #patente #parcheggio #parcheggioaS #manovre #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a S",
+    "parcheggio",
+    "distanza dal marciapiede",
+    "manovre",
+    "patente B",
+    "esame di guida",
+    "scuola guida",
+    "parcheggio parallelo"
    ],
    "file": "1700_manovra"
   }
@@ -4779,10 +5158,31 @@
    "ipotesi": "TikTok a 1 g sopra 5.019 (pettine A/B a 3 g) e Facebook a 3 g sopra 7.028 (stesso tema in 2D)",
    "esito_il": "2027-01-08",
    "esito": null
+  },
+  {
+   "video": "2027-01-02 08:00 quiz",
+   "variabile": "quiz a 3 numeri (A 2, B 5, C 10) su un parcheggio di tutti i giorni, con il metro disegnato a terra",
+   "ipotesi": "Facebook a 3 g sopra 13.629 (passo carrabile) e YouTube a 1 g sopra 4.130; se resta sotto, i 3 numeri rendono meno del SI/NO (come '20 km a 150')",
+   "esito_il": "2027-01-09",
+   "esito": null
+  },
+  {
+   "video": "2027-01-02 12:00 argomento",
+   "variabile": "prima volta con un suono d'emergenza (sirena) e l'ambulanza nel primo secondo; scelta SINISTRA/DESTRA",
+   "ipotesi": "YouTube a 1 g sopra 16.384 (vigile) e Facebook a 1 g sopra 30.000",
+   "esito_il": "2027-01-09",
+   "esito": null
+  },
+  {
+   "video": "2027-01-02 17:00 manovra",
+   "variabile": "serie numerata con un errore che NON e' un urto (auto dritta ma lontana) e l'angolo disegnato a terra (30 rosso, 45 verde)",
+   "ipotesi": "TikTok a 1 g sopra 11.038 (S errore n.4)",
+   "esito_il": "2027-01-09",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -4812,7 +5212,8 @@
    "27/12 16:50 (feed RSS + Metricool): S in 4 mosse in 3D TikTok 23.538 in 2 giorni (la versione 2D dell'errore n.1 ci ha messo 13 giorni), S errore n.1 in 3D TikTok 5.556 e YouTube 1.867 a 1 g. Clacson YouTube 4.120 a 1 g: il migliore a 1 g degli Shorts dal 25/12 (dilemma di tutti i giorni in citta'). Sorpasso a destra YT 3.570. I quiz di precedenza e fermata/sosta partono piano (FB 661-725). FB record divieto di sosta 35.766. Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403).",
    "28/12 16:55: S in 4 mosse in 3D TikTok 32.628 a 3 g (RECORD TikTok di sempre). Corsia centrale in autostrada FB 9.274 a 1 g (record FB a 1 g). Stesso triangolo TikTok 7.728 a 1 g (record TikTok a 1 g, primo quiz sopra 1.000 dal 11/12). Clacson YT 6.326 a 2 g. Passo carrabile YT 3.175 in ~8 h. Commenti TikTok quasi zero: solo emoji.",
    "29/12 16:50: AUTOSTRADA su Facebook: corsia di accelerazione 65.342 a 1 g (RECORD Facebook di sempre, 21 s medi, il tempo medio piu' alto), corsia centrale 41.161 a 2 g (era 9.274 a 1 g). Passo carrabile YouTube 15.494 a 1 g (RECORD YouTube). TikTok: S in 3D 39.109 a 4 g (record), S errore n.1 in 3D 11.163 a 3 g, ma S errore n.3 solo 433 a 1 g: la serie degli errori della S si sta stancando, alternare con altre manovre. Coda in autostrada YT 3.479 in ~5 h.",
-   "30/12 16:55: AUTOSTRADA confermata su Facebook (3 casi su 3): corsia di accelerazione 153.042 a 2 g (RECORD assoluto del canale), coda in emergenza 68.882 a 1 g, corsia centrale 54.365 a 3 g. Coda in emergenza YouTube 46.420 a 1 g (RECORD YouTube, prima 15.494). S errore n.3 lento su TikTok (746) ma 48.817 su Facebook a 2 g; S errore n.4 TikTok 11.038 a 1 g: la serie S NON e' stanca. Divieto di sosta alle 21 Facebook 17.223 a 1 g."
+   "30/12 16:55: AUTOSTRADA confermata su Facebook (3 casi su 3): corsia di accelerazione 153.042 a 2 g (RECORD assoluto del canale), coda in emergenza 68.882 a 1 g, corsia centrale 54.365 a 3 g. Coda in emergenza YouTube 46.420 a 1 g (RECORD YouTube, prima 15.494). S errore n.3 lento su TikTok (746) ma 48.817 su Facebook a 2 g; S errore n.4 TikTok 11.038 a 1 g: la serie S NON e' stanca. Divieto di sosta alle 21 Facebook 17.223 a 1 g.",
+   "31/12 16:50 (feed RSS + Metricool): corsia di accelerazione 181.385 su Facebook a 3 g (record assoluto), coda in emergenza 82.379 FB e 56.135 YT a 2 g (record YT), S errore n.3 77.300 FB a 3 g, S errore n.4 48.744 TikTok a 2 g (record TikTok), vigile contro semaforo 16.384 YT / 14.066 FB / 12.615 TT a 1 g: primo Short sopra 10.000 su tutte e 3 le reti in un giorno. '20 km a 150' solo 2.012 YT / 5.805 FB."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",
