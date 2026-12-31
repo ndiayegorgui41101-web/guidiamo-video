@@ -1,0 +1,15 @@
+{
+ "formato": "parcheggio_s_errore_3d",
+ "errore": "presto",
+ "anticipo": 2.1,
+ "ding": [6],
+ "battute": [
+  {"voce": "Parcheggio a S: giri il volante e tocchi l'auto accanto. Perché?", "chiave": ["S:", "tocchi", "Perché?"], "min": 4.8},
+  {"voce": "Hai girato troppo presto: la tua coda era ancora di fianco all'altra auto. Riavvolgiamo.", "chiave": ["troppo", "presto:", "Riavvolgiamo."], "min": 5.0},
+  {"voce": "Uno. Affiancati a circa un metro, con i paraurti posteriori allineati. Freccia a destra.", "chiave": ["Uno.", "allineati.", "Freccia"], "min": 5.2},
+  {"voce": "Due. Vai indietro dritto finché la tua coda supera la sua di circa mezzo metro. Adesso volante tutto a destra, fino a circa quarantacinque gradi.", "chiave": ["Due.", "mezzo", "destra,"], "min": 7.5},
+  {"voce": "Tre. Ruote dritte, finché il tuo angolo anteriore destro supera l'auto davanti.", "chiave": ["Tre.", "dritte,"], "min": 4.8},
+  {"voce": "Quattro. Ora tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.", "chiave": ["Quattro.", "sinistra:", "parallela"], "min": 5.2},
+  {"voce": "Raddrizza e centrati nello spazio. Tu quando inizi a girare? Salva il video.", "chiave": ["Raddrizza", "Tu", "Salva"], "extra": 1.0}
+ ]
+}
