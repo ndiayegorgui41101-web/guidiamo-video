@@ -573,6 +573,13 @@ def errore_s_vicino(gS, statS, dy=0.5):
     segs = [([(x, y - dy, th, st) for x, y, th, st in pts], k, r) for p in (2, 3, 4) for pts, k, r in gS[p]]
     return T.tronca(segs, statS, curb=0.0)
 
+def errore_s_destra_presto(gS, statS, anticipo=2.1):
+    """parcheggio a S, errore n.4: volante tutto a destra troppo presto (anticipo m prima del punto giusto), con la coda ancora di fianco
+    all'auto davanti: il fianco posteriore destro arriva sul suo spigolo (tronca con margine 15 cm)."""
+    pts, k, retro = gS[2][-1]; x, y, th, st = pts[0]; q = [(a + anticipo, b, c, d) for a, b, c, d in pts]
+    dritto = P.integra(x + anticipo + 1.1, y, th, -1.1, 0, 80)
+    return T.tronca([T.m(dritto, 0.0, True), T.f(dritto[-1], 0, st, True), (q, k, retro)], statS, curb=0.0)
+
 # ------------------------------------------------------------------ FORMATO: dilemma SI/NO, pedone fermo a meta' delle strisce (vista dall'alto)
 class DilemmaStrisce:
     """strada urbana a doppio senso (2 corsie da 3,0 m), guida a destra: la nostra auto (rossa) al centro della corsia di destra,

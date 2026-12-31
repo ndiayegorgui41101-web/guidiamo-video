@@ -1,0 +1,66 @@
+{
+ "formato": "moto_emergenza",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Autostrada bloccata, e tu sei in moto. Puoi passare sulla corsia di emergenza?",
+   "chiave": [
+    "bloccata,",
+    "moto.",
+    "emergenza?"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "No. Per le moto vale la stessa regola delle auto: lì non puoi circolare.",
+   "chiave": [
+    "No.",
+    "stessa",
+    "regola"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Quella corsia serve a chi ha un guasto o sta male, e deve restare libera per i soccorsi.",
+   "chiave": [
+    "guasto",
+    "male,",
+    "soccorsi."
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "L'eccezione è una: c'è un ingorgo e devi uscire. Allora puoi usarla, ma solo dal cartello dei cinquecento metri.",
+   "chiave": [
+    "eccezione",
+    "uscire.",
+    "cinquecento",
+    "metri."
+   ],
+   "min": 9.0
+  },
+  {
+   "voce": "All'esame ti scrivono: con traffico intenso i motocicli possono circolare sulle corsie di emergenza. È falso.",
+   "chiave": [
+    "motocicli",
+    "falso."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "Si parla di cambiare la regola, ma oggi vale questa. Tu lo sapevi?",
+   "chiave": [
+    "oggi",
+    "sapevi?"
+   ],
+   "min": 3.8,
+   "extra": 0.9
+  }
+ ]
+}
