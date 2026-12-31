@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30",
+ "aggiornato": "2026-12-31",
  "nota": "Canali indicati da Khadim = sempre seguiti, mai tolti. La ricerca quotidiana (13:37, sistema/concorrenti.py) aggiorna questo file; i giri lungo (15:23) e Shorts (16:47) lo leggono al PASSO 1 e quando usano un'idea mettono stato 'usata AAAA-MM-GG' e usato_da_noi=true sull'outlier. 'esclusi' = canali tolti (deboli o doppi).",
  "canali_seguiti": [
   {
@@ -102,9 +102,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 37500.0,
-    "shorts": 1923
+    "shorts": 1927
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -119,9 +119,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 18000.0,
-    "shorts": 916
+    "shorts": 952
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -137,7 +137,7 @@
    "mediana_views": {
     "lunghi": 94500.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -151,10 +151,10 @@
    "stile": "avvocato, notizie CdS/multe (molti temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 29000.0,
-    "shorts": 23792.0
+    "lunghi": 30000.0,
+    "shorts": 36644
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -169,9 +169,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 1500.0,
-    "shorts": 23867.5
+    "shorts": 23950.5
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -186,9 +186,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 711.5,
-    "shorts": 9573.5
+    "shorts": 9586.5
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -204,7 +204,7 @@
    "mediana_views": {
     "lunghi": 28000.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -220,7 +220,7 @@
    "mediana_views": {
     "lunghi": 72000
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -234,10 +234,10 @@
    "stile": "reale, istruttore UK, telecamere auto",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 83500.0,
-    "shorts": 16257.0
+    "lunghi": 84000.0,
+    "shorts": 16289.5
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -251,9 +251,9 @@
    "stile": "reale, istruttore",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 44500.0
+    "lunghi": 45000.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -268,9 +268,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 68500.0,
-    "shorts": 3282
+    "shorts": 3283
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -284,10 +284,10 @@
    "stile": "animazione 3D prima persona",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 23000.0,
-    "shorts": 4540
+    "lunghi": 23500.0,
+    "shorts": 4553
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -302,9 +302,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 15500.0,
-    "shorts": 13142
+    "shorts": 13147
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -318,10 +318,10 @@
    "stile": "reale",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 12500.0,
-    "shorts": 961
+    "lunghi": 11150.0,
+    "shorts": 980
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -335,10 +335,10 @@
    "stile": "reale, istruttore UK",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 37500.0,
-    "shorts": 1567169.5
+    "lunghi": 29000.0,
+    "shorts": 1570061.5
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": ""
   },
   {
@@ -352,9 +352,9 @@
    "stile": "notizie CdS/multe con titoli MAIUSCOLI allarmistici (anche temi fuori nicchia)",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 16500.0
+    "lunghi": 15000.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": "trovato 8/12: notizie CdS/multe, \"nuovo Codice e Telepass\" 86.000 = 6,9x"
   },
   {
@@ -368,10 +368,10 @@
    "stile": "reale + grafiche, \"regole che infrangi senza saperlo\"",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 28500.0,
-    "shorts": 13692.0
+    "lunghi": 29000.0,
+    "shorts": 13883
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": "trovato 8/12: mediana 30.000 sui lunghi, \"12 regole sul parcheggio che infrangi senza saperlo\""
   },
   {
@@ -386,9 +386,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 26500.0,
-    "shorts": 9339.0
+    "shorts": 9454.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": "trovato 8/12: Short \"This would fail your driving test instantly\" 161.000 = 8,7x"
   },
   {
@@ -403,9 +403,9 @@
    "iscritti": null,
    "mediana_views": {
     "lunghi": 51000.0,
-    "shorts": 68114
+    "shorts": 76225
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": "trovato 8/12: Shorts POV con mediana 69.500"
   },
   {
@@ -419,7 +419,7 @@
    "mediana_views": {
     "lunghi": 12000.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "iscritti": null,
    "trovato": "2026-12-12"
   },
@@ -432,9 +432,9 @@
    "stile": "slide con i cartelli uno per uno, voce fuori campo, 15-33 min; quiz Vero/Falso",
    "nota": "Trovato 13/12: mediana 5.200, 8 outlier nel mese (fino a 22,5x: 'segnaletica UK spiegata 2026' 117.000, 'semafori spiegati' 111.000, 'Vero o Falso: riesci a fare 30/30?' 6,2x). Guide complete ai segnali per paese.",
    "mediana_views": {
-    "lunghi": 12500.0
+    "lunghi": 7850.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "iscritti": null,
    "trovato": "2026-12-13"
   },
@@ -447,10 +447,10 @@
    "stile": "reale (lezioni e simulazioni d'esame UK)",
    "nota": "Trovato 14/12 (query driving test tips, roundabout rules; un video a 1,55 mln). Simulazione d'esame con 6 errori gravi 2,9x; 'Rotatorie facili: come scegliere sempre la corsia giusta'.",
    "mediana_views": {
-    "lunghi": 9750.0,
-    "shorts": 2053
+    "lunghi": 9500.0,
+    "shorts": 2224.5
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "iscritti": null,
    "trovato": "2026-12-14"
   },
@@ -464,9 +464,9 @@
    "nota": "Trovato 15/12. Serie 'errori da bocciatura IMMEDIATA' (simulazione d'esame). Mediana lunghi 12.500, shorts 3.049.",
    "mediana_views": {
     "lunghi": 13000.0,
-    "shorts": 1837
+    "shorts": 1898
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "iscritti": null,
    "trovato": "2026-12-15"
   },
@@ -481,7 +481,7 @@
    "mediana_views": {
     "lunghi": 10650.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "nota": "Aggiunto 21/12: mediana 10.600 con lezioni per capitolo del libro (categorie di patenti 28.000, spie 13.000, sanzioni 9.100, primo soccorso 8.800, assicurazione 7.800). Conferma la formula 'un capitolo in un video'."
   },
   {
@@ -577,10 +577,10 @@
    "stile": "scuola guida italiana, metodo dei '3 riferimenti', Shorts a dilemma SI/NO",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 1450.0,
-    "shorts": 2928.5
+    "lunghi": 1077.0,
+    "shorts": 3055.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "trovato": "2026-12-26",
    "nota": "Canale nato l'11/11/2026, 5 lunghi e 8 Shorts. Stessi temi e stessa formula nostra: 'STOP con strada vuota' 5.449 e 'Verde ma c'e' coda' 5.005 in 2 giorni; il lungo sul parcheggio a S 11.293 in 6 settimane."
   },
@@ -593,10 +593,10 @@
    "stile": "manovre e riferimenti per principianti, video di 2-3 minuti",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 7550.0,
+    "lunghi": 7100.0,
     "shorts": 15751
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "trovato": "2026-12-27",
    "nota": "Solo manovre e distanze, piu' video a settimana. 'Montanti A, B e C' 50.000 in 5 giorni (6,3x)."
   },
@@ -611,7 +611,7 @@
    "mediana_views": {
     "lunghi": 8950.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "trovato": "2026-12-28",
    "nota": "Serie molto regolare (7.500-11.000 a puntata). Le puntate 'rispondiamo alle vostre domande' indicano i temi: animali selvatici, strada sporca, pedoni di notte, passi carrabili."
   },
@@ -624,9 +624,9 @@
    "stile": "non verificato (video non visto); lunghi da 20-30 minuti su manutenzione, regole e trucchi auto",
    "iscritti": null,
    "mediana_views": {
-    "lunghi": 4000
+    "lunghi": 6550.0
    },
-   "mediana_aggiornata": "2026-12-29",
+   "mediana_aggiornata": "2026-12-31",
    "trovato": "2026-12-29",
    "nota": "A dicembre 4 video sopra 130.000 con mediana 4.000 (fino a 162x). Tema auto piu' che patente. Contenuti non verificati: prendere solo titoli e formule. Visto gia' il 24/12 e lasciato fuori per i titoli allarmistici; dal 29/12 seguito solo per le formule."
   }
@@ -5735,6 +5735,176 @@
    "formula": "Una domanda, una risposta in 60 secondi.",
    "usato_da_noi": false,
    "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": "2026-12-24",
+   "piattaforma": "youtube",
+   "canale": "Driving School TV",
+   "titolo": "How to drive a car - lane positioning",
+   "link": "https://www.youtube.com/watch?v=b02-Kxib6cA",
+   "views": 22977,
+   "mediana": 9454,
+   "punteggio": 2.43,
+   "durata": null,
+   "commenti": null,
+   "formato": "shorts",
+   "formula": "Un solo gesto di guida spiegato in uno Short: dove stare nella corsia.",
+   "usato_da_noi": false,
+   "nota": "Sotto la soglia 2,5x. Formula ricavata dal titolo: video e commenti non letti."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Pagare Meno Tasse",
+   "titolo": "SBAGLI CORSIA AL CASELLO AUTOSTRADALE? Ecco cosa fare per evitare guai, multe e perdite di tempo!",
+   "link": "https://www.youtube.com/watch?v=g31jHMNkMBQ",
+   "views": 57143,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 463,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Errore comune in seconda persona + cosa fare per evitare guai.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "EATRIP",
+   "titolo": "The Telepass barrier won't open, what should I do? (titolo tradotto da YouTube)",
+   "link": "https://www.youtube.com/watch?v=JwHJWCGyp2A",
+   "views": 16866,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 221,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Imprevisto preciso + domanda: la sbarra non si apre, cosa faccio?",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Lorenzo Balboni Driving School Instructor",
+   "titolo": "Don't move into the wrong lane at the motorway toll place (titolo tradotto da YouTube)",
+   "link": "https://www.youtube.com/watch?v=qWx7MOUDznI",
+   "views": 15626,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 85,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Un errore da evitare al casello in 85 secondi.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Lamar's Driving Instructor",
+   "titolo": "Come USCIRE da un parcheggio STRETTO",
+   "link": "https://www.youtube.com/watch?v=PqPRPOmwQpE",
+   "views": 696429,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 258,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Una manovra che mette ansia, in circa 4 minuti.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Sergey Novokshonov driving school",
+   "titolo": "Come uscire da un parcheggio stretto senza urtare altre auto",
+   "link": "https://www.youtube.com/watch?v=DmafayB9QSk",
+   "views": 557419,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 218,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Manovra + paura precisa (urtare le altre auto).",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conduite Facile",
+   "titolo": "How to Exit a Parking Spot - 90 Degrees and Parallel",
+   "link": "https://www.youtube.com/watch?v=QamPzj0Xzek",
+   "views": 4447246,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 199,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Uscita da due tipi di posto in poco piu' di 3 minuti.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conduite Facile",
+   "titolo": "Creneau (stationnement le long du trottoir) - Comment se corriger",
+   "link": "https://www.youtube.com/watch?v=dJk2zTaHjIs",
+   "views": 642842,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 123,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Non la manovra perfetta, ma come rimediare quando viene storta (2 minuti).",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Conquer Driving",
+   "titolo": "How To Deal with Tailgaters when Driving",
+   "link": "https://www.youtube.com/watch?v=rr4DHWlV3-Y",
+   "views": 1633302,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 1046,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Situazione irritante di tutti i giorni + come gestirla.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
+  },
+  {
+   "data_trovato": "2026-12-31",
+   "data_pubblicato": null,
+   "piattaforma": "youtube",
+   "canale": "Guidare Oggi - Andrea Brusadin",
+   "titolo": "IL SORPASSO: COME ESEGUIRLO IN AUTOSTRADA - consigli per l'ESAME DI GUIDA MA NON SOLO",
+   "link": "https://www.youtube.com/watch?v=pvHj-GBShWU",
+   "views": 92328,
+   "mediana": null,
+   "punteggio": null,
+   "durata": 577,
+   "commenti": null,
+   "formato": "lunghi",
+   "formula": "Una manovra completa in autostrada, utile per esame e vita vera.",
+   "usato_da_noi": false,
+   "nota": "EVERGREEN (ricerca per views, non degli ultimi 30 giorni). Formula ricavata da titolo e durata: video, miniatura e commenti non letti (YouTube li blocca)."
   }
  ],
  "formule": [
@@ -6452,7 +6622,7 @@
     "https://www.youtube.com/watch?v=1nP94lpkARc"
    ],
    "stato": "provata",
-   "risultato_nostro": "Short 28/12 08:00: 1.413 views YouTube dopo circa 4,5 ore. Troppo presto per giudicare. | 29/12: Short del 28/12 08:00 a 15.020 views YouTube (feed RSS, 29/12), 4,5 volte la mediana dei nostri 11 Short dal 25 al 28/12: il migliore del periodo. | 30/12: 16.234 views YouTube in circa 2 giorni.",
+   "risultato_nostro": "Short 28/12 08:00: 1.413 views YouTube dopo circa 4,5 ore. Troppo presto per giudicare. | 29/12: Short del 28/12 08:00 a 15.020 views YouTube (feed RSS, 29/12), 4,5 volte la mediana dei nostri 11 Short dal 25 al 28/12: il migliore del periodo. | 30/12: 16.234 views YouTube in circa 2 giorni. | 31/12: 16.598 views YouTube a 3 giorni.",
    "trovata": "2026-12-26"
   },
   {
@@ -6525,8 +6695,8 @@
     "https://www.youtube.com/watch?v=MO58Ag-iN5M",
     "https://www.youtube.com/watch?v=P9kBQv15C4Q"
    ],
-   "stato": "da provare",
-   "risultato_nostro": "Mai provata.",
+   "stato": "provata",
+   "risultato_nostro": "Mai provata. | 31/12: Short 31/12 08:00 (caffe' e alcol): 868 views YouTube dopo circa 4 ore, troppo presto.",
    "trovata": "2026-12-28"
   },
   {
@@ -6536,8 +6706,8 @@
     "https://www.youtube.com/watch?v=ZoXWFdHImxw",
     "https://www.youtube.com/watch?v=85NvNk3Iw2I"
    ],
-   "stato": "da provare",
-   "risultato_nostro": "Vicino: Short 8/12 'A 100 km/h freni in 2 volte lo spazio? No, 4!' (YT 2.591 a 3 g).",
+   "stato": "provata",
+   "risultato_nostro": "Vicino: Short 8/12 'A 100 km/h freni in 2 volte lo spazio? No, 4!' (YT 2.591 a 3 g). | 31/12: Short 30/12 '20 km a 150 invece che a 130': 1.986 views YouTube in circa 1 giorno, sotto la media: il conto da solo tira poco.",
    "trovata": "2026-12-28"
   },
   {
@@ -6558,8 +6728,8 @@
    "esempi": [
     "https://www.youtube.com/watch?v=RLWX0GKnZ9I"
    ],
-   "stato": "da provare",
-   "risultato_nostro": "Mai provata cosi'. Il nostro 3D permette di rivedere la stessa scena da un altro punto di vista.",
+   "stato": "provata",
+   "risultato_nostro": "Mai provata cosi'. Il nostro 3D permette di rivedere la stessa scena da un altro punto di vista. | 31/12: Short 31/12 12:00 (due auto nella corsia centrale): 496 views dopo meno di 2 ore, troppo presto.",
    "trovata": "2026-12-28"
   },
   {
@@ -6631,7 +6801,7 @@
     "https://www.youtube.com/watch?v=RM9jc-JQWp4"
    ],
    "stato": "provata",
-   "risultato_nostro": "Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234).",
+   "risultato_nostro": "Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234). | 31/12: 55.946 views YouTube a circa 2 giorni, il triplo del secondo nel feed (passo carrabile, 16.598).",
    "trovata": "2026-12-30"
   },
   {
@@ -6666,6 +6836,40 @@
    "stato": "da provare",
    "risultato_nostro": "Mai provata. Vicino: semaforo giallo fisso (Short 18/12).",
    "trovata": "2026-12-30"
+  },
+  {
+   "nome": "Casello: hai sbagliato corsia o la sbarra non si apre",
+   "descrizione": "Un imprevisto da pochi secondi che mette panico. 3 canali italiani, 15.600-57.100.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=g31jHMNkMBQ",
+    "https://www.youtube.com/watch?v=JwHJWCGyp2A",
+    "https://www.youtube.com/watch?v=qWx7MOUDznI"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Mai provata. Vicino: l'autostrada e' il tema piu' forte dei nostri Shorts (corsia di emergenza 55.946 views YouTube a 2 giorni).",
+   "trovata": "2026-12-31"
+  },
+  {
+   "nome": "Uscire da un posto stretto",
+   "descrizione": "Non come si entra, ma come si esce. 3 canali, da 557.000 a 4,45 mln.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=QamPzj0Xzek",
+    "https://www.youtube.com/watch?v=PqPRPOmwQpE",
+    "https://www.youtube.com/watch?v=DmafayB9QSk"
+   ],
+   "stato": "provata",
+   "risultato_nostro": "Gia' toccata: lungo 8/12 'Uscire da un parcheggio stretto' e Short 30/12 '70 cm davanti e 70 dietro' (2.981 views YouTube in circa 20 ore, nella media delle nostre manovre).",
+   "trovata": "2026-12-31"
+  },
+  {
+   "nome": "Attaccato dietro: cosa fai?",
+   "descrizione": "L'auto incollata in autostrada, come reagire. Solo 2 casi: Conquer Driving 1,63 mln e il reel sull'Audi (1,5 mln) gia' in outlier.",
+   "esempi": [
+    "https://www.youtube.com/watch?v=rr4DHWlV3-Y"
+   ],
+   "stato": "da provare",
+   "risultato_nostro": "Mai provata.",
+   "trovata": "2026-12-31"
   }
  ],
  "idee_lunghi": [
@@ -7630,6 +7834,53 @@
    "da_verificare": "Artt. 41 e 146 CdS vigenti. Chi si ferma oltre la linea senza attraversare: le fonti NON concordano (2 punti o 6), quindi non dare punti ne' cifre finche' non e' chiarito.",
    "stato": "nuova",
    "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Casello senza panico: quale corsia prendi, cosa fai se sbagli e se la sbarra non si alza (in 3D)",
+   "formato": "6 situazioni dal posto guida, tu scegli, poi risposta; 5-7 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=g31jHMNkMBQ",
+    "https://www.youtube.com/watch?v=JwHJWCGyp2A",
+    "https://www.youtube.com/watch?v=qWx7MOUDznI"
+   ],
+   "perche_funziona": "3 canali italiani; autostrada = nostro tema piu' forte negli Shorts.",
+   "da_verificare": "Art. 176 CdS sul testo vigente: al casello vale il divieto di retromarcia (piu' fonti, citano la Cassazione). Dare solo l'indicazione di fermarsi e premere il pulsante di assistenza. Niente importi ne' punti: le fonti non concordano. I giorni per pagare il mancato pedaggio NON sono verificati. Segnali delle corsie (Telepass, carte, contanti) da figure ufficiali.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Il sorpasso in autostrada dall'inizio alla fine: quando parti, quando rientri (in 3D, con le domande del quiz)",
+   "formato": "una manovra sola, divisa in 5 momenti, vista dal posto guida e dall'alto; 5-7 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=pvHj-GBShWU"
+   ],
+   "perche_funziona": "92.300 a Guidare Oggi; tema autostrada. Diverso dal lungo del 10/12 (quiz sul sorpasso in generale) e da 'Autostrada senza paura'.",
+   "da_verificare": "Art. 148 c.3 CdS (rientrare appena possibile senza pericolo o intralcio), art. 143 e 154; domande dalla banca dati vigente, non da quelle prima del 2021.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Parcheggio a S venuto male? 5 errori e come rimedi senza ricominciare (in 3D)",
+   "formato": "per ogni errore: dove sei finito, 2 mosse, auto dritta; 5-6 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=dJk2zTaHjIs",
+    "https://www.youtube.com/watch?v=MYBkS8PBgjQ"
+   ],
+   "perche_funziona": "642.800 e 9,6 mln a Conduite Facile con 'come correggersi'; raccoglie la nostra serie 'errore n.1-4'.",
+   "da_verificare": "Manovra da provare nel simulatore 3D; freccia e precedenza, art. 154 CdS.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Chi tampona ha sempre torto? 6 tamponamenti rivisti al VAR (in 3D)",
+   "formato": "scena, voto nei commenti, replay dall'alto; 6-8 min",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=rr4DHWlV3-Y"
+   ],
+   "perche_funziona": "Moviola (nostra formula in prova) su un mito che divide i commenti. Nessun outlier diretto: e' un'idea nostra, da provare prima come Short.",
+   "da_verificare": "Art. 149 CdS e 2054 c.c.: la colpa di chi tampona e' presunta ma ammette prova contraria (ostacolo anomalo e imprevedibile). Dire 'di solito', mai 'sempre' o 'mai'.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
   }
  ],
  "idee_shorts": [
@@ -8987,7 +9238,7 @@
    ],
    "perche_funziona": "Stessa famiglia del passo carrabile, il nostro Short migliore dal 25/12 (15.020). 68.000 views a Pagare Meno Tasse.",
    "da_verificare": "Art. 157 c.2 (margine destro, secondo il senso di marcia) e c.4 (senso unico urbano: anche a sinistra se restano almeno 3 metri): rileggere sul testo vigente. Niente importi.",
-   "stato": "nuova",
+   "stato": "usata 2026-12-30 (Short del 01/01 08:00)",
    "trovata": "2026-12-29"
   },
   {
@@ -9059,7 +9310,7 @@
    ],
    "perche_funziona": "Seguito del nostro Short migliore su YouTube (39.522 in circa 25 ore).",
    "da_verificare": "Testo vigente degli artt. 176 e 177 CdS (qui letti solo riassunti via ricerca web); riforma del Codice: ricontrollare se e' in vigore. La lettera c) del comma 1 vale per tutti i veicoli; resta l'eccezione dell'uscita dai 500 m.",
-   "stato": "nuova",
+   "stato": "usata 2026-12-30 (Short del 01/01 12:00)",
    "trovata": "2026-12-30"
   },
   {
@@ -9128,6 +9379,73 @@
    "da_verificare": "Art. 154 CdS; ricordare anche il controllo dell'angolo cieco.",
    "stato": "nuova",
    "trovata": "2026-12-30"
+  },
+  {
+   "titolo_lavoro": "Casello, hai preso la corsia sbagliata: fai retromarcia? SI/NO",
+   "formato": "dilemma dal posto guida, 25-30 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=g31jHMNkMBQ",
+    "https://www.youtube.com/watch?v=qWx7MOUDznI"
+   ],
+   "perche_funziona": "Tema autostrada + errore che capita a tutti.",
+   "da_verificare": "Art. 176 CdS sul testo vigente: al casello vale il divieto di retromarcia (piu' fonti, citano la Cassazione). Dare solo l'indicazione di fermarsi e premere il pulsante di assistenza. Niente importi ne' punti: le fonti non concordano. I giorni per pagare il mancato pedaggio NON sono verificati.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "La sbarra del casello non si alza: quale pulsante premi?",
+   "formato": "imprevisto con 3 risposte a colori, 25 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=JwHJWCGyp2A"
+   ],
+   "perche_funziona": "16.900 a un canale di viaggi; imprevisto semplice da mostrare.",
+   "da_verificare": "Art. 176 CdS sul testo vigente: al casello vale il divieto di retromarcia (piu' fonti, citano la Cassazione). Dare solo l'indicazione di fermarsi e premere il pulsante di assistenza. Niente importi ne' punti: le fonti non concordano. I giorni per pagare il mancato pedaggio NON sono verificati.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Auto incollata dietro in autostrada: ROSSA frena, BLU accelera, GIALLA si sposta. Chi fa bene?",
+   "formato": "3 auto a colori, voto nei commenti, 30 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=rr4DHWlV3-Y"
+   ],
+   "perche_funziona": "1,63 mln a Conquer Driving, 1,5 mln al reel sull'Audi.",
+   "da_verificare": "Artt. 141, 143 e 149 CdS: spostarsi a destra quando e' libero e sicuro, senza frenare per dispetto.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Hai superato in autostrada: quando puoi rientrare? A) subito B) quando la vedi nello specchietto C) mai",
+   "formato": "vista specchietto, conto alla rovescia, 25-30 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=pvHj-GBShWU"
+   ],
+   "perche_funziona": "Seguito naturale di 'chi ha sbagliato' al centro (31/12).",
+   "da_verificare": "Art. 148 c.3 CdS. Il trucco dello specchietto e' un consiglio pratico, non una norma: dirlo.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Parcheggio a S finito a 1 metro dal marciapiede: come ti avvicini senza uscire?",
+   "formato": "errore + correzione in 2 mosse, 30 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=dJk2zTaHjIs"
+   ],
+   "perche_funziona": "642.800 a Conduite Facile; la nostra serie S tiene (7.243 l'errore n.4). Diverso dallo Short dell'1/1 (auto storta).",
+   "da_verificare": "Manovra provata in 3D; distanza massima dal marciapiede dalla banca dati.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
+  },
+  {
+   "titolo_lavoro": "Un'auto ti taglia la strada e la tamponi: hai torto per forza?",
+   "formato": "moviola, 30 s",
+   "ispirato_da": [
+    "https://www.youtube.com/watch?v=rr4DHWlV3-Y"
+   ],
+   "perche_funziona": "Domanda che divide; prova veloce per il lungo sui tamponamenti. Nessun outlier diretto.",
+   "da_verificare": "Art. 149 CdS: colpa presunta, si valuta la condotta di tutti e due. Conclusione: dipende da cosa riesci a provare.",
+   "stato": "nuova",
+   "trovata": "2026-12-31"
   }
  ],
  "esclusi": [
@@ -9298,6 +9616,11 @@
    "data": "2026-12-30",
    "esito": "completo su YouTube; TikTok e Instagram non letti",
    "nota": "41 outlier dai canali seguiti, 9 dei 13 nuovi fuori tema (auto d'epoca, Euro 7, bollo, politica). Nessun canale nuovo valido: Guidoio (mediana circa 3.700) ed Edoardo Jannone (auto sportive) controllati e non aggiunti. Evergreen nuovi: corsia di emergenza, porte verdi in galleria, cambio corsia allo specchietto, rosso e T-Red. Scartati: Rettungsgasse (4,6 mln, regola tedesca), oggetti vietati, Euro 7. 4 formule, 4 idee lunghi + 7 Shorts. Nessuna trascrizione, miniatura o commento letto; vidIQ a 0 crediti fino al 22/01. Short 29/12 'Coda in autostrada: puoi usare la corsia di emergenza?': 39.522 views YouTube in circa 25 ore, il piu' visto dei 15 Shorts nel feed (il secondo e' a 16.234)."
+  },
+  {
+   "data": "2026-12-31",
+   "esito": "completo su YouTube; TikTok e Instagram non letti",
+   "nota": "23 outlier dai canali seguiti; i nuovi sopra 2,5x sono tutti fuori tema (auto d'epoca, scooter, contanti, casa). Nessun canale nuovo valido. Evergreen nuovi: casello, uscire da posto stretto, correggere la S, attaccato dietro, sorpasso in autostrada. Scartati: moto tra le auto in coda (regola italiana non chiara), auto d'epoca, truffe del pieno. 3 formule, 4 idee lunghi + 6 Shorts. Nessuna trascrizione, miniatura o commento letto; vidIQ a 0 crediti fino al 22/01."
   }
  ]
 }
