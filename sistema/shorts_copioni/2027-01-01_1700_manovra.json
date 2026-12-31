@@ -1,0 +1,65 @@
+{
+ "formato": "pettine_storto",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Entri in retromarcia nel posto a destra e resti storto. Ora vai avanti: da che parte giri il volante?",
+   "chiave": [
+    "storto.",
+    "volante?"
+   ],
+   "min": 6.4
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "A sinistra. Volante tutto a sinistra e avanti piano, poco più di un metro.",
+   "chiave": [
+    "sinistra.",
+    "avanti",
+    "metro."
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Poi retromarcia: volante tutto a destra, e indietro finché sei parallelo alle linee.",
+   "chiave": [
+    "retromarcia:",
+    "destra,",
+    "parallelo"
+   ],
+   "min": 6.2
+  },
+  {
+   "voce": "Adesso ruote dritte, e indietro piano fino in fondo.",
+   "chiave": [
+    "dritte,",
+    "fondo."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Perché eri storto? Avevi raddrizzato le ruote troppo presto.",
+   "chiave": [
+    "storto?",
+    "troppo",
+    "presto."
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "Se vedi che la linea si avvicina, fermati subito e correggi. Salva il video per la prossima volta.",
+   "chiave": [
+    "fermati",
+    "subito",
+    "Salva"
+   ],
+   "min": 5.2,
+   "extra": 0.8
+  }
+ ]
+}

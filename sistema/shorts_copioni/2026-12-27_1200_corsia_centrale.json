@@ -1,0 +1,61 @@
+{
+ "formato": "corsia_centrale",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Autostrada a tre corsie, la destra è libera, ma tu resti in quella centrale. Si può?",
+   "chiave": [
+    "libera,",
+    "centrale.",
+    "può?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "No. Devi viaggiare nella corsia più libera a destra, anche se vai al limite.",
+   "chiave": [
+    "No.",
+    "destra,"
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Quella centrale e quella di sinistra servono per sorpassare. Davanti c'è un camion? Freccia, e lo superi.",
+   "chiave": [
+    "sorpassare.",
+    "Freccia,"
+   ],
+   "min": 7.4
+  },
+  {
+   "voce": "Finito il sorpasso, freccia a destra e rientri.",
+   "chiave": [
+    "destra",
+    "rientri."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "All'esame lo chiedono così: con tre corsie si percorre, di norma, la corsia più libera a destra. È vero.",
+   "chiave": [
+    "All'esame",
+    "destra.",
+    "vero."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "E tu, quanti ne vedi sempre al centro?",
+   "chiave": [
+    "centro?"
+   ],
+   "extra": 1.0
+  }
+ ]
+}
