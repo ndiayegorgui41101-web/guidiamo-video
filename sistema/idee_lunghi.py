@@ -11,7 +11,7 @@ CANALI_IT = ['@GuidareOggi-AndreaBrusadin', '@AutoscuolaMantica', '@AutoscuolaMA
              '@Aspirantiallaguida', '@AngeloGreco', '@TolfidoGiosi', '@gianfalco4990']
 CANALI_EST = ['@ZedDrivingSchool', '@ParkingTutorial', '@dmvpermitpracticetest', '@roadsignsfordrivingtest', '@ConquerDriving',
               '@worlddriving', '@ConduiteFacile', '@smartdrivetest', '@DrivingTV1111', '@LamarsDrivingInstructor', '@TorontoDrivers']
-RICERCHE_IT = ['quiz patente b 2026', 'esame teoria patente', 'esame di guida patente b', 'parcheggio a s', 'parcheggio in retromarcia',
+RICERCHE_IT = ['quiz patente b 2027', 'esame teoria patente', 'esame di guida patente b', 'parcheggio a s', 'parcheggio in retromarcia',
                'rotatoria come si percorre', 'precedenza incroci patente', 'segnali stradali patente', 'nuovo codice della strada',
                'errori esame di guida', 'neopatentati', 'multe codice della strada', 'spie auto cruscotto', 'autostrada come guidare']
 # sp: ordina per visualizzazioni + caricati nell'ultimo mese / anno, solo video, durata 4-20 min

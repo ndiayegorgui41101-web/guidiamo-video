@@ -36,7 +36,7 @@ def controlla(t, miniatura='', usati=()):
     if t.strip().endswith('?'): prob.append('domanda: meglio un\'affermazione'); p -= 1
     if re.search(r"\b(e'|perche'|piu'|cosi'|puo')", t, re.I) or re.search(r'\bpiu\b|\bperche\b', t, re.I): prob.append('accenti'); p -= 1
     if re.search(r'quiz|esame|codice', t, re.I) and not re.search(r'202\d', t) and re.search(r'quiz|esame di teoria|codice della strada', t, re.I):
-        prob.append('valuta l\'anno 2026 (esame/codice aggiornati)')
+        prob.append('valuta l\'anno 2027 (esame/codice aggiornati)')
     if miniatura:
         comuni = {w for w in re.findall(r'\w{4,}', t.lower())} & {w for w in re.findall(r'\w{4,}', miniatura.lower())}
         comuni = {w for w in comuni if not re.fullmatch(PAROLE_CHIAVE, w, re.I) and not re.match(PAROLE_CHIAVE, w, re.I)}   # la parola chiave di ricerca puo' stare in entrambi
