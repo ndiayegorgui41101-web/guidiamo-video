@@ -5139,11 +5139,14 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": [
+    "-3398049606057308701",
+    "2589205469305720678"
+   ],
+   "vidiq_upload_id": "039c43bd-2712-46bd-96d6-7d4a49e1d2a7",
    "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
    "preparato_il": "2027-01-01",
-   "stato": "PRONTO"
+   "stato": "PROGRAMMATO l'1/1 in Metricool (FB+TT 08:00, YouTube 09:15)"
   },
   {
    "data": "2027-01-03",
@@ -5192,11 +5195,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-7312042094441840565",
+   "vidiq_upload_id": "4f6ed0ce-e082-4e7b-b446-ebcb276ec765",
    "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
    "preparato_il": "2027-01-01",
-   "stato": "PRONTO"
+   "stato": "PROGRAMMATO l'1/1 in Metricool (YouTube, Facebook, TikTok)"
   },
   {
    "data": "2027-01-03",
@@ -5247,11 +5250,11 @@
     }
    },
    "letture": [],
-   "uuid_metricool": null,
-   "vidiq_upload_id": null,
+   "uuid_metricool": "-3062110328492568777",
+   "vidiq_upload_id": "d239a324-1604-4361-b5cf-96a2bdddf8c8",
    "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
    "preparato_il": "2027-01-01",
-   "stato": "PRONTO"
+   "stato": "PROGRAMMATO l'1/1 in Metricool (YouTube, Facebook, TikTok)"
   }
  ],
  "esperimenti": [
