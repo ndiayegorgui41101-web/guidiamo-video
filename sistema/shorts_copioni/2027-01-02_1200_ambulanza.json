@@ -1,0 +1,68 @@
+{
+ "formato": "ambulanza_coda",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Coda in autostrada, sirena dietro di te, e la corsia di emergenza non c'è. Da che parte ti sposti?",
+   "chiave": [
+    "sirena",
+    "non",
+    "parte"
+   ],
+   "min": 6.2
+  },
+  {
+   "voce": "",
+   "chiave": [],
+   "pausa": 3
+  },
+  {
+   "voce": "A sinistra. Se sei nella prima corsia di destra, mettiti il più vicino possibile alla striscia di sinistra.",
+   "chiave": [
+    "sinistra.",
+    "vicino",
+    "sinistra."
+   ],
+   "min": 6.6
+  },
+  {
+   "voce": "Così lo spazio si apre a destra, e i soccorsi passano lì.",
+   "chiave": [
+    "apre",
+    "destra,",
+    "passano"
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "Vale anche quando la corsia di emergenza c'è, ma non basta per farli passare.",
+   "chiave": [
+    "anche",
+    "non",
+    "basta"
+   ],
+   "min": 4.6
+  },
+  {
+   "voce": "E non seguire l'ambulanza per saltare la coda: sorpassare accodandosi è vietato.",
+   "chiave": [
+    "non",
+    "saltare",
+    "vietato."
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "È una domanda vera dell'esame. Tu ti saresti spostato a destra?",
+   "chiave": [
+    "esame.",
+    "Tu",
+    "destra?"
+   ],
+   "min": 4.2,
+   "extra": 0.9
+  }
+ ]
+}

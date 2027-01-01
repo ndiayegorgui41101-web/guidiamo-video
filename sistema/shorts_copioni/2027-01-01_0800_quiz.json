@@ -1,0 +1,58 @@
+{
+ "formato": "contromano",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Trovi posto dall'altra parte della strada. Puoi parcheggiare contromano?",
+   "chiave": [
+    "posto",
+    "contromano?"
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "No. Se la strada è a doppio senso, ti metti a destra, nel senso di marcia.",
+   "chiave": [
+    "No.",
+    "destra,",
+    "marcia."
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "Anche perché poi, per ripartire, ti trovi di fronte a chi arriva.",
+   "chiave": [
+    "ripartire,",
+    "fronte"
+   ],
+   "min": 4.4
+  },
+  {
+   "voce": "C'è un'eccezione: in città, nelle strade a senso unico, puoi sostare anche a sinistra. Ma devono restare liberi almeno tre metri.",
+   "chiave": [
+    "eccezione:",
+    "unico,",
+    "sinistra.",
+    "tre",
+    "metri."
+   ],
+   "min": 8.0
+  },
+  {
+   "voce": "All'esame ti scrivono: nel senso unico la sosta a sinistra è sempre consentita. È falso, proprio per quel sempre. Tu avevi detto sì o no?",
+   "chiave": [
+    "sempre",
+    "falso,",
+    "no?"
+   ],
+   "min": 6.5,
+   "extra": 0.9
+  }
+ ]
+}

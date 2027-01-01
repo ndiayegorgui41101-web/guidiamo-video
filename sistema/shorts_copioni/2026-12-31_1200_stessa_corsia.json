@@ -1,0 +1,69 @@
+{
+ "formato": "stessa_corsia",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Autostrada. Tu da destra, lui da sinistra: entrate insieme nella corsia centrale. Chi sbaglia?",
+   "chiave": [
+    "Tu",
+    "lui",
+    "insieme",
+    "sbaglia?"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "",
+   "chiave": [],
+   "pausa": 3
+  },
+  {
+   "voce": "Tutti e due. Chi cambia corsia deve prima controllare che sia libera, davanti e dietro.",
+   "chiave": [
+    "Tutti",
+    "due.",
+    "libera,"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Avete guardato solo la corsia centrale. Era vuota, sì, ma in quel momento ci stava entrando anche l'altro.",
+   "chiave": [
+    "solo",
+    "vuota,",
+    "entrando"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Rifacciamola. Specchietto, e uno sguardo anche alla terza corsia. Lui sta rientrando? Aspetti che sia passato. Poi freccia, e vai.",
+   "chiave": [
+    "Specchietto,",
+    "terza",
+    "Aspetti",
+    "freccia,"
+   ],
+   "min": 8.0
+  },
+  {
+   "voce": "All'esame ti dicono: per spostarsi nella corsia di destra non serve particolare attenzione. Falso, vale anche per chi rientra.",
+   "chiave": [
+    "destra",
+    "Falso,",
+    "rientra."
+   ],
+   "min": 7.0
+  },
+  {
+   "voce": "E tu, la terza corsia la guardi sempre?",
+   "chiave": [
+    "terza",
+    "sempre?"
+   ],
+   "min": 2.6,
+   "extra": 0.9
+  }
+ ]
+}
