@@ -1,0 +1,12 @@
+{
+ "formato": "divieto_orari",
+ "ding": [2],
+ "battute": [
+  {"voce": "Sono le nove di sera, sei in città, e c'è il divieto di sosta. Puoi parcheggiare?", "chiave": ["nove", "sosta.", "parcheggiare?"], "min": 5.4},
+  {"voce": "", "pausa": 3},
+  {"voce": "Sì. In città, se sotto non c'è scritto altro, questo divieto vale dalle otto alle venti. Alle nove di sera è finito.", "chiave": ["Sì.", "otto", "venti."], "min": 6.0},
+  {"voce": "Fuori città invece vale sempre, giorno e notte. E vale sempre anche in città, se sotto c'è scritto zero ventiquattro.", "chiave": ["sempre,", "zero", "ventiquattro."], "min": 6.0},
+  {"voce": "E occhio alla croce. Quello è il divieto di fermata, e di norma vale a tutte le ore.", "chiave": ["croce.", "fermata,", "tutte"], "min": 5.0},
+  {"voce": "All'esame ti scrivono: in città vieta la sosta dalle venti alle otto. È falso, è il contrario. Tu avresti parcheggiato?", "chiave": ["falso,", "contrario.", "parcheggiato?"], "min": 6.0, "extra": 0.9}
+ ]
+}
