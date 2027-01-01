@@ -577,6 +577,45 @@
     "Manovra simulata (modello a bicicletta), controllo 15 cm da auto e cordolo",
     "Quiz ministeriale V: sosta 'il piu' vicino possibile al margine destro della carreggiata, parallelamente ad esso'"
    ]
+  },
+  {
+   "data": "2027-01-01",
+   "per": "2027-01-03 08:00",
+   "formato": "quiz",
+   "argomento": "Cartello ruota con catene (fig. 107): si passa solo con catene o pneumatici invernali; trappola catene non omologate = come non averle; catene sulle ruote motrici",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712527904604769569"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: il segnale (fig. 107) consente il transito solo con catene da neve o pneumatici invernali",
+    "Quiz ministeriale V: catene non omologate = sanzionabile come chi ne e' sprovvisto; catene sulle ruote motrici"
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "per": "2027-01-03 12:00",
+   "formato": "argomento",
+   "argomento": "Divieto di sorpasso (fig. 56) con una moto davanti: si puo' superare (moto e ciclomotori a due ruote, biciclette), auto camion e autobus no; con la linea continua non la si oltrepassa",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: il segnale (fig. 56) consente il sorpasso di motocicli, ciclomotori a due ruote e biciclette; F per auto e camion"
+   ]
+  },
+  {
+   "data": "2027-01-01",
+   "per": "2027-01-03 17:00",
+   "formato": "argomento",
+   "argomento": "Semaforo giallo fisso: fermarsi se si puo' senza pericolo; troppo vicino = passi e liberi l'incrocio; 'si passa sempre' e 'ci si ferma sempre' sono FALSI",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+    "nostro vigile contro semaforo (30/12): 28.571 FB, 18.083 YT, 17.762 TikTok in 2 giorni"
+   ],
+   "fonti": [
+    "Quiz ministeriale (fig. 154): V fermarsi prima della striscia di arresto se possibile in sicurezza, V sgombrare l'incrocio se troppo vicini; F passare sempre, F fermarsi in ogni caso",
+    "CdS art. 41 c.10"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -2258,7 +2297,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "04dd4a17-96db-45ff-8bf5-c57ac7de4234",
-   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim"
+   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim | 1/1/2027: rifatto in 3D con la stessa voce, in uscita il 3/1/2027"
   },
   {
    "data": "2026-12-12",
@@ -2291,7 +2330,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "efd9cab5-be36-4a56-94e5-c5f48afb4dbf",
-   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim"
+   "nota": "NON programmato: il 12/12 07:16 la programmazione in Metricool e' stata bloccata dai permessi della sessione (auto mode); in attesa del si' di Khadim | 1/1/2027: rifatto in 3D con la stessa voce, in uscita il 3/1/2027"
   },
   {
    "data": "2026-12-12",
@@ -2748,7 +2787,7 @@
    "letture": [],
    "uuid_metricool": null,
    "vidiq_upload_id": "299e7669-23ef-4f42-9e6a-b3193fbe0044",
-   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo)",
+   "nota": "non uscito il 14/12 (nessun si' di Khadim alle 07:15); riproposto per il 15/12 dal giro del 14/12, che non ha fatto Shorts nuovi per non spendere gli ultimi 4.382 crediti Lumenon; non uscito nemmeno il 15/12 (scheda senza risposta); riproposto per il 17/12 dal giro del 16/12 (crediti 4.382, nessuno Short nuovo); non uscito nemmeno il 17/12 (scheda senza risposta, nessun post in Metricool); riproposto per il 18/12 dal giro del 17/12 (crediti 4.382, nessuno Short nuovo) | 1/1/2027: rifatto in 3D con la stessa voce, in uscita il 3/1/2027",
    "preparato_il": "2026-12-13"
   },
   {
@@ -2805,17 +2844,17 @@
     "youtube": {
      "1g": 1822,
      "3g": 2848,
-     "7g": null
+     "7g": 3353
     },
     "facebook": {
      "1g": 451,
      "3g": 787,
-     "7g": null
+     "7g": 1040
     },
     "tiktok": {
      "1g": 274,
      "3g": 464,
-     "7g": null
+     "7g": 547
     }
    },
    "letture": [
@@ -2879,6 +2918,15 @@
       "tiktok": 516
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 3353,
+      "facebook": 1040,
+      "tiktok": 547
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6464914094548339702",
@@ -2918,17 +2966,17 @@
     "youtube": {
      "1g": 2391,
      "3g": 4390,
-     "7g": null
+     "7g": 5625
     },
     "facebook": {
      "1g": 1103,
      "3g": 1453,
-     "7g": null
+     "7g": 7924
     },
     "tiktok": {
      "1g": 525,
      "3g": 2164,
-     "7g": null
+     "7g": 2558
     }
    },
    "letture": [
@@ -2992,6 +3040,15 @@
       "tiktok": 2469
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 5625,
+      "facebook": 7924,
+      "tiktok": 2558
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1667395768622271485",
@@ -3036,12 +3093,12 @@
     "facebook": {
      "1g": 408,
      "3g": 1263,
-     "7g": null
+     "7g": 1793
     },
     "tiktok": {
      "1g": 5637,
      "3g": 32628,
-     "7g": null
+     "7g": 45243
     }
    },
    "letture": [
@@ -3095,6 +3152,15 @@
       "tiktok": 44428
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": null,
+      "facebook": 1793,
+      "tiktok": 45243
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3212733111543677459",
@@ -3193,6 +3259,15 @@
       "tiktok": 1063
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 1885,
+      "facebook": 1028,
+      "tiktok": 1094
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "9214670075392380522",
@@ -3291,6 +3366,15 @@
       "tiktok": 644
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": null,
+      "facebook": 1343,
+      "tiktok": 682
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "2996064434428857011",
@@ -3387,6 +3471,15 @@
       "tiktok": 12303
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": null,
+      "facebook": 1117,
+      "tiktok": 12551
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2142507370822810150",
@@ -3474,6 +3567,15 @@
       "tiktok": 8366
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": null,
+      "facebook": 20097,
+      "tiktok": 8470
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-9145251568033445967",
@@ -3564,6 +3666,15 @@
       "tiktok": 1497
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": null,
+      "facebook": 64832,
+      "tiktok": 1721
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3476744612145613098",
@@ -3652,6 +3763,15 @@
       "tiktok": 5111
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 6563,
+      "facebook": 5355,
+      "tiktok": 5167
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2821567958539153579",
@@ -3739,6 +3859,15 @@
       "tiktok": 431
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 17191,
+      "facebook": 15863,
+      "tiktok": 462
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": [
@@ -3829,6 +3958,15 @@
       "tiktok": 579
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 9371,
+      "facebook": 192534,
+      "tiktok": 624
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6680415528885008942",
@@ -3907,6 +4045,15 @@
       "tiktok": 891
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 5253,
+      "facebook": 87378,
+      "tiktok": 958
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-7678956587198103302",
@@ -3945,17 +4092,17 @@
    "views": {
     "youtube": {
      "1g": 4130,
-     "3g": null,
+     "3g": 6608,
      "7g": null
     },
     "facebook": {
      "1g": 17223,
-     "3g": null,
+     "3g": 47862,
      "7g": null
     },
     "tiktok": {
      "1g": 339,
-     "3g": null,
+     "3g": 689,
      "7g": null
     }
    },
@@ -3986,6 +4133,15 @@
       "tiktok": 604
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 6608,
+      "facebook": 47862,
+      "tiktok": 689
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": [
@@ -4026,17 +4182,17 @@
    "views": {
     "youtube": {
      "1g": 46420,
-     "3g": null,
+     "3g": 58394,
      "7g": null
     },
     "facebook": {
      "1g": 68882,
-     "3g": null,
+     "3g": 89542,
      "7g": null
     },
     "tiktok": {
      "1g": 2184,
-     "3g": null,
+     "3g": 18643,
      "7g": null
     }
    },
@@ -4067,6 +4223,15 @@
       "tiktok": 10529
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 58394,
+      "facebook": 89542,
+      "tiktok": 18643
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6687391507753879085",
@@ -4104,17 +4269,17 @@
    "views": {
     "youtube": {
      "1g": 3903,
-     "3g": null,
+     "3g": 7705,
      "7g": null
     },
     "facebook": {
      "1g": 650,
-     "3g": null,
+     "3g": 1487,
      "7g": null
     },
     "tiktok": {
      "1g": 11038,
-     "3g": null,
+     "3g": 60564,
      "7g": null
     }
    },
@@ -4136,6 +4301,15 @@
       "tiktok": 48744
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 7705,
+      "facebook": 1487,
+      "tiktok": 60564
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "4030023284946454389",
@@ -4206,6 +4380,15 @@
       "tiktok": 12615
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 18083,
+      "facebook": 28571,
+      "tiktok": 17762
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-3073694913412511946 (FB+TT 08:00), -5942276937226172427 (YT 09:15)",
@@ -4276,6 +4459,15 @@
       "tiktok": 442
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 2344,
+      "facebook": 7634,
+      "tiktok": 534
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6687131955090181263",
@@ -4337,6 +4529,15 @@
       "tiktok": 1383
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 5249,
+      "facebook": 3951,
+      "tiktok": 4413
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1066797766544805330",
@@ -4374,17 +4575,17 @@
    "link_facebook": "https://facebook.com/reel/1189442370375143",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1267,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1286,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 212,
      "3g": null,
      "7g": null
     }
@@ -4398,6 +4599,15 @@
       "tiktok": null
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 1267,
+      "facebook": 1286,
+      "tiktok": 212
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": [
@@ -4438,17 +4648,17 @@
    "link_facebook": "https://facebook.com/reel/1635947228560689",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 3496,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 8342,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 4467,
      "3g": null,
      "7g": null
     }
@@ -4462,6 +4672,15 @@
       "tiktok": null
      },
      "fonte": "feed RSS YouTube + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 3496,
+      "facebook": 8342,
+      "tiktok": 4467
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-1519537737425992560",
@@ -4499,22 +4718,32 @@
    "link_facebook": "https://facebook.com/reel/1067287859757672",
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 2970,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 1084,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 1381,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 2970,
+      "facebook": 1084,
+      "tiktok": 1381
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "691070460716666254",
    "vidiq_upload_id": "2633978f-c567-46a4-a133-1680707d852f",
    "nota": "stile 3D, short3d.py (formati nuovi 29/12)",
@@ -4545,7 +4774,7 @@
     "https://www.youtube.com/watch?v=A5noYLSuje8 (68.000 views)",
     "nostro passo carrabile del 28/12: 16.310 su YouTube in 2 giorni"
    ],
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/An-uEWzTPdE",
    "link_tiktok": null,
    "link_facebook": null,
    "views": {
@@ -4565,7 +4794,17 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 1822,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": [
     "6528629963630333697",
     "5131659803946994499"
@@ -4573,7 +4812,7 @@
    "vidiq_upload_id": "7279f68d-4891-4f00-ba43-80dee834eabe",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PROGRAMMATO il 30/12 in Metricool (FB+TT 08:00, YouTube 09:15)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Se la strada è a doppio senso no: si parcheggia a destra, nel senso di marcia. In città, a senso unico, puoi sostare anche a sinistra, se restano liberi almeno 3 metri. Tu avevi detto sì o no? #patente #parcheggio #quizpatente #codicedellastrada #scuolaguida #shorts",
    "tag": [
     "parcheggio contromano",
@@ -4599,7 +4838,7 @@
     "nostro Short coda in autostrada del 29/12: 46.420 su YouTube e 68.882 su Facebook in 1 giorno",
     "https://www.youtube.com/watch?v=bkFE_I3llD8 (196.000 views)"
    ],
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/0rac3nzIjaM",
    "link_tiktok": null,
    "link_facebook": null,
    "views": {
@@ -4619,12 +4858,22 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-01 16:55",
+     "views": {
+      "youtube": 2692,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-853339086609562498",
    "vidiq_upload_id": "3dbd537c-17a2-47b9-ac67-8bd375348d48",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PROGRAMMATO il 30/12 in Metricool (YouTube, FB e TikTok 12:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "No: per le moto vale la stessa regola delle auto. La corsia di emergenza resta libera per i soccorsi. In caso di ingorgo la usi solo per uscire, dal cartello dei 500 metri. La riforma di cui si parla oggi non è in vigore. Tu lo sapevi? #patente #moto #autostrada #corsiadiemergenza #quizpatente #shorts",
    "tag": [
     "corsia di emergenza",
@@ -4841,6 +5090,168 @@
     "parcheggio parallelo"
    ],
    "file": "1700_manovra"
+  },
+  {
+   "data": "2027-01-03",
+   "ora": "08:00",
+   "formato": "quiz",
+   "file": "0800_catene",
+   "durata": 40.9,
+   "argomento": "Cartello ruota con catene (fig. 107): si passa solo con catene o pneumatici invernali; trappola catene non omologate = come non averle; catene sulle ruote motrici",
+   "titolo": "Ruota con le catene: cosa ti obbliga a fare questo cartello? ❄️🤔",
+   "hook": "Lo trovi d'inverno, sulle strade di montagna. Una ruota con le catene. Cosa significa?",
+   "ispirato_da": [
+    "https://www.tiktok.com/@macchinaspiegata/video/7712527904604769569"
+   ],
+   "descrizione": "Da quel cartello in poi si passa solo con le catene o con le gomme invernali. E se le catene non sono omologate, è come non averle. Sulla neve vanno sulle ruote motrici. Tu le hai in macchina? ❄️ #patente #catenedaneve #quizpatente #gommeinvernali #scuolaguida #shorts",
+   "tag": [
+    "catene da neve",
+    "gomme invernali",
+    "segnali di obbligo",
+    "cartelli stradali",
+    "quiz patente",
+    "patente B",
+    "guida sulla neve",
+    "scuola guida"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: il segnale (fig. 107) consente il transito solo con catene da neve o pneumatici invernali",
+    "Quiz ministeriale V: catene non omologate = sanzionabile come chi ne e' sprovvisto; catene sulle ruote motrici"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
+   "preparato_il": "2027-01-01",
+   "stato": "PRONTO"
+  },
+  {
+   "data": "2027-01-03",
+   "ora": "12:00",
+   "formato": "argomento",
+   "file": "1200_divieto_moto",
+   "durata": 32.2,
+   "argomento": "Divieto di sorpasso (fig. 56) con una moto davanti: si puo' superare (moto e ciclomotori a due ruote, biciclette), auto camion e autobus no; con la linea continua non la si oltrepassa",
+   "titolo": "Divieto di sorpasso e una moto davanti: la puoi superare? 🏍️🤔",
+   "hook": "C'è il divieto di sorpasso. Davanti a te, una moto lenta. La puoi superare?",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288"
+   ],
+   "descrizione": "Sì: il cartello vieta di superare i veicoli a motore, ma non le moto e i ciclomotori a due ruote. Anche le bici si possono superare. Occhio però alla linea continua: non si oltrepassa mai. Tu lo sapevi? 🏍️ #patente #sorpasso #divietodisorpasso #quizpatente #moto #shorts",
+   "tag": [
+    "divieto di sorpasso",
+    "sorpasso moto",
+    "cartelli stradali",
+    "linea continua",
+    "quiz patente",
+    "patente B",
+    "codice della strada",
+    "scuola guida"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: il segnale (fig. 56) consente il sorpasso di motocicli, ciclomotori a due ruote e biciclette; F per auto e camion"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
+   "preparato_il": "2027-01-01",
+   "stato": "PRONTO"
+  },
+  {
+   "data": "2027-01-03",
+   "ora": "17:00",
+   "formato": "argomento",
+   "file": "1700_giallo",
+   "durata": 37.0,
+   "argomento": "Semaforo giallo fisso: fermarsi se si puo' senza pericolo; troppo vicino = passi e liberi l'incrocio; 'si passa sempre' e 'ci si ferma sempre' sono FALSI",
+   "titolo": "Semaforo giallo: acceleri per passare o ti fermi? 🚦🤔",
+   "hook": "Il semaforo diventa giallo. Acceleri per passare?",
+   "ispirato_da": [
+    "https://www.tiktok.com/@viapatente/video/7707208915867520288",
+    "nostro vigile contro semaforo (30/12): 28.571 FB, 18.083 YT, 17.762 TikTok in 2 giorni"
+   ],
+   "descrizione": "Con il giallo fisso ci si ferma prima della linea di arresto, se si può senza pericolo. Se sei troppo vicino per fermarti in sicurezza, passi e liberi l'incrocio. Il giallo non è un verde più lungo! Tu ti fermi o acceleri? 🚦 #patente #semaforo #semaforogiallo #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "semaforo giallo",
+    "semaforo",
+    "incrocio",
+    "quiz patente",
+    "patente B",
+    "codice della strada",
+    "esame di guida",
+    "scuola guida"
+   ],
+   "fonti": [
+    "Quiz ministeriale (fig. 154): V fermarsi prima della striscia di arresto se possibile in sicurezza, V sgombrare l'incrocio se troppo vicini; F passare sempre, F fermarsi in ogni caso",
+    "CdS art. 41 c.10"
+   ],
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": null,
+   "vidiq_upload_id": null,
+   "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
+   "preparato_il": "2027-01-01",
+   "stato": "PRONTO"
   }
  ],
  "esperimenti": [
@@ -4996,21 +5407,21 @@
    "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
    "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'quiz' nello stile 2D",
    "esito_il": "2027-01-01",
-   "esito": null
+   "esito": "CONFERMATA contro le mediane usate allora (3 g: YT 2.848, FB 787, TT 464 contro 1.400 / 309 / -), ma NON contro i quiz 2D di dicembre (YT 2.175, FB 5.529, TT 602): sopra solo su YouTube. 7 g: YT 3.353, FB 1.040, TT 547"
   },
   {
    "video": "2026-12-25 14:00 argomento",
    "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
    "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'argomento' nello stile 2D",
    "esito_il": "2027-01-01",
-   "esito": null
+   "esito": "CONFERMATA (3 g: YT 4.390, FB 1.453, TT 2.164 contro 1.600 / 437 / -; argomenti 2D di dicembre 2.591 / 4.944 / 511: sopra su YouTube e TikTok). 7 g: YT 5.625, FB 7.924, TT 2.558: su Facebook cresciuto 5 volte fra 3 e 7 g"
   },
   {
    "video": "2026-12-25 17:00 manovra",
    "variabile": "STILE 3D a tutto schermo con sottotitoli a ritagli (stesso formato di sempre, cambia solo lo stile)",
    "ipotesi": "views a 3 g su YouTube, Facebook e TikTok sopra la mediana del formato 'manovra' nello stile 2D",
    "esito_il": "2027-01-01",
-   "esito": null
+   "esito": "CONFERMATA su TikTok (3 g 32.628 contro 1.357 delle manovre 2D di dicembre), FB 1.263 sopra 475 ma sotto le 2D di dicembre (3.542), YouTube non valutabile (Short rimasto privato). 7 g: FB 1.793, TT 45.243"
   },
   {
    "video": "2026-12-26 08:00 quiz",
@@ -5179,10 +5590,31 @@
    "ipotesi": "TikTok a 1 g sopra 11.038 (S errore n.4)",
    "esito_il": "2027-01-09",
    "esito": null
+  },
+  {
+   "video": "2027-01-03 08:00 quiz",
+   "variabile": "prima scena STAGIONALE con la neve che cade (cartello mai fatto da noi)",
+   "ipotesi": "FB a 3 g sopra 5.529 (mediana dei quiz di dicembre): effetto stagione",
+   "esito_il": "2027-01-10",
+   "esito": null
+  },
+  {
+   "video": "2027-01-03 12:00 argomento",
+   "variabile": "contrasto apparente 'il cartello vieta, ma tu puoi' (3o caso dopo vigile e stesso triangolo)",
+   "ipotesi": "TikTok a 1 g sopra 2.000 (i quiz senza contrasto fanno 274-886)",
+   "esito_il": "2027-01-10",
+   "esito": null
+  },
+  {
+   "video": "2027-01-03 17:00 argomento",
+   "variabile": "argomento (non manovra) alle 17:00, dilemma al semaforo con fermo immagine in 3D",
+   "ipotesi": "TikTok a 3 g sopra 1.000 (mediana degli argomenti in 3D: 961)",
+   "esito_il": "2027-01-10",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -5213,7 +5645,8 @@
    "28/12 16:55: S in 4 mosse in 3D TikTok 32.628 a 3 g (RECORD TikTok di sempre). Corsia centrale in autostrada FB 9.274 a 1 g (record FB a 1 g). Stesso triangolo TikTok 7.728 a 1 g (record TikTok a 1 g, primo quiz sopra 1.000 dal 11/12). Clacson YT 6.326 a 2 g. Passo carrabile YT 3.175 in ~8 h. Commenti TikTok quasi zero: solo emoji.",
    "29/12 16:50: AUTOSTRADA su Facebook: corsia di accelerazione 65.342 a 1 g (RECORD Facebook di sempre, 21 s medi, il tempo medio piu' alto), corsia centrale 41.161 a 2 g (era 9.274 a 1 g). Passo carrabile YouTube 15.494 a 1 g (RECORD YouTube). TikTok: S in 3D 39.109 a 4 g (record), S errore n.1 in 3D 11.163 a 3 g, ma S errore n.3 solo 433 a 1 g: la serie degli errori della S si sta stancando, alternare con altre manovre. Coda in autostrada YT 3.479 in ~5 h.",
    "30/12 16:55: AUTOSTRADA confermata su Facebook (3 casi su 3): corsia di accelerazione 153.042 a 2 g (RECORD assoluto del canale), coda in emergenza 68.882 a 1 g, corsia centrale 54.365 a 3 g. Coda in emergenza YouTube 46.420 a 1 g (RECORD YouTube, prima 15.494). S errore n.3 lento su TikTok (746) ma 48.817 su Facebook a 2 g; S errore n.4 TikTok 11.038 a 1 g: la serie S NON e' stanca. Divieto di sosta alle 21 Facebook 17.223 a 1 g.",
-   "31/12 16:50 (feed RSS + Metricool): corsia di accelerazione 181.385 su Facebook a 3 g (record assoluto), coda in emergenza 82.379 FB e 56.135 YT a 2 g (record YT), S errore n.3 77.300 FB a 3 g, S errore n.4 48.744 TikTok a 2 g (record TikTok), vigile contro semaforo 16.384 YT / 14.066 FB / 12.615 TT a 1 g: primo Short sopra 10.000 su tutte e 3 le reti in un giorno. '20 km a 150' solo 2.012 YT / 5.805 FB."
+   "31/12 16:50 (feed RSS + Metricool): corsia di accelerazione 181.385 su Facebook a 3 g (record assoluto), coda in emergenza 82.379 FB e 56.135 YT a 2 g (record YT), S errore n.3 77.300 FB a 3 g, S errore n.4 48.744 TikTok a 2 g (record TikTok), vigile contro semaforo 16.384 YT / 14.066 FB / 12.615 TT a 1 g: primo Short sopra 10.000 su tutte e 3 le reti in un giorno. '20 km a 150' solo 2.012 YT / 5.805 FB.",
+   "1/1 16:55: record nuovi: corsia di accelerazione 192.534 FB a 4 g, coda in emergenza 89.542 FB / 58.394 YT a 3 g, S errore n.4 60.564 TikTok a 3 g. Vigile contro semaforo 18.083 YT / 28.571 FB / 17.762 TT a 2 g. 'Stessa corsia' 3.496 / 8.342 / 4.467 a 1 g. Esiti del 25/12: il 3D batte il 2D di dicembre su YouTube e TikTok; su Facebook decide l'ARGOMENTO, non lo stile."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",

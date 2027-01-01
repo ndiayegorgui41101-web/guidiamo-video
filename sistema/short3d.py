@@ -1562,7 +1562,167 @@ def ambulanza_coda(cp, tl, n):
     return {'road': {'type': 'autostrada', 'senza_emergenza': 1}, 'scroll': [round(float(v), 3) for v in xr], 'cars': cars, 'cam': cam_da_chiavi(keys, n), 'ov': ov,
             'sfx': [(0.0, 'sirena'), (tp - 1.6, 'sirena')] + [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
 
-FORMATI = {'parcheggio_incrocio': parcheggio_incrocio, 'ambulanza_coda': ambulanza_coda, 'contromano': contromano, 'moto_emergenza': moto_emergenza, 'pettine_storto': pettine_storto,
+# ------------------------------------------------------------------ FORMATI del 3/1/2027 (voci recuperate dagli Shorts 2D mai usciti)
+def _cinem(cid, col, n, x, z, tipo=None, blink=None, br=None, dim=(L3, W3), **extra):
+    """veicolo su strada lungo X da due curve x(t), z(t): imbardata dalla traiettoria, ruote dalla distanza; ai tagli (salto di x) niente scatti"""
+    vx, vz = np.gradient(x) * FPS, np.gradient(z) * FPS; taglio = np.abs(vx) > 40; acc = np.gradient(np.where(taglio, 0, vx)) * FPS
+    fr = []; dist = 0.0
+    for i in range(n):
+        if not taglio[i]: dist += vx[i] / FPS
+        yaw = math.pi / 2 - (0 if taglio[i] or abs(vx[i]) < .3 else math.atan2(vz[i], vx[i]))
+        b = br(i) if br else (min(1, max(0, -acc[i] / 3)) if not taglio[i] else 0)
+        fr.append([round(float(x[i]), 4), round(float(z[i]), 4), round(yaw, 5), 0, round(float(b), 3), blink(i / FPS) if blink else 0, round(dist, 3), 0])
+    c = {'id': cid, 'color': col, 'frames': fr, **extra}
+    if tipo: c['tipo'] = tipo
+    return c, dim
+
+def _urti(cd, n, marg=.3):
+    """nessun urto tra veicoli di misure diverse; restituisce la distanza laterale minima quando sono affiancati"""
+    def pol(c, d, i, m):
+        x, z, yaw = c['frames'][i][:3]; fx, fz = math.sin(yaw), math.cos(yaw); hl, hw = d[0] / 2 + m, d[1] / 2 + m
+        return [(x + a * fx + b * fz, z + a * fz - b * fx) for a, b in ((hl, hw), (hl, -hw), (-hl, -hw), (-hl, hw))]
+    for i in range(0, n, 2):
+        for a in range(len(cd)):
+            for b in range(a + 1, len(cd)):
+                if abs(cd[a][0]['frames'][i][0] - cd[b][0]['frames'][i][0]) < 14 and P.sat(pol(*cd[a], i, marg / 2), pol(*cd[b], i, marg / 2)):
+                    raise SystemExit(f"URTO {cd[a][0]['id']}-{cd[b][0]['id']} a {i / FPS:.2f} s")
+
+def divieto_sorpasso_moto(cp, tl, n):
+    """Reg. CdS art. 116 (fig. II.48) e quiz ministeriali fig. 56: 'e' consentito il sorpasso dei motocicli' V; 'consente il sorpasso delle biciclette' V;
+    'e' vietato sorpassare veicoli a motore diversi dai motocicli e dai ciclomotori' V; striscia continua: 'E' vietato il sorpasso se si deve valicare la striscia
+    longitudinale bianca continua' V, ma 'permette la manovra di sorpasso senza superarla' V: per questo la vecchia frase 'non superi nessuno' e' stata tolta.
+    Fasi: 0 domanda, 1 pausa, 2 si' (sorpasso della moto), 3 bici si', auto e camion no, 4 linea continua: non si oltrepassa, 5 finale."""
+    H = 4.6; LN = 2.3; ZM = 3.45; ZS = .75; T0 = [s['t0'] for s in tl]; D = n / FPS; t = np.arange(n) / FPS; e = 1 / FPS
+    f = lambda i: t - T0[i]; fase = np.searchsorted(np.array(T0), t, side='right') - 1; fase = np.clip(fase, 0, 5)
+    A, B, C, E = fase <= 1, fase == 2, fase == 3, fase >= 4; V = 5.5; ts = .9                      # ts: la rossa esce in sorpasso
+    lontano = np.full(n, 150.0)
+    u = np.maximum(0, f(2) - ts)                                                                    # secondi dall'inizio del sorpasso
+    dv = np.where(B, np.interp(u, [0, 1.2, 4.0, 5.6, 20], [0, 4.6, 4.6, .6, .6]), 0); rel = np.cumsum(np.where(B, dv, 0)) / FPS
+    xr = np.where(A, -46 + V * t, np.where(B, -42 + V * f(2) + rel, np.where(C, -34 + 4 * f(3), -38 + V * f(4))))
+    zr = np.where(B, LN + (ZS - LN) * np.array([smooth(ts, ts + 1.5, q) - smooth(ts + 3.5, ts + 5.0, q) for q in f(2)]), LN)
+    xm = np.where(A, -46 + 9.5 + V * t, np.where(B, -42 + 7.5 + V * f(2), np.where(C, lontano, -38 + 9.5 + V * f(4))))
+    bl = lambda q: (-1 if ts - .8 < q - T0[2] < ts + 1.4 else 1 if ts + 2.9 < q - T0[2] < ts + 4.9 else 0) if T0[2] <= q < T0[3] else 0
+    nb = lambda i: 0
+    cd = [_cinem('rossa', ROSSA, n, xr, zr, blink=bl, br=nb), _cinem('moto', '#2456b8', n, xm, np.full(n, ZM), 'moto', br=nb, dim=(2.15, .85)),
+          _cinem('bici', '#1e8a46', n, np.where(C, -34 + 8.5 + 4 * f(3), lontano + 10), np.full(n, H - .75), 'bici', br=nb, dim=(1.76, .6)),
+          _cinem('bianca', BIANCA, n, np.where(C, -34 + 20 + 4 * f(3), lontano + 20), np.full(n, LN), br=nb),
+          _cinem('camion', '#c26a1c', n, np.where(C, -34 + 34 + 4 * f(3), lontano + 40), np.full(n, LN), 'camion', br=nb, dim=(14.0, 2.5)),
+          _cinem('opp0', GRIGIA, n, np.where(A, 30 - 8 * t, 170), np.full(n, -LN), br=nb), _cinem('opp1', VERDE, n, np.where(E, 46 - 8 * f(4), 180), np.full(n, -LN), br=nb)]
+    for c, _ in cd[5:]:
+        for fr_ in c['frames']: fr_[2] = -math.pi / 2; fr_[6] = -fr_[6]
+    _urti(cd, n); R, M = cd[0][0]['frames'], cd[1][0]['frames']
+    for i in range(n):
+        pz = [q[1] for q in poligono(*R[i][:3])]; assert max(pz) < H - .15, 'rossa sul cordolo'
+        if not B[i]: assert min(pz) > .1, f'rossa oltre la mezzeria a {t[i]:.2f}'
+    lat = min((ZM - .425) - (R[i][1] + W3 / 2) for i in range(n) if B[i] and abs(R[i][0] - M[i][0]) < 3.3); fin = [i for i in range(n) if B[i]][-1]
+    print(f'sorpasso moto: spazio laterale {lat:.2f} m, alla fine della fase 2 la rossa e avanti di {R[fin][0] - M[fin][0]:.1f} m, z {R[fin][1]:.2f}'); assert lat > 1.2
+    i_r = int((T0[2] + ts + 3.5) * FPS); assert R[i_r][0] - M[i_r][0] > L3 / 2 + 1.1 + 1.5, f'rientra troppo presto ({R[i_r][0] - M[i_r][0]:.1f} m)'
+    V_, C_ = '#1e8a46', CORALLO; qd = lambda i, w: quando(cp, tl, i, w); bd = lambda c, l, col, a, b: {'type': 'badge', 'car': c, 'label': l, 'color': col, 't0': a, 't1': b}; ta = qd(3, 'Auto,')
+    xb = lambda q: -38 + V * (q - T0[4]); tc = T0[4] + 1.0
+    ov = [bd('rossa', 'TU', ROSSA, T0[2] + .1, T0[3]), _st('LA PUOI SUPERARE?', 230, .15, T0[1], size=60, rot=-3), {'type': 'img', 'img': 'ds', 'x': 205, 'y': 480, 'h': 270, 'rot': -4, 't0': .3, 't1': T0[2]},
+          _st('SCRIVI SÌ O NO', 455, T0[1], T0[2], C_, '#FFF6E8', 52, 2, 650), {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          _st('SÌ, LA MOTO SÌ', 230, T0[2] + .1, T0[3], V_, '#fff', 66, -3), _st('E I CICLOMOTORI A 2 RUOTE', 380, qd(2, 'ciclomotori') - .1, T0[3], size=44, rot=2),
+          _st('BICICLETTE: SÌ', 230, T0[3] + .1, ta - .05, V_, '#fff', 66, 2), bd('bici', '✓', V_, T0[3] + .2, T0[4]),
+          _st('AUTO, CAMION E AUTOBUS: NO', 230, ta, T0[4], C_, '#FFF6E8', 46, -2), bd('bianca', '✕', '#c8102e', ta, T0[4]), bd('camion', '✕', '#c8102e', ta + .5, T0[4]),
+          _st('LINEA CONTINUA?', 230, T0[4] + .15, T0[5], size=64, rot=-3), _st('NON SI OLTREPASSA MAI', 380, tc + .6, T0[5], C_, '#FFF6E8', 52, 2), _st('NEMMENO PER UNA MOTO', 515, tc + 1.9, T0[5], C_, '#FFF6E8', 48, -2),
+          {'type': 'path', 'pts': [[-40, 0], [20, 0]], 'color': '#ff3b3b', 't0': tc + .5, 't1': T0[5], 'w': .34, 'senza_punta': 1}, _st('TU LO SAPEVI?', 230, T0[5] + .1, D, size=64, rot=-2)]
+    k = lambda *v: (lambda _: v); rp = lambda q: R[min(n - 1, max(0, int(q * FPS)))][0]; rq = lambda z: (lambda q: rp(q) if q < z - e / 2 else rp(z - e))
+    dietro = lambda q: (rp(q) - 7.6, 3.0, .7); g0 = lambda q: (rp(q) + 8, 1.0, 3.2); mx = lambda q: -42 + 7.5 + V * (q - T0[2])
+    a2, b2 = rq(T0[1]), rq(T0[2]); c3 = lambda q: -34 + 4 * (q - T0[3]); c4 = lambda q: -38 + V * (q - T0[4])
+    keys = [(0, dietro, g0, 54), (T0[1], dietro, g0, 54), (T0[2] - e, lambda q: (b2(q) - 7.0, 4.6, -.6), lambda q: (b2(q) + 7, .6, 2.6), 54),
+            (T0[2], lambda q: (mx(q) - 16.5, 12.0, 6.5), lambda q: (mx(q) - .5, 0, 1.6), 54), (T0[3] - e, lambda q: (mx(q) - 12.5, 12.0, 7.0), lambda q: (mx(q) + 5.0, 0, 1.6), 54),
+            (T0[3], lambda q: (c3(q) - 5.5, 3.4, -1.4), lambda q: (c3(q) + 9, .7, 3.4), 54), (ta - .2, lambda q: (c3(q) - 4.5, 3.6, -1.6), lambda q: (c3(q) + 9, .7, 3.2), 54), (ta + 1.0, lambda q: (c3(q) + 6, 7.5, -7.0), lambda q: (c3(q) + 24, .8, 2.0), 56), (T0[4] - e, lambda q: (c3(q) + 7, 7.5, -7.0), lambda q: (c3(q) + 25, .8, 2.0), 56),
+            (T0[4], lambda q: (c4(q) - 8.5, 6.4, -1.2), lambda q: (c4(q) + 6.5, .2, 1.2), 54), (T0[5], lambda q: (c4(q) - 8.0, 7.2, -1.0), lambda q: (c4(q) + 6.0, .1, 1.2), 54), (D, lambda q: (c4(q) - 7.6, 3.4, .5), lambda q: (c4(q) + 8, .8, 2.8), 54)]
+    return {'road': {'type': 'rettilineo', 'half_r': H, 'half_l': H, 'segnali': [{'x': -27, 'img': 'ds', 'd': .9}, {'x': 27, 'img': 'ds', 'd': .9}], 'continua': [[T0[4], D + 1]]}, 'cars': [c for c, _ in cd], 'cam': cam_da_chiavi(keys, n), 'ov': ov,
+            'img': {'ds': 'segnale:divieto_sorpasso'}, 'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))] + [(tc + .6, 'ding')]}
+
+def semaforo_giallo(cp, tl, n):
+    """CdS art. 41 c.10 e quiz ministeriali fig. 154: 'obbliga a fermarsi prima del punto di arresto, purche' lo si possa fare senza creare pericolo' V; 'consentito il
+    passaggio ... solo se non ci si puo' arrestare in condizioni di sicurezza' V; 'obbliga chi ha gia' impegnato l'incrocio a liberarlo al piu' presto' V; 'consente in
+    ogni caso di proseguire' F; 'ci obbliga ad arrestarci in ogni caso' F. Fisica: 40 km/h; lontano = frenata a circa 3 m/s2, vicino = 9 m (ne servirebbero di piu' solo per reagire).
+    Fasi: 0 domanda (giallo, il tempo rallenta), 1 pausa, 2 ti fermi, 3 troppo vicino: passi, 4 trappola d'esame (fermi al rosso), 5 finale (di nuovo giallo, freni)."""
+    HALF, ln = 4.0, 2.0; FERMO = HALF + 3.35 + L3 / 2; T0 = [s['t0'] for s in tl]; D = n / FPS; t = np.arange(n) / FPS; V0 = 40 / 3.6; qd = lambda i, w: quando(cp, tl, i, w); e = 1 / FPS
+    ta0, tf0 = .45, .95; tr = T0[2] + .25; d = np.zeros(n); br = np.zeros(n); t3 = T0[3] + 1.5; tv = qd(3, 'allora') - .15; t5 = T0[5] + .5      # istanti del giallo
+    def frena(i0, i1, dist0, t_g, reaz, ritmo):                     # da dist0 al giallo: reazione, poi decelerazione costante fino a fermarsi a 0
+        x = dist0 + V0 * 0; tg = 0.0; a = V0 ** 2 / (2 * (dist0 - V0 * reaz))
+        for i in range(i0, i1):
+            q = (t[i] - t_g) if ritmo is None else ritmo(t[i])
+            if q < reaz: d[i] = dist0 - V0 * q
+            elif q < reaz + V0 / a: r = q - reaz; d[i] = dist0 - V0 * reaz - V0 * r + a * r * r / 2; br[i] = .8
+            else: d[i] = 0; br[i] = .55
+        return a
+    lento = np.interp(t, [0, tf0, tf0 + .6, tr, tr + .5, D], [1, 1, .03, .03, 1, 1]); tau = np.concatenate([[0], np.cumsum(lento[1:]) / FPS]); g0 = float(np.interp(ta0, t, tau))
+    i2, i3, i4, i5 = (int(math.ceil(T0[j] * FPS)) for j in (2, 3, 4, 5)); qr = float(np.interp(tr + .3, t, tau)) - g0
+    a1 = frena(0, i3, 33.0, None, qr, lambda q: float(np.interp(q, t, tau)) - g0); stop1 = tr + .3 + V0 / a1
+    rit3 = np.interp(t, [0, t3 + .15, t3 + .6, tv, tv + .5, D + 1], [1, 1, .03, .03, 1, 1]); tau3 = np.concatenate([[0], np.cumsum(rit3[1:]) / FPS]); g3 = float(np.interp(t3, t, tau3))
+    for i in range(i3, i4): d[i] = 9.0 - V0 * (tau3[i] - g3)        # vicino: non ce la fa, passa e libera l'incrocio
+    for i in range(i4, i5): d[i] = 0; br[i] = .55
+    a5 = frena(i5, n, 25.0, t5, .45, None); z = FERMO + d
+    reale = lambda ta, dur, tt: float(np.interp(np.interp(ta, t, tt) + dur, tt, t))          # secondi veri dopo il giallo -> istante del video
+    r1 = reale(ta0, 4.0, tau); r3 = reale(t3, 4.0, tau3); ns = [[0, 'verde'], [ta0, 'giallo'], [r1, 'rosso'], [T0[3], 'verde'], [t3, 'giallo'], [min(r3, T0[4]), 'rosso'], [T0[4], 'rosso'], [T0[5], 'verde'], [t5, 'giallo'], [t5 + 4, 'rosso']]
+    eo = [[0, 'rosso'], [T0[4], 'verde'], [T0[5], 'rosso']]
+    fr = []; s = 0.0
+    for i in range(n):
+        if i and abs(z[i] - z[i - 1]) < 1: s += z[i - 1] - z[i]
+        fr.append([ln, round(float(z[i]), 4), math.pi, 0, round(float(br[i]), 3), 0, round(s, 3), 0])
+    red = {'id': 'rossa', 'color': ROSSA, 'frames': fr}; cars = [red]
+    for j, (dv, tc, col) in enumerate([(1, T0[4] + 1.0, BLU), (-1, T0[4] + 2.2, BIANCA), (1, T0[4] + 3.1, '#d9a514'), (-1, T0[4] + 4.6, VERDE)]):
+        c = auto_costante(f'tr{j}', col, n, 0, tc, ln * dv, dv, 9.0)
+        for i, f_ in enumerate(c['frames']):
+            if not T0[4] <= t[i] < T0[5]: f_[0] = 150.0 + 8 * j
+        cars.append(c)
+    fe = auto_ferma('ferma', GRIGIA, -(FERMO), ln, math.pi / 2, n); cars.append(fe)            # chi aspetta al rosso sulla traversa
+    for i in range(n):
+        if T0[4] <= t[i] < T0[5]: fe['frames'][i] = [170.0] + fe['frames'][i][1:]
+    nessun_urto(cars, n); muso = z - L3 / 2; st = lambda L, q: [b for a, b in L if a <= q][-1]
+    assert all('rosso' in (st(ns, q), st(eo, q)) for q in t), 'verde o giallo su tutte e due le strade'
+    assert stop1 < T0[3] - .3 and abs(z[i3 - 1] - FERMO) < .01 and min(muso[:i3]) > HALF + 3.1, 'la rossa non si ferma prima della linea'
+    k4 = i4 - 1; assert z[k4] + L3 / 2 < -HALF, f'incrocio non liberato ({z[k4]:.1f})'; assert t5 + .45 + V0 / a5 < D - .3
+    lib = next(i for i in range(i3, i4) if z[i] + L3 / 2 < -HALF); veri = float(np.interp(t[lib], t, tau3)) - g3; ferma_serve = V0 * 1.0 + V0 ** 2 / (2 * 7.5)
+    print(f'giallo: frenata a {a1:.1f} m/s2 (e {a5:.1f}) da 33 m; vicino: 9 m, per fermarsi ne servirebbero almeno {ferma_serve:.0f}; incrocio libero {veri:.1f} s veri dopo il giallo'); assert a1 < 4 and a5 < 4 and ferma_serve > 12 and veri < 4
+    V_, C_, G_ = '#1e8a46', CORALLO, '#ffb514'
+    ov = [_st('ACCELERI PER PASSARE?', 230, .15, T0[1], size=54, rot=-3), {'type': 'badge', 'car': 'rossa', 'label': 'TU', 'color': ROSSA, 't0': T0[3] + .1, 't1': T0[5]}, _st('SCRIVI SÌ O NO', 455, T0[1], T0[2], C_, '#FFF6E8', 56, 2), {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          _st('NO: TI FERMI', 230, T0[2] + .1, T0[3], V_, '#fff', 72, -3), _st('SE PUOI FARLO SENZA PERICOLO', 385, qd(2, 'puoi') - .1, T0[3], size=44, rot=2), {'type': 'path', 'pts': [[.2, HALF + 2.9], [HALF - .2, HALF + 2.9]], 'color': '#10d48e', 't0': qd(2, 'linea') - .2, 't1': T0[3], 'w': .6, 'senza_punta': 1},
+          _st('TROPPO VICINO?', 230, T0[3] + .8, tv - .05, size=64, rot=-2), {'type': 'path', 'pts': [[ln + 1.5, HALF + 3.35 + 8.3], [ln + 1.5, HALF + 3.3]], 'color': '#ff3b3b', 't0': t3 + .5, 't1': tv + .2, 'w': .3},
+          _st('ALLORA PASSI', 230, tv, qd(3, 'liberi') - .25, V_, '#fff', 68, 2), _st("E LIBERI L'INCROCIO", 230, qd(3, 'liberi') - .2, T0[4], V_, '#fff', 60, -2),
+          _st('"COL GIALLO SI PASSA SEMPRE"', 215, T0[4] + .2, T0[5], size=42, rot=-2), _st('FALSO', 320, qd(4, 'sempre.') - .1, T0[5], C_, '#FFF6E8', 56, 3), _st('"TI FERMI IN OGNI CASO"', 440, qd(4, 'Ed'), T0[5], size=42, rot=2), _st('FALSO', 545, qd(4, 'caso.') - .3, T0[5], C_, '#FFF6E8', 56, -3),
+          _st('NON È UN VERDE PIÙ LUNGO', 230, T0[5] + .15, qd(5, 'Tu') - .05, G_, INK, 46, -2), _st('TI FERMI O ACCELERI?', 230, qd(5, 'Tu'), D, size=56, rot=2)]
+    zp = lambda q: fr[min(n - 1, max(0, int(round(q * FPS))))][1]; k = lambda *v: (lambda _: v)
+    seg = lambda q: (.9, 3.0, zp(q) + 7.8); av = lambda q: (2.7, 1.5, zp(q) - 12)
+    keys = [(0, seg, av, 54), (tf0 + .2, seg, av, 54), (T0[2] - e, k(-1.6, 3.0, zp(T0[2]) + 8.0), k(5.0, 1.3, zp(T0[2]) - 9), 54), (T0[2] + 1.0, lambda q: (-2.0, 4.2, zp(q) + 8.6), lambda q: (4.8, .9, zp(q) - 7), 54), (T0[3] - e, k(-2.6, 4.6, FERMO + 8.6), k(5.2, .9, FERMO - 7.5), 54),
+            (T0[3], k(-3.6, 9.5, 30.0), k(2.4, .3, 12.0), 54), (t3, k(-3.8, 9.2, 29.0), k(2.4, .3, 12.0), 54), (tv, k(-5.6, 9.4, 25.5), k(2.2, .3, 9.0), 54), (T0[4] - e, k(-9.0, 11.0, 18.5), k(1.2, 0, -2.5), 56),
+            (T0[4], k(-4.6, 7.4, FERMO + 10.0), k(2.6, .4, 2.5), 56), (T0[5] - e, k(-4.0, 6.8, FERMO + 9.4), k(2.6, .5, 2.5), 56), (T0[5], k(-2.6, 1.9, 17.0), k(4.0, 2.1, 7.0), 50), (D, k(-2.9, 1.9, 16.0), k(3.7, 2.1, 7.0), 50)]
+    return {'road': {'type': 'incrocio', 'rw': 2 * HALF, 'semafori': {'ns': ns, 'eo': eo}}, 'cars': cars, 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'sfx': [(T0[1] + j, 'tick') for j in range(int(T0[2] - T0[1]))]}
+
+def catene_neve(cp, tl, n):
+    """Quiz ministeriali fig. 107: 'prescrive di circolare con catene o pneumatici invernali' V, 'vieta il transito a veicoli sprovvisti' V; 'Chi fa uso di catene da neve non
+    omologate e' sanzionabile come se ne fosse sprovvisto' V; 'occorre montare pneumatici invernali su tutte le ruote oppure catene sulle ruote motrici' V.
+    Strada di montagna innevata. Fasi: 0 domanda, 1 pausa A/B/C, 2 risposta B (la rossa con le catene passa, la bianca senza resta prima del cartello), 3 vero o falso, 4 pausa, 5 falso."""
+    H = 6.4; LN = 2.4; ZP = H - .45 - W3 / 2; T0 = [s['t0'] for s in tl]; D = n / FPS; t = np.arange(n) / FPS; e = 1 / FPS; qd = lambda i, w: quando(cp, tl, i, w); XS = 2.0
+    tp = T0[2] + .9; v3 = 3.2                                       # 0: arriva piano e si ferma prima del cartello; 2: riparte; 3-5: marcia lenta
+    x0 = pchip([-3, 0, T0[1] - .6, tp, tp + 1.5, T0[3], T0[3] + .01], [-29, -20, -6.0, -6.0, -3.9, -3.9 + 3.6 * (T0[3] - tp - 1.5), -3.9 + 3.6 * (T0[3] - tp - 1.5) + .01])(t)
+    x = np.where(t < T0[3], x0, -34 + v3 * (t - T0[3])); nb = lambda i: 0
+    cd = [_cinem('rossa', ROSSA, n, x, np.full(n, LN), br=lambda i: .6 if T0[1] - 2 < t[i] < tp else 0, catene=1), _cinem('bianca', BIANCA, n, np.where(t < T0[3], -4.5 + 0 * t, 150.0), np.full(n, ZP), br=nb),
+          _cinem('opp0', '#35506e', n, np.where(t < T0[2], 34 - 5 * t, np.where(t >= T0[3], 30 - 5 * (t - T0[3]), 170.0)), np.full(n, -LN), br=nb)]
+    for f_ in cd[2][0]['frames']: f_[2] = -math.pi / 2; f_[6] = -f_[6]
+    lat = (ZP - W3 / 2) - (LN + W3 / 2); print(f'catene: spazio laterale tra rossa e bianca {lat:.2f} m; muso della bianca a {XS + 4.5 - L3 / 2:.1f} m dal cartello'); assert lat > .5; _urti(cd, n)
+    assert x[int((T0[3] - .1) * FPS)] - L3 / 2 > XS, 'la rossa non ha superato il cartello'; assert min(q[1] for q in poligono(x[0], LN, math.pi / 2)) > .1
+    V_, C_, K_ = '#1e8a46', CORALLO, '#c8102e'; bd = lambda c, l, col, a, b: {'type': 'badge', 'car': c, 'label': l, 'color': col, 't0': a, 't1': b}; B_ = '#FFFDF6'
+    ov = [_st('COSA SIGNIFICA?', 210, .15, T0[1], size=64, rot=-3), {'type': 'img', 'img': 'cat', 'x': 540, 'y': 500, 'h': 400, 'rot': -2, 't0': qd(0, 'Una') - .2, 't1': T0[1]}, {'type': 'count', 't0': T0[1], 't1': T0[2]},
+          {'type': 'img', 'img': 'cat', 'x': 210, 'y': 270, 'h': 240, 'rot': -3, 't0': T0[1] + .05, 't1': T0[2]}, _st('A · VIETATO USARE LE CATENE', 1120, T0[1] + .1, T0[2], B_, INK, 44, -1), _st('B · SOLO CON CATENE', 1245, T0[1] + .2, T0[2], B_, INK, 44, 1), _st('O GOMME INVERNALI', 1330, T0[1] + .2, T0[2], B_, INK, 44, 1), _st('C · OFFICINA PER LE CATENE', 1455, T0[1] + .3, T0[2], B_, INK, 44, -1),
+          _st('B: CATENE O GOMME INVERNALI', 230, T0[2] + .1, qd(2, 'Senza,') - .05, V_, '#fff', 44, -2), _st('SENZA, NON ENTRI', 230, qd(2, 'Senza,'), T0[3], C_, '#FFF6E8', 62, 2), bd('rossa', '✓', V_, T0[2] + .4, T0[3]), bd('bianca', '✕', K_, T0[2] + .4, T0[3]),
+          _st("LA TRAPPOLA DELL'ESAME", 215, T0[3] + .1, qd(3, 'Le') - .05, size=52, rot=-2), _st('CATENE NON OMOLOGATE', 215, qd(3, 'Le'), T0[4], size=54, rot=2), _st('SEI IN REGOLA?', 345, qd(3, 'Sei'), T0[4], size=54, rot=-2), {'type': 'count', 't0': T0[4], 't1': T0[5]}, _st('VERO', 480, T0[4] + .05, T0[5], V_, '#fff', 66, -3, 310), _st('FALSO', 480, T0[4] + .15, T0[5], C_, '#FFF6E8', 66, 3, 770),
+          _st('FALSO', 215, T0[5] + .05, qd(5, 'E') - .05, C_, '#FFF6E8', 84, -3), _st('COME SE NON LE AVESSI', 365, qd(5, 'rischi') - .1, qd(5, 'E') - .05, size=50, rot=2), _st('SULLE RUOTE MOTRICI', 215, qd(5, 'E'), qd(5, 'Tu') - .05, V_, '#fff', 56, -2), _st('TU LE HAI IN MACCHINA?', 215, qd(5, 'Tu'), D, size=52, rot=2)]
+    rx = lambda q: float(x[min(n - 1, max(0, int(round(q * FPS))))]); k = lambda *v: (lambda _: v); tm = qd(5, 'E') - .3
+    fianco = lambda q: (rx(q) + 5.4, 1.35, LN - 4.2); ruota = lambda q: (rx(q) + 1.1, .55, LN - .5)
+    keys = [(0, lambda q: (rx(q) - 7.8, 2.8, .2), lambda q: (rx(q) + 8, 1.3, 3.4), 54), (1.8, lambda q: (rx(q) - 7.8, 2.8, .2), lambda q: (rx(q) + 8, 1.3, 3.4), 54), (T0[1], k(-11.5, 3.4, -.8), k(1.0, .9, 3.6), 52), (T0[2] - e, k(-11.0, 3.6, -1.0), k(1.0, .9, 3.6), 52),
+            (T0[2], k(8.5, 3.4, -4.4), k(-3.2, .8, 3.0), 54), (T0[3] - e, k(10.0, 4.6, -6.0), k(.6, .8, 2.8), 56), (T0[3], lambda q: (rx(q) + 8.2, 2.1, -3.6), lambda q: (rx(q) + .6, .6, LN), 50), (qd(3, 'Le') + .6, fianco, ruota, 46), (T0[5] + 1.0, fianco, ruota, 46),
+            (tm - .4, lambda q: (rx(q) + 7.0, 2.6, LN - 6.0), lambda q: (rx(q), .6, LN), 50), (tm + 1.0, lambda q: (rx(q) + 3.9, .8, LN - 3.3), lambda q: (rx(q) + 1.25, .4, LN - .7), 44), (qd(5, 'Tu') - .2, lambda q: (rx(q) + 3.9, .8, LN - 3.3), lambda q: (rx(q) + 1.25, .4, LN - .7), 44), (qd(5, 'Tu') + 1.2, lambda q: (rx(q) + 8.5, 2.9, -4.2), lambda q: (rx(q) - 1, .8, LN), 52), (D, lambda q: (rx(q) + 8.8, 3.1, -4.4), lambda q: (rx(q) - 1, .8, LN), 52)]
+    return {'road': {'type': 'rettilineo', 'half_r': H, 'half_l': H, 'neve': 1, 'solco': LN, 'segnali': [{'x': XS, 'img': 'cat', 'd': .95}]}, 'cars': [c for c, _ in cd], 'cam': cam_da_chiavi(keys, n), 'ov': ov, 'img': {'cat': 'segnale:catene'},
+            'sfx': [(T0[a] + j, 'tick') for a, b in ((1, 2), (4, 5)) for j in range(int(T0[b] - T0[a]))]}
+
+FORMATI = {'divieto_sorpasso_moto': divieto_sorpasso_moto, 'semaforo_giallo': semaforo_giallo, 'catene_neve': catene_neve,
+           'parcheggio_incrocio': parcheggio_incrocio, 'ambulanza_coda': ambulanza_coda, 'contromano': contromano, 'moto_emergenza': moto_emergenza, 'pettine_storto': pettine_storto,
            'alcol_caffe': alcol_caffe, 'stessa_corsia': stessa_corsia, 'inversione_3d': inversione_3d,
            'vigile_semaforo': vigile_semaforo, 'tempo_guadagnato': tempo_guadagnato, 'uscita_stretta_3d': uscita_stretta_3d,
            'divieto_orari': divieto_orari, 'coda_emergenza': coda_emergenza, 'passo_carrabile': passo_carrabile, 'corsia_accelerazione': corsia_accelerazione,

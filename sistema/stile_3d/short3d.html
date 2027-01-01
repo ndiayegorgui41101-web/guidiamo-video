@@ -427,6 +427,7 @@ const occlusion=texture(128,256,c=>{
 // =====================================================================
 const RW = CFG.road.rw || 7, HALF = RW / 2;
 const SERA = !!CFG.sera;                  // scena di sera (29/12): cielo scuro, lampioni, finestre accese, fari piu' visibili
+const NEVE = !!CFG.road.neve;              // strada di montagna innevata (3/1/2027): prato e tetti bianchi, abeti, fiocchi che cadono, solchi sull'asfalto
 const IMG = {};                           // CFG.img = {nome: url}: segnali usati nella scena e negli overlay (28/12)
 for (const [k,u] of Object.entries(CFG.img || {})) { const im = new Image(); im.src = u; await im.decode(); IMG[k] = im; }
 function imgTex(k){ const x=new T.Texture(IMG[k]); x.colorSpace=T.SRGBColorSpace; x.anisotropy=8; x.needsUpdate=true; return x; }
@@ -441,21 +442,24 @@ const asphaltTex = texture(512,512,(c,w,h)=>{
 });
 const grassTex = texture(512,512,(c,w,h)=>{
   const img=c.createImageData(w,h);
-  for(let i=0;i<w*h;i++){ const n=rng(); img.data.set([86+40*n,138+40*n,64+22*n,255],4*i); }
+  for(let i=0;i<w*h;i++){ const n=rng(); img.data.set(NEVE?[222+26*n,228+24*n,236+18*n,255]:[86+40*n,138+40*n,64+22*n,255],4*i); }
   c.putImageData(img,0,0);
 });
 const grassMat = new T.MeshStandardMaterial({ map: tiled(grassTex,30,30), roughness:1 });
-const walkMat = surface(0xc4beb4,.9), paintMat = surface(0xf2f2ee,.55), curbMat = surface(0xd8d4cc,.8);
+const walkMat = surface(NEVE?0xeaf0f6:0xc4beb4,.9), paintMat = surface(0xf2f2ee,.55), curbMat = surface(NEVE?0xd5dde6:0xd8d4cc,.8);
 const ground = mesh(scene,new T.PlaneGeometry(260,260),grassMat,0,-.01,0); ground.rotation.x=-PI/2;
 const leafMat = surface(0x4c8a3c,.9), leafMat2 = surface(0x3f7a33,.9), barkMat = surface(0x6b4a2e,.95);
 const treeRng = createRng(77);
 let PARENT = scene;                       // gruppo in cui finiscono alberi e case (autostrada: tessera che scorre)
 let CORSIA = null;                        // autostrada: corsia di accelerazione, fissa sul terreno (x assoluta)
 let SCORRE = null;                        // autostrada: gruppo della strada che scorre sotto le auto
+const abeteMat = surface(0x2f5a45,.95), neveMat = surface(0xf3f7fb,.9);
 function tree(x,z){ const tr = group(PARENT,x,0,z), k=.85+.4*treeRng();
+  if (NEVE) { mesh(tr,new T.CylinderGeometry(.13*k,.18*k,1.2*k,10),barkMat,0,.6*k,0).castShadow=true;      // abete con la neve sui rami
+    for (let i=0;i<4;i++){ const q=1.75-.38*i, y=(1.5+i*.95)*k; mesh(tr,new T.ConeGeometry(q*k,1.5*k,18),abeteMat,0,y,0).castShadow=true; mesh(tr,new T.ConeGeometry(q*.74*k,1.12*k,18),neveMat,0,y+.23*k,0); } return; }
   mesh(tr,new T.CylinderGeometry(.14*k,.2*k,1.6*k,10),barkMat,0,.8*k,0).castShadow=true;
   for (let i=0;i<4;i++){ const b=mesh(tr,new T.IcosahedronGeometry(.9*k,2),i%2?leafMat:leafMat2,(treeRng()-.5)*1.1*k,(1.9+treeRng()*.8)*k,(treeRng()-.5)*1.1*k); b.castShadow=true; } }
-const wallMats=[surface(0xf1e7d6,.85),surface(0xe9d2b4,.85),surface(0xdfe3e6,.85)], roofMat=surface(0xb4553b,.7);
+const wallMats=[surface(0xf1e7d6,.85),surface(0xe9d2b4,.85),surface(0xdfe3e6,.85)], roofMat=surface(NEVE?0xf3f7fb:0xb4553b,.7);
 function house(x,z,w,d,i=0){ const h=group(PARENT,x,0,z);
   box(h,wallMats[i%3],0,1.6,0,w,3.2,d).castShadow=true;
   const roof=mesh(h,new T.ConeGeometry(Math.hypot(w,d)/2,1.8,4),roofMat,0,4.1,0); roof.rotation.y=PI/4; roof.scale.set(w/Math.hypot(w,d)*1.42,1,d/Math.hypot(w,d)*1.42); roof.castShadow=true;
@@ -609,6 +613,10 @@ if (CFG.road.type === "incrocio") {
     flare(g,0xffd08a,0,6.0,-1.4,2.6,2.6,.75); const pl=add(g,new T.PointLight(0xffc987,75,24,1.9),0,5.8,-1.5); pl.castShadow=false; }
   // mezzeria tratteggiata e strisce laterali
   const mz=group(scene); for (let x=-L/2; x<L/2; x+=7.5) box(mz,paintMat,x,.012,0,4.5,.01,.15).receiveShadow=true;
+  if (R.continua) { const mc=group(scene); box(mc,paintMat,0,.012,0,L,.01,.15).receiveShadow=true;       // mezzeria continua negli intervalli [[da,a],...] (3/1/2027)
+    SENSO=t=>{ mc.visible=R.continua.some(([a,b])=>t>=a-.001&&t<b-.001); mz.visible=!mc.visible; }; }
+  if (NEVE) { const nv=texture(512,256,(c,w,h)=>{ const img=c.createImageData(w,h); for(let y=0;y<h;y++) for(let x=0;x<w;x++){ const z=-hl+(hr+hl)*y/h, q=Math.min(...[-.78,.78].flatMap(d=>[(R.solco||hr/2)+d,-(R.solco||hl/2)+d]).map(v=>abs(z-v))), b=smooth(.22,.62,q), bordo=smooth(1.1,.1,min(hr-z,z+hl)); img.data.set([240,245,250,255*clamp(b*(.42+.3*rng())+bordo*.5)],4*(y*w+x)); } c.putImageData(img,0,0); });
+    const m=mesh(scene,new T.PlaneGeometry(L,hr+hl),new T.MeshStandardMaterial({map:tiled(nv,16,1),transparent:true,roughness:1,depthWrite:false}),0,.015,(hr-hl)/2); m.rotation.x=-PI/2; }
   if (R.senso_unico_da!==undefined) {      // da quell'istante la strada e' a senso unico (1/1/2027): niente mezzeria, frecce a terra verso +x
     const fr=group(scene); for (const x of [-22,-7,16,34]) { const h=new T.Shape(); [[-1.9,-.09],[.3,-.09],[.3,-.42],[1.9,0],[.3,.42],[.3,.09],[-1.9,.09]].forEach(([a,b],i)=>i?h.lineTo(a,b):h.moveTo(a,b)); const m=mesh(fr,new T.ShapeGeometry(h),paintMat,x,.013,0); m.rotation.x=-PI/2; }
     SENSO=t=>{ mz.visible=t<R.senso_unico_da-.001; fr.visible=!mz.visible; }; }
@@ -640,6 +648,22 @@ function camion(col){ const root=group(scene), body=group(root), cab=enamel(col)
   const shade=mesh(root,new T.PlaneGeometry(3.3,15.4),new T.MeshBasicMaterial({color:0x070506,map:occlusion,transparent:true,depthWrite:false,opacity:.8}),0,.016,0); shade.rotation.x=-PI/2;
   body.traverse(o=>{ if(o.isMesh) o.castShadow=true; });
   return {root,body,wheels,lamps:[],stopLights,R:.5,camion:true}; }
+
+// bicicletta con ciclista (3/1/2027), lunga 1,76 m, muso verso +z
+function bici(col){ const root=group(scene), body=group(root), pt=enamel(col), ner=surface(0x1b1d22,.6,.2), maglia=surface(0xf08a24,.85), pelle=surface(0xd9a27c,.8), blu=surface(0x27364f,.9), wheels=[];
+  const A=V(0,.34,.54), B=V(0,.34,-.54), M=V(0,.29,-.06), S=V(0,.88,-.24), H=V(0,.9,.4);
+  for(const q of [A,B]){ const hub=group(root,0,q.y,q.z), roll=group(hub), g=new T.TorusGeometry(.315,.022,12,48); g.rotateY(PI/2); mesh(roll,g,rubber); const c=new T.TorusGeometry(.293,.01,8,44); c.rotateY(PI/2); mesh(roll,c,alloy);
+    for(let i=0;i<8;i++){ const s=box(roll,alloy,0,0,0,.006,.58,.006); s.rotation.x=PI*i/8; } wheels.push({roll,hub,z:q.z}); }
+  for(const [a,b] of [[M,S],[M,H],[S,H],[M,B],[S,B],[H,A]]) beam(body,pt,a,b,.04); beam(body,ner,V(-.24,1.0,.42),V(.24,1.0,.42),.03); beam(body,ner,H,V(0,1.0,.42),.03); box(body,ner,0,.94,-.26,.15,.06,.26); disk(body,graphite,.05,.29,-.06,.09,.02);
+  const b=mesh(body,new T.CapsuleGeometry(.16,.36,8,20),maglia,0,1.24,-.06); b.rotation.x=.62; b.scale.set(1.1,1,.82); mesh(body,new T.SphereGeometry(.11,22,16),pelle,0,1.62,.2);
+  const k=mesh(body,new T.SphereGeometry(.135,24,14,0,TAU,0,PI/2),surface(0xf2f2ee,.3),0,1.64,.18); k.scale.set(1,1,1.2); box(body,tail,0,.82,-.36,.06,.06,.03);
+  for(const s of sides){ beam(body,maglia,V(s*.17,1.42,.06),V(s*.23,1.2,.24),.08); beam(body,pelle,V(s*.23,1.2,.24),V(s*.22,1.02,.42),.06); const gi=V(s*.11,s>0?.72:.86,s>0?.2:.16), pd=V(s*.11,s>0?.24:.4,s>0?-.04:.06); beam(body,blu,V(s*.09,.98,-.22),gi,.12); beam(body,blu,gi,pd,.085); box(body,ner,pd.x,pd.y-.05,pd.z+.06,.08,.07,.24); }
+  body.traverse(o=>{ if(o.isMesh) o.castShadow=true; });
+  const shade=mesh(root,new T.PlaneGeometry(.8,2.1),new T.MeshBasicMaterial({color:0x070506,map:occlusion,transparent:true,depthWrite:false,opacity:.6}),0,.016,0); shade.rotation.x=-PI/2;
+  return {root,body,wheels,lamps:[],stopLights:[],R:.337}; }
+// catene da neve sulle ruote anteriori (motrici): traverse e anelli che girano con la ruota (3/1/2027)
+function catene(k){ const m=surface(0xb9c0c6,.3,.85); for(const w of k.wheels) if(w.z>0){ for(let i=0;i<10;i++){ const g=group(w.roll); g.rotation.x=TAU*i/10; box(g,m,0,.374,0,.27,.026,.04); for(const s of sides) box(g,m,s*.133,.325,0,.018,.1,.03); }
+    for(const s of sides){ const t=new T.TorusGeometry(.285,.013,8,40); t.rotateY(PI/2); mesh(w.roll,t,m,s*.138,0,0); } } }
 
 // moto con pilota (1/1/2027), lunga 2,15 m, muso verso +z
 function moto(col){ const root=group(scene), body=group(root), pt=enamel(col), ner=surface(0x1b1d22,.6,.2), tuta=surface(0x2b3140,.85), wheels=[];
@@ -677,8 +701,8 @@ const SCALE = CFG.car_scale || 1;
 const CARS = {};
 for (const c of CFG.cars) {
   const camio = !!c.tipo, hex = parseInt(c.color.replace("#",""),16);
-  const k = c.tipo==="moto" ? moto(hex) : c.tipo==="ambulanza" ? ambulanza() : camio ? camion(hex) : car(false, hex); fondi(k);
-  const LUCI = {moto:[.26,[[.62,.98],[-.98,.8]],.35], ambulanza:[.95,[[3.0,1.05],[-3.05,1.3]],.7]}[c.tipo];
+  const k = c.tipo==="moto" ? moto(hex) : c.tipo==="bici" ? bici(hex) : c.tipo==="ambulanza" ? ambulanza() : camio ? camion(hex) : car(false, hex); fondi(k); if (c.catene) catene(k);
+  const LUCI = {bici:[.1,[[-.55,.6]],.2], moto:[.26,[[.62,.98],[-.98,.8]],.35], ambulanza:[.95,[[3.0,1.05],[-3.05,1.3]],.7]}[c.tipo];
   if (!camio) k.root.scale.setScalar(SCALE);
   const bl = [], rv = [];
   if (LUCI) for (const sx of sides) for (const [z,y] of LUCI[1]) bl.push({m:flare(k.body,0xffa21a,sx*LUCI[0],y,z,LUCI[2],LUCI[2],0), s:sx});
@@ -761,6 +785,16 @@ if (SERA) {
   scene.background = texture(8,256,(c,w,h)=>{ const g=c.createLinearGradient(0,0,0,h); g.addColorStop(0,"#0d1730"); g.addColorStop(.55,"#22335a"); g.addColorStop(1,"#4a4f6b"); c.fillStyle=g; c.fillRect(0,0,w,h); });
   scene.fog = new T.FogExp2(0x2a3556,.009); scene.environment = nightMap; scene.environmentIntensity = .55;
   sky.color.set(0x8fa6d8); sky.groundColor.set(0x2c2c3a); sky.intensity = .75; key.color.set(0xa9bdf0); key.intensity = .7; edge.intensity = .25;
+}
+
+// neve che cade: fiocchi a posizione calcolata dal tempo (ogni fotogramma e' indipendente, i 4 processi danno lo stesso risultato)
+let fiocchi=()=>{};
+if (NEVE) {
+  scene.background = texture(8,256,(c,w,h)=>{ const g=c.createLinearGradient(0,0,0,h); g.addColorStop(0,"#9fb2c6"); g.addColorStop(.55,"#d3dde7"); g.addColorStop(1,"#eef2f6"); c.fillStyle=g; c.fillRect(0,0,w,h); });
+  scene.fog = new T.FogExp2(0xdbe4ec,.014); key.intensity=1.7; sky.intensity=1.0; scene.environmentIntensity=.75;
+  const N=1500, q=createRng(4242), P0=[...Array(N)].map(()=>[q()*44,q()*14,q()*44,.9+q()*.9,q()*TAU]), g=new T.BufferGeometry(), a=new Float32Array(N*3); g.setAttribute("position",new T.BufferAttribute(a,3));
+  const pts=new T.Points(g,new T.PointsMaterial({color:0xffffff,size:.2,map:glowMap,transparent:true,opacity:.95,depthWrite:false,sizeAttenuation:true})); pts.frustumCulled=false; scene.add(pts); const mod=(v,m)=>((v%m)+m)%m;
+  fiocchi=(t,cx,cz)=>{ P0.forEach(([x,y,z,v,f],i)=>{ a[3*i]=cx-22+mod(x+.5*t+.25*sin(t*1.3+f)-cx,44); a[3*i+1]=mod(y-v*t,14); a[3*i+2]=cz-22+mod(z+.25*cos(t+f)-cz,44); }); g.attributes.position.needsUpdate=true; };
 }
 
 // ---------- Stile "ritagli" ----------
@@ -858,7 +892,7 @@ st.start(t=>{
   if (SCORRE) { const s=CFG.scroll[Math.min(CFG.scroll.length-1,Math.round(t*30))]; SCORRE.position.x = -(s % 60); if (CORSIA) CORSIA.position.x = -s; }
   for (const {o,mat} of GROUND) mat.opacity=(o.op||.85)*fade(t,o.t0,o.t1);
   const c=frameAt(CFG.cam,t);
-  camera.position.set(c[0],c[1],c[2]); camera.lookAt(V(c[3],c[4],c[5])); camera.fov=c[6]; camera.updateProjectionMatrix();
+  fiocchi(t,c[0],c[2]); camera.position.set(c[0],c[1],c[2]); camera.lookAt(V(c[3],c[4],c[5])); camera.fov=c[6]; camera.updateProjectionMatrix();
   key.position.set(c[3]-9,14,c[5]+7); key.target.position.set(c[3],0,c[5]);
   renderer.render(scene,camera);
   const ctx=st.ctx; ctx.drawImage(renderer.domElement,0,0,st.W,st.H);

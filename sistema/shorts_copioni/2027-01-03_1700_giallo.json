@@ -1,0 +1,51 @@
+{
+ "formato": "semaforo_giallo",
+ "ding": [],
+ "battute": [
+  {
+   "voce": "Il semaforo diventa giallo. Acceleri per passare?",
+   "chiave": [
+    "giallo.",
+    "Acceleri"
+   ],
+   "extra": 0.4
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "No. Con il giallo fisso devi fermarti prima della linea di arresto, se puoi farlo senza creare pericolo.",
+   "chiave": [
+    "No.",
+    "fermarti",
+    "pericolo."
+   ]
+  },
+  {
+   "voce": "Ma se quando scatta il giallo sei così vicino che non puoi più fermarti in sicurezza, allora passi. E liberi l'incrocio il prima possibile.",
+   "chiave": [
+    "vicino",
+    "allora",
+    "passi."
+   ]
+  },
+  {
+   "voce": "All'esame è falso dire che col giallo si passa sempre. Ed è falso anche che ti devi fermare in ogni caso.",
+   "chiave": [
+    "falso",
+    "sempre.",
+    "caso."
+   ]
+  },
+  {
+   "voce": "Il giallo non è un verde più lungo. Tu ti fermi o acceleri? Scrivilo nei commenti.",
+   "chiave": [
+    "non",
+    "Tu",
+    "acceleri?"
+   ],
+   "extra": 1.2
+  }
+ ]
+}

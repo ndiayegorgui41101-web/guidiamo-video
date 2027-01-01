@@ -1,0 +1,51 @@
+{
+ "formato": "divieto_sorpasso_moto",
+ "ding": [],
+ "battute": [
+  {
+   "voce": "C'è il divieto di sorpasso. Davanti a te, una moto lenta. La puoi superare?",
+   "chiave": [
+    "sorpasso.",
+    "moto",
+    "superare?"
+   ],
+   "extra": 0.45
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Sì. Questo cartello vieta di sorpassare i veicoli a motore. Ma non le moto e i ciclomotori a due ruote.",
+   "chiave": [
+    "Sì.",
+    "non",
+    "moto"
+   ],
+   "extra": 0.5
+  },
+  {
+   "voce": "E puoi superare anche le biciclette. Auto, camion e autobus, invece, no.",
+   "chiave": [
+    "biciclette.",
+    "no."
+   ],
+   "extra": 0.6
+  },
+  {
+   "voce": "Ma attenzione.",
+   "chiave": [
+    "attenzione."
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Tu lo sapevi? Scrivilo nei commenti.",
+   "chiave": [
+    "Tu",
+    "sapevi?"
+   ],
+   "extra": 1.3
+  }
+ ]
+}
