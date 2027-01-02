@@ -1,0 +1,64 @@
+{
+ "formato": "parcheggio_incrocio",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Trovi posto vicino all'incrocio. Quanti metri devi lasciare liberi: due, cinque o dieci?",
+   "chiave": [
+    "incrocio.",
+    "metri",
+    "dieci?"
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "",
+   "chiave": [],
+   "pausa": 3
+  },
+  {
+   "voce": "Cinque. In città, a meno di cinque metri dall'incrocio, la sosta è vietata, salvo diversa segnalazione.",
+   "chiave": [
+    "Cinque.",
+    "vietata,"
+   ],
+   "min": 6.4
+  },
+  {
+   "voce": "E si contano dal bordo della strada che incroci, non dalla curva del marciapiede.",
+   "chiave": [
+    "bordo",
+    "non"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Vale anche per la fermata: lì non puoi nemmeno far scendere qualcuno.",
+   "chiave": [
+    "fermata:",
+    "nemmeno"
+   ],
+   "min": 4.4
+  },
+  {
+   "voce": "Il motivo? Guarda da chi esce dalla strada di lato. La tua auto gli nasconde chi sta arrivando.",
+   "chiave": [
+    "motivo?",
+    "nasconde"
+   ],
+   "min": 6.6
+  },
+  {
+   "voce": "Cinque metri, e l'angolo resta libero. Tu quanti ne lasciavi?",
+   "chiave": [
+    "Cinque",
+    "libero.",
+    "Tu"
+   ],
+   "min": 4.2,
+   "extra": 0.9
+  }
+ ]
+}

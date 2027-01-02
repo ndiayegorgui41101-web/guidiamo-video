@@ -1,0 +1,65 @@
+{
+ "formato": "vigile_semaforo",
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Il semaforo è verde, ma il vigile ha le braccia aperte verso di te. Passi?",
+   "chiave": [
+    "verde,",
+    "vigile",
+    "Passi?"
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "No. Comanda il vigile, non il semaforo. Le braccia aperte verso di te valgono come il rosso.",
+   "chiave": [
+    "No.",
+    "vigile,",
+    "rosso."
+   ],
+   "min": 5.4
+  },
+  {
+   "voce": "E non puoi nemmeno girare a destra. All'esame te lo chiedono.",
+   "chiave": [
+    "nemmeno",
+    "destra."
+   ],
+   "min": 4.2
+  },
+  {
+   "voce": "Alza un braccio? È come il giallo: ti fermi, se riesci a farlo senza pericolo.",
+   "chiave": [
+    "braccio?",
+    "giallo:",
+    "fermi,"
+   ],
+   "min": 5.6
+  },
+  {
+   "voce": "Si mette di profilo, con le braccia lungo la tua strada? È il tuo verde: passi con prudenza, anche se il semaforo è rosso.",
+   "chiave": [
+    "profilo,",
+    "verde:",
+    "rosso."
+   ],
+   "min": 8.2
+  },
+  {
+   "voce": "Rosso, giallo e verde: li fa lui con le braccia. Tu ti eri fermato?",
+   "chiave": [
+    "braccia.",
+    "fermato?"
+   ],
+   "min": 4.6,
+   "extra": 0.9
+  }
+ ]
+}

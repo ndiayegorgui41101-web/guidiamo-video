@@ -1,0 +1,47 @@
+{
+ "formato": "catene_neve",
+ "ding": [],
+ "battute": [
+  {
+   "voce": "Lo trovi d'inverno, sulle strade di montagna. Una ruota con le catene. Cosa significa?",
+   "chiave": [
+    "catene.",
+    "Cosa"
+   ]
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Risposta B. Da qui in poi puoi passare solo con le catene o con le gomme invernali. Senza, non entri.",
+   "chiave": [
+    "Risposta",
+    "B.",
+    "Senza,"
+   ],
+   "extra": 0.5
+  },
+  {
+   "voce": "Ora la trappola dell'esame. Le catene ce le hai, ma non sono omologate. Sei in regola. Vero o falso?",
+   "chiave": [
+    "non",
+    "omologate.",
+    "Vero"
+   ]
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Falso. Con catene non omologate rischi la multa come se non le avessi. E sulla neve le catene vanno sulle ruote motrici. Tu le hai in macchina? Scrivilo nei commenti.",
+   "chiave": [
+    "Falso.",
+    "motrici.",
+    "Tu"
+   ],
+   "extra": 1.0
+  }
+ ]
+}
