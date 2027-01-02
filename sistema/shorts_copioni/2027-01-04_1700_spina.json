@@ -1,0 +1,69 @@
+{
+ "formato": "spina_3d",
+ "ding": [
+  3
+ ],
+ "battute": [
+  {
+   "voce": "Spina di pesce: entri in un colpo solo. Ed esci così.",
+   "chiave": [
+    "pesce:",
+    "solo.",
+    "così."
+   ],
+   "min": 3.5
+  },
+  {
+   "voce": "Uno. Resta largo nella corsia e metti la freccia a destra. I posti sono già girati nel tuo senso di marcia.",
+   "chiave": [
+    "largo",
+    "freccia",
+    "destra.",
+    "marcia."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Due. Arrivato al posto, gira il volante a destra. L'auto entra già inclinata.",
+   "chiave": [
+    "destra.",
+    "inclinata."
+   ],
+   "min": 5.0
+  },
+  {
+   "voce": "Tre. Ruote dritte, e avanti piano fino in fondo al posto.",
+   "chiave": [
+    "dritte,",
+    "fondo"
+   ],
+   "min": 4.5
+  },
+  {
+   "voce": "Per uscire vai in retromarcia, e chi passa nella corsia ha la precedenza. Aspetta.",
+   "chiave": [
+    "retromarcia,",
+    "precedenza.",
+    "Aspetta."
+   ],
+   "min": 5.5
+  },
+  {
+   "voce": "Indietro piano, guardando dietro e negli specchietti, con il volante a destra finché sei nel senso di marcia.",
+   "chiave": [
+    "piano,",
+    "specchietti,",
+    "destra"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "Poi ruote dritte e avanti. Salva il video per il prossimo parcheggio.",
+   "chiave": [
+    "dritte",
+    "Salva"
+   ],
+   "extra": 0.8
+  }
+ ]
+}

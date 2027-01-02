@@ -1,0 +1,66 @@
+{
+ "formato": "tempo_guadagnato",
+ "km": 20,
+ "ding": [
+  2
+ ],
+ "battute": [
+  {
+   "voce": "Venti chilometri di autostrada, a centocinquanta invece che a centotrenta. Quanto tempo guadagni?",
+   "chiave": [
+    "Venti",
+    "centocinquanta",
+    "guadagni?"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "",
+   "pausa": 3
+  },
+  {
+   "voce": "Poco più di un minuto. Un minuto e quattordici secondi, per la precisione.",
+   "chiave": [
+    "minuto.",
+    "quattordici"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "A centocinquanta ci metti otto minuti. A centotrenta, nove minuti e quattordici.",
+   "chiave": [
+    "otto",
+    "nove"
+   ],
+   "min": 6.0
+  },
+  {
+   "voce": "In cambio, per frenare ti serve circa un terzo di strada in più. A parità di asfalto e di gomme.",
+   "chiave": [
+    "frenare",
+    "terzo",
+    "più."
+   ],
+   "min": 5.8
+  },
+  {
+   "voce": "E sei oltre il limite, che in autostrada è centotrenta. E consumi di più.",
+   "chiave": [
+    "limite,",
+    "centotrenta.",
+    "consumi"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Vuoi un minuto in più? Parti un minuto prima. Tu cosa avevi risposto: A, B o C?",
+   "chiave": [
+    "Parti",
+    "prima.",
+    "C?"
+   ],
+   "min": 5.0,
+   "extra": 0.9
+  }
+ ]
+}

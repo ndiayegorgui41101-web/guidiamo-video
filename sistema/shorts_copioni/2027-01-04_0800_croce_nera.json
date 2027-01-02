@@ -1,0 +1,57 @@
+{
+ "formato": "croce_nera",
+ "ding": [
+  2,
+  5
+ ],
+ "battute": [
+  {
+   "voce": "Arrivi a un incrocio senza stop e senza semaforo, c'è solo questo cartello. Chi passa per primo?",
+   "chiave": [
+    "incrocio",
+    "stop",
+    "semaforo,",
+    "primo?"
+   ],
+   "extra": 0.3
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Risposta B. La croce nera annuncia un incrocio dove vale la regola generale: dai la precedenza a chi arriva da destra. E vai piano.",
+   "chiave": [
+    "B.",
+    "croce",
+    "destra.",
+    "piano."
+   ]
+  },
+  {
+   "voce": "Ora la trappola dell'esame. Questo cartello viene sempre prima di un dare precedenza. Vero o falso?",
+   "chiave": [
+    "trappola",
+    "dare",
+    "precedenza.",
+    "falso?"
+   ]
+  },
+  {
+   "voce": "",
+   "pausa": 4
+  },
+  {
+   "voce": "Falso. Dopo non c'è né lo stop né il dare precedenza: vale la destra. E non confonderlo con la croce a forma di più. Lì la precedenza ce l'hai tu, ma rallenti e controlli che te la diano. Tu lo sapevi? Scrivilo nei commenti.",
+   "chiave": [
+    "Falso.",
+    "destra.",
+    "più.",
+    "precedenza",
+    "rallenti",
+    "sapevi?"
+   ],
+   "extra": 0.8
+  }
+ ]
+}

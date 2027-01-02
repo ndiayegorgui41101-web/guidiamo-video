@@ -1,0 +1,71 @@
+{
+ "formato": "parcheggio_s_errore_3d",
+ "errore": "lontano",
+ "ding": [
+  6
+ ],
+ "battute": [
+  {
+   "voce": "Parcheggio a S: sei dritto, ma troppo lontano dal marciapiede. Perché?",
+   "chiave": [
+    "S:",
+    "lontano",
+    "Perché?"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Hai raddrizzato troppo presto: eri a trenta gradi, e ne servivano circa quarantacinque. Riavvolgiamo.",
+   "chiave": [
+    "troppo",
+    "presto:",
+    "Riavvolgiamo."
+   ],
+   "min": 6.2
+  },
+  {
+   "voce": "Uno. Affiancati a circa un metro, con i paraurti posteriori allineati. Freccia a destra.",
+   "chiave": [
+    "Uno.",
+    "allineati.",
+    "Freccia"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Due. Indietro piano, volante tutto a destra. Non avere fretta: aspetta i quarantacinque gradi.",
+   "chiave": [
+    "Due.",
+    "destra.",
+    "aspetta"
+   ],
+   "min": 6.2
+  },
+  {
+   "voce": "Tre. Ruote dritte, finché il tuo angolo anteriore destro supera l'auto davanti.",
+   "chiave": [
+    "Tre.",
+    "dritte,"
+   ],
+   "min": 4.8
+  },
+  {
+   "voce": "Quattro. Ora tutto a sinistra: il muso rientra e l'auto torna parallela al marciapiede.",
+   "chiave": [
+    "Quattro.",
+    "sinistra:",
+    "parallela"
+   ],
+   "min": 5.2
+  },
+  {
+   "voce": "Raddrizza e centrati nello spazio. Tu a che distanza resti? Salva il video.",
+   "chiave": [
+    "Raddrizza",
+    "Tu",
+    "Salva"
+   ],
+   "extra": 1.0
+  }
+ ]
+}
