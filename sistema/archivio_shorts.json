@@ -616,6 +616,47 @@
     "Quiz ministeriale (fig. 154): V fermarsi prima della striscia di arresto se possibile in sicurezza, V sgombrare l'incrocio se troppo vicini; F passare sempre, F fermarsi in ogni caso",
     "CdS art. 41 c.10"
    ]
+  },
+  {
+   "data": "2027-01-02",
+   "per": "2027-01-04 08:00",
+   "formato": "quiz",
+   "argomento": "Triangolo con la croce nera (fig. 44): precedenza a destra; 'viene sempre prima di un dare precedenza' e' FALSO; differenza con la croce a forma di piu' (precedenza tua)",
+   "ispirato_da": [
+    "nostro quiz pronto del 14/12, mai uscito",
+    "nostro 'stesso triangolo' (27/12): 23.546 FB, 8.687 TikTok"
+   ],
+   "fonti": [
+    "Quiz ministeriale (fig. 44) V: vale la regola della precedenza a destra, velocita' particolarmente moderata; F: precede un dare precedenza, F: precede uno STOP",
+    "CdS art. 145 c.2"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "per": "2027-01-04 12:00",
+   "formato": "argomento",
+   "argomento": "Uscita vista tardi: chi taglia davanti al camion sbaglia; corsia di destra per tempo, entri nella decelerazione dal suo inizio, freni li' dentro; 'anche a meta'' e' FALSO",
+   "ispirato_da": [
+    "nostra corsia di accelerazione (28/12): 207.718 FB in 5 giorni"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: impegnare per tempo la corsia di destra e immettersi nella corsia di decelerazione dal suo inizio, indicatori di direzione; F: anche nel tratto successivo al suo inizio",
+    "CdS art. 176"
+   ]
+  },
+  {
+   "data": "2027-01-02",
+   "per": "2027-01-04 17:00",
+   "formato": "manovra",
+   "argomento": "Parcheggio a spina di pesce in 3D: entri di muso in un colpo, esci in retromarcia dando la precedenza",
+   "ispirato_da": [
+    "nostra spina di pesce in 2D (11/12): YT 1.679, FB 2.282, TT 1.463 a 7 g",
+    "ricerca 2/1: parcheggio in avanti 3,2 mln"
+   ],
+   "fonti": [
+    "CdS art. 154 (manovre: non creare pericolo o intralcio, precedenza a chi circola)",
+    "geometria calcolata con il modello a bicicletta e controlla()"
+   ]
   }
  ],
  "video_pubblicati": [
@@ -2927,6 +2968,15 @@
       "tiktok": 547
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": null,
+      "facebook": 1081,
+      "tiktok": 566
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6464914094548339702",
@@ -3049,6 +3099,15 @@
       "tiktok": 2558
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": null,
+      "facebook": 9878,
+      "tiktok": 2796
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "1667395768622271485",
@@ -3161,6 +3220,15 @@
       "tiktok": 45243
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": null,
+      "facebook": 1884,
+      "tiktok": 45985
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3212733111543677459",
@@ -3201,17 +3269,17 @@
     "youtube": {
      "1g": 1503,
      "3g": 1783,
-     "7g": null
+     "7g": 1905
     },
     "facebook": {
      "1g": 661,
      "3g": 813,
-     "7g": null
+     "7g": 1069
     },
     "tiktok": {
      "1g": 886,
      "3g": 1009,
-     "7g": null
+     "7g": 1116
     }
    },
    "letture": [
@@ -3268,6 +3336,15 @@
       "tiktok": 1094
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 1905,
+      "facebook": 1069,
+      "tiktok": 1116
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "9214670075392380522",
@@ -3308,17 +3385,17 @@
     "youtube": {
      "1g": 4120,
      "3g": 7219,
-     "7g": null
+     "7g": 9218
     },
     "facebook": {
      "1g": 799,
      "3g": 1080,
-     "7g": null
+     "7g": 1400
     },
     "tiktok": {
      "1g": 419,
      "3g": 586,
-     "7g": null
+     "7g": 723
     }
    },
    "letture": [
@@ -3375,6 +3452,15 @@
       "tiktok": 682
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 9218,
+      "facebook": 1400,
+      "tiktok": 723
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "2996064434428857011",
@@ -3413,17 +3499,17 @@
     "youtube": {
      "1g": 1867,
      "3g": 2985,
-     "7g": null
+     "7g": 3263
     },
     "facebook": {
      "1g": 334,
      "3g": 846,
-     "7g": null
+     "7g": 1164
     },
     "tiktok": {
      "1g": 5556,
      "3g": 11163,
-     "7g": null
+     "7g": 12772
     }
    },
    "letture": [
@@ -3478,6 +3564,15 @@
       "youtube": null,
       "facebook": 1117,
       "tiktok": 12551
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 3263,
+      "facebook": 1164,
+      "tiktok": 12772
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -3574,6 +3669,15 @@
       "youtube": null,
       "facebook": 20097,
       "tiktok": 8470
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 2493,
+      "facebook": 23546,
+      "tiktok": 8687
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -3675,6 +3779,15 @@
       "tiktok": 1721
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 3878,
+      "facebook": 70822,
+      "tiktok": 1912
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "3476744612145613098",
@@ -3772,6 +3885,15 @@
       "tiktok": 5167
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 6650,
+      "facebook": 5527,
+      "tiktok": 5245
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-2821567958539153579",
@@ -3866,6 +3988,15 @@
       "youtube": 17191,
       "facebook": 15863,
       "tiktok": 462
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 17401,
+      "facebook": 19172,
+      "tiktok": 509
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -3967,6 +4098,15 @@
       "tiktok": 624
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 9769,
+      "facebook": 207718,
+      "tiktok": 683
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-6680415528885008942",
@@ -4052,6 +4192,15 @@
       "youtube": 5253,
       "facebook": 87378,
       "tiktok": 958
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 5380,
+      "facebook": 95539,
+      "tiktok": 1035
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4140,6 +4289,15 @@
       "youtube": 6608,
       "facebook": 47862,
       "tiktok": 689
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 6850,
+      "facebook": 60723,
+      "tiktok": 758
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4232,6 +4390,15 @@
       "tiktok": 18643
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 59844,
+      "facebook": 100107,
+      "tiktok": 19609
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "6687391507753879085",
@@ -4310,6 +4477,15 @@
       "tiktok": 60564
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 8286,
+      "facebook": 1603,
+      "tiktok": 90366
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "4030023284946454389",
@@ -4348,17 +4524,17 @@
    "views": {
     "youtube": {
      "1g": 16384,
-     "3g": null,
+     "3g": 19006,
      "7g": null
     },
     "facebook": {
      "1g": 14066,
-     "3g": null,
+     "3g": 37098,
      "7g": null
     },
     "tiktok": {
      "1g": 12615,
-     "3g": null,
+     "3g": 25847,
      "7g": null
     }
    },
@@ -4387,6 +4563,15 @@
       "youtube": 18083,
       "facebook": 28571,
       "tiktok": 17762
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 19006,
+      "facebook": 37098,
+      "tiktok": 25847
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4427,17 +4612,17 @@
    "views": {
     "youtube": {
      "1g": 2012,
-     "3g": null,
+     "3g": 2699,
      "7g": null
     },
     "facebook": {
      "1g": 5805,
-     "3g": null,
+     "3g": 7961,
      "7g": null
     },
     "tiktok": {
      "1g": 442,
-     "3g": null,
+     "3g": 595,
      "7g": null
     }
    },
@@ -4466,6 +4651,15 @@
       "youtube": 2344,
       "facebook": 7634,
       "tiktok": 534
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 2699,
+      "facebook": 7961,
+      "tiktok": 595
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4506,17 +4700,17 @@
    "views": {
     "youtube": {
      "1g": 3351,
-     "3g": null,
+     "3g": 6303,
      "7g": null
     },
     "facebook": {
      "1g": 1208,
-     "3g": null,
+     "3g": 4410,
      "7g": null
     },
     "tiktok": {
      "1g": 1383,
-     "3g": null,
+     "3g": 4794,
      "7g": null
     }
    },
@@ -4536,6 +4730,15 @@
       "youtube": 5249,
       "facebook": 3951,
       "tiktok": 4413
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 6303,
+      "facebook": 4410,
+      "tiktok": 4794
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4606,6 +4809,15 @@
       "youtube": 1267,
       "facebook": 1286,
       "tiktok": 212
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 1366,
+      "facebook": 1502,
+      "tiktok": 268
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4681,6 +4893,15 @@
       "tiktok": 4467
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 4058,
+      "facebook": 16031,
+      "tiktok": 5085
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "-1519537737425992560",
@@ -4742,6 +4963,15 @@
       "tiktok": 1381
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 3845,
+      "facebook": 3414,
+      "tiktok": 7151
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
    ],
    "uuid_metricool": "691070460716666254",
@@ -4779,17 +5009,17 @@
    "link_facebook": null,
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 26648,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 48916,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 52491,
      "3g": null,
      "7g": null
     }
@@ -4801,6 +5031,15 @@
       "youtube": 1822,
       "facebook": null,
       "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 26648,
+      "facebook": 48916,
+      "tiktok": 52491
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4843,17 +5082,17 @@
    "link_facebook": null,
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 7551,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 4085,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 10747,
      "3g": null,
      "7g": null
     }
@@ -4865,6 +5104,15 @@
       "youtube": 2692,
       "facebook": null,
       "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    },
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 7551,
+      "facebook": 4085,
+      "tiktok": 10747
      },
      "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
     }
@@ -4899,32 +5147,42 @@
     "nostro Short 2D del 9/12: 7.191 su Facebook a 7 giorni",
     "https://www.youtube.com/watch?v=MYBkS8PBgjQ (9,6 mln di views)"
    ],
-   "link_youtube": null,
+   "link_youtube": "https://www.youtube.com/shorts/r67SM2mU2MA",
    "link_tiktok": null,
    "link_facebook": null,
    "views": {
     "youtube": {
-     "1g": null,
+     "1g": 1805,
      "3g": null,
      "7g": null
     },
     "facebook": {
-     "1g": null,
+     "1g": 771,
      "3g": null,
      "7g": null
     },
     "tiktok": {
-     "1g": null,
+     "1g": 2063,
      "3g": null,
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 1805,
+      "facebook": 771,
+      "tiktok": 2063
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-8593427226408170586",
    "vidiq_upload_id": "8b8dd957-5cee-476c-84ac-4070fac5b023",
    "nota": "stile 3D, short3d.py (formati nuovi 30/12)",
    "preparato_il": "2026-12-30",
-   "stato": "PROGRAMMATO il 30/12 in Metricool (YouTube, FB e TikTok 17:00)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Posto a destra, entrato storto: 1️⃣ avanti piano, tutto a sinistra, poco più di un metro 2️⃣ indietro, tutto a destra, finché sei parallelo alle linee 3️⃣ ruote dritte fino in fondo. Salva il video! #patente #parcheggio #manovre #retromarcia #scuolaguida #shorts",
    "tag": [
     "parcheggio in retromarcia",
@@ -4950,9 +5208,9 @@
     "https://www.youtube.com/watch?v=A5noYLSuje8",
     "nostri Shorts sul parcheggio in citta': divieto di sosta alle 21 (39.562 su Facebook a 2 g) e passo carrabile (16.634 su YouTube a 3 g)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/hn5-0navZjI",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7726102116653174038",
+   "link_facebook": "https://facebook.com/reel/2170261560262543",
    "views": {
     "youtube": {
      "1g": null,
@@ -4970,12 +5228,22 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 1925,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-4625260769328738627 (FB+TT 08:00), -1128760404029126769 (YouTube 09:15)",
    "vidiq_upload_id": "6d31c543-d508-4fa1-a38c-5160ef72e54e",
    "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
    "preparato_il": "2026-12-31",
-   "stato": "PROGRAMMATO in Metricool (31/12)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "In città, vicino a un incrocio, devi lasciare almeno 5 metri, salvo diversa segnalazione. Si contano dal bordo della strada che incroci e vale anche per la fermata. Tu quanti ne lasciavi: 2, 5 o 10? #patente #parcheggio #quizpatente #incrocio #scuolaguida #shorts",
    "tag": [
     "parcheggio incrocio",
@@ -5001,9 +5269,9 @@
     "nostro Short coda in emergenza (29/12): 56.135 su YouTube e 82.379 su Facebook a 2 giorni",
     "https://www.youtube.com/watch?v=uWZTShuNtT4 (89.700 views)"
    ],
-   "link_youtube": null,
-   "link_tiktok": null,
-   "link_facebook": null,
+   "link_youtube": "https://www.youtube.com/shorts/DRVHHMj2i-Y",
+   "link_tiktok": "https://www.tiktok.com/@guidiamo/video/7726164859481558274",
+   "link_facebook": "https://facebook.com/reel/2712643625917218",
    "views": {
     "youtube": {
      "1g": null,
@@ -5021,12 +5289,22 @@
      "7g": null
     }
    },
-   "letture": [],
+   "letture": [
+    {
+     "quando": "2027-01-02 17:00",
+     "views": {
+      "youtube": 2244,
+      "facebook": null,
+      "tiktok": null
+     },
+     "fonte": "feed RSS YouTube (7 g: pagina dello Short) + Metricool FBRE10/TKPO07"
+    }
+   ],
    "uuid_metricool": "-1281896719856154342",
    "vidiq_upload_id": "265df297-fca6-490b-88b5-8d761d99f7db",
    "nota": "stile 3D, short3d.py (formati nuovi 31/12)",
    "preparato_il": "2026-12-31",
-   "stato": "PROGRAMMATO in Metricool (31/12)",
+   "stato": "PUBBLICATO (YouTube, Facebook, TikTok)",
    "descrizione": "Se la corsia di emergenza manca o non basta, chi è nella prima corsia di destra si mette il più vicino possibile alla striscia di sinistra: i soccorsi passano a destra. E sorpassare accodandosi all'ambulanza è vietato. Tu dove andavi? #patente #autostrada #ambulanza #quizpatente #sicurezzastradale #shorts",
    "tag": [
     "ambulanza",
@@ -5255,6 +5533,173 @@
    "nota": "stile 3D, voce del 12-14/12 recuperata con recupera_voce.py (crediti Lumenon finiti)",
    "preparato_il": "2027-01-01",
    "stato": "PROGRAMMATO l'1/1 in Metricool (YouTube, Facebook, TikTok)"
+  },
+  {
+   "data": "2027-01-04",
+   "ora": "08:00",
+   "formato": "quiz",
+   "file": "0800_croce_nera",
+   "durata": 46.3,
+   "argomento": "Triangolo con la croce nera (fig. 44): precedenza a destra; 'viene sempre prima di un dare precedenza' e' FALSO; differenza con la croce a forma di piu' (precedenza tua)",
+   "titolo": "Croce nera nel triangolo: chi passa per primo? 🔺🤔",
+   "descrizione": "La croce nera nel triangolo annuncia un incrocio dove vale la regola generale: dai la precedenza a chi arriva da destra. Dopo non c'è né lo stop né il dare precedenza. Con la croce a forma di più, invece, la precedenza è tua, ma rallenti lo stesso. Ci eri cascato? 🔺 #patente #quizpatente #precedenza #segnalistradali #scuolaguida #shorts",
+   "tag": [
+    "croce nera",
+    "precedenza a destra",
+    "segnali di pericolo",
+    "incrocio",
+    "quiz patente",
+    "patente B",
+    "esame teoria",
+    "scuola guida"
+   ],
+   "ispirato_da": [
+    "nostro quiz pronto del 14/12, mai uscito",
+    "nostro 'stesso triangolo' (27/12): 23.546 FB, 8.687 TikTok"
+   ],
+   "fonti": [
+    "Quiz ministeriale (fig. 44) V: vale la regola della precedenza a destra, velocita' particolarmente moderata; F: precede un dare precedenza, F: precede uno STOP",
+    "CdS art. 145 c.2"
+   ],
+   "nota": "stile 3D, voce recuperata da recupera_voce.py (mp4 del 14/12 mai uscito)",
+   "hook": "Arrivi a un incrocio senza stop e senza semaforo, c'è solo questo cartello. Chi passa per primo?",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": [
+    "-1075993028601888568",
+    "7005068546905949093"
+   ],
+   "vidiq_upload_id": "1e0f62ee-3bb1-4068-9da5-08a5eabd7391",
+   "preparato_il": "2027-01-02",
+   "stato": "PROGRAMMATO il 2/1 in Metricool (FB+TT 08:00, YouTube 09:15)"
+  },
+  {
+   "data": "2027-01-04",
+   "ora": "12:00",
+   "formato": "argomento",
+   "file": "1200_uscita_tardi",
+   "durata": 39.0,
+   "argomento": "Uscita vista tardi: chi taglia davanti al camion sbaglia; corsia di destra per tempo, entri nella decelerazione dal suo inizio, freni li' dentro; 'anche a meta'' e' FALSO",
+   "titolo": "Vedi tardi l'uscita in autostrada: tagli davanti al camion? 🛣️🤔",
+   "descrizione": "Vedi l'uscita all'ultimo e tagli davanti al camion? No. Ti sposti per tempo a destra, metti la freccia, entri nella corsia di decelerazione dal suo inizio e freni lì dentro, non prima. Ti è mai capitato di vederla tardi? 🛣️ #autostrada #patente #guidasicura #quizpatente #scuolaguida #shorts",
+   "tag": [
+    "uscita autostrada",
+    "corsia di decelerazione",
+    "autostrada",
+    "guida sicura",
+    "quiz patente",
+    "patente B",
+    "codice della strada",
+    "scuola guida"
+   ],
+   "ispirato_da": [
+    "nostra corsia di accelerazione (28/12): 207.718 FB in 5 giorni"
+   ],
+   "fonti": [
+    "Quiz ministeriale V: impegnare per tempo la corsia di destra e immettersi nella corsia di decelerazione dal suo inizio, indicatori di direzione; F: anche nel tratto successivo al suo inizio",
+    "CdS art. 176"
+   ],
+   "nota": "stile 3D, voce presa con estrai_voce_lungo.py dal lungo 'Autostrada senza paura' (non ancora uscito)",
+   "hook": "Questa macchina se ne accorge tardi. È al centro, vede il cartello e taglia davanti al camion.",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "1205275894225651571",
+   "vidiq_upload_id": "3a206559-9dce-4c9f-9366-b1928d8dce5e",
+   "preparato_il": "2027-01-02",
+   "stato": "PROGRAMMATO il 2/1 in Metricool (YouTube, Facebook, TikTok)"
+  },
+  {
+   "data": "2027-01-04",
+   "ora": "17:00",
+   "formato": "manovra",
+   "file": "1700_spina",
+   "durata": 40.2,
+   "argomento": "Parcheggio a spina di pesce in 3D: entri di muso in un colpo, esci in retromarcia dando la precedenza",
+   "titolo": "Parcheggio a spina di pesce: entri in un colpo solo? 🚗🤔",
+   "descrizione": "Spina di pesce in 3 mosse: resti largo con la freccia, giri a destra all'altezza del posto, ruote dritte fino in fondo. Per uscire vai in retromarcia e lasci passare chi è già nella corsia. Salvalo per il prossimo parcheggio! 🚗 #parcheggio #patente #spinadipesce #guidare #scuolaguida #shorts",
+   "tag": [
+    "parcheggio a spina di pesce",
+    "parcheggio",
+    "come parcheggiare",
+    "retromarcia",
+    "neopatentati",
+    "patente B",
+    "esame di guida",
+    "scuola guida"
+   ],
+   "ispirato_da": [
+    "nostra spina di pesce in 2D (11/12): YT 1.679, FB 2.282, TT 1.463 a 7 g",
+    "ricerca 2/1: parcheggio in avanti 3,2 mln"
+   ],
+   "fonti": [
+    "CdS art. 154 (manovre: non creare pericolo o intralcio, precedenza a chi circola)",
+    "geometria calcolata con il modello a bicicletta e controlla()"
+   ],
+   "nota": "stile 3D, voce del 2D dell'11/12 recuperata con recupera_voce.py",
+   "hook": "Spina di pesce: entri in un colpo solo. Ed esci così.",
+   "link_youtube": null,
+   "link_tiktok": null,
+   "link_facebook": null,
+   "views": {
+    "youtube": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "facebook": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    },
+    "tiktok": {
+     "1g": null,
+     "3g": null,
+     "7g": null
+    }
+   },
+   "letture": [],
+   "uuid_metricool": "6736292229065755896",
+   "vidiq_upload_id": "c2a1c2a0-8115-4b7c-819f-0d8c2edb7655",
+   "preparato_il": "2027-01-02",
+   "stato": "PROGRAMMATO il 2/1 in Metricool (YouTube, Facebook, TikTok)"
   }
  ],
  "esperimenti": [
@@ -5431,21 +5876,21 @@
    "variabile": "formato 'abbina 3' (A, B, C da abbinare a 3 parole) invece della domanda singola",
    "ipotesi": "piu' commenti e views a 3 g sopra la mediana dei quiz (YT 1.400, FB 309)",
    "esito_il": "2027-01-02",
-   "esito": null
+   "esito": "CONFERMATA di poco: 3 g YT 1.783 (mediana 1.400), FB 813 (309); 7 g YT 1.905, FB 1.069, TT 1.116. Commenti non misurati. Resta sotto i quiz con una scelta (stesso triangolo, vigile): si usa solo quando l'argomento lo chiede"
   },
   {
    "video": "2026-12-26 12:00 argomento",
    "variabile": "hook su una situazione irritante di tutti i giorni + suono vero (clacson) nel momento chiave",
    "ipotesi": "views a 3 g sopra la mediana degli argomenti (YT 1.600, FB 437)",
    "esito_il": "2027-01-02",
-   "esito": null
+   "esito": "CONFERMATA su YouTube (3 g 7.219 contro 1.600, 7 g 9.218) e FB 3 g 1.080 contro 437; debole su TikTok (7 g 723). Dilemma irritante in citta' = formula da YouTube"
   },
   {
    "video": "2026-12-26 17:00 manovra",
    "variabile": "STESSO argomento dello Short 2D del 10/12 (errore n.1: YT 2.002, FB 5.007, TT 19.992 a 7 g), cambia solo lo stile 3D",
    "ipotesi": "confronto pulito 2D contro 3D a parita' di argomento: 3D sopra il 2D su almeno 2 reti su 3 a 7 g",
    "esito_il": "2027-01-02",
-   "esito": null
+   "esito": "SMENTITA: a 7 g il 3D batte il 2D solo su YouTube (3.263 contro 2.002); FB 1.164 contro 5.007, TT 12.772 contro 19.992. Lo stile da solo non basta: forse pesa l'argomento gia' visto"
   },
   {
    "video": "2026-12-27 08:00 quiz",
@@ -5614,10 +6059,31 @@
    "ipotesi": "TikTok a 3 g sopra 1.000 (mediana degli argomenti in 3D: 961)",
    "esito_il": "2027-01-10",
    "esito": null
+  },
+  {
+   "video": "2027-01-04 08:00 quiz",
+   "variabile": "trappola VERO/FALSO con due cartelli che si confondono (croce nera e croce a piu') e tutti e due gli incroci mostrati in 3D",
+   "ipotesi": "Facebook a 3 g sopra 5.529 (mediana dei quiz di dicembre) e TikTok a 1 g sopra 2.000",
+   "esito_il": "2027-01-11",
+   "esito": null
+  },
+  {
+   "video": "2027-01-04 12:00 argomento",
+   "variabile": "apertura sull'errore di un ALTRO (taglia davanti al camion), poi la scena rifatta bene; voce presa da un lungo",
+   "ipotesi": "Facebook a 1 g sopra 30.000: 5° caso dell'autostrada in 3D",
+   "esito_il": "2027-01-11",
+   "esito": null
+  },
+  {
+   "video": "2027-01-04 17:00 manovra",
+   "variabile": "STESSA manovra e stessa voce dello Short 2D dell'11/12, cambia solo il 3D",
+   "ipotesi": "sopra il 2D su almeno 2 reti su 3 a 7 g (YT 1.679, FB 2.282, TT 1.463); il confronto sulla S (26/12) e' stato perso 1 a 2",
+   "esito_il": "2027-01-11",
+   "esito": null
   }
  ],
  "cosa_funziona": {
-  "aggiornato": "2027-01-01",
+  "aggiornato": "2027-01-02",
   "mediane_youtube": {
    "quiz": 1400,
    "manovra": 1500,
@@ -5649,7 +6115,8 @@
    "29/12 16:50: AUTOSTRADA su Facebook: corsia di accelerazione 65.342 a 1 g (RECORD Facebook di sempre, 21 s medi, il tempo medio piu' alto), corsia centrale 41.161 a 2 g (era 9.274 a 1 g). Passo carrabile YouTube 15.494 a 1 g (RECORD YouTube). TikTok: S in 3D 39.109 a 4 g (record), S errore n.1 in 3D 11.163 a 3 g, ma S errore n.3 solo 433 a 1 g: la serie degli errori della S si sta stancando, alternare con altre manovre. Coda in autostrada YT 3.479 in ~5 h.",
    "30/12 16:55: AUTOSTRADA confermata su Facebook (3 casi su 3): corsia di accelerazione 153.042 a 2 g (RECORD assoluto del canale), coda in emergenza 68.882 a 1 g, corsia centrale 54.365 a 3 g. Coda in emergenza YouTube 46.420 a 1 g (RECORD YouTube, prima 15.494). S errore n.3 lento su TikTok (746) ma 48.817 su Facebook a 2 g; S errore n.4 TikTok 11.038 a 1 g: la serie S NON e' stanca. Divieto di sosta alle 21 Facebook 17.223 a 1 g.",
    "31/12 16:50 (feed RSS + Metricool): corsia di accelerazione 181.385 su Facebook a 3 g (record assoluto), coda in emergenza 82.379 FB e 56.135 YT a 2 g (record YT), S errore n.3 77.300 FB a 3 g, S errore n.4 48.744 TikTok a 2 g (record TikTok), vigile contro semaforo 16.384 YT / 14.066 FB / 12.615 TT a 1 g: primo Short sopra 10.000 su tutte e 3 le reti in un giorno. '20 km a 150' solo 2.012 YT / 5.805 FB.",
-   "1/1 16:55: record nuovi: corsia di accelerazione 192.534 FB a 4 g, coda in emergenza 89.542 FB / 58.394 YT a 3 g, S errore n.4 60.564 TikTok a 3 g. Vigile contro semaforo 18.083 YT / 28.571 FB / 17.762 TT a 2 g. 'Stessa corsia' 3.496 / 8.342 / 4.467 a 1 g. Esiti del 25/12: il 3D batte il 2D di dicembre su YouTube e TikTok; su Facebook decide l'ARGOMENTO, non lo stile."
+   "1/1 16:55: record nuovi: corsia di accelerazione 192.534 FB a 4 g, coda in emergenza 89.542 FB / 58.394 YT a 3 g, S errore n.4 60.564 TikTok a 3 g. Vigile contro semaforo 18.083 YT / 28.571 FB / 17.762 TT a 2 g. 'Stessa corsia' 3.496 / 8.342 / 4.467 a 1 g. Esiti del 25/12: il 3D batte il 2D di dicembre su YouTube e TikTok; su Facebook decide l'ARGOMENTO, non lo stile.",
+   "2/1 17:00 (feed RSS + Metricool): 'parcheggi contromano?' a 1 g YT 26.648 / FB 48.916 / TT 52.491 = primo Short sopra 25.000 su tutte e 3 le reti in un giorno, record TikTok a 1 g. Il seguito 'in moto in emergenza' 7.551 / 4.085 / 10.747. Record nuovi: corsia di accelerazione FB 207.718 a 5 g, coda in emergenza FB 100.107 a 4 g, S errore n.4 TT 90.366 a 4 g. Volante storto debole (1.805 / 771 / 2.063). Lo Short S del 25/12 su YouTube e' ANCORA privato (oembed 403)."
   ],
   "mediane_7g_dal_vivo": {
    "calcolate_il": "2026-12-22",

@@ -372,7 +372,8 @@ def posa_segs(segs, u, durata, T_F=0.6):
         d = T_F if k == 'f' else tm * lun[i_m] / tot
         if u < d:
             fr = u / d if k == 'f' else P.ease(u / d)
-            return (*pts[int(fr * (len(pts) - 1))], retro)
+            q = fr * (len(pts) - 1); i = min(int(q), len(pts) - 2) if len(pts) > 1 else 0; b = pts[min(i + 1, len(pts) - 1)]      # interpolazione tra i punti (4/1/2027): nei tratti lenti niente scatti
+            return (*(a_ + (b_ - a_) * (q - i) for a_, b_ in zip(pts[i], b)), retro)
         u -= d
         if k == 'm': i_m += 1
     pts, k, retro = segs[-1]; return (*pts[-1], retro)

@@ -1,0 +1,13 @@
+{
+ "formato": "uscita_tardi",
+ "ding": [6],
+ "battute": [
+  {"voce": "Questa macchina se ne accorge tardi. È al centro, vede il cartello e taglia davanti al camion.", "chiave": ["tardi.", "centro,", "taglia", "camion."]},
+  {"voce": "Il camion deve frenare per colpa sua.", "chiave": ["frenare", "colpa"], "extra": 0.5},
+  {"voce": "Rifacciamolo. Ti sposti per tempo nella corsia di destra. Poi freccia a destra, ed entri nella corsia di decelerazione appena comincia.", "chiave": ["tempo", "destra.", "freccia", "decelerazione", "comincia."]},
+  {"voce": "Il piede sul freno lo metti qui dentro. Se rallenti prima, quando sei ancora sulla corsia di marcia, chi ti segue ti arriva addosso.", "chiave": ["freno", "dentro.", "prima,", "addosso."]},
+  {"voce": "Quella corsia però è lunga. Puoi entrarci anche a metà?", "chiave": ["lunga.", "metà?"]},
+  {"voce": "", "pausa": 3},
+  {"voce": "Falso. Ci entri dal suo inizio, così hai tutta la lunghezza per frenare con calma.", "chiave": ["Falso.", "inizio,", "calma."], "extra": 1.0}
+ ]
+}

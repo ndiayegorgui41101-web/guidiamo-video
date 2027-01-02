@@ -467,6 +467,7 @@ function house(x,z,w,d,i=0){ const h=group(PARENT,x,0,z);
 
 const SEMAFORI = [];
 let SENSO = null;
+const A_TEMPO = [];                         // oggetti visibili solo tra t0 e t1 (4/1/2027)
 if (CFG.road.type === "incrocio") {
   const roadMat = new T.MeshStandardMaterial({ map: tiled(asphaltTex,1,8), roughness:.92, metalness:0 });
   const roadMat2 = new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone(),8,1), roughness:.92, metalness:0 }); roadMat2.map.needsUpdate = true;
@@ -493,7 +494,7 @@ if (CFG.road.type === "incrocio") {
   }
   // segnale "dare precedenza" + linea di triangoli (27/12): R.dare_precedenza = lista di bracci ("sud", "nord", "est", "ovest")
   for (const lato of CFG.road.dare_precedenza || []) {
-    const g = group(scene,0,0,0); g.rotation.y = {sud:0, est:PI/2, nord:PI, ovest:-PI/2}[lato];     // nel gruppo: chi arriva viaggia verso -z, la sua destra e' +x
+    const g = group(scene,0,0,0); if (CFG.road.dare_precedenza_da!==undefined) A_TEMPO.push({g,t0:CFG.road.dare_precedenza_da,t1:1e9}); g.rotation.y = {sud:0, est:PI/2, nord:PI, ovest:-PI/2}[lato];     // nel gruppo: chi arriva viaggia verso -z, la sua destra e' +x
     const pz = HALF+1.9, px = HALF+.75;
     const palo = mesh(g,new T.CylinderGeometry(.04,.04,2.75,12),surface(0x9aa0a5,.4,.6),px,1.375,pz-.05); palo.castShadow=true;
     const tri = (r,mat,z)=>{ const h=new T.Shape(); for(let i=0;i<3;i++){ const a=-PI/2+TAU*i/3; i?h.lineTo(r*cos(a),r*sin(a)):h.moveTo(r*cos(a),r*sin(a)); } h.closePath();
@@ -502,6 +503,10 @@ if (CFG.road.type === "incrocio") {
     for (let x=.35; x<HALF-.3; x+=.62) { const h=new T.Shape(); h.moveTo(x,0); h.lineTo(x+.46,0); h.lineTo(x+.23,-.62); h.closePath();   // punta verso chi arriva
       const m=mesh(g,new T.ShapeGeometry(h),paintMat,0,.014,HALF+.75); m.rotation.x=-PI/2; }
   }
+  // cartelli triangolari/tondi su palo sul marciapiede destro di chi arriva da sud (4/1/2027): R.cartelli = [{img, z, d, t0, t1}]
+  for (const q of CFG.road.cartelli || []) { const g=group(scene,HALF+.85,0,q.z), d=q.d||1.1, zn=surface(0x9aa0a5,.4,.6); g.rotation.y=-.12;
+    mesh(g,new T.CylinderGeometry(.04,.04,2.3+d*.5,12),zn,0,(2.3+d*.5)/2,-.05).castShadow=true;
+    mesh(g,new T.PlaneGeometry(d,d),new T.MeshBasicMaterial({ map: imgTex(q.img), transparent:true, toneMapped:false }),0,2.2+d*.5,.006); A_TEMPO.push({g,t0:q.t0??-1,t1:q.t1??1e9}); }
   // semaforo su ogni braccio, strisce e linea di arresto (30/12): R.semafori = {ns:[[t,"verde"],...], eo:[...]} (stato da quell'istante in poi)
   if (CFG.road.semafori) for (const [lato,ry] of [["sud",0],["est",PI/2],["nord",PI],["ovest",-PI/2]]) {
     const g=group(scene,0,0,0); g.rotation.y=ry; const px=HALF+.75, pz=HALF+2.6, palo=surface(0x2b2f36,.5,.4), cassa=surface(0x14161a,.6,.2);
@@ -525,19 +530,20 @@ if (CFG.road.type === "incrocio") {
   const piano=(w,z,mat,y)=>{ const m=mesh(tile,new T.PlaneGeometry(M,w),mat,0,y,z); m.rotation.x=-PI/2; return m; };
   const g2 = new T.MeshStandardMaterial({ map: tiled(grassTex,8,14), roughness:1 });
   const SE = !!CFG.road.senza_emergenza;  // 2/1/2027: niente corsia di emergenza a destra (asfalto fino a z 7, guardrail a 7,2)
+  const DEC = CFG.road.decel;             // {cono, x1, k}: la corsia di decelerazione si apre da -cono a 0, resta larga fino a x1, poi la rampa si stacca (z = 7,5 + k d^2)
   const ACC = CFG.road.accel;             // {x1, cono}: la corsia di accelerazione (z 5,625..9,375) finisce a x1 e si chiude in 'cono' metri
   piano(110,60,g2,-.02); piano(110,-75,g2,-.02); SE ? piano(13,.5,a1,0) : piano(14.9,1.45,a1,0); piano(14.9,zo-1.45,a1,0); piano(2.4,-7.2,g2,.0);
   const inst=(mat,items,ombra)=>{ const m=new T.InstancedMesh(cube,mat,items.length), o=new T.Object3D(); items.forEach(([x,y,z,w,h,l],i)=>{ o.position.set(x,y,z); o.scale.set(w,h,l); o.updateMatrix(); m.setMatrixAt(i,o.matrix); }); m.receiveShadow=true; m.castShadow=!!ombra; m.frustumCulled=false; tile.add(m); };
-  const righe=[]; for (const c of [0,zo]) { for (const z of [-1.875,1.875]) for (let i=0;i<5;i++) righe.push([-M/2+2.25+12*i,.012,c+z,4.5,.01,.15]); for (const z of [-5.625,5.625]) if (!(ACC && c===0 && z>0)) righe.push([0,.012,c+z,M+.02,.01,.25]); }
+  const righe=[]; for (const c of [0,zo]) { for (const z of [-1.875,1.875]) for (let i=0;i<5;i++) righe.push([-M/2+2.25+12*i,.012,c+z,4.5,.01,.15]); for (const z of [-5.625,5.625]) if (!((ACC||DEC) && c===0 && z>0)) righe.push([0,.012,c+z,M+.02,.01,.25]); }
   inst(paintMat,righe);
   const zinco=surface(0xaeb4b8,.4,.6), rail=[], pali=[];
-  for (const z of (ACC ? [-6.4,-8.0,zo-9.1] : [SE?7.2:9.1,-6.4,-8.0,zo-9.1])) { rail.push([0,.62,z,M+.02,.3,.07]); for (let i=0;i<15;i++) pali.push([-M/2+2+4*i,.38,z+(z>0||z===-8?.09:-.09),.1,.76,.1]); }
+  for (const z of (ACC||DEC ? [-6.4,-8.0,zo-9.1] : [SE?7.2:9.1,-6.4,-8.0,zo-9.1])) { rail.push([0,.62,z,M+.02,.3,.07]); for (let i=0;i<15;i++) pali.push([-M/2+2+4*i,.38,z+(z>0||z===-8?.09:-.09),.1,.76,.1]); }
   inst(zinco,rail,true); inst(zinco,pali,true);
   PARENT = tile;
-  for (const [x,z] of [[-26,15],[-14,19],[-3,14.5],[9,21],[20,16],[27,24],[-20,-31],[-6,-34],[8,-30],[22,-35]]) tree(x,z);
-  house(-8,38,11,8,0); house(19,-52,10,8,1); PARENT = scene;
+  for (const [x,z] of [...(DEC?[[-22,62],[-4,66],[14,60],[25,68]]:[[-26,15],[-14,19],[-3,14.5],[9,21],[20,16],[27,24]]),[-20,-31],[-6,-34],[8,-30],[22,-35]]) tree(x,z);
+  if(!DEC) house(-8,38,11,8,0); house(19,-52,10,8,1); PARENT = scene;
   for (let k=-5;k<=6;k++) { const c=tile.clone(); c.position.x=k*M; SCORRE.add(c); }
-  if (CFG.road.cartello || ACC) CORSIA = group(scene,0,0,0);
+  if (CFG.road.cartello || ACC || DEC) CORSIA = group(scene,0,0,0);
   if (CFG.road.cartello) {                // cartello grande oltre il guardrail di destra, fermo sul terreno (29/12): {x, img, w}
     const q=CFG.road.cartello, w=q.w||3.6, hh=w*IMG[q.img].height/IMG[q.img].width, g=group(CORSIA,q.x,0,9.9+w/2), zn=surface(0x9aa0a5,.4,.6); g.rotation.y=-PI/2-.12;
     for (const s of sides) mesh(g,new T.CylinderGeometry(.08,.08,2.2+hh,12),zn,s*w*.33,(2.2+hh)/2,-.12).castShadow=true;
@@ -554,13 +560,32 @@ if (CFG.road.type === "incrocio") {
     const gr=(x0,z0,x1,z1)=>{ seg(zinco,x0,z0,x1,z1,.07,.3,.62).castShadow=true; const L=Math.hypot(x1-x0,z1-z0), n=Math.floor(L/4); const q=new T.InstancedMesh(cube,zinco,n); for(let i=0;i<n;i++){ const u=(i+.5)/n; o.position.set(x0+(x1-x0)*u,.38,z0+(z1-z0)*u+.09); o.scale.set(.1,.76,.1); o.updateMatrix(); q.setMatrixAt(i,o.matrix); } q.frustumCulled=false; CORSIA.add(q); };
     gr(A,12.1,B,12.1); gr(B,12.1,C,9.1); gr(C,9.1,E,9.1);
   }
+  if (DEC) { const A=-420, B=-DEC.cono, L=DEC.x1, E=L+420, K=DEC.k, DR=58, zr=d=>d<DR?7.5+K*d*d:7.5+K*DR*DR+2*K*DR*(d-DR);
+    const a3=new T.MeshStandardMaterial({ map: tiled(asphaltTex.clone()), roughness:.92 }); a3.map.needsUpdate=true;
+    const forma=(pts,mat,y)=>{ const h=new T.Shape(); pts.forEach(([x,z],i)=>i?h.lineTo(x,-z):h.moveTo(x,-z)); h.closePath(); const g=new T.ShapeGeometry(h), uv=g.attributes.uv; for(let i=0;i<uv.count;i++) uv.setXY(i,uv.getX(i)/10,uv.getY(i)/10); const m=mesh(CORSIA,g,mat,0,y,0); m.rotation.x=-PI/2; m.frustumCulled=false; return m; };
+    const seg=(mat,x0,z0,x1,z1,w,h,y)=>{ const m=box(CORSIA,mat,(x0+x1)/2,y,(z0+z1)/2,Math.hypot(x1-x0,z1-z0)+.04,h,w); m.rotation.y=-Math.atan2(z1-z0,x1-x0); return m; };
+    const curva=(off,d0,d1,f)=>{ for(let d=d0;d<d1;d+=3) f(L+d,zr(d)+off,L+d+3,zr(d+3)+off); };
+    const rampa=[]; for(let d=0;d<=130;d+=3) rampa.push([L+d,zr(d)+4.3]); for(let d=129;d>=0;d-=3) rampa.push([L+d,max(8.5,zr(d)-2.4)]);
+    forma([[B,8.5],[B,8.9],[0,11.9],[L,11.9],[L,8.5]],a3,.004); forma(rampa,a3,.006);
+    seg(paintMat,A,5.625,B,5.625,.25,.01,.014); seg(paintMat,B,5.625,0,9.375,.25,.01,.014); seg(paintMat,0,9.375,L,9.375,.25,.01,.014); seg(paintMat,L,5.625,E,5.625,.25,.01,.014);
+    curva(1.875,0,129,(a,b,c,d)=>seg(paintMat,a,b,c,d,.25,.01,.014)); curva(-1.875,9,129,(a,b,c,d)=>seg(paintMat,a,b,c,d,.22,.01,.016));
+    for(let x=B+3;x<L-2;x+=6) seg(paintMat,x,5.625,x+3,5.625,.3,.01,.014);                 // discontinua tra marcia e decelerazione
+    for(let d=14;d<33;d+=2.6) { const a=5.9, b=min(8.7,zr(d)-2.1); if(b-a>.45) seg(paintMat,L+d+(b-a)*.7,a,L+d,b,.5,.01,.014); }   // zebratura sulla punta
+    const gr=(x0,z0,x1,z1)=>{ seg(zinco,x0,z0,x1,z1,.07,.3,.62).castShadow=true; const n=max(1,Math.round(Math.hypot(x1-x0,z1-z0)/4)), o=new T.Object3D(), q=new T.InstancedMesh(cube,zinco,n); for(let i=0;i<n;i++){ const u=(i+.5)/n; o.position.set(x0+(x1-x0)*u,.38,z0+(z1-z0)*u+.09); o.scale.set(.1,.76,.1); o.updateMatrix(); q.setMatrixAt(i,o.matrix); } q.frustumCulled=false; CORSIA.add(q); };
+    gr(A,9.1,B,9.1); gr(B,9.1,0,12.1); gr(0,12.1,L,12.1); curva(4.6,0,129,gr); gr(L+44,9.1,E,9.1); curva(-2.7,45,129,gr);
+    // cartello verde USCITA con la freccia, nella punta tra autostrada e rampa
+    const tx=texture(1024,512,(c,w,h)=>{ c.fillStyle="#fff"; c.fillRect(0,0,w,h); c.fillStyle="#0a7a3c"; c.beginPath(); c.roundRect(12,12,w-24,h-24,36); c.fill(); c.strokeStyle="#fff"; c.lineWidth=12; c.beginPath(); c.roundRect(32,32,w-64,h-64,26); c.stroke();
+      c.fillStyle="#fff"; c.textAlign="center"; c.textBaseline="middle"; c.font=`800 150px ${FONT}`; c.fillText("USCITA",410,265); c.save(); c.translate(850,255); c.rotate(PI/4); c.fillRect(-17,-60,34,170); c.beginPath(); c.moveTo(-75,-50); c.lineTo(0,-150); c.lineTo(75,-50); c.fill(); c.restore(); });
+    const g=group(CORSIA,L+50,0,(9.1+zr(50)-2.7)/2); g.rotation.y=-PI/2; for(const s of sides) box(g,zinco,s*1.5,1.6,-.1,.14,3.2,.14).castShadow=true; box(g,zinco,0,3.6,-.04,4.4,2.2,.05).castShadow=true; mesh(g,new T.PlaneGeometry(4.4,2.2),new T.MeshBasicMaterial({map:tx,toneMapped:false}),0,3.6,.0);
+  }
 } else if (CFG.road.type === "pettine") {
   // parcheggio con posti a pettine (27/12): posti da 2,5 x 5 m a destra (z 0..5), corsia a senso unico verso +x (z -6,5..0)
   const L=120, roadMat = new T.MeshStandardMaterial({ map: tiled(asphaltTex,12,1.2), roughness:.92 });
   const rd = mesh(scene,new T.PlaneGeometry(L,11.5),roadMat,0,0,-.75); rd.rotation.x=-PI/2;
   for (const [z,w] of [[5+1.6,3.2],[-6.5-1.6,3.2]]) { const m=box(scene,walkMat,0,.075,z,L,.15,w); m.castShadow=true; }
   box(scene,curbMat,0,.08,5.08,L,.16,.16); box(scene,curbMat,0,.08,-6.58,L,.16,.16);
-  for (let k=-13;k<=13;k++) box(scene,paintMat,(k+.5)*2.5,.012,2.5,.12,.01,5);
+  if (CFG.road.spina) { const q=2.5/Math.sin(PI/4); for (let k=-16;k<=16;k++) box(scene,paintMat,(k-.5)*q+1.77,.012,1.77,.12,.01,5.0).rotation.y=PI/4; }   // 4/1/2027, come sfondo_parcheggio(45)
+  else for (let k=-13;k<=13;k++) box(scene,paintMat,(k+.5)*2.5,.012,2.5,.12,.01,5);
   for (const x of [-14,14]) { const h=new T.Shape(); [[-1.9,-.09],[.3,-.09],[.3,-.42],[1.9,0],[.3,.42],[.3,.09],[-1.9,.09]].forEach(([a,b],i)=>i?h.lineTo(a,b):h.moveTo(a,b));
     const m=mesh(scene,new T.ShapeGeometry(h),paintMat,x,.013,-3.4); m.rotation.x=-PI/2; }
   for (let x=-44; x<=44; x+=9) { tree(x+3*treeRng(),11+3*treeRng()); tree(x+3*treeRng(),-13-3*treeRng()); }
@@ -763,7 +788,7 @@ function fuochi(t){ for(const f of FUOCHI){ const u=t-f.t0; f.pt.visible=u>=0&&u
 const GROUND=[];
 for (const o of CFG.ov.filter(o=>o.type==="path")) {
   const mat=new T.MeshBasicMaterial({color:o.color,transparent:true,opacity:0,depthWrite:false,toneMapped:false});
-  const g=group(scene,0,0,0);
+  const g=group(o.terra?CORSIA:scene,0,0,0);                     // o.terra: ascisse assolute, fermo sul terreno che scorre
   for (let i=1;i<o.pts.length;i++){ const [x0,z0]=o.pts[i-1],[x1,z1]=o.pts[i]; if(o.dash && i%2) continue;
     const m=mesh(g,new T.PlaneGeometry(Math.hypot(x1-x0,z1-z0)+.02,o.w||.35),mat,(x0+x1)/2,.03+(o.y||0),(z0+z1)/2); m.rotation.x=-PI/2; m.rotation.z=-Math.atan2(z1-z0,x1-x0); }
   const [xa,za]=o.pts.at(-2),[xb,zb]=o.pts.at(-1), ang=Math.atan2(zb-za,xb-xa);
@@ -888,7 +913,7 @@ st.onResize(resize); resize();
 const pop=(t,t0)=>1+.3*(1-smooth(0,.25,t-t0))*(t>=t0?1:0);
 const fade=(t,t0,t1)=>smooth(t0,t0+.25,t)*(1-smooth(t1-.25,t1,t));
 st.start(t=>{
-  placeAll(t); fuochi(t); if (SENSO) SENSO(t);
+  placeAll(t); fuochi(t); if (SENSO) SENSO(t); for (const q of A_TEMPO) q.g.visible=t>=q.t0-.001&&t<q.t1-.001;
   if (SCORRE) { const s=CFG.scroll[Math.min(CFG.scroll.length-1,Math.round(t*30))]; SCORRE.position.x = -(s % 60); if (CORSIA) CORSIA.position.x = -s; }
   for (const {o,mat} of GROUND) mat.opacity=(o.op||.85)*fade(t,o.t0,o.t1);
   const c=frameAt(CFG.cam,t);
